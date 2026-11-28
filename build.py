@@ -284,7 +284,7 @@ PS_HTML = ('<aside class="ps"><p class="ps-k">GOOGLE</p>'
            '.ps-l a{color:var(--muted)}</style></aside>')
 
 
-RETURN_JS = "<script>\n/* また来た人 (owner's OK, 23 Nov 2026): this browser keeps only the date of its last visit; a later day counts once, by the gap */\n(function(){try{var k='gw_last',t=new Date(),z=function(x){return(x<10?'0':'')+x},d=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate()),p=localStorage.getItem(k);\nif(p===d)return;localStorage.setItem(k,d);if(!p||!/^\\d{4}-\\d\\d-\\d\\d$/.test(p))return;\nvar g=Math.round((Date.parse(d)-Date.parse(p))/864e5);if(!(g>0))return;var b=g<=1?'1d':g<=7?'7d':'older',n=0;\n(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'return/'+b,title:'また来た人（前回から'+(b==='1d'?'1日':b==='7d'?'2〜7日':'8日以上')+'）',event:true})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();\n</script><script>\n/* 1回の訪問で何本読んだか (outside review, owner's OK pending, 27 Nov 2026): this tab keeps only the list of reading pages opened in it (sessionStorage); the 1st, 2nd and 3rd count once each */\n(function(){try{var P=location.pathname;if(!/^\\/news\\/(?!daily\\/)[^/]+|^\\/(lens|topics|reaction|storyline|offgrid)\\/[^/]+|^\\/deep\\/(?!rules\\/)[^/]+|^\\/gp\\/[^/]+\\/data\\//.test(P))return;var k='gw_reads',L=JSON.parse(sessionStorage.getItem(k)||'[]');if(L.indexOf(P)>=0)return;L.push(P);sessionStorage.setItem(k,JSON.stringify(L.slice(-30)));var m=L.length;if(m>3)return;var n=0;\n(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'read/'+m,title:'1回の訪問で'+m+'本目を読んだ',event:true})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();\n</script>"
+RETURN_JS = "<script>\n/* また来た人 (owner's OK, 23 Nov 2026): this browser keeps only the date of its last visit; a later day counts once, by the gap */\n(function(){try{var k='gw_last',t=new Date(),z=function(x){return(x<10?'0':'')+x},d=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate()),p=localStorage.getItem(k);\nif(p===d)return;localStorage.setItem(k,d);if(!p||!/^\\d{4}-\\d\\d-\\d\\d$/.test(p))return;\nvar g=Math.round((Date.parse(d)-Date.parse(p))/864e5);if(!(g>0))return;var b=g<=1?'1d':g<=7?'7d':'older',n=0;\n(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'return/'+b,title:'また来た人（前回から'+(b==='1d'?'1日':b==='7d'?'2〜7日':'8日以上')+'）',event:true})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();\n</script><script>\n/* 1回の訪問で何本読んだか — dictionary pages count too from 29 Nov 2026 (outside review, owner's OK pending, 27 Nov 2026): this tab keeps only the list of reading pages opened in it (sessionStorage); the 1st, 2nd and 3rd count once each */\n(function(){try{var P=location.pathname;if(!/^\\/news\\/(?!daily\\/)[^/]+|^\\/(lens|topics|reaction|storyline|offgrid)\\/[^/]+|^\\/deep\\/rules\\/[^/]+|^\\/deep\\/(?!rules\\/)[^/]+|^\\/gp\\/[^/]+\\/data\\//.test(P))return;var k='gw_reads',L=JSON.parse(sessionStorage.getItem(k)||'[]');if(L.indexOf(P)>=0)return;L.push(P);sessionStorage.setItem(k,JSON.stringify(L.slice(-30)));var m=L.length;if(m>3)return;var n=0;\n(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'read/'+m,title:'1回の訪問で'+m+'本目を読んだ',event:true})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();\n</script>"
 
 
 def page(title, desc, canonical, body, extra_head='', og_type='article', og_image=None, og_size=(1200, 630)):
@@ -2047,6 +2047,8 @@ def build_rules():
             b += driver_fan_block(p)  # fan page for drivers: news first, then the profile (owner, 27 Oct 2026)
         pn_ = [] if is_drv else [a for a in person_news(p, ALLARTS, n=20) if a.get('kind', 'news') in ('news', 'tech')][:5]
         b += rb_news_box(f'{p["name"]}の最新ニュース', pn_, f'person/{p["id"]}/news')  # moved up from the bottom (owner's OK, 17 Nov 2026)
+        if not is_drv:
+            b += f'<!--story1:{tid}-->'  # this person's newest STORY right under the news (filled by add_term_reads, 29 Nov 2026)
         pu = {tid}  # never link the person's own name on their own page (column desk, 24 Oct 2026)
         if p.get('body'):  # longer text, e.g. 「## 経歴」 (column desk request, owner's OK, 24 Oct 2026)
             b += ('<div class="rb-h">プロフィール・経歴</div>' if is_drv else '') + '<div class="rbp-body" style="margin-top:22px">' + ''.join(
@@ -3191,6 +3193,15 @@ def add_term_reads(n=5):
         allr = by_term.get(d, [])
         tier = lambda r: 2 if d in READ_TITLE.get(r[1], ()) else (1 if d in READ_CENTRAL.get(r[1], ()) else 0)
         got = sorted(allr, key=lambda r: -tier(r))[:n]  # stable: newest first within each tier
+        sk = f'<!--story1:{d}-->'
+        if sk in h:  # search visitors read one page and leave: offer the STORY (read to the end on X) before the long profile
+            st1 = next((r for r in sorted(allr, key=lambda r: -tier(r)) if r[0] == 'STORY' and tier(r) >= 1), None)
+            if st1 and f'href="{st1[1]}"' in h.split(sk)[0]:
+                st1 = None  # already offered higher up in 「この話題を追う」
+            h = h.replace(sk, (f'<a class="hubbox" href="{e(st1[1])}" data-track="click/person/{e(d)}/story1"><small>STORY · この人が出てくる話</small>'
+                               f'<b>{e(st1[2])}</b><span>関係者の言葉で、出来事を順に読む →</span></a>') if st1 else '')
+            if st1:
+                got = [r for r in got if r[1] != st1[1]]
         box = ('<div class="rb-h">' + ('この人が出てくる読み物' if d.startswith('person-') else 'この言葉が出てくる読み物') + '</div><ul class="rb-ex rb-reads">' + ''.join(
             f'<li><a href="{e(u)}" data-track="click/rb-reads/{e(d)}"><small>{e(lb)}</small>{e(t)}</a></li>' for lb, u, t in got) + '</ul>') if got else ''
         h = h.replace(mk, box)
