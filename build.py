@@ -3198,8 +3198,8 @@ def add_term_reads(n=5):
             st1 = next((r for r in sorted(allr, key=lambda r: -tier(r)) if r[0] == 'STORY' and tier(r) >= 1), None)
             if st1 and f'href="{st1[1]}"' in h.split(sk)[0]:
                 st1 = None  # already offered higher up in 「この話題を追う」
-            h = h.replace(sk, (f'<a class="hubbox" href="{e(st1[1])}" data-track="click/person/{e(d)}/story1"><small>STORY · この人の言葉から</small>'
-                               f'<b>{e(st1[2])}</b><span>本人や周りの人の言葉で、出来事を順に読む →</span></a>') if st1 else '')
+            h = h.replace(sk, (f'<a class="hubbox" href="{e(st1[1])}" data-track="click/person/{e(d)}/story1"><small>STORY · この人が出てくる話</small>'
+                               f'<b>{e(st1[2])}</b><span>関係者の言葉で、出来事を順に読む →</span></a>') if st1 else '')
             if st1:
                 got = [r for r in got if r[1] != st1[1]]
         box = ('<div class="rb-h">' + ('この人が出てくる読み物' if d.startswith('person-') else 'この言葉が出てくる読み物') + '</div><ul class="rb-ex rb-reads">' + ''.join(
