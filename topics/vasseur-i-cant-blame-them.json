@@ -1,0 +1,301 @@
+{
+ "slug": "vasseur-i-cant-blame-them",
+ "gp": "カタールGP",
+ "title": "「今日の2人を、責めることはできない」",
+ "sub": "F1 Grid Walk の読み解き",
+ "dek": "カタールGPの残り2周、フェラーリの無線がルクレールに伝えた。「順位を保とう」。前にはハミルトン。1週間前のラスベガスでは、指示に反して2人がぶつかっていた。フレデリック・バスール代表は言った。「今日の2人を、責めることはできない。完璧な実行だった」。フェラーリはコンストラクターズ2位を決めた。",
+ "checked": "2026-11-30",
+ "checkedNote": "GPblog、PaddockNews24、Sport1、Sky Sports、Motorsport Week、Grande Prêmio、Formula1.it、F1公式サイト、RaceFans の原文を11月30日に確認しました。英語、ドイツ語、イタリア語の言葉は編集部が訳しました。55周目の無線とチェッカー後の無線は、英語の原文を確認できず、英訳とドイツ語の記事から訳しています。1周目の無線は2周目とする記事と3周目とする記事があり、本文は「1周目から始まっていた」としました。「正しい選択だった」「マクラーレンやレッドブルより速い」「メルセデスと1秒差」は、イタリアのテレビへの言葉をイタリアの記事が伝えたもので、本文では要約にしています。「去年の4位」はGPFans、2位の確定は点数からの計算です。",
+ "common": [
+  "55周目「シャルル、順位を保とう」。ハミルトン6位、ルクレール7位（0.483秒差）。ルクレール「2位は取れた？」「あとで話そう」。",
+  "1周目：ルクレールが1コーナーではみ出し、ハミルトンが外から。ルクレール「レース前に決めたことが違うなら教えて」、ハミルトン「僕の問題じゃない」、ルクレール「特別なことはなかった」。",
+  "バスール「目標は2位確保」「アブダビへすっきりした頭で」「今日の2人を責められない。完璧な実行」「20の質問」「先週は逆を求めた」。ルクレール「順位を固めたのは正しい」「指示ははっきりしていた」。",
+  "531点、レッドブルとマクラーレン（456）に75点差で2位確定。去年4位。メルセデスと1秒差。ラスベガス「私が話した！」、木曜「ナンバーワン条項ゼロ」。"
+ ],
+ "outlets": [
+  {
+   "id": "it-formula1it-vasseur-team-orders-ferrari-p2-qatar",
+   "angle": "バスール",
+   "adds": [
+    "「正しい選択」はイタリア語の見出し。"
+   ]
+  },
+  {
+   "id": "de-motorsporttotal-ferrari-funk-hamilton-leclerc-qatar",
+   "angle": "1周目",
+   "adds": [
+    "ハミルトンの英語は「not my problem」。"
+   ]
+  },
+  {
+   "id": "it-formula1it-vasseur-leclerc-aston-rumour",
+   "angle": "契約のうわさ",
+   "adds": [
+    "「ばかげている」。"
+   ]
+  }
+ ],
+ "sourceItems": [
+  {
+   "t": "バスール代表の言葉",
+   "w": "GPblog、PaddockNews24（英語）、Formula1.it（イタリア語）を編集部が訳した。"
+  },
+  {
+   "t": "無線",
+   "w": "PaddockNews24（英語訳）、Sport1（ドイツ語）を編集部が訳した。"
+  }
+ ],
+ "diffs": [
+  {
+   "k": "1周目の無線",
+   "t": "2周目とする記事と3周目とする記事がある。"
+  },
+  {
+   "k": "55周目の無線",
+   "t": "英語の原文を確認できず。"
+  }
+ ],
+ "unknownsFillable": [
+  "アブダビでのフェラーリの指示。"
+ ],
+ "unknownsLimits": [
+  "レース前に2人と決めた中身。"
+ ],
+ "decision": {
+  "label": "編集部の整理（仮説です）",
+  "q": "1週間で、何が変わったのか？",
+  "rows": [
+   {
+    "k": "ラスベガス",
+    "t": "「抜くな」が守られず接触。「私が話した！」。"
+   },
+   {
+    "k": "カタール",
+    "t": "1周目にきしみはあったが、最後は「順位を保とう」が守られた。"
+   },
+   {
+    "k": "結果",
+    "t": "2位確定。アブダビは「速さのことだけ」。"
+   }
+  ]
+ },
+ "next": [
+  {
+   "q": "ルクレールの「何よりも僕を傷つける」とは？",
+   "rules": [
+    "teammate-battle"
+   ],
+   "links": [
+    "/topics/leclerc-that-hurts-me-more-than-anything/"
+   ]
+  },
+  {
+   "q": "バスールの「私が話した」とは？",
+   "rules": [
+    "team-orders"
+   ],
+   "links": [
+    "/topics/vasseur-it-was-not-a-discussion-i-spoke/"
+   ]
+  },
+  {
+   "q": "ハミルトンの「ずっと楽しんでいる」とは？",
+   "rules": [
+    "team-principal"
+   ],
+   "links": [
+    "/topics/hamilton-enjoying-much-more-this-year/"
+   ]
+  }
+ ],
+ "todo": [
+  "アブダビの結果を追記"
+ ],
+ "updates": [
+  {
+   "at": "2026-11-29T19:45:00+00:00",
+   "t": "バスール「責めることはできない」"
+  },
+  {
+   "at": "2026-11-30T10:30:00+09:00",
+   "t": "原文を確認し、下書き"
+  }
+ ],
+ "answer": "カタールGPの残り2周、フェラーリはルクレールに「順位を保とう」と伝え、ハミルトン6位、ルクレール7位でゴール。14点を足してコンストラクターズ2位を最終戦を残して確定させた。1周目にはルクレールが「レース前に決めたことが違うなら教えて」と無線で言い、ハミルトンは「僕の問題じゃない」。フレデリック・バスール代表は「目標は2位を確保し、すっきりした頭でアブダビに行くこと」「今日の2人を責めることはできない。完璧な実行だった」と話し、「先週は逆のことを求められた」とも言った。",
+ "draft": true,
+ "story": {
+  "title": "F1 Grid Walk の読み解き",
+  "by": "F1 Grid Walk 編集部",
+  "hook": "カタールGPの残り2周、フェラーリの無線がルクレールに伝えた。「順位を保とう」。前にはハミルトン。1週間前のラスベガスでは、指示に反して2人がぶつかっていた。フレデリック・バスール代表は言った。「今日の2人を、責めることはできない。完璧な実行だった」。フェラーリはコンストラクターズ2位を決めた。",
+  "body": [
+   [
+    "h",
+    "55周目"
+   ],
+   [
+    "p",
+    "カタールGPの55周目、残り2周。フェラーリのシャルル・ルクレールは、6位を走るチームメイトのルイス・ハミルトンのすぐ後ろにいた。無線が入った。「シャルル、順位を保とう。お願いだ、順位を保とう」。"
+   ],
+   [
+    "p",
+    "ルクレールは、ハミルトンの後ろで左右にマシンを振ったあと、そのままチェッカーを受けた。ハミルトン6位、ルクレール7位。差は0.483秒。"
+   ],
+   [
+    "p",
+    "チェッカーのあと、ルクレールは聞いた。「コンストラクターズ2位は取れた？」。取れた、と聞くと、「よくやった。あとのことは、あとで話そう」。"
+   ],
+   [
+    "h",
+    "1周目の無線"
+   ],
+   [
+    "p",
+    "このレースの無線は、1周目から始まっていた。7番グリッドのルクレールは、1コーナーでノリスと争って縁石の外にはらんだ。9番グリッドのハミルトンは、その外側から2台を抜いた。"
+   ],
+   [
+    "p",
+    "ルクレールは無線で言った。「レース前に決めたことが、もう違うなら教えて」。"
+   ],
+   [
+    "p",
+    "ハミルトンは、あとで説明した。「彼は1コーナーではみ出した。僕は1コーナーをうまく立ち上がって、外から回った」「彼がはみ出したら引かなきゃいけない、なんて決まりはなかった。だから、それは僕の問題じゃない」。ルクレールは「詳しくは言えないけど、あの場面に特別なことはなかった」と話した。"
+   ],
+   [
+    "h",
+    "先週は、逆を求められた"
+   ],
+   [
+    "p",
+    "1週間前のラスベガスでは、チームが「抜くな」と伝えていたのに、ルクレールがハミルトンを抜こうとして接触した。そのとき、フレデリック・バスール代表は言った。「話し合いではなかった。私が話した！」「チームへの、スポンサーへの敬意を欠いている」。"
+   ],
+   [
+    "p",
+    "カタールの木曜日には、ルクレールが「僕の契約にナンバーワン条項はひとつもない」と話し、「チームとして解決策を見つけないといけない」と言っていた。"
+   ],
+   [
+    "h",
+    "「今日の2人を、責めることはできない」"
+   ],
+   [
+    "p",
+    "レースのあと、バスール代表は、こう説明した。「目標は、マシンを家に持ち帰り、点を取り、少なくとも2位を確保することだった」「アブダビには、点のことではなく、速さのことだけを考えて、すっきりした頭で行けるように」。"
+   ],
+   [
+    "p",
+    "「今日の2人を、責めることはできない。私たちの話し合いを、完璧に実行してくれた」。"
+   ],
+   [
+    "p",
+    "そして、記者たちに少しいら立ちを見せた。「レースのあと、今日起きなかったことについてだけ、20の質問を受けた」「先週、あなたたちは、私たちに逆のことをしろと言った」。"
+   ],
+   [
+    "p",
+    "ルクレールも認めた。「最後は順位を固めた。それが正しいことだった」「結局、レース前の指示はとてもはっきりしていた。僕は自分の役目を果たして、それで満足している」。"
+   ],
+   [
+    "h",
+    "531点"
+   ],
+   [
+    "p",
+    "フェラーリはこのレースで14点を足して531点。3位で並ぶレッドブルとマクラーレンに75点の差をつけ、最終戦を残して、コンストラクターズ2位を決めた。去年の4位から、ひとつの区切りだった。"
+   ],
+   [
+    "p",
+    "バスール代表は、レースでのマシンはとても強く、マクラーレンやレッドブルより速かった、と言った。一方で、メルセデスとは1秒ほど差があり、それがどこから来るのかを理解しないといけない、とも認めた。"
+   ],
+   [
+    "h",
+    "すっきりした頭で"
+   ],
+   [
+    "p",
+    "ラスベガスでは指示が守られず、カタールでは守られた。その1週間で、バスール代表が手にしたのは、点のことを考えずにアブダビへ行ける権利だった。"
+   ],
+   [
+    "p",
+    "12月6日の最終戦。今度は、2人に何を指示するのか。バスール代表の言葉どおりなら、そのとき考えるのは、速さのことだけだ。"
+   ]
+  ],
+  "terms": [
+   [
+    "チームオーダー",
+    "team-orders"
+   ],
+   [
+    "コンストラクターズ選手権",
+    "constructors-championship"
+   ],
+   [
+    "チームメイト対決",
+    "teammate-battle"
+   ],
+   [
+    "チーム代表",
+    "team-principal"
+   ]
+  ],
+  "sources": [
+   {
+    "name": "GPblog",
+    "title": "Ferrari boss snaps at repeated questioning: 'You are only focused on this'",
+    "url": "https://www.gpblog.com/en/news/ferrari-boss-snaps-at-repeated-questioning-you-are-only-focused-on-this",
+    "note": "2026年11月29日。"
+   },
+   {
+    "name": "PaddockNews24",
+    "title": "Ferrari team orders in Qatar: Vasseur explains why Leclerc stayed behind Hamilton",
+    "url": "https://www.paddocknews24.com/en/news-f1/ferrari-team-orders-in-qatar-vasseur-explains-why-leclerc-stayed-behind-hamilton",
+    "note": "2026年11月29日。"
+   },
+   {
+    "name": "PaddockNews24",
+    "title": "F1 Qatar team orders: Leclerc's radio message leaves Ferrari with questions",
+    "url": "https://www.paddocknews24.com/en/news-f1/f1-qatar-team-orders-leclercs-radio-message-leaves-ferrari-with-questions",
+    "note": "2026年11月29日。"
+   },
+   {
+    "name": "Sport1",
+    "title": "Ferrari-Zoff geht weiter: Leclerc reagiert auf Dank mit nur einem Wort",
+    "url": "https://www.sport1.de/news/motorsport/formel1/2026/11/ferrari-zoff-geht-weiter-leclerc-reagiert-auf-dank-mit-nur-einem-wort",
+    "note": "2026年11月29日、ドイツ語。"
+   },
+   {
+    "name": "Sky Sports",
+    "title": "Lewis Hamilton says Ferrari made right call on holding position",
+    "url": "https://www.skysports.com/f1/news/13617919/lewis-hamilton-says-ferrari-made-right-call-on-holding-position-with-charles-leclerc-late-on-in-qatar-grand-prix",
+    "note": "2026年11月29日。"
+   },
+   {
+    "name": "Motorsport Week",
+    "title": "Charles Leclerc drops telling Ferrari hint after cryptic Qatar GP radio message",
+    "url": "https://www.motorsportweek.com/2026/11/29/charles-leclerc-drops-telling-ferrari-hint-after-cryptic-qatar-gp-radio-message/",
+    "note": "2026年11月29日。"
+   },
+   {
+    "name": "Grande Prêmio",
+    "title": "Hamilton fires back at Leclerc over Ferrari's Qatar GP team orders",
+    "url": "https://grandepremio.com/en/f1/hamilton-fires-back-at-leclerc-over-ferraris-qatar-gp-team-orders-thats-not-my-problem/",
+    "note": "2026年11月29日。"
+   },
+   {
+    "name": "Formula1.it",
+    "title": "Vasseur spiega gli ordini di scuderia in Qatar",
+    "url": "https://www.formula1.it/news/34328/1/vasseur-spiega-gli-ordini-di-scuderia-in-qatar-credo-sia-stata-la-scelta-giusta",
+    "note": "2026年11月29日、イタリア語。"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "'It's a lack of respect' – Vasseur calls latest Hamilton-Leclerc clash unacceptable",
+    "url": "https://www.formula1.com/en/latest/article/its-a-lack-of-respect-vasseur-calls-latest-hamilton-leclerc-clash-in-las-vegas-unacceptable.5NGehhmEEtLqzDKxm7bi4z",
+    "note": "2026年11月22日。"
+   },
+   {
+    "name": "RaceFans",
+    "title": "2026 Qatar Grand Prix race result and championship points",
+    "url": "https://www.racefans.net/2026/11/29/2026-qatar-grand-prix-race-result-and-championship-points/",
+    "note": ""
+   }
+  ]
+ }
+}
