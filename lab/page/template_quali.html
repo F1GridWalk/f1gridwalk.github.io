@@ -137,13 +137,7 @@ function drawDet(){const box=document.getElementById('drvBox');if(!detA){box.hid
   h+=row('区間の自己ベスト',[0,1,2].map(k=>`区間${k+1} ${fmt(s.bs[k])}（${rk(x=>S[x].bs[k])}番目）`).join('<br>'));
   if(s.ideal)h+=row('理想の1周',`${fmt(s.ideal)}（実際のベストとの差 ${(s.best-s.ideal).toFixed(3)}秒）`);
   h+=row('最大計測速度',s.top?`${s.top} km/h（${rk(x=>S[x].top,true)}番目）`:'—')+row('走った周',`${s.n}周（アウトラップなども含む）`)+row('タイヤ',s.tyres.map(c=>JP[c]||c).join('、')||'—');
-  const good=[],bad=[];if(d.p&&d.p<=3)good.push(`予選${d.p}位。`);if(s.last===3&&d.p>3)good.push('Q3 に進んだ。');if(s.last===1)bad.push('Q1 で終わった。');
-  if(mg){if(mg.v>=.1)good.push(`チームメイトの${by[mg.m].n}より${mg.v.toFixed(3)}秒速かった。`);if(mg.v<=-.1)bad.push(`チームメイトの${by[mg.m].n}より${(-mg.v).toFixed(3)}秒遅かった。`);}
-  [0,1,2].forEach(k=>{const r=ranked(x=>S[x].bs[k]).indexOf(a)+1;if(r&&r<=3)good.push(`区間${k+1}の自己ベストは全員で${r}番目。`);});
-  if(s.ideal&&s.best-s.ideal>=.25)bad.push(`速い区間を1周にまとめきれず、理想の1周より${(s.best-s.ideal).toFixed(3)}秒遅かった。`);
-  const sr=ranked(x=>S[x].top==null?null:-S[x].top),spr=sr.indexOf(a)+1;if(spr&&spr<=3)good.push(`最大計測速度は全員で${spr}番目。`);if(spr&&spr>sr.length-3)bad.push(`最大計測速度は全員で遅いほうから${sr.length-spr+1}番目。`);
-  const li=t=>t.length?'<ul>'+t.slice(0,3).map(x=>`<li>${x}</li>`).join('')+'</ul>':'<p style="margin:2px 0 0">数字で目立つところはありません。</p>';
-  h+=`</dl><h4>総評（数字から）</h4><div class="verdict"><div class="good"><b>良かったところ</b>${li(good)}</div><div class="bad"><b>よくなかったところ</b>${li(bad)}</div></div><p class="tip">このページの数字だけから自動で選んでいます。理由は分からないので、ニュースで確かめてください。</p>`;
+  h+='</dl>';
   h+='<div class="acts"><button type="button" data-g="gGap">ポールとの差で見る</button><button type="button" data-g="gSec">区間で見る</button><button type="button" data-x="1">閉じる</button></div>';
   box.innerHTML=h;box.querySelectorAll('.acts button').forEach(b=>b.onclick=()=>{if(b.dataset.x){detA=null;draw();return;}document.getElementById(b.dataset.g).scrollIntoView({behavior:'smooth',block:'center'});});}
 function drawQA(){const sec=document.getElementById('qaSec');if(!D.qa||!D.qa.length)return;sec.hidden=false;const ic={ok:'✓',warn:'⚠',err:'✕',info:'i'};
