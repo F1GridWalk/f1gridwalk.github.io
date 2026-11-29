@@ -1,0 +1,313 @@
+{
+ "slug": "antonelli-if-i-ask-something-please-do-it",
+ "gp": "カタールGP",
+ "title": "「僕が何かを頼んだら、そうしてほしい」",
+ "sub": "F1 Grid Walk の読み解き",
+ "dek": "カタールの予選Q3、最後のアタックに向かうメルセデスのキミ・アントネッリが無線で聞いた。「なぜ、僕を最初に出したの？」。後ろから出たいと頼んでいた。ポールのラッセルに0.128秒届かず、「僕が何かを頼んだら、そうしてほしい」。トト・ウォルフ代表は、約束していたのかと聞かれて「いや、まったく」「彼の希望だった」。",
+ "checked": "2026-11-29",
+ "checkedNote": "Formula1.com、Sky Sports、PlanetF1、MotorBiscuit（Yahoo Sports）、formel1.de、Pirelli、Motorsport-Total.com、GrandPrix.com、RaceFans の原文を11月29日に確認しました。英語とドイツ語の言葉は編集部が訳しました。予選後の無線の言葉は媒体で少しずつ違い、「キミ、それは私たちの責任だ」の主もウォルフ代表とする記事が多い一方、ボニントンとする記事もあるため、本文では「多くの媒体はウォルフ代表と伝えている」としました。Sky の取材でのアントネッリの言葉は、避けている媒体の記事の転載（Yahoo Sports）で確認しました。長い走行のタイム差はドイツの媒体の分析です。",
+ "common": [
+  "Q3：最後のアタックで後ろから出たいと頼んでいたが、先頭で出された。「なぜ最初に出したの？」。ラッセル1分21秒695（1回目）、アントネッリ1分21秒823で0.128秒差の2番手。",
+  "無線「話し合わないといけない。何かを頼んだら、そうしてほしい」→「それは私たちの責任だ。手順を見直す」（主はウォルフとする記事が多い）。",
+  "ウォルフ（テレビ）「先頭で出されたくなかったから不満」「時間切れを避けたい」「約束はまったくない」「希望だった」「妥協点もあったかもしれないがリスク」「あした、ジョージを助ける展開を話し合う」。",
+  "金曜FP1・FP2トップ、ロングランでフェルスタッペンに0.83秒、ラッセルに0.90秒。「2つ目の区間で苦しんだ」「6コーナーでロック」「気持ちの面でも少し影響」。",
+  "11/1メキシコで最年少王者。ラスベガス4位。ラッセル264点4位、フェルスタッペン304点2位。"
+ ],
+ "outlets": [
+  {
+   "id": "de-motorsporttotal-wolff-antonelli-q3-order",
+   "angle": "ウォルフ",
+   "adds": [
+    "「理由がある」「時間切れを避けたい」。"
+   ]
+  },
+  {
+   "id": "nl-rn365-wolff-contradicts-antonelli",
+   "angle": "ウォルフ",
+   "adds": [
+    "「約束ではなく、希望」。"
+   ]
+  },
+  {
+   "id": "it-formula1it-qatar-quali-russell-pole",
+   "angle": "予選",
+   "adds": [
+    "ラッセルがポール、メルセデス最前列。"
+   ]
+  },
+  {
+   "id": "de-motorsporttotal-qatar-longruns-antonelli-one-second",
+   "angle": "ロングラン",
+   "adds": [
+    "フェルスタッペンに0.83秒、ラッセルに0.90秒。"
+   ]
+  }
+ ],
+ "sourceItems": [
+  {
+   "t": "予選の無線",
+   "w": "Formula1.com、Sky Sports、PlanetF1、MotorBiscuit（英語）を編集部が訳した。"
+  },
+  {
+   "t": "ウォルフ代表の説明",
+   "w": "MotorBiscuit（英語）、formel1.de（ドイツ語）を編集部が訳した。"
+  }
+ ],
+ "diffs": [
+  {
+   "k": "「それは私たちの責任だ」の主",
+   "t": "ウォルフ代表とする記事が多く、ボニントンとする記事もある。"
+  },
+  {
+   "k": "無線の言葉",
+   "t": "媒体で少しずつ違う。"
+  }
+ ],
+ "unknownsFillable": [
+  "決勝の結果と、メルセデスの作戦。"
+ ],
+ "unknownsLimits": [
+  "アントネッリが頼んだのがいつ、誰にだったか。"
+ ],
+ "decision": {
+  "label": "編集部の整理（仮説です）",
+  "q": "チームが先頭で出した理由と、アントネッリが後ろを望んだ理由は？",
+  "rows": [
+   {
+    "k": "チーム",
+    "t": "「時間切れでアタックできない事態を避けたい」。"
+   },
+   {
+    "k": "アントネッリ",
+    "t": "「2つ目の区間で苦しんでいた」「いちばんいいチャンスを」。"
+   },
+   {
+    "k": "その後",
+    "t": "「手順を見直す」。決勝はピットの順番が焦点に。"
+   }
+  ]
+ },
+ "next": [
+  {
+   "q": "ラスベガスでアクセルを戻した理由は？",
+   "rules": [
+    "energy-management"
+   ],
+   "links": [
+    "/topics/antonelli-thought-i-was-doing-something-right/"
+   ]
+  },
+  {
+   "q": "ラッセルの「来年、また戦う」とは？",
+   "rules": [
+    "teammate-battle"
+   ],
+   "links": [
+    "/topics/russell-next-year-we-fight-again/"
+   ]
+  },
+  {
+   "q": "カタールのタイヤは何周もつ？",
+   "rules": [
+    "pit-stop"
+   ]
+  }
+ ],
+ "todo": [
+  "決勝の結果を追記"
+ ],
+ "updates": [
+  {
+   "at": "2026-11-28T20:00:00+00:00",
+   "t": "アントネッリの無線"
+  },
+  {
+   "at": "2026-11-29T16:31:00+09:00",
+   "t": "原文を確認し、STORYを公開"
+  }
+ ],
+ "answer": "カタールGPの予選Q3で、メルセデスのキミ・アントネッリは最後のアタックで集団の後ろから出たいと頼んでいたが、チームは先頭で送り出した。アウトラップで「なぜ最初に出したの？」、ポールのラッセルに0.128秒届かず2番手で「僕が何かを頼んだら、そうしてほしい」。無線では「それは私たちの責任だ。手順を見直す」と返り、ウォルフ代表はテレビで「時間切れを避けたかった」「約束ではなく希望だった」と説明した。アントネッリは金曜日の練習走行2回でトップだった。",
+ "story": {
+  "title": "F1 Grid Walk の読み解き",
+  "by": "F1 Grid Walk 編集部",
+  "hook": "カタールの予選Q3、最後のアタックに向かうメルセデスのキミ・アントネッリが無線で聞いた。「なぜ、僕を最初に出したの？」。後ろから出たいと頼んでいた。ポールのラッセルに0.128秒届かず、「僕が何かを頼んだら、そうしてほしい」。トト・ウォルフ代表は、約束していたのかと聞かれて「いや、まったく」「彼の希望だった」。",
+  "body": [
+   [
+    "h",
+    "「なぜ、僕を最初に出したの？」"
+   ],
+   [
+    "p",
+    "カタールGPの予選、最後のQ3。2回目のアタックに向かうアウトラップで、メルセデスのキミ・アントネッリは無線で聞いた。「なぜ、僕を最初に出したの？」。"
+   ],
+   [
+    "p",
+    "レースエンジニアのピーター・ボニントンは、まず周回に集中しよう、と返した。"
+   ],
+   [
+    "p",
+    "アントネッリは、最後のアタックでは集団のいちばん後ろでコースに出たい、とチームに頼んでいた。後ろから出れば、前のマシンが走ったぶん路面が良くなり、自分のタイミングでアタックできる。チームは、彼を先頭で送り出した。"
+   ],
+   [
+    "h",
+    "0.128秒"
+   ],
+   [
+    "p",
+    "ポールは、チームメイトのジョージ・ラッセル。1回目のアタックの1分21秒695を、誰も上回れなかった。アントネッリは最後の周でタイムを縮めたが、1分21秒823。0.128秒届かず、2番手だった。"
+   ],
+   [
+    "p",
+    "チェッカーのあと、アントネッリは無線で言った。「このことは話し合わないといけない。僕が何かを頼んだら、そうしてほしい。本当に、それでいいんだから！」。"
+   ],
+   [
+    "p",
+    "返ってきたのは、「キミ、それは私たちの責任だ。手順は必ず見直す。君を最初に出すべきではなかった」。この言葉の主を、多くの媒体はトト・ウォルフ代表と伝えている。"
+   ],
+   [
+    "h",
+    "「約束ではなかった」"
+   ],
+   [
+    "p",
+    "ウォルフ代表は、そのあとテレビにこう説明した。"
+   ],
+   [
+    "p",
+    "「キミは、先頭で出されたくなかったから不満なんだ」「私たちは、時間切れでチェッカーに間に合わない事態だけは、絶対に避けたい」。列の後ろで出ると、前が詰まったとき、チェッカーが振られる前にアタックに入れないおそれがある。チームはそれを嫌った。"
+   ],
+   [
+    "p",
+    "何か約束していたのかと聞かれると、「いや、いや、まったく」。「彼の希望だった。かなうこともあれば、かなわないこともある」「その間の妥協点を見つけられたかもしれない。でも、そういうことには、いつもリスクがある」。"
+   ],
+   [
+    "h",
+    "金曜日から、いちばん速かった"
+   ],
+   [
+    "p",
+    "この週末、いちばん速かったのはアントネッリだった。金曜日の1回目の練習走行は中古のミディアムで1分23秒217、2回目も1分23秒077でトップ。決勝を想定した長い走行では、1周あたりフェルスタッペンより0.83秒、ラッセルより0.90秒速かった、とドイツの専門サイトの分析は伝えている。"
+   ],
+   [
+    "p",
+    "ラッセル自身も、ポールのあとに言った。「練習走行では、3回とも、ずっとキミのすぐ後ろだった」。"
+   ],
+   [
+    "p",
+    "アントネッリは記者会見で、苦しんでいた場所も明かした。「全体的に、2つ目の区間（セクター2）でずっと苦しんでいた。6コーナーでタイヤがロックしやすくて、ブレーキングで攻められなかった」。だからこそ、最後は後ろから出て、いちばんいい状態でアタックしたかった。"
+   ],
+   [
+    "p",
+    "「間違いなく、少し影響はあった。気持ちの面でも少し」「最後に出たかった。自分にいちばんいいチャンスを与えるために。でも、そうはならなかった。なぜチームがそう決めたのか、一緒に見直す必要がある」。"
+   ],
+   [
+    "h",
+    "王者の、20歳"
+   ],
+   [
+    "p",
+    "アントネッリは11月1日のメキシコで、3位に入って史上最年少の20歳で世界チャンピオンになった。チャンピオンとして迎えた次のサンパウロとラスベガスでは、勝てなかった。ラスベガスでは終盤、エネルギーの使い方を誤って4位に終わった。"
+   ],
+   [
+    "p",
+    "メルセデスはいま、ラッセルの順位を気にしている。ラッセルは264点で4位、2位のフェルスタッペンと40点差。ウォルフ代表は予選のあと、「あした、ジョージを助けられそうな展開を話し合う」とも話した。"
+   ],
+   [
+    "h",
+    "日曜日の57周"
+   ],
+   [
+    "p",
+    "「なぜチームがそう決めたのか、一緒に見直す必要がある」。20歳の王者は、そう言って予選を終えた。"
+   ],
+   [
+    "p",
+    "カタールの決勝は、タイヤの周回の上限があり、全員が少なくとも2回ピットに入る。今度は予選の順番ではなく、ピットに入る順番を、またチームと決めることになる。2番グリッドの隣には、ポールのラッセルがいる。"
+   ]
+  ],
+  "terms": [
+   [
+    "予選",
+    "qualifying"
+   ],
+   [
+    "チームラジオ",
+    "team-radio"
+   ],
+   [
+    "レースエンジニア",
+    "race-engineer"
+   ],
+   [
+    "チームメイト対決",
+    "teammate-battle"
+   ],
+   [
+    "ポールポジション",
+    "pole-position"
+   ]
+  ],
+  "sources": [
+   {
+    "name": "Formula1.com",
+    "title": "Russell seizes pole position for Qatar Grand Prix ahead of Antonelli and Norris",
+    "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi",
+    "note": "2026年11月28日。"
+   },
+   {
+    "name": "Sky Sports",
+    "title": "Qatar GP qualifying: George Russell bounces back to beat Kimi Antonelli to pole",
+    "url": "https://www.skysports.com/f1/news/13617466/qatar-gp-qualifying-george-russell-bounces-back-with-superb-performance-to-beat-mercedes-team-mate-kimi-antonelli-to-pole-position",
+    "note": "2026年11月28日。"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "Kimi Antonelli reason for Mercedes qualifying frustration",
+    "url": "https://www.planetf1.com/news/kimi-antonelli-reason-mercedes-qualifying-frustration-qatar-grand-prix",
+    "note": "2026年11月28日。"
+   },
+   {
+    "name": "MotorBiscuit（Yahoo Sports）",
+    "title": "Wolff jumps on radio to take blame",
+    "url": "https://sports.yahoo.com/f1/articles/wolff-jumps-radio-blame-antonelli-202703938.html",
+    "note": "2026年11月28日。"
+   },
+   {
+    "name": "formel1.de",
+    "title": "Wolff verteidigt Team gegen Antonelli-Frust",
+    "url": "https://www.formel1.de/news/grand-prix-berichte/2026-11-28/wolff-verteidigt-team-gegen-antonelli-frust-es-gibt-einen-guten-grund",
+    "note": "2026年11月28日、ドイツ語。"
+   },
+   {
+    "name": "Yahoo Sports",
+    "title": "Kimi Antonelli explains Qatar GP frustration",
+    "url": "https://sports.yahoo.com/f1/articles/kimi-antonelli-explains-qatar-gp-201844400.html",
+    "note": "2026年11月28日。"
+   },
+   {
+    "name": "Pirelli",
+    "title": "Antonelli tops Friday running in Qatar on the Medium",
+    "url": "https://press.pirelli.com/antonelli-tops-friday-running-in-qatar-on-the-medium/",
+    "note": "2026年11月27日。"
+   },
+   {
+    "name": "Motorsport-Total.com",
+    "title": "Fast eine Sekunde Vorsprung: Antonelli dominiert die Katar-Longruns",
+    "url": "https://www.motorsport-total.com/formel-1/news/fast-eine-sekunde-vorsprung-antonelli-dominiert-die-katar-longruns-26112723",
+    "note": "2026年11月27日、ドイツ語。"
+   },
+   {
+    "name": "GrandPrix.com",
+    "title": "Las Vegas GP 2026 race analysis",
+    "url": "https://www.grandprix.com/races/las-vegas-gp-2026-race-analysis.html",
+    "note": ""
+   },
+   {
+    "name": "RaceFans",
+    "title": "2026 Las Vegas Grand Prix race result and championship points",
+    "url": "https://www.racefans.net/2026/11/22/2026-las-vegas-grand-prix-race-result-and-championship-points/",
+    "note": ""
+   }
+  ]
+ }
+}
