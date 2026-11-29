@@ -21,6 +21,12 @@ QCSS = '''
 .dsel{font:inherit;font-size:16px;width:100%;min-height:44px;padding:6px 8px;border:2px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
 .lgq{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:0 0 8px}.lgq i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
 .box svg text{font-variant-numeric:tabular-nums}
+.one{font-size:14.5px;font-weight:700;line-height:1.6;margin:4px 0 8px;padding-left:9px;border-left:3px solid var(--clay)}
+.box svg g.hit{cursor:pointer;outline:none}.box svg g.hit:focus-visible>rect:first-child,.box svg g.hit:focus-visible>circle:first-child{stroke:var(--ink);stroke-width:2;stroke-dasharray:3 2}
+.tab:disabled{opacity:.4;cursor:default}.tabs{flex-wrap:wrap}
+.tw{overflow-x:auto;margin-top:8px}.cmp{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}.cmp caption{text-align:left;font-size:12px;color:var(--muted);padding-bottom:4px}
+.cmp th,.cmp td{padding:6px 5px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}.cmp th[scope=row],.cmp thead th:first-child{text-align:left;font-weight:400;color:var(--muted)}
+.cmp thead th{font-size:12px}.cmp thead i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}.cmp td b{font-weight:800;display:block}.cmp td small{display:block;font-size:11px;color:var(--muted);font-weight:400}.cmp td{vertical-align:top}.cmp th[scope=row]{white-space:normal;min-width:4.5em}.cmp th,.cmp td{padding-left:4px;padding-right:4px}.cmp .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 '''
 
 
