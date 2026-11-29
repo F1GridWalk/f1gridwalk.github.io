@@ -3979,7 +3979,7 @@ else if(t.closest('.lapctl')||t.closest('.lp')||(t.closest('#gPos,#gGap')&&!t.cl
 else if(t.closest('.howto summary'))c('howto','この図の見方');
 else if(t.closest('summary'))c(/計算方法/.test(t.closest('summary').textContent)?'how':'table',/計算方法/.test(t.closest('summary').textContent)?'データと計算方法':'表で見る');
 else if(t.closest('.story'))c('story','DATA STORY');else if(t.closest('.pre button'))c('preset','組み合わせのボタン');
-else if(t.closest('.nav'))c('nav','ページ内ナビ');else if(t.closest('.qsum [role=button]'))c('highlight','この予選の数字');else if(t.closest('.hi button'))c('highlight','見どころ');
+else if(t.closest('.nav'))c('nav','ページ内ナビ');else if(t.closest('.qsum [role=button]'))c('highlight','この予選の数字');else if(t.closest('#qTabs .tab'))c('qtab','総合／Q1／Q2／Q3');else if(t.closest('#gSc .hit'))c('scatter','速度とタイム');else if(t.closest('.acts button[data-m]'))c('compare','2人の比較');else if(t.closest('#selClr'))c('clear','全員に戻す');else if(t.closest('.hi button'))c('highlight','見どころ');
 else if(t.closest('.hit'))c('chart','図の名前');else if(t.closest('.tab'))c('tab','切り替え');
 else if(t.closest('button')&&/コピー/.test(t.closest('button').textContent))c('copy','リンクをコピー');},true);
 r.addEventListener('change',function(ev){if(ev.target.tagName==='SELECT')c('select','比較の選択');else if(ev.target.id==='lapR')c('lap','周を選ぶ');},true);})();
