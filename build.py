@@ -256,7 +256,7 @@ BT_ICON = {'drv': '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a8 
 def bottom_tabs(canonical):
     """Phone bottom tab bar on every page (owner's choice A, 11 Oct 2026)."""
     path = canonical.replace(SITE, '')
-    if re.match(r'^/gp/[^/]+/data/', path):  # a race's data page lights データ (data desk's request, 28 Nov 2026)
+    if re.match(r'^/gp/[^/]+/(data|quali)/', path):  # a race's data page lights データ (data desk's request, 28 Nov 2026)
         cur = 'data'
     else:
       cur = 'drv' if path.startswith(('/drivers/', '/deep/rules/person-')) else 'rule' if path.startswith('/deep/rules/') else ('news' if path.startswith(('/news/', '/gp/', '/teams/')) or path == '/' else ('col' if path.startswith(('/lens/', '/deep/', '/offgrid/', '/columns/')) else ''))
@@ -3952,7 +3952,7 @@ def gd_link(a):
 
 # 操作の計測 (owner's instruction list item 16): which parts of the analysis page get used. Each kind counts once a page view.
 GD_TRACK_JS = """<script>
-(function(){var r=document.querySelector('.gd');if(!r)return;var s=location.pathname.split('/')[2]||'',done={};
+(function(){var r=document.querySelector('.gd');if(!r)return;var s=(location.pathname.split('/')[2]||'')+(/\/quali\//.test(location.pathname)?'-quali':''),done={};
 function c(k,t){if(done[k])return;done[k]=1;var n=0;(function go(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'gpdata/'+s+'/'+k,title:'データページ '+t,event:true})}catch(e){}return}if(++n<20)setTimeout(go,500)})()}
 if(/[?&]drivers=/.test(location.search))c('open-drivers','選んだ人のリンクで来た');
 if(/[?&]lap=/.test(location.search))c('open-lap','周を選んだリンクで来た');
@@ -3997,6 +3997,10 @@ def build_gp_pages(flag_of, circuits):
         jump.append(f'<a href="#gp-news">ニュース（{len(x["arts"])}本）</a>')
         gd_src = os.path.join(ROOT, 'gpdata', f'{slug}.html')  # the data desk's race analysis (owner's OK to preview, 24 Nov 2026)
         has_gd = os.path.exists(gd_src)
+        gq_src = os.path.join(ROOT, 'gpdata', f'{slug}-quali.html')  # the data desk's qualifying analysis (29 Nov 2026)
+        has_gq = os.path.exists(gq_src)
+        if has_gq:
+            jump.insert(0, f'<a href="/gp/{slug}/quali/" data-track="click/gp/{slug}/quali-jump">予選をデータで</a>')
         if has_gd:
             jump.insert(0, f'<a href="/gp/{slug}/data/" data-track="click/gp/{slug}/data-jump">データで見る</a>')
         b = [f'<nav class="crumbs" aria-label="現在地"><a href="/">トップ</a> › <a href="/gp/">GPごとに読む</a> › {e(x["gp"])}</nav>',
@@ -4008,6 +4012,9 @@ def build_gp_pages(flag_of, circuits):
         if has_gd:
             b.append(f'<a class="gd-go" href="/gp/{slug}/data/" data-track="click/gp/{slug}/data"><small>DATA · 決勝を図で見る</small>'
                      '<b>1周ごとの順位、トップとの差、ペース、タイヤ</b><span>名前を押して、ドライバーどうしを比べられます →</span></a>')
+        if has_gq:
+            b.append(f'<a class="gd-go" href="/gp/{slug}/quali/" data-track="click/gp/{slug}/quali"><small>DATA · 予選を図で見る</small>'
+                     '<b>ポールとの差、チームメイト対決、区間ごとの強さ</b><span>名前を押すと、その人の Q1〜Q3 と区間の数字が開きます →</span></a>')
         wk = (load('season.json') or {}).get('weekend') or {}
         now_wk = bool(wk.get('sessions') and wk.get('round') == x.get('round') and _gp_base(wk.get('gp', '')) == _gp_base(x['gp']))
         if now_wk:
@@ -4047,7 +4054,8 @@ def build_gp_pages(flag_of, circuits):
             durl = f'{SITE}/gp/{slug}/data/'
             frag = open(gd_src, encoding='utf-8').read()
             dbody = (f'<nav class="crumbs" aria-label="現在地"><a href="/">トップ</a> › <a href="/gp/">GPごとに読む</a> › <a href="/gp/{slug}/">{e(x["gp"])}</a> › データ</nav>'
-                     + frag + GD_TRACK_JS + f'<p class="ent-more"><a href="/gp/{slug}/" data-track="click/gpdata/{slug}/gp">{e(x["gp"])}のニュースとコラム</a><a href="/gp/">ほかのGPを見る</a></p>')
+                     + frag + GD_TRACK_JS + f'<p class="ent-more"><a href="/gp/{slug}/" data-track="click/gpdata/{slug}/gp">{e(x["gp"])}のニュースとコラム</a>'
+                     + (f'<a href="/gp/{slug}/quali/" data-track="click/gpdata/{slug}/quali">予選のデータ</a>' if has_gq else '') + '<a href="/gp/">ほかのGPを見る</a></p>')
             dhead = '<style>' + ENT_CSS + '</style>\n' + _crumbs_ld([('F1 Grid Walk', SITE + '/'), ('GPごとに読む', SITE + '/gp/'), (x['gp'], url), ('データ', durl)])
             # Dataset (owner's instruction list item 15): what the page's numbers are and where they come from; no licence is claimed
             dhead += ld({'@context': 'https://schema.org', '@type': 'Dataset', 'name': f'{title} 決勝のラップデータ（図で見る）',
@@ -4066,6 +4074,27 @@ def build_gp_pages(flag_of, circuits):
                 durl, dbody, dhead, og_type='article', og_image=og_d))
             sm.append((durl, lastmod_of(durl, dch), None, '0.6'))
             GD_PAGES.append((x['date'], slug, x['gp']))
+        if has_gq:  # the qualifying analysis page, built like the race one (29 Nov 2026)
+            qurl = f'{SITE}/gp/{slug}/quali/'
+            qfrag = open(gq_src, encoding='utf-8').read()
+            qbody = (f'<nav class="crumbs" aria-label="現在地"><a href="/">トップ</a> › <a href="/gp/">GPごとに読む</a> › <a href="/gp/{slug}/">{e(x["gp"])}</a> › 予選のデータ</nav>'
+                     + qfrag + GD_TRACK_JS + f'<p class="ent-more"><a href="/gp/{slug}/" data-track="click/gpdata/{slug}-quali/gp">{e(x["gp"])}のニュースとコラム</a>'
+                     + (f'<a href="/gp/{slug}/data/" data-track="click/gpdata/{slug}-quali/race">決勝のデータ</a>' if has_gd else '') + '<a href="/gp/">ほかのGPを見る</a></p>')
+            qhead = '<style>' + ENT_CSS + '</style>\n' + _crumbs_ld([('F1 Grid Walk', SITE + '/'), ('GPごとに読む', SITE + '/gp/'), (x['gp'], url), ('予選のデータ', qurl)])
+            qhead += ld({'@context': 'https://schema.org', '@type': 'Dataset', 'name': f'{title} 予選のタイムデータ（図で見る）',
+                         'description': f'{title}予選の全ドライバーについて、Q1・Q2・Q3 のタイム、ポールとの差、チームメイトとの差、区間ごとの自己ベスト、理想の1周、最大計測速度をまとめたもの。OpenF1 の公開データから作成。',
+                         'url': qurl, 'inLanguage': 'ja', 'isAccessibleForFree': True,
+                         'keywords': ['F1', x['gp'], '予選', 'ポールポジション', '区間タイム', 'チームメイト'],
+                         'variableMeasured': ['Q1・Q2・Q3 のタイム（秒）', 'ポールとの差（秒）', '区間ごとの自己ベスト（秒）', '理想の1周（秒）', '最大計測速度（km/h）'],
+                         'creator': {'@type': 'Organization', 'name': 'F1 Grid Walk', 'url': SITE + '/'},
+                         'isBasedOn': {'@type': 'WebSite', 'name': 'OpenF1', 'url': 'https://openf1.org/'}})
+            og_q = rules_og(f'{slug}-quali', f'{x["gp"]} 予選を図で見る', 'DATA', 'ポールとの差、チームメイト対決、区間ごとの強さ。名前を押して、その人の数字を見られる。',
+                            f'{y} {x["gp"]}', rel=f'gp/{slug}/quali/og.png', foot='予選を、数字と図で。')
+            qch = write(f'gp/{slug}/quali/index.html', page(
+                f'F1 {title} 予選のデータ｜ポールとの差・チームメイト対決・区間タイム｜F1グリッドウォーク',
+                f'{title}の予選を図で見るページ。全員のポールとの差、チームメイトどうしの差、区間ごとの自己ベストと理想の1周、最大計測速度。データはOpenF1（F1のタイミングをもとにした非公式の公開データ）。',
+                qurl, qbody, qhead, og_type='article', og_image=og_q))
+            sm.append((qurl, lastmod_of(qurl, qch), None, '0.6'))
         last = max([when(a) for a in x['arts']] + [c['dt'] for c in x['cols']])
         sm.append((url, last.isoformat(timespec='seconds'), None, '0.7'))
     items = ''.join(
