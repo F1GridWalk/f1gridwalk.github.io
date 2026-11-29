@@ -3806,12 +3806,12 @@ def top_rail_slot():
     def md(d):
         return f'{d.astimezone(JST).month}/{d.astimezone(JST).day}'
     dated = []  # (when, card) — newest first (owner, 26 Oct 2026: tiles in order of update)
-    H = latest_hub()
-    if H:
+    for H in HUBS.values():  # every STORY by its date, not only the newest (owner, 29 Nov 2026: 4 STORYs on one day showed as 1)
         S = H.get('story') or {}
-        ups = [u.get('at', '') for u in H.get('updates', []) if u.get('at')]
+        pub = [u['at'] for u in H.get('updates', []) if u.get('at') and 'STORYを公開' in u.get('t', '')]  # the day it came out, so a later note does not move it up
+        ups = pub or [u.get('at', '') for u in H.get('updates', []) if u.get('at')]
         try:
-            hd = datetime.fromisoformat(max(ups)) if ups else datetime.fromisoformat(H.get('checked', '2000-01-01') + 'T09:00:00+09:00')
+            hd = datetime.fromisoformat(min(pub) if pub else max(ups)) if ups else datetime.fromisoformat(H.get('checked', '2000-01-01') + 'T09:00:00+09:00')
         except Exception:
             hd = datetime(2000, 1, 1, tzinfo=timezone.utc)
         if hd.tzinfo is None:
