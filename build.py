@@ -1890,7 +1890,7 @@ def person_title(p):
     return f'{_seo("person-" + p["id"]) or p["name"] + nick + "とは｜" + hook}｜F1人物辞典｜F1グリッドウォーク'
 
 
-def _rb_page(R, tid, kind, name, cat, al, short, inner, used, ld_term, desc_title, og=None):
+def _rb_page(R, tid, kind, name, cat, al, short, inner, used, ld_term, desc_title, og=None, seo=None):
     """One rulebook entry page."""
     url = SITE + rb_url(tid)
     crumbs = ('<nav class="crumbs" aria-label="現在地"><a href="/">トップ</a> › <a href="/deep/">DEEP GRID</a> › '
@@ -1912,7 +1912,7 @@ def _rb_page(R, tid, kind, name, cat, al, short, inner, used, ld_term, desc_titl
         {'@type': 'ListItem', 'position': 3, 'name': 'ルールブック', 'item': SITE + '/deep/rules/'},
         {'@type': 'ListItem', 'position': 4, 'name': name, 'item': url}]}
     head = (MONO_FONT + f'<style>{DEEP_CSS}{RULES_CSS}{RULES_ENTRY_CSS}{RBP_CSS}</style>\n' + ld(crumbs_ld) + ld(ld_term))
-    desc = re.sub(r'\s+', ' ', short)
+    desc = re.sub(r'\s+', ' ', seo or short)  # 'seo': a search snippet that starts with the profile (owner's OK, 29 Nov 2026)
     desc = (desc if len(desc) <= 110 else desc[:108] + '…') + (' F1人物辞典：経歴と最近の発言を、2026年の報道からまとめています。' if kind == 'person'
                                                               else ' F1の用語とルールを、2026年の規則と今季の実例でやさしく解説。')
     write(f'deep/rules/{tid}/index.html', page(desc_title, desc, url, body, head, og_image=og))
@@ -2068,7 +2068,7 @@ def build_rules():
         og = rules_og(tid, p['name'], '人物', f'{p["role"]}（{p["org"]}）', 'F1人物辞典')
         pu.discard(tid)
         _rb_page(R, tid, 'person', p['name'], '人物', al, p['short'], b, pu, ld_p,
-                 person_title(p), og)
+                 person_title(p), og, seo=p.get('seo'))
         sm.append((SITE + rb_url(tid), (p.get('checked') or R['checked']) + 'T09:00:00+09:00', None, '0.5'))
     # remove pages of entries that no longer exist
     rdir = os.path.join(ROOT, 'deep', 'rules')
@@ -4899,11 +4899,19 @@ def rb_news_box(title, arts, track):
     the rulebook gets most of the readers, so the way from there to the news is made wide."""
     if not arts:
         return ''
-    def li(a):
+    def li(a, lead=False):
         d = when(a).astimezone(JST)
+        if lead:  # the newest one as a card with its first line, so a reader from search sees a reason to go on (owner's OK, 29 Nov 2026)
+            sm = re.sub(r'\s+', ' ', a.get('summary', ''))
+            sm = sm if len(sm) <= 70 else sm[:68] + '…'
+            return (f'<li class="fan-lead"><a href="/news/{e(a["id"])}/" data-track="click/{track}/lead"><small>最新 · {e(a["source"])} · {d.month}/{d.day}</small>'
+                    f'<b>{e(a["title"])}</b>' + (f'<span>{e(sm)}</span>' if sm else '') + '<em>記事を読む →</em></a></li>')
         return (f'<li><a href="/news/{e(a["id"])}/" data-track="click/{track}">{e(a["title"])}</a>'
                 f'<small>{e(a["source"])} · {d.month}/{d.day}</small></li>')
-    return (f'<style>{FAN_CSS}</style><div class="rb-h">{e(title)}</div><ul class="fan-list">' + ''.join(li(a) for a in arts) + '</ul>'
+    lead_css = ('.fan-list li.fan-lead{border:0;padding:0;margin:0 0 6px}.fan-lead a{display:block;padding:12px 14px;border:2px solid var(--ink);border-radius:14px;color:var(--ink);text-decoration:none}'
+                '.fan-lead small{display:block;font-size:11.5px;font-weight:800;color:var(--clay);margin:0 0 2px}.fan-lead b{display:block;font-size:16px;line-height:1.55}'
+                '.fan-lead span{display:block;font-size:13.5px;line-height:1.7;color:var(--muted);margin-top:4px}.fan-lead em{display:block;font-style:normal;font-weight:800;font-size:13.5px;margin-top:6px}')
+    return (f'<style>{FAN_CSS}{lead_css}</style><div class="rb-h">{e(title)}</div><ul class="fan-list">' + ''.join(li(a, i == 0) for i, a in enumerate(arts)) + '</ul>'
             f'<p class="fan-note"><a href="/#news" data-track="click/{track}/all">ニュースをもっと見る →</a></p>')
 
 
