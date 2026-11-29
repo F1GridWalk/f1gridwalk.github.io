@@ -10,6 +10,18 @@ so the site's tools/gpdata_import.py can take it.
 import datetime as dt, json, os, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+QCSS = '''
+.qsum{display:grid;gap:8px}
+.qpole{font:inherit;text-align:left;width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--ink);cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:end;gap:2px 10px}
+.qpole small{grid-column:1/-1;color:var(--muted);font-size:11.5px}.qpole b{font-size:20px;line-height:1.3}.qpole b span{font-size:12px;font-weight:400;color:var(--muted);margin-left:6px}
+.qpole b i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}.qpole em{font-style:normal;font-size:22px;font-weight:700;font-variant-numeric:tabular-nums}
+.qsum dl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0}.qsum dl div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.qsum dt{font-size:11.5px;color:var(--muted)}.qsum dd{margin:0;font-size:15px;font-weight:700;font-variant-numeric:tabular-nums}
+.qsum dl [data-a]{cursor:pointer}.qsum dl dt{line-height:1.4}
+.dsel{font:inherit;font-size:16px;width:100%;min-height:44px;padding:6px 8px;border:2px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
+.lgq{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:0 0 8px}.lgq i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:4px;vertical-align:-1px}
+.box svg text{font-variant-numeric:tabular-nums}
+'''
 
 
 def main(data_path, race_path, out_path):
@@ -19,6 +31,8 @@ def main(data_path, race_path, out_path):
     race_tpl = open(os.path.join(HERE, 'template.html')).read()
     tpl = open(os.path.join(HERE, 'template_quali.html')).read()
     head = race_tpl[:race_tpl.index('<div class="wrap">')]  # same styles as the race page
+    k = head.rindex('</style>')
+    head = head[:k] + QCSS + head[k:]  # a few rules only this page uses
 
     res = {r['d']: r for r in d.get('result') or []}
     O = d.get('official') or {}

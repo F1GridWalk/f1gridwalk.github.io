@@ -6,14 +6,16 @@
 <div class="bar" id="bar"></div>
 
 <div class="lvl"><b>予選を知る</b><span>まずここから</span></div>
-<section><span class="kick">QUICK STATS</span><h2>この予選の数字</h2><p class="q">名前を押すと、その人のくわしい数字が開き、そこへ移ります。</p>
-<div class="hi" id="hi"></div>
-<p class="q" style="margin:12px 0 6px">ドライバーを選んで、くわしく見る（予選の順。横にスクロールできます）</p><div class="dlist" id="dlist"></div>
+<section><span class="kick">QUICK STATS</span><h2>この予選の数字</h2>
+<div class="qsum" id="qsum"></div>
+<div class="hi qhi" id="hi" hidden></div>
+<p class="q" style="margin:12px 0 6px">ドライバーを選んで、くわしく見る（予選の順）</p><select id="dsel" class="dsel" aria-label="ドライバーを選ぶ"></select><div class="dlist" id="dlist" style="margin-top:8px"></div>
 <div class="det" id="drvBox" hidden tabindex="-1"></div></section>
 
-<section><h2>ポールとの差</h2><p class="q">一人ひとりの予選でいちばん速い1周を、ポールのタイムとの差で。</p>
+<section><h2>ポールとの差</h2><p class="q">一人ひとりの予選でいちばん速い1周と、ポールの人のいちばん速い1周の差（秒）。いちばん上はポールのタイム。</p>
 <div class="box"><svg id="gGap" role="img" aria-label="全員のポールとの差"></svg></div>
-<details class="howto"><summary>この図の見方</summary><p class="tip">点線は、Q2・Q3 に進めた人と進めなかった人の境目。3秒より離れた人は、棒を3秒で止めて「≫」を付けています。Q1 で終わった人と Q3 の人では、走った時間帯（路面の状態など）が違うので、差はおおよその目安です。</p></details>
+<p class="tip">注意：Q1 で終わった人と Q3 の人では、走った時間帯（路面の状態など）が違うので、差はおおよその目安です。3秒より離れた人は、棒を3秒で止めて「≫」を付けています（右の数字は実際の差）。</p>
+<details class="howto"><summary>この図の見方</summary><p class="tip">点線は、Q2・Q3 に進めた人と進めなかった人の境目（公式の順位の順に並べています）。ポールの人より速い1周をほかの区間で出した人がいれば、マイナスの差として左に描きます。</p></details>
 <p class="tip" id="qNews"></p>
 <details class="how tbl"><summary>表で見る</summary><table><thead><tr><th scope="col">順位</th><th scope="col">ドライバー</th><th scope="col">Q1</th><th scope="col">Q2</th><th scope="col">Q3</th><th scope="col">走った周</th></tr></thead><tbody id="qTb"></tbody></table></details></section>
 
@@ -21,7 +23,7 @@
 <div class="box"><svg id="gMate" role="img" aria-label="チームメイトの差"></svg></div></section>
 
 <div class="lvl"><b>もっと分析する</b><span>区間・速度</span></div>
-<section><h2>区間ごとの強さ</h2><p class="q">区間1〜3の自己ベストを、その区間の最速との差で。色が濃いほど速い。</p>
+<section><h2>区間ごとの強さ</h2><p class="q">区間1〜3の自己ベストを、その区間の最速との差（秒）で。</p><p class="lgq"><span><i style="background:#8053A6"></i>その区間の最速</span><span><i style="background:#2E7D4F"></i>緑が濃いほど最速に近い</span></p>
 <div class="box"><svg id="gSec" role="img" aria-label="全員の区間ごとの差"></svg></div>
 <details class="howto"><summary>この図の見方</summary><p class="tip">区間のタイムは、予選のどの周でもよい自己ベスト。いちばん右の「理想との差」は、3つの区間の自己ベストを足した「理想の1周」と、実際のいちばん速い1周の差。0に近いほど、速い区間を1周にまとめられた。</p></details></section>
 
@@ -56,7 +58,7 @@ const JP={SOFT:'ソフト',MEDIUM:'ミディアム',HARD:'ハード',INTERMEDIAT
 const S={};D.drivers.forEach(d=>{const L=(D.laps[d.a]||[]).filter(l=>l[1]),best=L.length?Math.min(...L.map(l=>l[1])):null,bs=[2,3,4].map(k=>{const v=L.map(l=>l[k]).filter(x=>x);return v.length?Math.min(...v):null;});
   const sp=(D.laps[d.a]||[]).map(l=>l[5]).filter(x=>x);S[d.a]={best,bs,ideal:bs.every(x=>x)?bs[0]+bs[1]+bs[2]:null,top:sp.length?Math.max(...sp):null,
   n:(D.laps[d.a]||[]).length,last:d.q[2]!=null?3:d.q[1]!=null?2:d.q[0]!=null?1:0,tyres:[...new Set((D.laps[d.a]||[]).map(l=>l[7]).filter(x=>x))]};});
-const pole=Math.min(...D.drivers.map(d=>S[d.a].best).filter(x=>x)),secBest=[0,1,2].map(k=>Math.min(...D.drivers.map(d=>S[d.a].bs[k]).filter(x=>x)));
+const pole=S[D.drivers[0].a].best??Math.min(...D.drivers.map(d=>S[d.a].best).filter(x=>x)),secBest=[0,1,2].map(k=>Math.min(...D.drivers.map(d=>S[d.a].bs[k]).filter(x=>x)));
 const ranked=k=>D.drivers.filter(d=>k(d.a)!=null).sort((p,q)=>k(p.a)-k(q.a)).map(d=>d.a);
 const mate=a=>D.drivers.find(o=>o.t===by[a].t&&o.a!==a);
 // teammates: compare in the last part both took part in
@@ -66,26 +68,38 @@ const pos=d=>d.p!=null?d.p+'位':'—';
 function drawBar(){document.getElementById('bar').innerHTML=[['差','gGap'],['チーム','gMate'],['区間','gSec'],['速度','gSpd']].map(([t,g])=>`<button type="button" class="nav" data-g="${g}">${t}</button>`).join('');
   document.querySelectorAll('#bar .nav').forEach(n=>n.onclick=()=>document.getElementById(n.dataset.g).scrollIntoView({behavior:'smooth',block:'center'}));}
 function openDet(a){detA=detA===a?null:a;draw();if(detA)requestAnimationFrame(()=>{const bx=document.getElementById('drvBox'),bar=document.getElementById('bar');bx.style.scrollMarginTop=(bar?bar.getBoundingClientRect().height:0)+12+'px';bx.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});bx.focus({preventScroll:true});});}
-function drawHi(){const it=[],p0=D.drivers[0],p1=D.drivers[1];
-  it.push(['ポールポジション',p0.a,fmt(S[p0.a].best)]);
-  if(p1)it.push(['2位とポールの差',p1.a,'+'+(S[p1.a].best-S[p0.a].best).toFixed(3)+'秒']);
+function facts(){const p0=D.drivers[0],p1=D.drivers[1],p10=D.drivers[9],f=[];
+  f.push(['2位との差'+(p1?'（'+p1.n+'）':''),p1&&p1.a,p1&&S[p1.a].best?'+'+(S[p1.a].best-S[p0.a].best).toFixed(3)+'秒':'—']);
+  f.push(['トップ10の差',null,p10&&S[p10.a].best?(S[p10.a].best-S[p0.a].best).toFixed(3)+'秒':'—']);
+  const id=ranked(a=>S[a].ideal)[0];if(id)f.push([`理想の1周（${by[id].n}）`,id,fmt(S[id].ideal)]);
+  const sp=ranked(a=>S[a].top==null?null:-S[a].top)[0];if(sp)f.push([`最大計測速度（${by[sp].n}）`,sp,S[sp].top+' km/h']);
+  return f;}
+function drawHi(){const it=[],p0=D.drivers[0],p1=D.drivers[1],p10=D.drivers[9];
+  document.getElementById('qsum').innerHTML=`<button type="button" class="qpole" data-a="${p0.a}"><small>ポールポジション</small><b><i style="background:${p0.c}"></i>${p0.n}<span>${p0.t}</span></b><em>${fmt(S[p0.a].best)}</em></button>
+   <dl>${facts().map(([k,a,v])=>`<div${a?` data-a="${a}" role="button" tabindex="0"`:''}><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>
+   <p class="tip" style="margin:4px 0 0">差は、その人の予選でいちばん速い1周と、ポールの人のいちばん速い1周の差。トップ10の差は、10位の人とポールの差。名前のある枠を押すと、その人のくわしい数字が開きます。</p>`;
+  document.querySelectorAll('#qsum dl [data-a]').forEach(e=>{e.onclick=()=>openDet(e.dataset.a);e.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openDet(e.dataset.a);}};});
+  document.querySelector('#qsum .qpole').onclick=()=>openDet(p0.a);
   const id=ranked(a=>S[a].ideal)[0];if(id)it.push(['理想の1周がいちばん速い',id,fmt(S[id].ideal)+`（実際より${(S[id].best-S[id].ideal).toFixed(3)}秒速い）`]);
   const sp=ranked(a=>S[a].top==null?null:-S[a].top)[0];if(sp)it.push(['最大計測速度',sp,S[sp].top+' km/h']);
   for(const k of [0,1,2]){const w=ranked(a=>S[a].bs[k])[0];if(w){it.push([`区間${k+1}がいちばん速い`,w,fmt(S[w].bs[k])]);}}
-  const box=document.getElementById('hi');box.innerHTML=it.slice(0,6).map(([k,a,v])=>`<button type="button" data-a="${a}" aria-controls="drvBox" aria-expanded="${detA===a}"><small>${k}</small><b><i style="background:${by[a].c}"></i>${by[a].n}</b><span>${v}</span></button>`).join('');
+  const box=document.getElementById('hi');box.innerHTML=it.slice(0,4).map(([k,a,v])=>`<button type="button" data-a="${a}" aria-controls="drvBox" aria-expanded="${detA===a}"><small>${k}</small><b><i style="background:${by[a].c}"></i>${by[a].n}</b><span>${v}</span></button>`).join('');
   box.querySelectorAll('button').forEach(b=>b.onclick=()=>openDet(b.dataset.a));
   const dl=document.getElementById('dlist');dl.innerHTML=D.drivers.map(d=>`<button type="button" data-a="${d.a}" aria-controls="drvBox" aria-expanded="${detA===d.a}" style="border-left-color:${d.c}"><small>${d.p??'—'}</small>${d.n}</button>`).join('');
-  dl.querySelectorAll('button').forEach(b=>b.onclick=()=>openDet(b.dataset.a));}
+  dl.querySelectorAll('button').forEach(b=>b.onclick=()=>openDet(b.dataset.a));
+  const se=document.getElementById('dsel');se.innerHTML='<option value="">名前から選ぶ</option>'+D.drivers.map(d=>`<option value="${d.a}"${detA===d.a?' selected':''}>${d.p??'—'}　${d.n}（${d.t}）</option>`).join('');se.onchange=()=>{if(se.value&&se.value!==detA)openDet(se.value);else if(!se.value&&detA)openDet(detA);};}
 const dim=a=>detA&&detA!==a;
 // bars of the gap to pole, in qualifying order, with the knock-out lines
-function drawGap(){const svg=document.getElementById('gGap');svg.innerHTML='';const ds=D.drivers.filter(d=>S[d.a].best),w=W('gGap'),L=126,R=104,T=6,rowH=21,h=T+rowH*ds.length+6;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
-  const CAP=3,mx=Math.min(CAP,Math.max(...ds.map(d=>S[d.a].best-pole))),bx=v=>L+(w-L-R)*Math.min(v,mx)/Math.max(.5,mx);
-  ds.forEach((d,i)=>{const a=d.a,yy=T+i*rowH,g=el('g',{class:'hit',opacity:dim(a)?.3:1},svg);el('rect',{x:0,y:yy,width:w,height:rowH,fill:'transparent'},g);
+function drawGap(){const svg=document.getElementById('gGap');svg.innerHTML='';const ds=D.drivers.filter(d=>S[d.a].best),w=W('gGap'),L=126,R=66,T=6,rowH=21,CG=14,cuts=ds.filter((d,i)=>ds[i+1]&&S[d.a].last>S[ds[i+1].a].last).length,h=T+rowH*ds.length+CG*cuts+6;let off=0;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  const CAP=3,mn=Math.min(0,...ds.map(d=>S[d.a].best-pole)),neg=mn<0?24:0,mx=Math.min(CAP,Math.max(...ds.map(d=>S[d.a].best-pole))),x0=L+neg,bx=v=>x0+(w-x0-R-6)*Math.min(v,mx)/Math.max(.5,mx);
+  el('line',{x1:x0,x2:x0,y1:0,y2:h,stroke:css('--muted'),'stroke-width':1},svg);
+  ds.forEach((d,i)=>{const a=d.a,yy=T+i*rowH+off,g=el('g',{class:'hit',opacity:dim(a)?.3:1},svg);el('rect',{x:0,y:yy,width:w,height:rowH,fill:'transparent'},g);
     const t=el('text',{x:L-6,y:yy+15,'text-anchor':'end','font-size':12,'font-weight':detA===a?700:500,fill:css('--ink')},g);t.textContent=(d.p??'—')+' '+d.n;
-    const v=S[a].best-pole;el('rect',{x:L,y:yy+5,width:Math.max(3,bx(v)-L),height:12,rx:3,fill:d.c},g);if(v>mx){const z=el('text',{x:bx(v)-2,y:yy+15,'text-anchor':'end','font-size':11,'font-weight':700,fill:'#fff'},g);z.textContent='≫';}
-    const lb=el('text',{x:Math.max(L+4,bx(v))+6,y:yy+15,'font-size':11,fill:css('--muted')},g);lb.textContent=i?'+'+v.toFixed(3):fmt(S[a].best)+' ポール';
+    const v=S[a].best-pole;if(v<0)el('rect',{x:x0-neg*Math.min(1,-v/.5),y:yy+5,width:neg*Math.min(1,-v/.5),height:12,rx:3,fill:d.c},g);else if(v>0)el('rect',{x:x0,y:yy+5,width:Math.max(2,bx(v)-x0),height:12,rx:3,fill:d.c},g);else el('circle',{cx:x0,cy:yy+11,r:4,fill:d.c},g);
+    if(v>mx){const z=el('text',{x:bx(v)-2,y:yy+15,'text-anchor':'end','font-size':11,'font-weight':700,fill:'#fff'},g);z.textContent='≫';}
+    const lb=el('text',{x:w-6,y:yy+15,'text-anchor':'end','font-size':11.5,'font-weight':v===0?700:400,fill:v===0?css('--ink'):css('--muted')},g);lb.textContent=v===0?fmt(S[a].best):(v>0?'+':'−')+Math.abs(v).toFixed(3);
     g.addEventListener('click',()=>openDet(a));
-    const nx=ds[i+1];if(nx&&S[a].last>S[nx.a].last){el('line',{x1:0,x2:w,y1:yy+rowH,y2:yy+rowH,stroke:css('--clay'),'stroke-dasharray':'4 3'},svg);const e=el('text',{x:w-4,y:yy+rowH-3,'text-anchor':'end','font-size':10,'font-weight':700,fill:css('--clay')},svg);e.textContent=S[a].last===3?'ここまで Q3':'ここまで Q2';}});
+    const nx=ds[i+1];if(nx&&S[a].last>S[nx.a].last){const ly=yy+rowH+CG/2;el('line',{x1:0,x2:w,y1:ly,y2:ly,stroke:css('--clay'),'stroke-dasharray':'4 3'},svg);const e=el('text',{x:x0+6,y:ly-2,'font-size':10,'font-weight':700,fill:css('--clay')},svg);e.textContent=S[a].last===3?'↑ Q3 に進んだ人':'↑ Q2 まで';off+=CG;}});
   document.getElementById('qTb').innerHTML=D.drivers.map(d=>`<tr><td>${d.p??'—'}${d.off?'*':''}</td><td>${d.n}</td>${d.q.map(t=>`<td>${fmt(t)}</td>`).join('')}<td>${S[d.a].n}</td></tr>`).join('');}
 // teammates: one row per team, bar to the side of the faster driver
 function drawMate(){const svg=document.getElementById('gMate');svg.innerHTML='';const teams=[],seen={};D.drivers.forEach(d=>{if(!seen[d.t]){seen[d.t]=1;const g=mateGap(d.a);if(g)teams.push({a:d.a,...g});}});
@@ -103,15 +117,15 @@ function drawSec(){const svg=document.getElementById('gSec');svg.innerHTML='';co
   const gmax=[0,1,2].map(k=>Math.max(...ds.map(d=>S[d.a].bs[k]-secBest[k]))),lmax=Math.max(...ds.map(d=>S[d.a].best-S[d.a].ideal));
   ds.forEach((d,i)=>{const a=d.a,yy=T+i*rowH,g=el('g',{class:'hit',opacity:dim(a)?.3:1},svg);el('rect',{x:0,y:yy,width:w,height:rowH,fill:'transparent'},g);
     const t=el('text',{x:L-6,y:yy+15,'text-anchor':'end','font-size':12,'font-weight':detA===a?700:500,fill:css('--ink')},g);t.textContent=(d.p??'—')+' '+d.n;
-    [0,1,2].forEach(k=>{const v=S[a].bs[k]-secBest[k],q=1-Math.min(1,v/Math.max(.05,gmax[k]));el('rect',{x:L+cw*k+1,y:yy+2,width:cw-2,height:rowH-4,rx:3,fill:'#2E7D4F','fill-opacity':(.12+.75*q).toFixed(2)},g);
-      const e=el('text',{x:L+cw*k+cw/2,y:yy+15,'text-anchor':'middle','font-size':10.5,'font-weight':v===0?700:400,fill:q>.6?'#fff':css('--ink')},g);e.textContent=v===0?'最速':'+'+v.toFixed(3);});
+    [0,1,2].forEach(k=>{const v=S[a].bs[k]-secBest[k],q=1-Math.min(1,v/Math.max(.05,gmax[k]));el('rect',{x:L+cw*k+1,y:yy+2,width:cw-2,height:rowH-4,rx:3,fill:v===0?'#8053A6':'#2E7D4F','fill-opacity':v===0?1:(.12+.6*q).toFixed(2)},g);
+      const e=el('text',{x:L+cw*k+cw/2,y:yy+15,'text-anchor':'middle','font-size':10.5,'font-weight':v===0?700:400,fill:v===0||q>.75?'#fff':css('--ink')},g);e.textContent=v===0?'最速':'+'+v.toFixed(3);});
     const lv=S[a].best-S[a].ideal,e=el('text',{x:L+cw*3+cw/2,y:yy+15,'text-anchor':'middle','font-size':10.5,fill:lv>lmax*.6?'#B3402A':css('--muted')},g);e.textContent=lv.toFixed(3);
     g.addEventListener('click',()=>openDet(a));});}
-function drawSpd(){const svg=document.getElementById('gSpd');svg.innerHTML='';const ds=D.drivers.filter(d=>S[d.a].top).sort((p,q)=>S[q.a].top-S[p.a].top),w=W('gSpd'),L=104,R=70,T=6,rowH=20,h=T+rowH*ds.length+4;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+function drawSpd(){const svg=document.getElementById('gSpd');svg.innerHTML='';const ds=D.drivers.filter(d=>S[d.a].top).sort((p,q)=>S[q.a].top-S[p.a].top),w=W('gSpd'),L=104,R=74,T=6,rowH=20,h=T+rowH*ds.length+4;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
   const hi=S[ds[0].a].top,lo=S[ds[ds.length-1].a].top-5,bx=v=>L+(w-L-R)*(v-lo)/Math.max(5,hi-lo);
   ds.forEach((d,i)=>{const a=d.a,yy=T+i*rowH,g=el('g',{class:'hit',opacity:dim(a)?.3:1},svg);el('rect',{x:0,y:yy,width:w,height:rowH,fill:'transparent'},g);
     const t=el('text',{x:L-6,y:yy+14,'text-anchor':'end','font-size':12,'font-weight':detA===a?700:500,fill:css('--ink')},g);t.textContent=d.n;
-    el('rect',{x:L,y:yy+4,width:Math.max(3,bx(S[a].top)-L),height:12,rx:3,fill:d.c},g);const v=el('text',{x:bx(S[a].top)+6,y:yy+14,'font-size':11,fill:css('--muted')},g);v.textContent=S[a].top+' km/h';
+    el('rect',{x:L,y:yy+4,width:Math.max(3,bx(S[a].top)-L),height:12,rx:3,fill:d.c},g);const v=el('text',{x:w-6,y:yy+14,'text-anchor':'end','font-size':11.5,fill:css('--muted')},g);v.textContent=S[a].top+' km/h';
     g.addEventListener('click',()=>openDet(a));});}
 // driver details and a short verdict from the numbers only
 function drawDet(){const box=document.getElementById('drvBox');if(!detA){box.hidden=true;box.innerHTML='';return;}box.hidden=false;const a=detA,d=by[a],s=S[a],row=(k,v)=>`<dt>${k}</dt><dd>${v}</dd>`;
