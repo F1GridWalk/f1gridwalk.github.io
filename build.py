@@ -3303,6 +3303,10 @@ def build_share_kit(days=7, req_days=4):
         dt_ = (d_ if d_.tzinfo else d_.replace(tzinfo=JST)) + timedelta(days=1)  # a day after the race, so it stays in the kit for a week
         items.append((dt_, 'データ', f'/gp/{gslug}/data/', f'{gslug}-data', f'{gname} 決勝を図で見る',
                       '全員の1周ごとの順位、トップとの差、ペース、タイヤを図にしました。名前を押すと、ドライバーどうしを比べられます。'))
+    for d_, gslug, gname in GQ_PAGES:  # the qualifying-analysis page, a little before its race in the kit (29 Nov 2026)
+        dt_ = (d_ if d_.tzinfo else d_.replace(tzinfo=JST)) + timedelta(hours=23)
+        items.append((dt_, 'データ', f'/gp/{gslug}/quali/', f'{gslug}-quali', f'{gname} 予選を図で見る',
+                      '全員のポールとの差、チームメイトどうしの差、区間ごとの強さを図にしました。名前を押すと、その人の数字が開きます。'))
     items = sorted([i for i in items if i[0] >= since], key=lambda i: i[0], reverse=True)
     items.sort(key=lambda i: i[1] != 'データ')  # the race-analysis pages first (owner, 24 Nov 2026); the rest stays newest first
 
@@ -3907,30 +3911,43 @@ def top_people_slot():
 
 
 GD_PAGES = []  # (race date, gp slug, GP name) of the race-analysis pages, for the top page
+GQ_PAGES = []  # the same for the qualifying-analysis pages (29 Nov 2026)
 GD_GO_CSS = (".gd-go{display:block;margin:14px 0 4px;padding:12px 14px;border:2px solid var(--ink);border-radius:14px;color:var(--ink);text-decoration:none}"
              ".gd-go small{display:block;font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--clay)}.gd-go b{display:block;font-size:16px;line-height:1.5}"
              ".gd-go span{font-size:13px;color:var(--muted)}")
 
 
-def gd_top():
-    """The top page's link to the newest race-analysis page, for ten days after the race (owner's OK to preview, 24 Nov 2026)."""
-    if not GD_PAGES:
-        return ''
-    d, slug, gp = max(GD_PAGES)
-    if (RUN_NOW.astimezone(JST).date() - (d.date() if hasattr(d, 'date') else d)).days > 10:
-        return ''
-    return (f'<style>{GD_GO_CSS}</style><a class="gd-go" href="/gp/{slug}/data/" data-track="click/top/gpdata"><small>DATA · {e(gp)}の決勝を図で見る</small>'
+def gd_cards(n=2):
+    """The newest analysis pages, newest GP first and its race before its qualifying (29 Nov 2026): [(date, kind, slug, gp)]."""
+    L = [(d, 1, 'data', slug, gp) for d, slug, gp in GD_PAGES] + [(d, 0, 'quali', slug, gp) for d, slug, gp in GQ_PAGES]
+    L.sort(key=lambda t: (t[0], t[1]), reverse=True)
+    return [(t[0], t[2], t[3], t[4]) for t in L[:n]]
+
+
+def gd_card(kind, slug, gp, track):
+    if kind == 'quali':
+        return (f'<a class="gd-go" href="/gp/{slug}/quali/" data-track="{track}-quali"><small>DATA · {e(gp)}の予選を図で見る</small>'
+                '<b>ポールとの差、チームメイト対決、区間ごとの強さ</b><span>名前を押すと、その人の Q1〜Q3 と区間の数字が開きます →</span></a>')
+    return (f'<a class="gd-go" href="/gp/{slug}/data/" data-track="{track}"><small>DATA · {e(gp)}の決勝を図で見る</small>'
             '<b>1周ごとの順位、トップとの差、ペース、タイヤ</b><span>名前を押して、ドライバーどうしを比べられます →</span></a>')
+
+
+def gd_top():
+    """The top page's links to the newest analysis pages, for ten days after the race (owner's OK, 24 Nov 2026; qualifying added 29 Nov 2026)."""
+    today = RUN_NOW.astimezone(JST).date()
+    cs = [c for c in gd_cards() if (today - (c[0].date() if hasattr(c[0], 'date') else c[0])).days <= 10]
+    if not cs:
+        return ''
+    return f'<style>{GD_GO_CSS}.gd-go+.gd-go{{margin-top:8px}}</style>' + ''.join(gd_card(k, slug, gp, 'click/top/gpdata') for _, k, slug, gp in cs)
 
 
 def gd_box():
-    """The newest race-analysis page at the top of the 「データ」 tab (owner's OK to preview, 24 Nov 2026)."""
-    if not GD_PAGES:
+    """The newest analysis pages at the top of the 「データ」 tab (owner's OK, 24 Nov 2026; qualifying added 29 Nov 2026)."""
+    cs = gd_cards()
+    if not cs:
         return ''
-    d, slug, gp = max(GD_PAGES)
-    return (f'<style>{GD_GO_CSS}#gpdata-box{{margin:0 0 10px;padding:0;border:0}}#gpdata-box .gd-go{{margin:0}}</style>'
-            f'<a class="gd-go" href="/gp/{slug}/data/" data-track="click/top/gpdata-tab"><small>DATA · {e(gp)}の決勝を図で見る</small>'
-            '<b>1周ごとの順位、トップとの差、ペース、タイヤ</b><span>名前を押して、ドライバーどうしを比べられます →</span></a>')
+    return (f'<style>{GD_GO_CSS}#gpdata-box{{margin:0 0 10px;padding:0;border:0}}#gpdata-box .gd-go{{margin:0}}#gpdata-box .gd-go+.gd-go{{margin-top:8px}}</style>'
+            + ''.join(gd_card(k, slug, gp, 'click/top/gpdata-tab') for _, k, slug, gp in cs))
 
 
 def gd_link(a):
@@ -4095,6 +4112,7 @@ def build_gp_pages(flag_of, circuits):
                 f'{title}の予選を図で見るページ。全員のポールとの差、チームメイトどうしの差、区間ごとの自己ベストと理想の1周、最大計測速度。データはOpenF1（F1のタイミングをもとにした非公式の公開データ）。',
                 qurl, qbody, qhead, og_type='article', og_image=og_q))
             sm.append((qurl, lastmod_of(qurl, qch), None, '0.6'))
+            GQ_PAGES.append((x['date'], slug, x['gp']))
         last = max([when(a) for a in x['arts']] + [c['dt'] for c in x['cols']])
         sm.append((url, last.isoformat(timespec='seconds'), None, '0.7'))
     items = ''.join(
