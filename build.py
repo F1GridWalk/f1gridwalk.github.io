@@ -3917,7 +3917,7 @@ GD_GO_CSS = (".gd-go{display:block;margin:14px 0 4px;padding:12px 14px;border:2p
              ".gd-go span{font-size:13px;color:var(--muted)}")
 
 
-def gd_cards(n=2):
+def gd_cards(n=1):  # only the newest one on the top page (owner, 29 Nov 2026)
     """The newest analysis pages, newest GP first and its race before its qualifying (29 Nov 2026): [(date, kind, slug, gp)]."""
     L = [(d, 1, 'data', slug, gp) for d, slug, gp in GD_PAGES] + [(d, 0, 'quali', slug, gp) for d, slug, gp in GQ_PAGES]
     L.sort(key=lambda t: (t[0], t[1]), reverse=True)
