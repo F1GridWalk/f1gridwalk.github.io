@@ -156,6 +156,45 @@
 .rbx-all{display:inline-block;margin:12px 16px 0;font-size:13.5px;font-weight:700;color:var(--tx);text-decoration:none}
 .rbx-all:hover{text-decoration:underline}
 .rbx p.rbx-cnt{margin:10px 16px 0;font-size:11px;line-height:1.4;color:var(--sub)}
+
+.rb-search{position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0 10px;margin:0 0 6px;border-bottom:1px solid var(--line)}
+.rb-search input{width:100%;font:inherit;font-size:16px;padding:12px 16px 12px 42px;border:1.5px solid var(--ink);border-radius:999px;background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%235B5F57' stroke-width='2'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='M13 13l4 4'/%3E%3C/svg%3E") 15px center no-repeat;color:var(--ink)}
+.rb-cats{display:flex;gap:6px;overflow-x:auto;padding:10px 0 0;scrollbar-width:none}
+.rb-cats::-webkit-scrollbar{display:none}
+.rb-cats button{flex:0 0 auto;font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:4px 13px;cursor:pointer}
+.rb-cats button[aria-pressed="true"]{background:var(--ink);color:var(--on-ink);border-color:var(--ink)}
+.rb-count{font-size:12.5px;color:var(--muted);margin:8px 0 0}
+.rb-none{display:none;border:1px dashed var(--line);border-radius:12px;padding:14px 16px;margin:14px 0;font-size:14.5px}
+.rb-none button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:2px 11px;margin:4px 6px 0 0;cursor:pointer;color:var(--ink)}
+details.rb{border-bottom:1px solid var(--line)}
+details.rb>summary{list-style:none;cursor:pointer;padding:14px 0;display:block}
+details.rb>summary::-webkit-details-marker{display:none}
+.rb-t{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.rb-t b{font-size:17.5px}
+.rb-t small{flex-shrink:0;font-size:11.5px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:0 9px}
+.rb-al{display:block;font-size:12px;color:var(--muted);margin:1px 0 4px}
+.rb-s{display:block;font-size:15px;line-height:1.8;color:var(--ink-2)}
+.rb-s::after{content:"＋ 詳しく";display:inline-block;margin-left:8px;font-size:12px;font-weight:700;color:var(--clay)}
+details[open].rb .rb-s::after{content:"－ 閉じる"}
+.rb-b{padding:0 0 18px}
+.rb-b p{font-size:15.5px;line-height:1.95;margin:0 0 12px}
+.rb-h{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--muted);margin:14px 0 4px}
+.rb-rule{display:inline-block;font-size:13px;border-left:3px solid var(--clay);padding:1px 0 1px 10px}
+.rb-ex{list-style:none;margin:0;padding:0}
+.rb-ex li{padding:4px 0;font-size:14.5px;line-height:1.7}
+.rb-ex a::before{content:"→ ";color:var(--clay)}
+.rb-see{display:flex;flex-wrap:wrap;gap:6px}
+.rb-see a{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:1px 11px;text-decoration:none;background:var(--surface)}
+.rb-tool{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:12px 0 4px}
+.rb-tool label{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;padding:5px 0}
+.rb-tool select{font:inherit;font-size:14px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);max-width:62%}
+.rb-out{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:var(--ink);color:var(--on-ink);font-weight:700;font-size:15px}
+.rb-out small{display:block;font-weight:400;font-size:12px;opacity:.85}
+.rb-checked{font-size:12px;color:var(--muted);margin:6px 0 0}
+a.term{text-decoration:underline dotted;text-decoration-color:var(--clay);text-underline-offset:4px;color:inherit;cursor:help}
+.term-pop{position:absolute;z-index:20;max-width:300px;background:var(--surface);color:var(--ink);border:1px solid var(--ink);border-radius:12px;padding:10px 12px;font-size:14px;line-height:1.7;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.term-pop b{display:block;font-size:14.5px}
+.term-pop a{display:inline-block;margin-top:4px;font-size:13px;font-weight:700;color:var(--clay)}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -169,7 +208,7 @@
 </div></header>
 <main class="wrap">
 <nav class="crumbs" aria-label="現在地"><a href="/">トップ</a> › <a href="/offgrid/">OFF GRID</a> › カタールGP</nav>
-<div class="lens-hero" data-big="6"><div class="lens-ey">OFF GRID · カタールGP</div><h1>ベッテル<em>「変化への勇気が少し足りなかったのかも」</em>　フェラーリ時代を回想</h1><p class="dek">4度の王者セバスチャン・ベッテルが、ベルリンの会議でフェラーリでの6年間を振り返りました。努力が足りなかったのではなく、変化への勇気が少し足りなかったのかもしれないといいます。比べたのは、当時のメルセデスとレッドブルでした。</p><p class="date">2026年11月26日(木) 11:37 公開</p></div>
+<div class="lens-hero" data-big="6"><div class="lens-ey">OFF GRID · カタールGP</div><h1>ベッテル<em>「変化への勇気が少し足りなかったのかも」</em>　フェラーリ時代を回想</h1><p class="dek">4度の王者<a class="term" href="/deep/rules/person-sebastian-vettel/" data-term="person-sebastian-vettel">セバスチャン・ベッテル</a>が、ベルリンの会議でフェラーリでの6年間を振り返りました。努力が足りなかったのではなく、変化への勇気が少し足りなかったのかもしれないといいます。比べたのは、当時のメルセデスとレッドブルでした。</p><p class="date">2026年11月26日(木) 11:37 公開</p></div>
 <div class="col-body">
 <p>4度の王者セバスチャン・ベッテル（39）が、フェラーリでタイトルに届かなかった理由を、語りました。努力が足りなかったのではなく、変えることへの勇気が少し足りなかったのかもしれない、という見方です。ドイツのAUTO BILDとF1-Insiderが11月25日に伝えています。</p>
 <p>AUTO BILDによると、話したのは11月25日（水）にベルリンで開かれた、mobile.deの会議 mo:re の場で、司会のフロリアン・バウアの質問に答える形でした。ベッテルは2015年から2020年までの6年間をフェラーリで過ごしましたが、そこでは王者になれていません。</p>
@@ -194,7 +233,7 @@
 <p class="ask">苦しいときに、もっと働くか、やり方を変えるか。あなたのチームなら、どちらを選びますか？</p>
 
 </div>
-<section class="rel"><p class="rel-k">READ NEXT</p><h2>次に読む</h2><div class="nx"><a class="nx-c nx-OFF" href="/lens/hinchcliffe-vegas-prediction-20261121/" data-track="click/rel/lens/vettel-ferrari-courage-20261126/"><small>OFF GRID</small>ヒンチクリフのベガス予想　メルセデスとレッドブル「2チームの争い」<span class="go">読む →</span></a><a class="nx-c nx-OFF" href="/lens/ferrari-leclerc-internal-sanction-20261124/" data-track="click/rel/lens/vettel-ferrari-courage-20261126/"><small>OFF GRID</small>フェラーリ、ルクレールに内部の処分か　罰金も排除せずと報道<span class="go">読む →</span></a><a class="nx-c nx-WORLD" href="/lens/antonelli-ferrari-zero-percent-20261117/" data-track="click/rel/lens/vettel-ferrari-courage-20261126/"><small>WORLD GRID</small>アントネッリのフェラーリ移籍は「0,0%」　ウォルフ代表がBild紙で<span class="go">読む →</span></a></div><a class="rel-t" href="/teams/ferrari/" data-track="click/rel-team/ferrari">フェラーリの記事を、まとめて読む →</a><br><a class="rel-t" href="/teams/mercedes/" data-track="click/rel-team/mercedes">メルセデスの記事を、まとめて読む →</a><br></section><style>
+<section class="rel"><p class="rel-k">READ NEXT</p><h2>次に読む</h2><div class="nx"><a class="nx-c nx-STORY" href="/topics/hamilton-enjoying-much-more-this-year/" data-track="click/rel/lens/vettel-ferrari-courage-20261126/"><small>STORY</small>「今年は、もちろん、ずっと楽しんでいる」<span class="go">読む →</span></a><a class="nx-c nx-WORLD" href="/lens/vettel-ferrari-secret-20261025/" data-track="click/rel/lens/vettel-ferrari-courage-20261126/"><small>WORLD GRID</small>ベッテル「まったく秘密の会談」 フェラーリを断り、ドアは少し開けた<span class="go">読む →</span></a><a class="nx-c nx-OFF" href="/lens/hinchcliffe-vegas-prediction-20261121/" data-track="click/rel/lens/vettel-ferrari-courage-20261126/"><small>OFF GRID</small>ヒンチクリフのベガス予想　メルセデスとレッドブル「2チームの争い」<span class="go">読む →</span></a></div><div class="nx-p"><a href="/deep/rules/person-sebastian-vettel/" data-track="click/rel-person/sebastian-vettel"><b>セバスチャン・ベッテル</b>のページ（近況・うわさ）→</a></div><a class="rel-t" href="/teams/ferrari/" data-track="click/rel-team/ferrari">フェラーリの記事を、まとめて読む →</a><br><a class="rel-t" href="/teams/mercedes/" data-track="click/rel-team/mercedes">メルセデスの記事を、まとめて読む →</a><br></section><style>
 .rel{margin:34px 0 8px;padding-top:16px;border-top:2px solid var(--ink)}
 .rel .rel-k{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--clay);margin:0}
 .rel h2{font-size:20px;margin:2px 0 10px}
@@ -212,9 +251,31 @@
 .rel .nx-p a{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13.5px;font-weight:700;text-decoration:none;color:var(--ink);background:var(--surface)}
 .rel .nx-p a b{color:var(--clay)}
 </style><section class="more-cols"><p class="mc-k">COLUMNS</p><h2>ほかのコラムを読む</h2><ul><li><a href="/lens/hamilton-vsc-display-qatar-20261130/" data-track="click/lens/more/lens/hamilton-vsc-display-qatar-20261130/"><span class="ctag ctag-off">OFF GRID</span><b>ハミルトン「いったい何が起きてるんだ」　VSC明けも表示が切り替わらず</b><small>カタールGP · 2026年11月30日(月) 15:32</small></a></li><li><a href="/lens/bearman-open-to-possibilities-20261130/" data-track="click/lens/more/lens/bearman-open-to-possibilities-20261130/"><span class="ctag ctag-off">OFF GRID</span><b>ベアマン「可能性には開かれている」　それでもフェラーリは夢</b><small>カタールGP · 2026年11月30日(月) 15:30</small></a></li><li><a href="/deep/blue-flags-how-they-work/" data-track="click/lens/more/deep/blue-flags-how-they-work/"><span class="ctag ctag-deep">DEEP GRID</span><span class="ctag-no">#54</span><b>ブルーフラッグ（青旗）は、いつ出て、どこまで守るのか　周回遅れの車が譲る決まりと、罰の分かれ目</b><small>2026年11月30日(月) 15:28</small></a></li><li><a href="/lens/antonelli-tenth-win-italian-press-20261130/" data-track="click/lens/more/lens/antonelli-tenth-win-italian-press-20261130/"><span class="ctag ctag-world">WORLD GRID</span><b>アントネッリ10勝目　伊「センセーショナル」英「幸運な勝利」</b><small>コラム · 2026年11月30日(月) 10:10</small></a></li><li><a href="/lens/verstappen-p2-dutch-british-press-20261130/" data-track="click/lens/more/lens/verstappen-p2-dutch-british-press-20261130/"><span class="ctag ctag-world">WORLD GRID</span><b>フェルスタッペン「最初の敗者」　2位確定、オランダと英国の見出し</b><small>コラム · 2026年11月30日(月) 10:08</small></a></li><li><a href="/lens/constructors-tied-456-red-bull-mclaren-20261130/" data-track="click/lens/more/lens/constructors-tied-456-red-bull-mclaren-20261130/"><span class="ctag ctag-off">OFF GRID</span><b>3位争いは456点で並ぶ　ステラ代表「少なくとも1点多く」</b><small>カタールGP · 2026年11月30日(月) 10:06</small></a></li><li><a href="/lens/verstappen-p2-confirmed-20261130/" data-track="click/lens/more/lens/verstappen-p2-confirmed-20261130/"><span class="ctag ctag-off">OFF GRID</span><b>フェルスタッペン、ランキング2位が確定　34点差で最終戦を待たず</b><small>カタールGP · 2026年11月30日(月) 10:04</small></a></li><li><a href="/lens/haas-audi-two-points-20261130/" data-track="click/lens/more/lens/haas-audi-two-points-20261130/"><span class="ctag ctag-off">OFF GRID</span><b>ボルトレート「実力で1点をつかんだ」　ハースとアウディは2点差に</b><small>カタールGP · 2026年11月30日(月) 10:02</small></a></li></ul><a class="mc-btn" href="/columns/" data-track="click/lens/more-all">すべてのコラムを見る →</a><a class="mc-sub" href="/" data-track="click/lens/entrance-top">今日のF1ニュースを見る</a></section>
-<div class="rbx"><div class="rbx-hd"><b>RULES</b><span class="mono">705 ENTRIES · 増えていきます</span></div><p class="rbx-lead">F1の用語・ルール・人物を、言葉で引く辞典。</p><form action="/deep/rules/" method="get" role="search"><span class="rbx-in"><input type="search" name="q" placeholder="例：降格、ハジャー" aria-label="F1の用語・ルールを調べる"><button type="button" class="rbx-x" aria-label="入力を消す" hidden>×</button></span><button type="submit" class="go" data-track="click/rules-entry/lens">検索</button></form><a class="rbx-all" href="/deep/rules/" data-track="click/rules-entry/lens/all">すべての用語を見る →</a></div><script>(function(){[].forEach.call(document.querySelectorAll(".rbx-in"),function(w){var i=w.querySelector("input"),x=w.querySelector(".rbx-x");if(!i||!x)return;function s(){x.hidden=!i.value;}i.addEventListener("input",s);x.addEventListener("click",function(){i.value="";s();i.dispatchEvent(new Event("input",{bubbles:true}));i.focus();});s();});})();</script>
+<div class="rbx"><div class="rbx-hd"><b>RULES</b><span class="mono">714 ENTRIES · 増えていきます</span></div><p class="rbx-lead">F1の用語・ルール・人物を、言葉で引く辞典。</p><form action="/deep/rules/" method="get" role="search"><span class="rbx-in"><input type="search" name="q" placeholder="例：降格、ハジャー" aria-label="F1の用語・ルールを調べる"><button type="button" class="rbx-x" aria-label="入力を消す" hidden>×</button></span><button type="submit" class="go" data-track="click/rules-entry/lens">検索</button></form><a class="rbx-all" href="/deep/rules/" data-track="click/rules-entry/lens/all">すべての用語を見る →</a></div><script>(function(){[].forEach.call(document.querySelectorAll(".rbx-in"),function(w){var i=w.querySelector("input"),x=w.querySelector(".rbx-x");if(!i||!x)return;function s(){x.hidden=!i.value;}i.addEventListener("input",s);x.addEventListener("click",function(){i.value="";s();i.dispatchEvent(new Event("input",{bubbles:true}));i.focus();});s();});})();</script>
 <section class="lens-sec sdesk"><h2>SOURCE DESK</h2><p class="lens-lead">この記事のもとになった4本の記事（4媒体）。すべて原文に飛びます。</p><ul><li><span class="srcbadge" data-c="it">Formula1.it</span><span>イタリア語</span><a class="sum" href="/news/it-formula1it-hamilton-vettel-toxic-label/">要約を読む</a><a class="t" href="https://www.formula1.it/news/34240/1/ferrari-tutti-a-sparare-sulla-rossa-ma-hamilton-non-ci-sta" target="_blank" rel="noopener" data-track="click/lens/vettel-ferrari-courage-20261126/desk">「フェラーリは有害」の声にハミルトンが異論　今年は去年より楽しいと語る ↗</a></li><li><span class="srcbadge" data-c="nl">RacingNews365</span><span>オランダ語</span><a class="sum" href="/news/nl-rn365-hamilton-vettel-garage-mood/">要約を読む</a><a class="t" href="https://racingnews365.nl/hamilton-niet-eens-met-ferrari-claim-vettel" target="_blank" rel="noopener" data-track="click/lens/vettel-ferrari-courage-20261126/desk">ハミルトン、ベッテルのフェラーリ批判に「それは感じない」　ガレージの雰囲気は良好と主張 ↗</a></li><li><span class="srcbadge" data-c="de">F1-Insider.com</span><span>ドイツ語</span><a class="sum" href="/news/de-f1insider-vettel-ferrari-kultur/">要約を読む</a><a class="t" href="https://f1-insider.com/formel-1-vettel-daran-ferrari-gescheitert-84230/" target="_blank" rel="noopener" data-track="click/lens/vettel-ferrari-courage-20261126/desk">ベッテル、フェラーリで届かなかった理由を語る「変化への勇気が少し足りなかった」 ↗</a></li><li><span class="srcbadge" data-c="de">AUTO BILD</span><span>ドイツ語</span><a class="t" href="https://www.autobild.de/artikel/vettel-packt-ueber-ferrari-aus-wir-waren-alle-fertig-28923293.html" target="_blank" rel="noopener" data-track="click/lens/vettel-ferrari-courage-20261126/desk">ベッテル、フェラーリを語る　みんな疲れ切っていた ↗</a></li></ul></section>
-<p class="credit" style="text-align:left;margin-top:22px">要約と比較は F1 Grid Walk が各記事をもとに独自にまとめたものです。記事の著作権は各媒体に帰属します。</p><script>
+<p class="credit" style="text-align:left;margin-top:22px">要約と比較は F1 Grid Walk が各記事をもとに独自にまとめたものです。記事の著作権は各媒体に帰属します。</p><script type="application/json" id="term-data">{"person-sebastian-vettel": ["セバスチャン・ベッテル", "元F1ドライバー（4度の王者）（元レッドブル・フェラーリ）"]}</script><script>
+(function(){
+  var data=JSON.parse(document.getElementById('term-data').textContent), pop=null;
+  function close(){ if(pop){ pop.remove(); pop=null; } }
+  document.addEventListener('click',function(ev){
+    var a=ev.target.closest&&ev.target.closest('a.term');
+    if(!a){ if(pop&&!(ev.target.closest&&ev.target.closest('.term-pop'))) close(); return; }
+    ev.preventDefault(); close();
+    var d=data[a.getAttribute('data-term')]; if(!d) return;
+    pop=document.createElement('div'); pop.className='term-pop'; pop.setAttribute('role','dialog');
+    var b=document.createElement('b'); b.textContent=d[0]; pop.appendChild(b);
+    pop.appendChild(document.createTextNode(d[1]));
+    var tid=a.getAttribute('data-term')||'';
+    var l=document.createElement('a'); l.href=a.getAttribute('href'); l.textContent=tid.indexOf('person-')===0?(d[0]+'の記事をすべて見る →'):'ルールブックで詳しく →'; pop.appendChild(document.createElement('br')); pop.appendChild(l);
+    document.body.appendChild(pop);
+    var r=a.getBoundingClientRect(), w=Math.min(300,document.documentElement.clientWidth-32);
+    pop.style.width=w+'px';
+    pop.style.left=Math.max(16,Math.min(r.left+scrollX,document.documentElement.clientWidth-w-16))+'px';
+    pop.style.top=(r.bottom+scrollY+8)+'px';
+  });
+  document.addEventListener('keydown',function(ev){ if(ev.key==='Escape') close(); });
+})();
+</script><script>
 document.documentElement.classList.add('js');
 (function(){
   var q=document.getElementById('quiz'); if(!q) return;
