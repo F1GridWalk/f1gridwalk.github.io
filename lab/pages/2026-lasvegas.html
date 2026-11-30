@@ -99,7 +99,7 @@ button:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
 <span class="lab">LAB · 非公開の試作</span>
 <h1>ラスベガスGP 決勝を、図で見る</h1>
 <p class="sub">決勝：2026年11月22日（日本時間。現地は21日の夜） · 50周 · 優勝 フェルスタッペン</p>
-<p class="sub">DATA UPDATE：2026年11月29日</p>
+<p class="sub">DATA UPDATE：2026年11月30日</p>
 <div class="bar" id="bar"></div>
 
 <div class="lvl"><b>レースを知る</b><span>まずここから</span></div>
@@ -158,7 +158,7 @@ button:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
 <section class="qa" id="qaSec" hidden><span class="kick">DATA QUALITY</span><h2 style="font-size:16px">データの点検</h2><p class="q">OpenF1 のデータを、もう一つの出どころ（Jolpica の公式結果）と自動で照らし合わせた結果です。</p><ul id="qaList"></ul></section>
 
 <details class="how"><summary>データと計算方法</summary><ul>
-<li>データ：<a href="https://openf1.org/">OpenF1</a>（F1 のタイミングをもとにした非公式の公開データ）の決勝セッション（session_key 11420）。2026年11月29日に取得。</li>
+<li>データ：<a href="https://openf1.org/">OpenF1</a>（F1 のタイミングをもとにした非公式の公開データ）の決勝セッション（session_key 11420）。2026年11月30日に取得。</li>
 <li>順位の流れ：各周でコントロールラインを通った時刻の順。グリッドはタイミングの最初の順位、最終順位は OpenF1 の結果。</li>
 <li>トップとの差：同じ時刻から計算。最後の周は OpenF1 の結果の差（ペナルティのあった車は、線を通ったときの差）。</li>
 <li>代表ペース：次の周を除いたラップタイムの中央値。1周目、ピットに入った周と出た周、セーフティカー（バーチャルを含む）の周とその次の周、記録のない周。さらに、同じタイヤで走った周の中央値より大きく遅い周（中央値＋ばらつきの3倍、最低でも1秒）も、前の車に詰まった周などとして除く。全体の図に入るのは、計算に使えた周が15周以上の人。タイヤ別は5周以上で、8周より少ない人は参考。</li>
