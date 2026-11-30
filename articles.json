@@ -1,10 +1,6 @@
 {
- "updatedAt": "2026-11-30T18:30:00+09:00",
+ "updatedAt": "2026-12-01T00:30:00+09:00",
  "topics": {
-  "ferrari-vegas-collision": {
-   "title": "ルクレールがハミルトンに接触　ヴァッスール代表が激怒",
-   "summary": "ラスベガスGP38周目、ルクレールがハミルトンの後輪に接触してスピンさせ、10秒のペナルティを受けた。ハミルトンも別件で10秒の罰を受け、結果は7位と10位に終わった。ヴァッスール代表は「受け入れられない」と述べ、レース後にルクレールを呼び出した。スカイ解説者のグロックは、両者の主導権争いが原因とみている。メキシコGPでの衝突に続く出来事で、処分の内容は明らかになっていない。"
-  },
   "bearman-haas-contract-2027": {
    "title": "ハース、ベアマンとの契約を2027年まで更新　カマラと来季布陣が確定",
    "summary": "ハースは11月26日、ベアマンとの2027年契約を発表し、ラファエル・カマラとの来季のドライバー布陣が固まった。給与をめぐる交渉の難航が伝えられていたが、PlanetF1は他チームとの接触の噂は不正確だったとしている。ベアマンにとってハースでの3季目で、コマツ代表は継続を「自然な決断」と語った。今季ハースの31点のうち23点をベアマンが挙げている。"
@@ -60,9 +56,278 @@
   "redbull-qatar-race-damage": {
    "title": "レッドブル、カタールで両車損傷　フェルスタッペン4位でランキング2位確定",
    "summary": "カタールGPでレッドブルは序盤のデブリやポリスチレンの破片でフロントウイングなどを傷めた。ハジャーは交換で順位を落として8位、フェルスタッペンも損傷を抱えたまま4位に入り、ドライバーズ2位が確定した。メキーズ代表はウイング交換の長いピット作業を自チームの責任と認め、被害を抑えた週末と総括した。"
+  },
+  "antonelli-verstappen-nordschleife": {
+   "title": "アントネッリとフェルスタッペンのニュル北コース共演、ウォルフ代表が容認",
+   "summary": "アントネッリは、フェルスタッペンとニュルブルクリンク北コースを走る案を温めており、メルセデスのウォルフ代表の承認が課題とされてきた。カタールGP後にウォルフ代表は、望むなら走ってよいと述べ、夜通し見守る意向も示した。2027年5月のニュル24時間が有力な舞台だが確定ではなく、アントネッリはまずDMSBの北コース許可証を取る必要がある。"
+  },
+  "audi-brembo-brake-discs-2027": {
+   "title": "アウディ、ブレンボ製の新型ブレーキディスクをカタールで試験",
+   "summary": "アウディはカタールGPで、貫通しない穴を摩擦面に設けたブレンボ製の試作ディスクをR26で試した。軽量化と放熱の均一化、ブレーキフェード対策が狙いとみられ、同じ技術はレッドブルも10月のアメリカGPで試している。両チームの共同開発ではなく、共通サプライヤーのブレンボによる開発とされる。アブダビでさらに試験が行われる可能性がある。"
   }
  },
  "articles": [
+  {
+   "id": "ja-voice-russell-debris-vsc-qatar",
+   "kind": "voice",
+   "lang": "ja",
+   "region": "日本",
+   "source": "F1 Grid Walk",
+   "cat": "ファンの声",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "qatar-race-mercedes-duel",
+   "circuit": "lusail",
+   "title": "『レース運営側の判断ミスです』　ラッセル直撃のデブリにVSCを求める声",
+   "summary": "カタールGPでラッセルの車体下に挟まった破片をめぐり、Yahoo!ニュースのコメント欄ではVSCなどで早く除去すべきだったとの指摘が目立った。ラッセルの不運に同情する声や、勝利を譲る提案への反応も出ていた。",
+   "url": "https://news.yahoo.co.jp/articles/55102271438421208aa95804cecd30a355d50d00/comments",
+   "published": "2026-12-01T00:20:00+09:00",
+   "note": "読めたのはYahoo!ニュース3記事のコメント計約20件で、傾向の断定はできない。破片の除去対応への疑問がいちばん目立った。海外の反応は読める記事が見つからず、5chは404、Blueskyは403で読めなかった。",
+   "voices": [
+    {
+     "side": "日本",
+     "text": "レース運営側の判断ミスです",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/55102271438421208aa95804cecd30a355d50d00/comments",
+     "quote": true,
+     "comment": "ラッセル車の下には、1周目に傷んだリンドブラッド車のフロントウイングの一部が挟まった。ウォルフ代表は、この破片で1周0.7〜1秒を失った可能性があると見積もった。",
+     "mood": "否",
+     "big": true
+    },
+    {
+     "side": "日本",
+     "text": "直ちにVSC等を出して除去して欲しい",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/eecacfa13aecce375ba649f087784cc2611a018f/comments",
+     "quote": true,
+     "comment": "破片が散ったのは1周目の接触の後だった。ラッセルはレース後、レースコントロールの対応を批判している。",
+     "mood": "否",
+     "big": true
+    },
+    {
+     "side": "日本",
+     "text": "あんなにがっちり突き刺さることがあるのかと驚いた！",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/55102271438421208aa95804cecd30a355d50d00/comments",
+     "quote": true,
+     "comment": "破片はラッセル車の下に挟まり、ピットでも取り切れなかった。ウォルフ代表はこの場面を「チェーンソーでないと取れない」と振り返った。",
+     "mood": "驚"
+    },
+    {
+     "side": "日本",
+     "text": "そりゃあ譲られた優勝では嬉しくもないよね",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/eecacfa13aecce375ba649f087784cc2611a018f/comments",
+     "quote": true,
+     "comment": "アントネッリは終盤にラッセルへの勝利譲渡を申し出たが、メルセデスが断った。ラッセル自身も、勝利をプレゼントされたくはないと語っている。",
+     "mood": "賛"
+    },
+    {
+     "side": "日本",
+     "text": "ルクレールよくまあ我慢したな",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/ec19ef1fc7d843721b60a6acfee9451aff94ae36/comments",
+     "quote": true,
+     "comment": "ルクレールはVSC後にハミルトンを一度抜いたが、遅いピット作業で再び後ろに下がった。その後チームから順位維持を指示され、従った。"
+    },
+    {
+     "side": "日本",
+     "text": "VSCで除去すれば防げたはず、という指摘が複数",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/55102271438421208aa95804cecd30a355d50d00/comments"
+    },
+    {
+     "side": "日本",
+     "text": "ラッセルの不運に同情し、健闘を称える声も",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/eecacfa13aecce375ba649f087784cc2611a018f/comments"
+    },
+    {
+     "side": "日本",
+     "text": "勝利を譲られても誇りは持てない、とラッセルの意地に共感する声",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/eecacfa13aecce375ba649f087784cc2611a018f/comments"
+    }
+   ]
+  },
+  {
+   "id": "de-f1insider-audi-brembo-discs-qatar",
+   "kind": "tech",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "F1-Insider.com",
+   "cat": "テクニカル",
+   "teams": [
+    "audi",
+    "redbull"
+   ],
+   "topic": "audi-brembo-brake-discs-2027",
+   "circuit": "lusail",
+   "title": "アウディがカタールで「秘密の技術」を試験　ブレンボ製ディスクに非貫通の穴",
+   "summary": "アウディはカタールGPで、ブレンボ製の新しいカーボンブレーキディスクを試した。写真家が金曜にガレージ内で、R26の前輪に付いたディスクを撮影した。摩擦面には通常の冷却孔に加えて、貫通しない小さな穴が多数あり、軽量化と放熱の均一化、フェード対策が狙いとみられる。レッドブルも10月のアメリカGPで同様の技術を試しており、記事は両チームの協力ではなく共通サプライヤーのブレンボによる開発だと強調する。新世代車はダウンフォースが少なく制動距離が長いため、温度管理の重要性が増している。",
+   "orig": "Formel 1: Audi testet geheime Technik für 2027",
+   "url": "https://f1-insider.com/formel-1-audi-testet-geheime-technik-2027-84460/",
+   "published": "2026-11-30T16:09:00+01:00"
+  },
+  {
+   "id": "it-formula1it-domenicali-not-only-electric",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "ビジネス",
+   "topic": "f1-2030-engine-rules",
+   "title": "ドメニカリCEO「F1が電動だけになることはない」　2030年規則は持続可能燃料のエンジンへ",
+   "summary": "F1のドメニカリCEOは、F1が電気だけのカテゴリーになることはないと明言した。電動と内燃の比率をほぼ半々にする現行方式は、メーカーが数年前に参戦を続ける唯一の道として求めた条件だったと説明している。2026年規則のパワーユニットには、出力の制約やエネルギー管理をめぐる批判がある。F1とFIAは短期の修正と、2030年に向けた大幅な規則改定を計画している。同CEOはFIA会長の意見も踏まえ、2030年規則は持続可能燃料を使う内燃エンジン中心で、軽量・小型のマシンに戻ると語った。",
+   "orig": "Domenicali è netto: «La Formula 1 non sarà mai solo elettrica»",
+   "url": "https://www.formula1.it/news/34346/1/domenicali-e-netto-la-formula-1-non-sara-mai-solo-elettrica",
+   "published": "2026-11-30T15:50:00+01:00"
+  },
+  {
+   "id": "de-motorsportmagazin-wolff-cadillac-walter-stake",
+   "kind": "rumor",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Magazin",
+   "cat": "うわさ",
+   "teams": [
+    "cadillac"
+   ],
+   "topic": "cadillac-walter-stake-sale",
+   "title": "キャデラック大株主の持ち分売却報道に、ウォルフ代表「まさにそれを望まなかった」",
+   "summary": "米メディアのスポルティコ、ニューヨーク・タイムズ、ウォール・ストリート・ジャーナルは、キャデラックの大株主マーク・ウォルター氏が持ち分の売却を望んでいると、内部関係者の話として報じたという。メルセデスのウォルフ代表は、参戦1年半で無得点のチームから株主が手を引くことに対し、「まさにそれを望まなかった」と不快感を示した。売却となれば、キャデラックが残りの株を引き取ってワークス化するか、責任ある株主が入ることを望むと話した。キャデラックは既存10チームに4億5000万ドルの希薄化防止金を払って参戦したが、独自エンジン計画は2030年に延びている。",
+   "orig": "Toto Wolff sauer auf Cadillac-Mitbesitzer: Genau das wollten wir in der Formel 1 nicht",
+   "url": "https://www.motorsport-magazin.com/formel1/news-301489-toto-wolff-sauer-auf-cadillac-mitbesitzer-genau-das-wollten-wir-in-der-formel-1-nicht/",
+   "published": "2026-11-30T14:25:00+01:00"
+  },
+  {
+   "id": "nl-gpblog-redbull-2027-car-risks",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "GPblog",
+   "cat": "チーム",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "redbull-2027-car-risks",
+   "title": "レッドブル、2027年型は「多くのリスク」を取る　メキース代表が大幅変更を示唆",
+   "summary": "レッドブルのメキース代表は、来季に向けて競争力を「取り戻さなければならない」と述べ、現行コンセプトの延長ではなく多くのリスクを取る必要があると語った。今季は「遅すぎた」ことを認め、冬の間に2027年の開幕時点でライバルと並ぶ水準を目指して作業している。技術責任者のワシェも以前から2027年マシンの大幅な変更を示唆していた。レッドブルは夏休み明け以降に4勝を挙げ、フェルスタッペンは316点でランキング2位を確保した。ただ、アントネッリは427点で首位に立ち、序盤の遅れを繰り返さないことが課題だ。",
+   "orig": "Red Bull van plan om grote risico's te nemen met auto Verstappen in 2027",
+   "url": "https://www.gpblog.com/nl/nieuws/red-bull-van-plan-om-grote-risicos-te-nemen-met-auto-verstappen-in-2027",
+   "published": "2026-11-30T14:00:00+01:00"
+  },
+  {
+   "id": "nl-rn365-audi-brembo-discs-test",
+   "kind": "tech",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "RacingNews365",
+   "cat": "テクニカル",
+   "teams": [
+    "audi",
+    "redbull"
+   ],
+   "topic": "audi-brembo-brake-discs-2027",
+   "circuit": "lusail",
+   "title": "アウディ、2027年向けブレーキディスクをカタールで試験　レッドブルに続き",
+   "summary": "アウディはカタールGPの週末に、ブレンボ製の試作ブレーキディスクをR26で試した。アウディがテストを強く希望したという。ディスクには通常の冷却孔のほかに、貫通しない幅広の穴がらせん状に並ぶ。ばね下重量の低減と、摩擦面の温度を均一にしてブレーキフェードを抑える効果が見込まれる。同じディスクはレッドブルが今季オースティンでRB22に装着している。2027年は技術規則がほぼ変わらず部品単位の改良が重要になり、レッドブルはアブダビで再び試す可能性がある。",
+   "orig": "Audi volgt Red Bull met test van technisch hoogstandje",
+   "url": "https://racingnews365.nl/audi-volgt-red-bull-met-test-van-technisch-hoogstandje",
+   "published": "2026-11-30T12:15:00+01:00"
+  },
+  {
+   "id": "it-formula1it-antonelli-verstappen-nordschleife",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "ドライバー",
+   "teams": [
+    "mercedes",
+    "redbull"
+   ],
+   "topic": "antonelli-verstappen-nordschleife",
+   "circuit": "nurburgring",
+   "title": "アントネッリとフェルスタッペンのニュル共演、ウォルフ代表が容認　24時間レース視野",
+   "summary": "アントネッリは、メルセデスAMG GT3をフェルスタッペンと分け合ってニュルブルクリンク北コースを走りたいと話しており、カタールGP前には最大の障害はウォルフ代表だと冗談を飛ばしていた。ウォルフ代表はカタールのレース後、キミがマックスと北コースを走りたいなら可能だと述べて承認した。最も有力な舞台は2027年5月27〜30日のニュル24時間で、F1の日程と重ならない。アントネッリはまずDMSBの北コース許可証を取る必要があり、フェルスタッペンも2025年に同じ許可を得た。公式な計画はまだ発表されていない。",
+   "orig": "Antonelli e Verstappen, Toto dice sì: spettacolo in vista al Nürburgring",
+   "url": "https://www.formula1.it/news/34342/1/antonelli-e-verstappen-toto-dice-si-spettacolo-in-vista-al-nurburgring",
+   "published": "2026-11-30T10:55:00+01:00"
+  },
+  {
+   "id": "nl-rn365-mclaren-sues-gordon-murray-s1",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "RacingNews365",
+   "cat": "ビジネス",
+   "teams": [
+    "mclaren"
+   ],
+   "topic": "mclaren-murray-s1-lawsuit",
+   "title": "マクラーレン、元技術責任者マレー氏に法的措置　新型スーパーカー「S1」が名車F1に酷似と",
+   "summary": "英紙テレグラフによると、マクラーレンは先週、名車マクラーレンF1の設計者ゴードン・マレー氏に対して法的手続きを始めた。争点は、マレー氏のゴードン・マレー・オートモーティブが8月に発表したスーパーカー「S1」の著作権とデザインの問題だ。発表直後から、S1はマクラーレンF1に似ているとの指摘が出ていた。マクラーレンは知的財産を守るための措置だと説明し、GMA側は請求に強く反論する方針だ。報道は裁判の日程や請求額には触れていない。",
+   "orig": "McLaren klaagt eigen topontwerper aan na onthulling 'F1'-kopie",
+   "url": "https://racingnews365.nl/mclaren-klaagt-eigen-topontwerper-na-onthullingf1-kopie",
+   "published": "2026-11-30T10:20:00+01:00"
+  },
+  {
+   "id": "nl-rn365-wolff-green-light-nordschleife",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "RacingNews365",
+   "cat": "ドライバー",
+   "teams": [
+    "mercedes",
+    "redbull"
+   ],
+   "topic": "antonelli-verstappen-nordschleife",
+   "circuit": "nurburgring",
+   "title": "ウォルフ代表、アントネッリとフェルスタッペンの共闘に「ゴーサイン」　ニュル24時間か",
+   "summary": "アントネッリは、フェルスタッペンとニュルブルクリンク北コースを一緒に走る案を話し合ったが、メルセデスのウォルフ代表の承認が必要だと語っていた。本人は北コースを夢のサーキットの一つと呼び、経験は市販車での1周だけだという。ウォルフ代表は日曜に、北コースは自分に売り込む必要がないほど世界一のコースだと述べ、望むなら走ってよく、夜通し見守ると話したという。2027年5月のニュル24時間が舞台になり得るが、確定ではない。アントネッリはDMSB許可証をまだ持たず、フェルスタッペンが2025年に踏んだ手続きを終える必要がある。",
+   "orig": "Wolff geeft groen licht voor Mercedes-duo Verstappen en Antonelli",
+   "url": "https://racingnews365.nl/wolff-geeft-groen-licht-voor-mercedes-duo-verstappen-en-antonelli",
+   "published": "2026-11-30T09:45:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-hamilton-vsc-seven-seconds-qatar",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "ドライバー",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-qatar-team-orders",
+   "circuit": "lusail",
+   "title": "VSC終了時の表示トラブルでハミルトンが7秒前後を失う　カタールのフェラーリ",
+   "summary": "フェラーリはカタールGPでコンストラクターズ2位を確保したが、ハミルトンは6位、ルクレールは7位にとどまった。VSC終了の局面でハミルトンのステアリング表示がまだ黄旗区間のままで、減速を強いられ、ルクレールにメインストレートで抜かれた。本人は後続より解除が遅れたため7〜8秒を失ったと見ており、無線でステアリングの不具合も訴えた。ルクレールのピット作業は12.3秒を要した。ハミルトンはレース序盤の無線での合意をめぐり、ルール違反はなかったと述べ、この週末はポイント確保を優先したと話した。",
+   "orig": "VSC-Chaos in Katar: Warum Hamilton plötzlich sieben Sekunden verlor",
+   "url": "https://www.motorsport-total.com/formel-1/news/vsc-chaos-in-katar-warum-hamilton-ploetzlich-sieben-sekunden-verlor-26113006",
+   "published": "2026-11-30T08:49:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-antonelli-offered-russell-win-qatar",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "チーム",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "qatar-race-mercedes-duel",
+   "circuit": "lusail",
+   "title": "アントネッリがラッセルへの勝利譲渡を申し出　メルセデスが断った2つの理由",
+   "summary": "カタールGPで優勝したアントネッリは、デブリで首位を失ったラッセルに勝利を譲るべきかと、終盤に無線で2度尋ねた。ボニントン担当エンジニアは順位維持を指示し、ラッセルがピットストップ1回分遅れていることを理由に挙げた。ヴォルフ代表は、チームがドライバーに勝利を手放せとは決して言わず、ラッセルが約30秒後方でピアストリが迫っていたと説明し、アントネッリの姿勢を評価した。ラッセルは譲られた勝利を受け入れたかと問われ、短く「いいえ」と答えた。仮に勝っても獲得は7点差で、タイトル争いは大きく変わらなかった。",
+   "orig": "Antonelli bot Russell den Katar-Sieg an - doch Mercedes hatte zwei Gründe dagegen",
+   "url": "https://www.motorsport-total.com/formel-1/news/antonelli-bot-russell-den-katar-sieg-an-doch-mercedes-hatte-zwei-gruende-dagegen-26113003",
+   "published": "2026-11-30T08:00:00+01:00"
+  },
   {
    "id": "it-formula1it-stroll-abudhabi-doubt-crawford",
    "kind": "news",
@@ -101,277 +366,23 @@
    "published": "2026-11-30T07:15:00+01:00"
   },
   {
-   "id": "de-motorsporttotal-antonelli-offered-russell-win-qatar",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "チーム",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "qatar-race-mercedes-duel",
-   "circuit": "lusail",
-   "title": "アントネッリがラッセルへの勝利譲渡を申し出　メルセデスが断った2つの理由",
-   "summary": "カタールGPで優勝したアントネッリは、デブリで首位を失ったラッセルに勝利を譲るべきかと、終盤に無線で2度尋ねた。ボニントン担当エンジニアは順位維持を指示し、ラッセルがピットストップ1回分遅れていることを理由に挙げた。ヴォルフ代表は、チームがドライバーに勝利を手放せとは決して言わず、ラッセルが約30秒後方でピアストリが迫っていたと説明し、アントネッリの姿勢を評価した。ラッセルは譲られた勝利を受け入れたかと問われ、短く「いいえ」と答えた。仮に勝っても獲得は7点差で、タイトル争いは大きく変わらなかった。",
-   "orig": "Antonelli bot Russell den Katar-Sieg an - doch Mercedes hatte zwei Gründe dagegen",
-   "url": "https://www.motorsport-total.com/formel-1/news/antonelli-bot-russell-den-katar-sieg-an-doch-mercedes-hatte-zwei-gruende-dagegen-26113003",
-   "published": "2026-11-30T08:00:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-hamilton-vsc-seven-seconds-qatar",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ドライバー",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-team-orders",
-   "circuit": "lusail",
-   "title": "VSC終了時の表示トラブルでハミルトンが7秒前後を失う　カタールのフェラーリ",
-   "summary": "フェラーリはカタールGPでコンストラクターズ2位を確保したが、ハミルトンは6位、ルクレールは7位にとどまった。VSC終了の局面でハミルトンのステアリング表示がまだ黄旗区間のままで、減速を強いられ、ルクレールにメインストレートで抜かれた。本人は後続より解除が遅れたため7〜8秒を失ったと見ており、無線でステアリングの不具合も訴えた。ルクレールのピット作業は12.3秒を要した。ハミルトンはレース序盤の無線での合意をめぐり、ルール違反はなかったと述べ、この週末はポイント確保を優先したと話した。",
-   "orig": "VSC-Chaos in Katar: Warum Hamilton plötzlich sieben Sekunden verlor",
-   "url": "https://www.motorsport-total.com/formel-1/news/vsc-chaos-in-katar-warum-hamilton-ploetzlich-sieben-sekunden-verlor-26113006",
-   "published": "2026-11-30T08:49:00+01:00"
-  },
-  {
-   "id": "it-motorionline-hamilton-qatar-worked-for-team",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "ドライバー",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-team-orders",
-   "circuit": "lusail",
-   "title": "ハミルトン「戦いたかったがチームのために走った」　VSC中の表示トラブルで5秒ずつ失う",
-   "summary": "ハミルトンはカタールGPを6位で終え、今週末は「今季最も遅かった」と振り返った。VSC中にグリーンフラッグの表示が出ず、他車が加速する間も減速を続けて1周あたり約5秒を失い、ルクレールに抜かれたという。その後ルクレールのピット作業が12秒かかり、ハミルトンは順位を取り戻した。終盤は順位固定の指示が出て、ルクレールは従いつつ手を振って不満を示した。ハミルトンはドライバーズ3位で、ラッセルとノリスに3点差でアブダビ最終戦へ向かう。",
-   "orig": "F1 GP Qatar | Ferrari, Hamilton: \"Volevo lottare, ma ho lavorato per la squadra\"",
-   "url": "https://f1grandprix.motorionline.com/f1-gp-qatar-ferrari-hamilton-volevo-lottare-ma-ho-lavorato-per-la-squadra/",
-   "published": "2026-11-29T22:00:00+01:00"
-  },
-  {
-   "id": "it-motorionline-verstappen-first-of-losers-qatar",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "決勝",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "redbull-qatar-race-damage",
-   "circuit": "lusail",
-   "title": "フェルスタッペン、2位確定も「負け犬の筆頭」と自嘲　1周目のデブリでフロントウイング損傷",
-   "summary": "フェルスタッペンはカタールGPを4位で終え、ドライバーズ選手権2位が数字上確定した。本人はViaplayに「負け犬の筆頭だ」と冗談めかし、「十分な速さがなかった」と語った。1周目のアクシデントによるデブリでフロントウイングとサイドポッドが傷み、以後のペースに響いたという。ハジャーも序盤のフロントウイング損傷で8位にとどまり、メキーズ代表は被害を抑えた週末だったと総括した。レッドブルはマクラーレンと3位を争うコンストラクターズ戦をアブダビへ持ち越した。",
-   "orig": "F1 GP Qatar | Verstappen: \"Io secondo nel mondiale? Yeah, il primo dei perdenti!\"",
-   "url": "https://f1grandprix.motorionline.com/verstappen-quarto-qatar-secondo-mondiale-hadjar-danni-mekies/",
-   "published": "2026-11-29T22:30:00+01:00"
-  },
-  {
-   "id": "it-motorionline-mclaren-qatar-piastri-p3-tied-redbull",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "チーム",
-   "teams": [
-    "mclaren",
-    "redbull"
-   ],
-   "topic": "mclaren-redbull-constructors-abudhabi",
-   "circuit": "lusail",
-   "title": "マクラーレン、ピアストリ3位もノリスは5位　レッドブルと456点で並びアブダビ決戦へ",
-   "summary": "カタールGPでピアストリが3位に入り、2戦連続の表彰台でキャリア30回目の表彰台となった。ノリスはスタート時のクラッチ不具合で3つ順位を落とし、縁石でマシンも傷めたが、6位から5位まで挽回した。この結果、マクラーレンとレッドブルはコンストラクターズ3位を456点で分け合い、勝利数の差でレッドブルが4勝対3勝とリードする。マクラーレンは直接のライバルより1点以上多く取る必要があり、ステラ代表は「すべてはヤス・マリーナで決まる」と述べた。",
-   "orig": "F1 GP Qatar | McLaren sul podio ancora con Piastri, mentre Norris è soltanto quinto",
-   "url": "https://f1grandprix.motorionline.com/mclaren-gp-qatar-2026-piastri-terzo-norris-quinto-pari-punti-red-bull/",
-   "published": "2026-11-29T22:15:00+01:00"
-  },
-  {
-   "id": "nl-rn365-norris-qatar-circuit-criticism",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "RacingNews365",
-   "cat": "サーキット",
-   "teams": [
-    "mclaren"
-   ],
-   "topic": "qatar-circuit-overtaking-criticism",
-   "circuit": "lusail",
-   "title": "ノリス、ルサイルを一刀両断「他車に付いていくのは今は不可能」　最終コーナーの改修を提案",
-   "summary": "ノリスはカタールGPを3番手スタートから5位で終え、スタートで6位に落ちたのは車の不具合が原因だと話した。原因は伝えられておらず、本人も把握していないという。マクラーレンはメルセデスに次ぐ明確な2番手の速さがあり、表彰台を期待していたと語った。サーキットには低速コーナーと走行ラインの選択幅が足りず、追い抜きはほぼ不可能で、最終コーナーは抜く場面に向かないと批判した。オースティンの広い1コーナーのような形への見直しを提案し、メルセデスは来季倒せるとも述べた。",
-   "orig": "Norris maakt korte metten met circuit Qatar",
-   "url": "https://racingnews365.nl/norris-maakt-korte-metten-met-circuit-qatar",
-   "published": "2026-11-29T22:15:00+01:00"
-  },
-  {
-   "id": "en-formula1-qatar-race-report-antonelli-win",
-   "kind": "news",
-   "lang": "en",
-   "region": "英国",
-   "source": "Formula1.com",
-   "cat": "決勝",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "qatar-race-mercedes-duel",
-   "circuit": "lusail",
-   "title": "アントネッリがカタールGPで今季10勝目　ラッセルはマシン損傷で勝機失う",
-   "summary": "カタールGP決勝（57周）は、アントネッリ（メルセデス）が2位ラッセルに31.476秒差をつけて制し、今季10勝目を挙げた。ラッセルはポールから首位を走ったが、序盤に拾ったとみられるデブリでフロアを傷め、34周目のピット作業にも10秒以上かかった。11周目のVSCでメルセデスは2台を同時にピットへ入れ、アントネッリは終盤に首位を譲る可能性を無線で尋ねたが、チームは差が大きいとして見送った。3位はピアストリ、4位フェルスタッペン、5位ノリスで、タイヤの使用上限は27周のため2ストップが必須だった。",
-   "orig": "Antonelli wins Qatar GP as car damage denies Russell a shot at victory",
-   "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT",
-   "published": "2026-11-29T19:00:00+00:00",
-   "featured": true
-  },
-  {
-   "id": "de-motorsporttotal-wolff-schluss-mit-racing-qatar",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "決勝",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "qatar-race-mercedes-duel",
-   "circuit": "lusail",
-   "title": "ウォルフ代表、首位争いに無線で介入「もうレースはやめろ」　メルセデスが2台に自制促す",
-   "summary": "メルセデスのウォルフ代表は、決勝4周目にアントネッリがラッセルを攻めた場面で無線に入り、「ジョージ、もうレースはやめろ」と告げた。ラッセルがアントネッリをコース端へ追いやり、解説者は2016年バルセロナでのハミルトンとロズベルグの接触を引き合いに出した。ウォルフはスカイに、事前にチームオーダーはなく、少し行き過ぎたため1-2を危険にさらしたくなかったと説明した。その後、制限は解かれたが、ラッセルはマシン損傷で勝負にならず、アントネッリは30秒超の差で勝った。",
-   "orig": "\"Schluss mit dem Racing\": Warum Mercedes im Spitzenduell eingriff",
-   "url": "https://www.motorsport-total.com/formel-1/news/schluss-mit-dem-racing-warum-mercedes-im-spitzenduell-eingriff-26112914",
-   "published": "2026-11-29T20:18:00+01:00"
-  },
-  {
-   "id": "it-formula1it-russell-debris-bitter-podium-qatar",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "決勝",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "qatar-race-mercedes-duel",
-   "circuit": "lusail",
-   "title": "ラッセル、デブリ損傷の2位は「受け入れがたい」　VSC不発に不満",
-   "summary": "ラッセルはカタールGPで2位に入ったが、1周目に踏んだデブリでマシンのフロアが傷み、レース展開が大きく狂ったと振り返った。ターン2と3には至る所に破片があったとし、VSCすら出なかったことを「本当に受け入れがたい」と語った。一方でアントネッリとチームの仕事を「並外れていた」と称え、表彰台に立てたことは喜びながらも「こうなるべきではなかった」と述べた。記事は、勝ったアントネッリが427点でドライバーズ選手権首位にいると伝えている。",
-   "orig": "Russell, un podio dal sapore amaro: «Lasciamoci alle spalle quest'anno»",
-   "url": "https://www.formula1.it/news/34327/1/russell-un-podio-dal-sapore-amaro-lasciamoci-alle-spalle-quest-anno",
-   "published": "2026-11-29T19:35:00+01:00"
-  },
-  {
-   "id": "it-formula1it-vasseur-team-orders-ferrari-p2-qatar",
+   "id": "it-formula1it-wolff-detective-russell-debris",
    "kind": "news",
    "lang": "it",
    "region": "イタリア",
    "source": "Formula1.it",
    "cat": "チーム",
    "teams": [
-    "ferrari"
+    "mercedes",
+    "racingbulls"
    ],
-   "topic": "ferrari-qatar-team-orders",
+   "topic": "qatar-russell-debris-lindblad",
    "circuit": "lusail",
-   "title": "ヴァスール代表、ルクレールへの待機指示は「正しい判断」　フェラーリは2位確定",
-   "summary": "フェラーリはカタールGPでハミルトン6位、ルクレール7位で計14点を加え、最終戦を残してコンストラクターズ2位を確定させた。終盤、ルクレールはハミルトンの前に出ないよう指示され、ヴァスール代表は「正しい選択だった」と述べ、アブダビ前に無用なリスクを避けるのが狙いだったと説明した。車はレースで非常に強く、マクラーレンやレッドブルより速かった一方、メルセデスとは約1秒差があると認めた。ハミルトンのエンジンへの疑問には、本当の評価は3月に出ると答えた。",
-   "orig": "Vasseur spiega gli ordini di scuderia in Qatar: «Credo sia stata la scelta giusta»",
-   "url": "https://www.formula1.it/news/34328/1/vasseur-spiega-gli-ordini-di-scuderia-in-qatar-credo-sia-stata-la-scelta-giusta",
-   "published": "2026-11-29T19:45:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-ferrari-funk-hamilton-leclerc-qatar",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ドライバー",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-team-orders",
-   "circuit": "lusail",
-   "title": "フェラーリに再び無線の火種　ハミルトン「自分に非なし」、ルクレールは詳細語らず",
-   "summary": "カタールGP決勝の序盤、ルクレールは1周目のハミルトンの動きが事前の取り決めと違うのではと無線で問いかけた。ハミルトンは、ルクレールがターン1で外にはらんだため外側を取ったのであり、譲る必要はなかったと主張し、ルクレール側は特別なことはなかったと詳細を避けた。終盤はルクレールの方が速かったが順位は固定され、ルクレールは直線で蛇行して攻められることを示した。ヴァスール代表はラスベガス後の話し合いが効いたと述べ、鋭い無線のやり取りはレース中の通常の範囲だと擁護した。",
-   "orig": "Neue Funk-Spannungen bei Ferrari: Hamilton sieht sich im Recht",
-   "url": "https://www.motorsport-total.com/formel-1/news/neue-funk-spannungen-bei-ferrari-hamilton-sieht-sich-im-recht-26112915",
-   "published": "2026-11-29T21:00:00+01:00"
-  },
-  {
-   "id": "it-formula1it-aston-martin-fine-stroll-jack-qatar",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "チーム",
-   "teams": [
-    "astonmartin"
-   ],
-   "topic": "aston-qatar-pitstop-fine",
-   "circuit": "lusail",
-   "title": "アストンマーティンに罰金3万ユーロ　ストロールのピットでジャッキ付きのまま発進",
-   "summary": "FIAはカタールGP決勝で、アストンマーティンがストロールのピット作業中にジャッキが付いたままマシンを発進させたとして、チームに3万ユーロの罰金を科した。うち2万ユーロは12カ月間の執行猶予付きで、同じ条項への違反がなければ免除される。チームは右後輪のホイールガンの不具合で作業が手動に切り替わり、ロリポップ担当が合図を出したと説明した。スチュワードは、ストロールが約1メートル先で止まりジャッキを外せたと認めつつ、チーム員が負傷しかねなかったとして重い処分が必要と判断した。なお2台ともエンジントラブルでリタイアしていた。",
-   "orig": "FIA, stangata all'Aston Martin dopo il doppio ritiro in Qatar",
-   "url": "https://www.formula1.it/news/34334/1/fia-stangata-all-aston-martin-dopo-il-doppio-ritiro-in-qatar",
-   "published": "2026-11-29T20:40:00+01:00"
-  },
-  {
-   "id": "es-mundiario-sainz-15-alonso-abandona-qatar",
-   "kind": "news",
-   "lang": "es",
-   "region": "スペイン",
-   "source": "Mundiario",
-   "cat": "決勝",
-   "teams": [
-    "williams",
-    "astonmartin"
-   ],
-   "topic": "alonso-qatar-retire-battery",
-   "circuit": "lusail",
-   "title": "サインツ15位、アロンソは36周目にリタイア　母国勢に厳しい夜",
-   "summary": "スペインのムンディアリオは、カタールGPがスペイン人2人に厳しい結果となったと伝えた。ウィリアムズのサインツは17番グリッドから15位で、優勝者から1周遅れとなりポイントを逃した。アストンマーティンのアロンソは36周目、バッテリーが原因とみられるパワーユニットの問題で止まり、電気系の安全上の指示で車から降りるよう求められた。アロンソは「速くても誰も抜けない」と語り、ウィリアムズのヴォウルズ代表は2台とも車の力を出し切ったと認めた。選手権はサインツが16位で11点、アロンソが18位で7点。",
-   "orig": "Qatar castiga a los españoles: Sainz termina 15º y Alonso abandona por una avería",
-   "url": "https://www.mundiario.com/deportes/formula-1/qatar-castiga-espanoles-sainz-termina-15o-alonso-abandona-averia/20261129191843455672.html",
-   "published": "2026-11-29T19:18:00+01:00"
-  },
-  {
-   "id": "es-motortime-alonso-abandona-honda-desequilibrio-qatar",
-   "kind": "news",
-   "lang": "es",
-   "region": "スペイン",
-   "source": "MotorTime",
-   "cat": "ドライバー",
-   "teams": [
-    "astonmartin"
-   ],
-   "topic": "alonso-qatar-retire-battery",
-   "circuit": "lusail",
-   "title": "アロンソ、今季9度目のリタイア　「シャシーとエンジンの不均衡が大きい」",
-   "summary": "アロンソはカタールGPの36周目にホンダ製パワーユニットの問題でリタイアし、今季9度目の完走を逃した。本人はバッテリーの不具合とみており、チームから安全のため車を降りるよう求められた。前を走るウィリアムズやハースに対し、コーナーでは速く直線では遅いため抜けなかったとし、「シャシーとエンジンの性能の不均衡が非常に大きい」と述べた。残るのはアブダビGPだけで、12月はテスト車に乗れないため、ダカール・ラリーに向けた準備は限られると語った。",
-   "orig": "Fernando Alonso abandona en Catar por un nuevo problema de Honda",
-   "url": "https://www.motortime.es/2026/11/fernando-alonso-abandona-en-catar-por-un-nuevo-problema-de-honda/",
-   "published": "2026-11-29T12:00:00+01:00"
-  },
-  {
-   "id": "en-formula1-redbull-damage-verstappen-hadjar-qatar",
-   "kind": "news",
-   "lang": "en",
-   "region": "英国",
-   "source": "Formula1.com",
-   "cat": "決勝",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "redbull-qatar-race-damage",
-   "circuit": "lusail",
-   "title": "フェルスタッペン「ペースに響いた」　レッドブル2台がデブリ被害、4位とハジャー8位",
-   "summary": "カタールGPでレッドブルの2台は表彰台に届かず、フェルスタッペンが4位、ハジャーが8位だった。1周目に飛び散ったカーボン片、砂利、発泡スチロール製の標識などで、首位を走ったラッセルと2台のレッドブルが損傷した。フェルスタッペンはフロントウイングの半分が剥離しサイドポッドにも穴が開き、「間違いなくペースに響いた」と語った。ハジャーは最初のピットでフロントウイングを失い、予選でフェルスタッペンを上回りながら「すべては取り戻せなかった」と述べた。これでレッドブルとマクラーレンが同点となり、最終戦で3位を争う。",
-   "orig": "'It definitely hurt my pace': Verstappen and Hadjar detail damage caused to Red Bull cars in Qatar GP",
-   "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de",
-   "published": "2026-11-29T19:11:00+00:00"
+   "title": "ウォルフ代表が車体下の破片を「捜査」　メルセデスの動画、正体はリンドブラッド車の部品",
+   "summary": "メルセデスは、ウォルフ代表がラッセル車の下にしゃがみ込み、挟まった白い部品を調べる動画を公開した。代表は部品を撮影してフェラーリに返せるかもしれないと話し、複合材のケブラーを理由にF2のマシンではないと見立てた。しかし破片の正体は、カタールGP1周目の混乱で傷んだリンドブラッド（レーシングブルズ）のフロントウイングの一部だった。メルセデスは「イタリアのチームを間違えた、フェラーリごめん」と投稿した。ウォルフ代表は、この破片でラッセルが1周あたり0.7〜1秒を失い、勝利を逃した可能性があると見積もった。",
+   "orig": "Wolff detective nel video virale: ma il detrito di Russell non era della Ferrari",
+   "url": "https://www.formula1.it/news/34337/1/wolff-detective-nel-video-virale-ma-il-detrito-di-russell-non-era-della-ferrari",
+   "published": "2026-11-29T23:00:00+01:00"
   },
   {
    "id": "ja-voice-russell-unlucky-qatar",
@@ -443,6 +454,225 @@
    ]
   },
   {
+   "id": "it-motorionline-verstappen-first-of-losers-qatar",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "決勝",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "redbull-qatar-race-damage",
+   "circuit": "lusail",
+   "title": "フェルスタッペン、2位確定も「負け犬の筆頭」と自嘲　1周目のデブリでフロントウイング損傷",
+   "summary": "フェルスタッペンはカタールGPを4位で終え、ドライバーズ選手権2位が数字上確定した。本人はViaplayに「負け犬の筆頭だ」と冗談めかし、「十分な速さがなかった」と語った。1周目のアクシデントによるデブリでフロントウイングとサイドポッドが傷み、以後のペースに響いたという。ハジャーも序盤のフロントウイング損傷で8位にとどまり、メキーズ代表は被害を抑えた週末だったと総括した。レッドブルはマクラーレンと3位を争うコンストラクターズ戦をアブダビへ持ち越した。",
+   "orig": "F1 GP Qatar | Verstappen: \"Io secondo nel mondiale? Yeah, il primo dei perdenti!\"",
+   "url": "https://f1grandprix.motorionline.com/verstappen-quarto-qatar-secondo-mondiale-hadjar-danni-mekies/",
+   "published": "2026-11-29T22:30:00+01:00"
+  },
+  {
+   "id": "it-motorionline-mclaren-qatar-piastri-p3-tied-redbull",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "チーム",
+   "teams": [
+    "mclaren",
+    "redbull"
+   ],
+   "topic": "mclaren-redbull-constructors-abudhabi",
+   "circuit": "lusail",
+   "title": "マクラーレン、ピアストリ3位もノリスは5位　レッドブルと456点で並びアブダビ決戦へ",
+   "summary": "カタールGPでピアストリが3位に入り、2戦連続の表彰台でキャリア30回目の表彰台となった。ノリスはスタート時のクラッチ不具合で3つ順位を落とし、縁石でマシンも傷めたが、6位から5位まで挽回した。この結果、マクラーレンとレッドブルはコンストラクターズ3位を456点で分け合い、勝利数の差でレッドブルが4勝対3勝とリードする。マクラーレンは直接のライバルより1点以上多く取る必要があり、ステラ代表は「すべてはヤス・マリーナで決まる」と述べた。",
+   "orig": "F1 GP Qatar | McLaren sul podio ancora con Piastri, mentre Norris è soltanto quinto",
+   "url": "https://f1grandprix.motorionline.com/mclaren-gp-qatar-2026-piastri-terzo-norris-quinto-pari-punti-red-bull/",
+   "published": "2026-11-29T22:15:00+01:00"
+  },
+  {
+   "id": "nl-rn365-norris-qatar-circuit-criticism",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "RacingNews365",
+   "cat": "サーキット",
+   "teams": [
+    "mclaren"
+   ],
+   "topic": "qatar-circuit-overtaking-criticism",
+   "circuit": "lusail",
+   "title": "ノリス、ルサイルを一刀両断「他車に付いていくのは今は不可能」　最終コーナーの改修を提案",
+   "summary": "ノリスはカタールGPを3番手スタートから5位で終え、スタートで6位に落ちたのは車の不具合が原因だと話した。原因は伝えられておらず、本人も把握していないという。マクラーレンはメルセデスに次ぐ明確な2番手の速さがあり、表彰台を期待していたと語った。サーキットには低速コーナーと走行ラインの選択幅が足りず、追い抜きはほぼ不可能で、最終コーナーは抜く場面に向かないと批判した。オースティンの広い1コーナーのような形への見直しを提案し、メルセデスは来季倒せるとも述べた。",
+   "orig": "Norris maakt korte metten met circuit Qatar",
+   "url": "https://racingnews365.nl/norris-maakt-korte-metten-met-circuit-qatar",
+   "published": "2026-11-29T22:15:00+01:00"
+  },
+  {
+   "id": "it-motorionline-hamilton-qatar-worked-for-team",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "ドライバー",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-qatar-team-orders",
+   "circuit": "lusail",
+   "title": "ハミルトン「戦いたかったがチームのために走った」　VSC中の表示トラブルで5秒ずつ失う",
+   "summary": "ハミルトンはカタールGPを6位で終え、今週末は「今季最も遅かった」と振り返った。VSC中にグリーンフラッグの表示が出ず、他車が加速する間も減速を続けて1周あたり約5秒を失い、ルクレールに抜かれたという。その後ルクレールのピット作業が12秒かかり、ハミルトンは順位を取り戻した。終盤は順位固定の指示が出て、ルクレールは従いつつ手を振って不満を示した。ハミルトンはドライバーズ3位で、ラッセルとノリスに3点差でアブダビ最終戦へ向かう。",
+   "orig": "F1 GP Qatar | Ferrari, Hamilton: \"Volevo lottare, ma ho lavorato per la squadra\"",
+   "url": "https://f1grandprix.motorionline.com/f1-gp-qatar-ferrari-hamilton-volevo-lottare-ma-ho-lavorato-per-la-squadra/",
+   "published": "2026-11-29T22:00:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-ferrari-funk-hamilton-leclerc-qatar",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "ドライバー",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-qatar-team-orders",
+   "circuit": "lusail",
+   "title": "フェラーリに再び無線の火種　ハミルトン「自分に非なし」、ルクレールは詳細語らず",
+   "summary": "カタールGP決勝の序盤、ルクレールは1周目のハミルトンの動きが事前の取り決めと違うのではと無線で問いかけた。ハミルトンは、ルクレールがターン1で外にはらんだため外側を取ったのであり、譲る必要はなかったと主張し、ルクレール側は特別なことはなかったと詳細を避けた。終盤はルクレールの方が速かったが順位は固定され、ルクレールは直線で蛇行して攻められることを示した。ヴァスール代表はラスベガス後の話し合いが効いたと述べ、鋭い無線のやり取りはレース中の通常の範囲だと擁護した。",
+   "orig": "Neue Funk-Spannungen bei Ferrari: Hamilton sieht sich im Recht",
+   "url": "https://www.motorsport-total.com/formel-1/news/neue-funk-spannungen-bei-ferrari-hamilton-sieht-sich-im-recht-26112915",
+   "published": "2026-11-29T21:00:00+01:00"
+  },
+  {
+   "id": "it-formula1it-aston-martin-fine-stroll-jack-qatar",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "チーム",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "aston-qatar-pitstop-fine",
+   "circuit": "lusail",
+   "title": "アストンマーティンに罰金3万ユーロ　ストロールのピットでジャッキ付きのまま発進",
+   "summary": "FIAはカタールGP決勝で、アストンマーティンがストロールのピット作業中にジャッキが付いたままマシンを発進させたとして、チームに3万ユーロの罰金を科した。うち2万ユーロは12カ月間の執行猶予付きで、同じ条項への違反がなければ免除される。チームは右後輪のホイールガンの不具合で作業が手動に切り替わり、ロリポップ担当が合図を出したと説明した。スチュワードは、ストロールが約1メートル先で止まりジャッキを外せたと認めつつ、チーム員が負傷しかねなかったとして重い処分が必要と判断した。なお2台ともエンジントラブルでリタイアしていた。",
+   "orig": "FIA, stangata all'Aston Martin dopo il doppio ritiro in Qatar",
+   "url": "https://www.formula1.it/news/34334/1/fia-stangata-all-aston-martin-dopo-il-doppio-ritiro-in-qatar",
+   "published": "2026-11-29T20:40:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-wolff-schluss-mit-racing-qatar",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "決勝",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "qatar-race-mercedes-duel",
+   "circuit": "lusail",
+   "title": "ウォルフ代表、首位争いに無線で介入「もうレースはやめろ」　メルセデスが2台に自制促す",
+   "summary": "メルセデスのウォルフ代表は、決勝4周目にアントネッリがラッセルを攻めた場面で無線に入り、「ジョージ、もうレースはやめろ」と告げた。ラッセルがアントネッリをコース端へ追いやり、解説者は2016年バルセロナでのハミルトンとロズベルグの接触を引き合いに出した。ウォルフはスカイに、事前にチームオーダーはなく、少し行き過ぎたため1-2を危険にさらしたくなかったと説明した。その後、制限は解かれたが、ラッセルはマシン損傷で勝負にならず、アントネッリは30秒超の差で勝った。",
+   "orig": "\"Schluss mit dem Racing\": Warum Mercedes im Spitzenduell eingriff",
+   "url": "https://www.motorsport-total.com/formel-1/news/schluss-mit-dem-racing-warum-mercedes-im-spitzenduell-eingriff-26112914",
+   "published": "2026-11-29T20:18:00+01:00"
+  },
+  {
+   "id": "en-formula1-redbull-damage-verstappen-hadjar-qatar",
+   "kind": "news",
+   "lang": "en",
+   "region": "英国",
+   "source": "Formula1.com",
+   "cat": "決勝",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "redbull-qatar-race-damage",
+   "circuit": "lusail",
+   "title": "フェルスタッペン「ペースに響いた」　レッドブル2台がデブリ被害、4位とハジャー8位",
+   "summary": "カタールGPでレッドブルの2台は表彰台に届かず、フェルスタッペンが4位、ハジャーが8位だった。1周目に飛び散ったカーボン片、砂利、発泡スチロール製の標識などで、首位を走ったラッセルと2台のレッドブルが損傷した。フェルスタッペンはフロントウイングの半分が剥離しサイドポッドにも穴が開き、「間違いなくペースに響いた」と語った。ハジャーは最初のピットでフロントウイングを失い、予選でフェルスタッペンを上回りながら「すべては取り戻せなかった」と述べた。これでレッドブルとマクラーレンが同点となり、最終戦で3位を争う。",
+   "orig": "'It definitely hurt my pace': Verstappen and Hadjar detail damage caused to Red Bull cars in Qatar GP",
+   "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de",
+   "published": "2026-11-29T19:11:00+00:00"
+  },
+  {
+   "id": "en-formula1-qatar-race-report-antonelli-win",
+   "kind": "news",
+   "lang": "en",
+   "region": "英国",
+   "source": "Formula1.com",
+   "cat": "決勝",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "qatar-race-mercedes-duel",
+   "circuit": "lusail",
+   "title": "アントネッリがカタールGPで今季10勝目　ラッセルはマシン損傷で勝機失う",
+   "summary": "カタールGP決勝（57周）は、アントネッリ（メルセデス）が2位ラッセルに31.476秒差をつけて制し、今季10勝目を挙げた。ラッセルはポールから首位を走ったが、序盤に拾ったとみられるデブリでフロアを傷め、34周目のピット作業にも10秒以上かかった。11周目のVSCでメルセデスは2台を同時にピットへ入れ、アントネッリは終盤に首位を譲る可能性を無線で尋ねたが、チームは差が大きいとして見送った。3位はピアストリ、4位フェルスタッペン、5位ノリスで、タイヤの使用上限は27周のため2ストップが必須だった。",
+   "orig": "Antonelli wins Qatar GP as car damage denies Russell a shot at victory",
+   "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT",
+   "published": "2026-11-29T19:00:00+00:00",
+   "featured": true
+  },
+  {
+   "id": "it-formula1it-vasseur-team-orders-ferrari-p2-qatar",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "チーム",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-qatar-team-orders",
+   "circuit": "lusail",
+   "title": "ヴァスール代表、ルクレールへの待機指示は「正しい判断」　フェラーリは2位確定",
+   "summary": "フェラーリはカタールGPでハミルトン6位、ルクレール7位で計14点を加え、最終戦を残してコンストラクターズ2位を確定させた。終盤、ルクレールはハミルトンの前に出ないよう指示され、ヴァスール代表は「正しい選択だった」と述べ、アブダビ前に無用なリスクを避けるのが狙いだったと説明した。車はレースで非常に強く、マクラーレンやレッドブルより速かった一方、メルセデスとは約1秒差があると認めた。ハミルトンのエンジンへの疑問には、本当の評価は3月に出ると答えた。",
+   "orig": "Vasseur spiega gli ordini di scuderia in Qatar: «Credo sia stata la scelta giusta»",
+   "url": "https://www.formula1.it/news/34328/1/vasseur-spiega-gli-ordini-di-scuderia-in-qatar-credo-sia-stata-la-scelta-giusta",
+   "published": "2026-11-29T19:45:00+01:00"
+  },
+  {
+   "id": "it-formula1it-russell-debris-bitter-podium-qatar",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "決勝",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "qatar-race-mercedes-duel",
+   "circuit": "lusail",
+   "title": "ラッセル、デブリ損傷の2位は「受け入れがたい」　VSC不発に不満",
+   "summary": "ラッセルはカタールGPで2位に入ったが、1周目に踏んだデブリでマシンのフロアが傷み、レース展開が大きく狂ったと振り返った。ターン2と3には至る所に破片があったとし、VSCすら出なかったことを「本当に受け入れがたい」と語った。一方でアントネッリとチームの仕事を「並外れていた」と称え、表彰台に立てたことは喜びながらも「こうなるべきではなかった」と述べた。記事は、勝ったアントネッリが427点でドライバーズ選手権首位にいると伝えている。",
+   "orig": "Russell, un podio dal sapore amaro: «Lasciamoci alle spalle quest'anno»",
+   "url": "https://www.formula1.it/news/34327/1/russell-un-podio-dal-sapore-amaro-lasciamoci-alle-spalle-quest-anno",
+   "published": "2026-11-29T19:35:00+01:00"
+  },
+  {
+   "id": "es-mundiario-sainz-15-alonso-abandona-qatar",
+   "kind": "news",
+   "lang": "es",
+   "region": "スペイン",
+   "source": "Mundiario",
+   "cat": "決勝",
+   "teams": [
+    "williams",
+    "astonmartin"
+   ],
+   "topic": "alonso-qatar-retire-battery",
+   "circuit": "lusail",
+   "title": "サインツ15位、アロンソは36周目にリタイア　母国勢に厳しい夜",
+   "summary": "スペインのムンディアリオは、カタールGPがスペイン人2人に厳しい結果となったと伝えた。ウィリアムズのサインツは17番グリッドから15位で、優勝者から1周遅れとなりポイントを逃した。アストンマーティンのアロンソは36周目、バッテリーが原因とみられるパワーユニットの問題で止まり、電気系の安全上の指示で車から降りるよう求められた。アロンソは「速くても誰も抜けない」と語り、ウィリアムズのヴォウルズ代表は2台とも車の力を出し切ったと認めた。選手権はサインツが16位で11点、アロンソが18位で7点。",
+   "orig": "Qatar castiga a los españoles: Sainz termina 15º y Alonso abandona por una avería",
+   "url": "https://www.mundiario.com/deportes/formula-1/qatar-castiga-espanoles-sainz-termina-15o-alonso-abandona-averia/20261129191843455672.html",
+   "published": "2026-11-29T19:18:00+01:00"
+  },
+  {
    "id": "en-therace-qatar-stint-limit-pirelli",
    "kind": "news",
    "lang": "en",
@@ -484,23 +714,57 @@
    "published": "2026-11-29T12:00:00+00:00"
   },
   {
-   "id": "en-planetf1-williams-cost-cap-breach",
+   "id": "it-formula1it-alonso-qatar-quali-engine-two-seconds",
    "kind": "news",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "PlanetF1",
-   "cat": "ビジネス",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "予選",
    "teams": [
-    "williams",
-    "alpine"
+    "astonmartin"
    ],
-   "topic": "williams-cost-cap-breach",
+   "topic": "alonso-qatar-quali-engine",
    "circuit": "lusail",
-   "title": "ウィリアムズ、2025年の財務規則違反を認める　再編費用の解釈でFIAと食い違い",
-   "summary": "プラネットF1は、FIAが2025年の会計を審査した結果、ウィリアムズとアルピーヌが財務規則の違反を認めたと伝えた。アルピーヌは手続き上の違反で、ウィリアムズは上限を62万7000ポンド、0.48%超過した。両チームは違反受け入れ合意に署名し、ウィリアムズは空力テスト時間を1.5%削られた。ヴァウルズ代表は、会社の再編費用を上限の対象外と考えたが、FIAは対象内とみており、協議のうえFIAの解釈に従ったと説明した。同代表は利益は得ておらず、再編は一度きりだと述べた。",
-   "orig": "Williams explain financial breach after FIA verdict",
-   "url": "https://www.planetf1.com/news/williams-explain-financial-breach-fia-verdict",
-   "published": "2026-11-29T09:02:00+00:00"
+   "title": "アロンソ、カタール予選19位「エンジンで2秒足りない」　決勝の挽回は難しいと語る",
+   "summary": "フォーミュラ1・イットは、カタールGP予選を19番手で終えたアロンソの談話を伝えた。アロンソは「どうやっても挽回はできない」と述べ、エンジンで約2秒、シャシーで数十分の1秒を失っていると見積もった。ストレートの速度が足りず、予選ラップ自体には満足しているが決勝は厳しいとみており、次戦も似た展開になると語った。クラック代表は、チームは全力を尽くしたがこのコースではQ1を抜けるペースがなかったと擁護した。アロンソは、自分たちの参戦がどれほど歓迎されているのか分からないとも話した。",
+   "orig": "Disastro Aston Martin, Alonso: «Non possiamo rimontare in nessun modo»",
+   "url": "https://www.formula1.it/news/34315/1/disastro-aston-martin-alonso-non-possiamo-rimontare-in-nessun-modo",
+   "published": "2026-11-29T12:35:00+01:00"
+  },
+  {
+   "id": "es-motortime-alonso-abandona-honda-desequilibrio-qatar",
+   "kind": "news",
+   "lang": "es",
+   "region": "スペイン",
+   "source": "MotorTime",
+   "cat": "ドライバー",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "alonso-qatar-retire-battery",
+   "circuit": "lusail",
+   "title": "アロンソ、今季9度目のリタイア　「シャシーとエンジンの不均衡が大きい」",
+   "summary": "アロンソはカタールGPの36周目にホンダ製パワーユニットの問題でリタイアし、今季9度目の完走を逃した。本人はバッテリーの不具合とみており、チームから安全のため車を降りるよう求められた。前を走るウィリアムズやハースに対し、コーナーでは速く直線では遅いため抜けなかったとし、「シャシーとエンジンの性能の不均衡が非常に大きい」と述べた。残るのはアブダビGPだけで、12月はテスト車に乗れないため、ダカール・ラリーに向けた準備は限られると語った。",
+   "orig": "Fernando Alonso abandona en Catar por un nuevo problema de Honda",
+   "url": "https://www.motortime.es/2026/11/fernando-alonso-abandona-en-catar-por-un-nuevo-problema-de-honda/",
+   "published": "2026-11-29T12:00:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-domenicali-qatar-sleepless-nights",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "ビジネス",
+   "topic": "qatar-middle-east-safety",
+   "circuit": "lusail",
+   "title": "ドメニカリCEO、カタール開催の判断は「眠れぬ夜が続いた」　中東情勢を見極めて実施",
+   "summary": "モータースポーツ・トータルは、F1のドメニカリCEOがbeINスポーツのポッドキャストで、カタールGP開催の判断に多くの眠れない夜を過ごしたと語ったと伝えた。F1はFIA会長や各国政府、情報機関と緊密に連携し、様子を見て事態を見極めるのが正しい戦略だったという。同氏は、開催しないことはスポーツが平和と人を結ぶ役割を示す機会を逃すことになり、誤りだったと述べた。中東を「極めて魅力的な地域」と呼び、ルサイルへの投資やナイトレースの体制も評価した。F1の中東開催は2004年のバーレーンに始まり、現在は4か所に広がっている。",
+   "orig": "Formel 1: Katar-Entscheidung kostete Domenicali mehrere schlaflose Nächte",
+   "url": "https://www.motorsport-total.com/formel-1/news/formel-1-katar-entscheidung-kostete-domenicali-mehrere-schlaflose-naechte-26112907",
+   "published": "2026-11-29T12:00:00+01:00",
+   "new": "ドメニカリCEOが開催判断に眠れぬ夜が続いたと明かした。",
+   "before": "FIAとF1は治安当局と連携し、予定通りの開催方針だった。"
   },
   {
    "id": "it-formula1it-vasseur-leclerc-aston-rumour",
@@ -522,60 +786,23 @@
    "published": "2026-11-29T11:39:00+01:00"
   },
   {
-   "id": "it-formula1it-alonso-qatar-quali-engine-two-seconds",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "予選",
-   "teams": [
-    "astonmartin"
-   ],
-   "topic": "alonso-qatar-quali-engine",
-   "circuit": "lusail",
-   "title": "アロンソ、カタール予選19位「エンジンで2秒足りない」　決勝の挽回は難しいと語る",
-   "summary": "フォーミュラ1・イットは、カタールGP予選を19番手で終えたアロンソの談話を伝えた。アロンソは「どうやっても挽回はできない」と述べ、エンジンで約2秒、シャシーで数十分の1秒を失っていると見積もった。ストレートの速度が足りず、予選ラップ自体には満足しているが決勝は厳しいとみており、次戦も似た展開になると語った。クラック代表は、チームは全力を尽くしたがこのコースではQ1を抜けるペースがなかったと擁護した。アロンソは、自分たちの参戦がどれほど歓迎されているのか分からないとも話した。",
-   "orig": "Disastro Aston Martin, Alonso: «Non possiamo rimontare in nessun modo»",
-   "url": "https://www.formula1.it/news/34315/1/disastro-aston-martin-alonso-non-possiamo-rimontare-in-nessun-modo",
-   "published": "2026-11-29T12:35:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-domenicali-qatar-sleepless-nights",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ビジネス",
-   "topic": "qatar-middle-east-safety",
-   "circuit": "lusail",
-   "title": "ドメニカリCEO、カタール開催の判断は「眠れぬ夜が続いた」　中東情勢を見極めて実施",
-   "summary": "モータースポーツ・トータルは、F1のドメニカリCEOがbeINスポーツのポッドキャストで、カタールGP開催の判断に多くの眠れない夜を過ごしたと語ったと伝えた。F1はFIA会長や各国政府、情報機関と緊密に連携し、様子を見て事態を見極めるのが正しい戦略だったという。同氏は、開催しないことはスポーツが平和と人を結ぶ役割を示す機会を逃すことになり、誤りだったと述べた。中東を「極めて魅力的な地域」と呼び、ルサイルへの投資やナイトレースの体制も評価した。F1の中東開催は2004年のバーレーンに始まり、現在は4か所に広がっている。",
-   "orig": "Formel 1: Katar-Entscheidung kostete Domenicali mehrere schlaflose Nächte",
-   "url": "https://www.motorsport-total.com/formel-1/news/formel-1-katar-entscheidung-kostete-domenicali-mehrere-schlaflose-naechte-26112907",
-   "published": "2026-11-29T12:00:00+01:00",
-   "new": "ドメニカリCEOが開催判断に眠れぬ夜が続いたと明かした。",
-   "before": "FIAとF1は治安当局と連携し、予定通りの開催方針だった。"
-  },
-  {
-   "id": "en-planetf1-bearman-future-hint-ferrari",
+   "id": "en-planetf1-williams-cost-cap-breach",
    "kind": "news",
    "lang": "en",
    "region": "イギリス",
    "source": "PlanetF1",
-   "cat": "ドライバー",
+   "cat": "ビジネス",
    "teams": [
-    "haas",
-    "ferrari"
+    "williams",
+    "alpine"
    ],
-   "topic": "bearman-haas-contract-2027",
+   "topic": "williams-cost-cap-breach",
    "circuit": "lusail",
-   "title": "ベアマン、2027年以降は「可能性に開かれている」　それでもフェラーリは夢と語る",
-   "summary": "プラネットF1は、ハースとの2027年契約更新が発表されたベアマンが、その先について「可能性に開かれている」と述べたと伝えた。21歳のベアマンは、ラスベガス前に契約の遅れへの不満を公に口にしていた。一方で「夢はフェラーリで走ること」「いつかまた赤いスーツを着たい」と語り、フェラーリ育成との関係は「以前と同じ」だとした。記事は、ラスベガスで再燃したルクレールとハミルトンの不和と結びつけ、どちらかが去れば有力な後任とみられると指摘する。2024年のサウジで代役として初出場し7位に入った経歴にも触れている。",
-   "orig": "Oliver Bearman drops intriguing F1 future hint amid growing Ferrari tension",
-   "url": "https://www.planetf1.com/news/oliver-bearman-drops-f1-future-hint-ferrari-tension",
-   "published": "2026-11-29T08:24:00+00:00",
-   "new": "ベアマンが2027年以降は可能性に開かれていると語った。",
-   "before": "ハースは11月26日に2027年契約の更新を発表していた。"
+   "title": "ウィリアムズ、2025年の財務規則違反を認める　再編費用の解釈でFIAと食い違い",
+   "summary": "プラネットF1は、FIAが2025年の会計を審査した結果、ウィリアムズとアルピーヌが財務規則の違反を認めたと伝えた。アルピーヌは手続き上の違反で、ウィリアムズは上限を62万7000ポンド、0.48%超過した。両チームは違反受け入れ合意に署名し、ウィリアムズは空力テスト時間を1.5%削られた。ヴァウルズ代表は、会社の再編費用を上限の対象外と考えたが、FIAは対象内とみており、協議のうえFIAの解釈に従ったと説明した。同代表は利益は得ておらず、再編は一度きりだと述べた。",
+   "orig": "Williams explain financial breach after FIA verdict",
+   "url": "https://www.planetf1.com/news/williams-explain-financial-breach-fia-verdict",
+   "published": "2026-11-29T09:02:00+00:00"
   },
   {
    "id": "it-formula1it-russell-wolff-no-kamikaze",
@@ -593,42 +820,6 @@
    "orig": "Mercedes, Russell scherza e sfida Antonelli. Wolff: «Niente manovre kamikaze»",
    "url": "https://www.formula1.it/news/34310/1/mercedes-russell-scherza-e-sfida-antonelli-wolff-niente-manovre-kamikaze",
    "published": "2026-11-29T10:00:00+01:00",
-   "circuit": "lusail"
-  },
-  {
-   "id": "it-formula1it-williams-qatar-q1-albon-sainz",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "予選",
-   "teams": [
-    "williams"
-   ],
-   "topic": "qatar-williams-q1-exit",
-   "title": "ウィリアムズ両車がQ1敗退　アルボンは床の損傷を懸念、サインツはタイヤ戦略に望み",
-   "summary": "フォーミュラ1・イットは、カタールGP予選でQ1敗退となったウィリアムズの両ドライバーの談話をまとめた。代表のヴァウルズは「車の持つ力は出し切った」と二人をかばった。アルボンは最初の走行から改善できず、床を傷めたことが原因だと期待していると述べた。サインツは最後の準備ラップで前のマシンに引っかかり、ハードタイヤを2セット残したことが決勝のタイヤ寿命制限の中で生きるかもしれないと語った。ただ、ペースだけでの入賞は難しいとの見方も示した。",
-   "orig": "GP Qatar, Williams senza ritmo: i timori di Albon e la speranza di Sainz",
-   "url": "https://www.formula1.it/news/34309/1/gp-qatar-williams-senza-ritmo-i-timori-di-albon-e-la-speranza-di-sainz",
-   "published": "2026-11-29T09:18:00+01:00",
-   "circuit": "lusail"
-  },
-  {
-   "id": "it-formula1it-stella-mercedes-another-category",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "予選",
-   "teams": [
-    "mclaren"
-   ],
-   "topic": "mclaren-qatar-outlook",
-   "title": "マクラーレン代表ステラ「メルセデスは別カテゴリー」　決勝はタイヤ管理が焦点",
-   "summary": "フォーミュラ1・イットは、カタール予選で2列目を占めたマクラーレンのステラ代表の発言を伝えた。ステラは「メルセデスは別のカテゴリーだ。ほとんどのセッションで少なくとも0.5秒の差があった」と認め、目標はレッドブルの前にとどまってコンストラクターズ3位を争うことだという。決勝ではタイヤ1セットが走れる27周の制限が焦点で、チームはピレリと安全な使い方を協議している。3ストップは1回多すぎるとしつつ、セーフティカーが入れば他の策もあり得るとした。",
-   "orig": "McLaren, Stella si arrende alla Mercedes: «È di un'altra categoria»",
-   "url": "https://www.formula1.it/news/34307/1/mclaren-stella-si-arrende-alla-mercedes-e-di-un-altra-categoria",
-   "published": "2026-11-29T08:48:00+01:00",
    "circuit": "lusail"
   },
   {
@@ -652,6 +843,45 @@
    "circuit": "lusail"
   },
   {
+   "id": "en-planetf1-bearman-future-hint-ferrari",
+   "kind": "news",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "PlanetF1",
+   "cat": "ドライバー",
+   "teams": [
+    "haas",
+    "ferrari"
+   ],
+   "topic": "bearman-haas-contract-2027",
+   "circuit": "lusail",
+   "title": "ベアマン、2027年以降は「可能性に開かれている」　それでもフェラーリは夢と語る",
+   "summary": "プラネットF1は、ハースとの2027年契約更新が発表されたベアマンが、その先について「可能性に開かれている」と述べたと伝えた。21歳のベアマンは、ラスベガス前に契約の遅れへの不満を公に口にしていた。一方で「夢はフェラーリで走ること」「いつかまた赤いスーツを着たい」と語り、フェラーリ育成との関係は「以前と同じ」だとした。記事は、ラスベガスで再燃したルクレールとハミルトンの不和と結びつけ、どちらかが去れば有力な後任とみられると指摘する。2024年のサウジで代役として初出場し7位に入った経歴にも触れている。",
+   "orig": "Oliver Bearman drops intriguing F1 future hint amid growing Ferrari tension",
+   "url": "https://www.planetf1.com/news/oliver-bearman-drops-f1-future-hint-ferrari-tension",
+   "published": "2026-11-29T08:24:00+00:00",
+   "new": "ベアマンが2027年以降は可能性に開かれていると語った。",
+   "before": "ハースは11月26日に2027年契約の更新を発表していた。"
+  },
+  {
+   "id": "it-formula1it-williams-qatar-q1-albon-sainz",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "予選",
+   "teams": [
+    "williams"
+   ],
+   "topic": "qatar-williams-q1-exit",
+   "title": "ウィリアムズ両車がQ1敗退　アルボンは床の損傷を懸念、サインツはタイヤ戦略に望み",
+   "summary": "フォーミュラ1・イットは、カタールGP予選でQ1敗退となったウィリアムズの両ドライバーの談話をまとめた。代表のヴァウルズは「車の持つ力は出し切った」と二人をかばった。アルボンは最初の走行から改善できず、床を傷めたことが原因だと期待していると述べた。サインツは最後の準備ラップで前のマシンに引っかかり、ハードタイヤを2セット残したことが決勝のタイヤ寿命制限の中で生きるかもしれないと語った。ただ、ペースだけでの入賞は難しいとの見方も示した。",
+   "orig": "GP Qatar, Williams senza ritmo: i timori di Albon e la speranza di Sainz",
+   "url": "https://www.formula1.it/news/34309/1/gp-qatar-williams-senza-ritmo-i-timori-di-albon-e-la-speranza-di-sainz",
+   "published": "2026-11-29T09:18:00+01:00",
+   "circuit": "lusail"
+  },
+  {
    "id": "de-motorsporttotal-russell-strategy-edge-mclaren",
    "kind": "news",
    "lang": "de",
@@ -672,6 +902,24 @@
    "circuit": "lusail"
   },
   {
+   "id": "it-formula1it-stella-mercedes-another-category",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "予選",
+   "teams": [
+    "mclaren"
+   ],
+   "topic": "mclaren-qatar-outlook",
+   "title": "マクラーレン代表ステラ「メルセデスは別カテゴリー」　決勝はタイヤ管理が焦点",
+   "summary": "フォーミュラ1・イットは、カタール予選で2列目を占めたマクラーレンのステラ代表の発言を伝えた。ステラは「メルセデスは別のカテゴリーだ。ほとんどのセッションで少なくとも0.5秒の差があった」と認め、目標はレッドブルの前にとどまってコンストラクターズ3位を争うことだという。決勝ではタイヤ1セットが走れる27周の制限が焦点で、チームはピレリと安全な使い方を協議している。3ストップは1回多すぎるとしつつ、セーフティカーが入れば他の策もあり得るとした。",
+   "orig": "McLaren, Stella si arrende alla Mercedes: «È di un'altra categoria»",
+   "url": "https://www.formula1.it/news/34307/1/mclaren-stella-si-arrende-alla-mercedes-e-di-un-altra-categoria",
+   "published": "2026-11-29T08:48:00+01:00",
+   "circuit": "lusail"
+  },
+  {
    "id": "de-motorsporttotal-bearman-p11-radio-silly",
    "kind": "news",
    "lang": "de",
@@ -689,45 +937,6 @@
    "published": "2026-11-29T08:30:00+01:00",
    "new": "予選11番手に無線で喜び、後に照れたと語った。",
    "circuit": "lusail"
-  },
-  {
-   "id": "it-formula1it-hamilton-qatar-slow-straights",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "予選",
-   "circuit": "lusail",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-quali-flop",
-   "title": "ハミルトン、カタール予選9番手「遅さの問題。ストレートでも失う」",
-   "summary": "フォーミュラ1・イットは、カタールGP予選で9番手に終わったフェラーリのハミルトンの談話を伝えた。本人は「不満ではなく遅さの問題」と語り、バランスを見つけるのに苦労した上、ストレートでも時間を失っているとした。メルセデスはコーナーで速く、前のマシンもこのコースのコーナーで同等以上だという。チームは持てる手は尽くしたが「大きく遅れている」とし、日曜の決勝を「生き残りをかけた戦い」と表現した。ルクレールは7番手で、決勝は29日に57周で行われる。",
-   "orig": "Hamilton è rassegnato: «Siamo lenti, perdiamo anche nei rettilinei»",
-   "url": "https://www.formula1.it/news/34296/1/hamilton-e-rassegnato-siamo-lenti-perdiamo-anche-nei-rettilinei-",
-   "published": "2026-11-28T22:20:00+01:00",
-   "new": "ハミルトンが「遅さの問題」「決勝は生き残りの戦い」と語った。",
-   "before": "代表やルクレールが予選の不出来を認めていた。"
-  },
-  {
-   "id": "pt-gp-camara-grid-penalty-bortoleto-block",
-   "kind": "news",
-   "lang": "pt",
-   "region": "ブラジル",
-   "source": "Grande Prêmio",
-   "cat": "予選",
-   "circuit": "lusail",
-   "teams": [
-    "haas",
-    "audi"
-   ],
-   "topic": "camara-bortoleto-qatar-block",
-   "title": "ハースのカマラ、ボルトレートの走行を妨害　カタール決勝は3グリッド降格",
-   "summary": "グランデ・プレミオは、ハースのラファエル・カマラがカタールGP予選でアウディのボルトレートを妨害したとして3グリッド降格になったと伝えた。2人ともQ2で敗退し、カマラは15番手から18番手、ボルトレートは13番手から出走する。FIAによると、カマラは16コーナーで後輪のグリップを失い、帰還中のボルトレートが理想ラインを走っていた。スチュワードは「不必要な妨害の明白な例」と判断した。カマラは「理想的ではなかった」と認め、情報がチームに届くのが少し遅かったと説明した。",
-   "orig": "Câmara perde 3 posições no grid do GP do Catar por bloquear Bortoleto em classificação",
-   "url": "https://grandepremio.com/br/f1/camara-perde-3-posicoes-no-grid-do-gp-do-catar-por-bloquear-bortoleto-em-classificacao/",
-   "published": "2026-11-28T17:06:00-03:00"
   },
   {
    "id": "pt-gp-qatar-mercedes-favourite-tyre-wear",
@@ -770,7 +979,7 @@
    "published": "2026-11-28T23:09:00+01:00"
   },
   {
-   "id": "it-formula1it-qatar-quali-russell-pole",
+   "id": "it-formula1it-hamilton-qatar-slow-straights",
    "kind": "news",
    "lang": "it",
    "region": "イタリア",
@@ -778,34 +987,16 @@
    "cat": "予選",
    "circuit": "lusail",
    "teams": [
-    "mercedes",
-    "mclaren"
+    "ferrari"
    ],
-   "topic": "qatar-quali-mercedes-front-row",
-   "title": "カタール予選、ラッセルがポール　アントネッリ2番手でメルセデス最前列",
-   "summary": "フォーミュラ1・イットは、カタールGP予選でメルセデスのラッセルがポールポジションを獲得し、チームメートのアントネッリが2番手に入ったと伝えた。3番手はマクラーレンのノリスで、ラッセルとは約0.4秒差と、メルセデスの速さが際立った。4番手ピアストリ、5番手ハジャー、6番手フェルスタッペンと続き、フェラーリはルクレールが7番手、ハミルトンが9番手にとどまった。同誌はフェラーリの出来を「悪かった」と評している。決勝は29日に57周で行われる。",
-   "orig": "GP Qatar - Qualifiche: Pole per Russell, segue Antonelli. Settimo Leclerc",
-   "url": "https://www.formula1.it/news/34290/1/gp-qatar-qualifiche-pole-per-russell-segue-antonelli-settimo-leclerc",
-   "published": "2026-11-28T20:30:00+01:00"
-  },
-  {
-   "id": "it-motorionline-norris-qatar-quali-mercedes-other-category",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "予選",
-   "circuit": "lusail",
-   "teams": [
-    "mclaren",
-    "mercedes"
-   ],
-   "topic": "qatar-quali-mercedes-front-row",
-   "title": "ノリス「メルセデスは別カテゴリー」　カタール予選3番手でも収穫",
-   "summary": "モータリオンラインは、カタールGP予選で3番手に入ったマクラーレンのノリスの談話を伝えた。ノリスは3・4番手を占めたチームについて「良い仕事をした」と話し、メルセデスのドライバーたちは「速すぎた」と認めた。ポールのラッセルとは0.480秒差で、メルセデスの優位は0.4〜0.5秒ほどと見積もる。差が出たのは全開で走れる高速区間で、マクラーレンにはそれができなかったという。自身のラップは最後が堅実だったとしつつ、長いレースならチャンスはあるとも語った。",
-   "orig": "F1 GP Qatar | McLaren, Norris: \"Abbiamo fatto un buon lavoro, Mercedes in un'altra categoria\"",
-   "url": "https://f1grandprix.motorionline.com/f1-gp-qatar-mclaren-norris-buon-lavoro-mercedes-altra-categoria/",
-   "published": "2026-11-28T12:00:00+01:00"
+   "topic": "ferrari-qatar-quali-flop",
+   "title": "ハミルトン、カタール予選9番手「遅さの問題。ストレートでも失う」",
+   "summary": "フォーミュラ1・イットは、カタールGP予選で9番手に終わったフェラーリのハミルトンの談話を伝えた。本人は「不満ではなく遅さの問題」と語り、バランスを見つけるのに苦労した上、ストレートでも時間を失っているとした。メルセデスはコーナーで速く、前のマシンもこのコースのコーナーで同等以上だという。チームは持てる手は尽くしたが「大きく遅れている」とし、日曜の決勝を「生き残りをかけた戦い」と表現した。ルクレールは7番手で、決勝は29日に57周で行われる。",
+   "orig": "Hamilton è rassegnato: «Siamo lenti, perdiamo anche nei rettilinei»",
+   "url": "https://www.formula1.it/news/34296/1/hamilton-e-rassegnato-siamo-lenti-perdiamo-anche-nei-rettilinei-",
+   "published": "2026-11-28T22:20:00+01:00",
+   "new": "ハミルトンが「遅さの問題」「決勝は生き残りの戦い」と語った。",
+   "before": "代表やルクレールが予選の不出来を認めていた。"
   },
   {
    "id": "de-motorsporttotal-piastri-qatar-p4-natural",
@@ -844,23 +1035,23 @@
    "published": "2026-11-28T21:36:00+01:00"
   },
   {
-   "id": "nl-rn365-wolff-contradicts-antonelli",
+   "id": "pt-gp-camara-grid-penalty-bortoleto-block",
    "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "RacingNews365",
+   "lang": "pt",
+   "region": "ブラジル",
+   "source": "Grande Prêmio",
    "cat": "予選",
    "circuit": "lusail",
    "teams": [
-    "mercedes"
+    "haas",
+    "audi"
    ],
-   "topic": "antonelli-qatar-q3-radio",
-   "title": "ウォルフ「約束はしていない」　怒るアントネッリに反論",
-   "summary": "レーシングニュース365は、カタールGP予選でポールを逃したアントネッリの不満に、メルセデスのウォルフ代表が答えたと伝えた。アントネッリはQ3最後の走行で最初に出ないよう頼んでいたが、チームは先に送り出した。ウォルフはスカイに、要望は約束ではなく「ただの希望」だったと述べ、叶う時と叶わない時があると説明した。妥協点を探る余地はあったが、リスクを伴ったとも語った。一方でラッセルについては、毎周「本当に素晴らしかった」と称えた。",
-   "orig": "Wolff spreekt boze Antonelli tegen: 'Hadden geen beloftes gedaan'",
-   "url": "https://racingnews365.nl/wolff-spreekt-boze-antonelli-tegen-hadden-geen-beloftes-gedaan",
-   "published": "2026-11-28T20:33:00+01:00",
-   "new": "ウォルフが、アントネッリの要望は約束ではなく希望だったと述べた。"
+   "topic": "camara-bortoleto-qatar-block",
+   "title": "ハースのカマラ、ボルトレートの走行を妨害　カタール決勝は3グリッド降格",
+   "summary": "グランデ・プレミオは、ハースのラファエル・カマラがカタールGP予選でアウディのボルトレートを妨害したとして3グリッド降格になったと伝えた。2人ともQ2で敗退し、カマラは15番手から18番手、ボルトレートは13番手から出走する。FIAによると、カマラは16コーナーで後輪のグリップを失い、帰還中のボルトレートが理想ラインを走っていた。スチュワードは「不必要な妨害の明白な例」と判断した。カマラは「理想的ではなかった」と認め、情報がチームに届くのが少し遅かったと説明した。",
+   "orig": "Câmara perde 3 posições no grid do GP do Catar por bloquear Bortoleto em classificação",
+   "url": "https://grandepremio.com/br/f1/camara-perde-3-posicoes-no-grid-do-gp-do-catar-por-bloquear-bortoleto-em-classificacao/",
+   "published": "2026-11-28T17:06:00-03:00"
   },
   {
    "id": "it-formula1it-vasseur-ferrari-qatar-quali",
@@ -879,25 +1070,6 @@
    "orig": "Ferrari, notte fonda in Qatar. Vasseur: «Non abbiamo fatto un buon lavoro»",
    "url": "https://www.formula1.it/news/34291/1/ferrari-notte-fonda-in-qatar-vasseur-non-abbiamo-fatto-un-buon-lavoro",
    "published": "2026-11-28T20:50:00+01:00"
-  },
-  {
-   "id": "it-motorionline-leclerc-qatar-quali-smooth-asphalt",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "予選",
-   "circuit": "lusail",
-   "teams": [
-    "ferrari",
-    "racingbulls"
-   ],
-   "topic": "ferrari-qatar-quali-flop",
-   "title": "ルクレール「根本的に何かがおかしい」　カタール予選7番手、ライバルはレーシングブルズ",
-   "summary": "モータリオンラインは、カタールGP予選で7番手だったフェラーリのルクレールの談話を伝えた。ポールのラッセルとは約1.3秒差で、9番手のハミルトンはその0.2秒後ろだった。ルクレールは非常に滑らかなロサイルの舗装が原因だとして「根本的に機能していないものがある」と話した。前を走る車とは差が大きすぎ、争う現実味はないとし、近いのは8番手と10番手のレーシングブルズだと語った。決勝は長いレースになり、予選順位を上回るペースはないとみている。",
-   "orig": "F1 GP Qatar | Disastro Ferrari, Leclerc in quarta fila: \"La nostra lotta è con la Racing Bulls\"",
-   "url": "https://f1grandprix.motorionline.com/leclerc-qatar-qualifiche-settimo-asfalto-liscio-ferrari-russell-pole/",
-   "published": "2026-11-28T12:00:00+01:00"
   },
   {
    "id": "nl-rn365-verstappen-qatar-quali-balance",
@@ -919,112 +1091,42 @@
    "published": "2026-11-28T20:48:00+01:00"
   },
   {
-   "id": "it-formula1it-ben-sulayem-qatar-brazil-safety-remark",
+   "id": "nl-rn365-wolff-contradicts-antonelli",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "RacingNews365",
+   "cat": "予選",
+   "circuit": "lusail",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "antonelli-qatar-q3-radio",
+   "title": "ウォルフ「約束はしていない」　怒るアントネッリに反論",
+   "summary": "レーシングニュース365は、カタールGP予選でポールを逃したアントネッリの不満に、メルセデスのウォルフ代表が答えたと伝えた。アントネッリはQ3最後の走行で最初に出ないよう頼んでいたが、チームは先に送り出した。ウォルフはスカイに、要望は約束ではなく「ただの希望」だったと述べ、叶う時と叶わない時があると説明した。妥協点を探る余地はあったが、リスクを伴ったとも語った。一方でラッセルについては、毎周「本当に素晴らしかった」と称えた。",
+   "orig": "Wolff spreekt boze Antonelli tegen: 'Hadden geen beloftes gedaan'",
+   "url": "https://racingnews365.nl/wolff-spreekt-boze-antonelli-tegen-hadden-geen-beloftes-gedaan",
+   "published": "2026-11-28T20:33:00+01:00",
+   "new": "ウォルフが、アントネッリの要望は約束ではなく希望だったと述べた。"
+  },
+  {
+   "id": "it-formula1it-qatar-quali-russell-pole",
    "kind": "news",
    "lang": "it",
    "region": "イタリア",
    "source": "Formula1.it",
-   "cat": "カルチャー",
+   "cat": "予選",
    "circuit": "lusail",
-   "topic": "qatar-middle-east-safety",
-   "title": "FIA会長「ここの方が安全かブラジルか」　カタールで発言が波紋",
-   "summary": "フォーミュラ1・イットは、カタールGP予選のQ3後にFIAのベン・スレイエム会長がノリスとフェルスタッペンに「こことブラジルやメキシコ、どちらが安全か」と尋ねたと伝えた。ノリスは笑顔を見せ、近くにいたラッセルも同じような反応だったという。中東情勢をめぐり、カタールとアブダビの開催には疑問の声があった。会長は以前、子どもたちがUAEで問題なく暮らしていると語っていた。同誌によれば、記者や放送関係者の一部は現地入りを見送り、ファンはSNSで発言を批判した。",
-   "orig": "«È più sicuro qui o in Brasile?»: Ben Sulayem scatena la polemica in Qatar",
-   "url": "https://www.formula1.it/news/34295/1/e-piu-sicuro-qui-o-in-brasile-ben-sulayem-scatena-la-polemica-in-qatar",
-   "published": "2026-11-28T12:00:00+01:00",
-   "new": "FIA会長が予選後にドライバーへ、カタールとブラジルのどちらが安全かと尋ねた。",
-   "before": "開催側は安全性を強調し、絶対の保証はないと認めていた。"
-  },
-  {
-   "id": "de-motorsporttotal-brundle-russell-verstappen-compliment",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ドライバー",
    "teams": [
     "mercedes",
-    "redbull"
+    "mclaren"
    ],
-   "topic": "russell-verstappen-vegas-clash",
-   "title": "ブランドル「ラッセルは攻撃を称賛と受け取れ」　フェルスタッペンとの舌戦",
-   "summary": "独モータースポーツ・トータルは、ラスベガスGPで衝突し口論にもなったフェルスタッペンとラッセルについて、元F1ドライバーのブランドルがスカイで語った見方を伝えた。ブランドルは、フェルスタッペンがラッセルを話題にすること自体が速い相手と認めている証拠で、ラッセルは称賛と受け止めてよいと話す。自身もF3時代にセナと接触を繰り返し、ベネトンではシューマッハのチームメートだったと振り返り、言葉だけでなく走りでも主張する姿勢は昔からあると語った。レッドブルのメキースは助言を拒み、毎日「1000％」で臨む姿勢が強さの一部だと述べた。",
-   "orig": "Brundle: Warum Russell die Attacke von Verstappen als Kompliment sehen sollte",
-   "url": "https://www.motorsport-total.com/formel-1/news/brundle-warum-russell-die-attacke-von-verstappen-als-kompliment-sehen-sollte-26112810",
-   "published": "2026-11-28T15:24:00+01:00",
-   "new": "ブランドルが、攻撃的な言動は強さの表れでありラッセルは称賛と受け取るべきだと語った。",
-   "before": "元ドライバーのブルデーらは、フェルスタッペンの姿勢を批判していた。"
-  },
-  {
-   "id": "de-motorsporttotal-v8-drs-pushtopass-2030",
-   "kind": "tech",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "テクニカル",
-   "topic": "overtake-aids-2030",
-   "title": "2030年のV8でDRSが復活か　FIAがプッシュ・トゥ・パスとの併用を検討",
-   "summary": "独モータースポーツ・トータルによると、FIAは2030年に導入するV8エンジンの規則に合わせ、DRSとプッシュ・トゥ・パスを組み合わせた追い抜き支援を検討している。FIAのトンバジスは「そうなるかもしれない」と認めつつ、「必ずそうなると言ったわけではない」と釘を刺した。次の規則では、2026年のストレートモードの区間は不要になる。電気出力は最大200kWで、うち100kWを通常用、100kWをプッシュ・トゥ・パス用とする案が初期段階にあり、インディカのようにレースごとの秒数を決める方式も候補だ。細部はシミュレーションで詰めており、DRSが必要かどうかも未定という。",
-   "orig": "Mit V8-Einführung: Das klassische DRS könnte Overtake-Modus wieder ersetzen",
-   "url": "https://www.motorsport-total.com/formel-1/news/mit-v8-einfuehrung-das-klassische-drs-koennte-overtake-modus-wieder-ersetzen-26112808",
-   "published": "2026-11-28T13:18:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-audi-brembo-perforated-disc",
-   "kind": "tech",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "テクニカル",
-   "circuit": "lusail",
-   "teams": [
-    "audi",
-    "redbull"
-   ],
-   "topic": "brembo-perforated-disc",
-   "title": "アウディが新型ブレーキディスクを試す　ブレンボ製、盤面に丸い肉抜き",
-   "summary": "独モータースポーツ・トータルは、カタールのルサイルでアウディR26がフロントに付けた新型カーボンブレーキディスクの写真を伝えた。ブレンボがレッドブルとアウディと試している部品で、撮影したのはAG Galliのカメラマンだ。当初はレッドブルRB22に注目が集まっていたが、驚きはアウディ側から出た。盤面には貫通しない丸い肉抜きが放射状に並び、外周の冷却穴は従来の5列から6列になって小さくなった。記事は軽量化と表面温度の安定が狙いとみる。2026年車はダウンフォースが小さく最大制動Gは低いが、制動距離とペダルを踏む時間が延びたことが背景だと説明している。",
-   "orig": "Foto enthüllt geheime Bremsscheibe bei Red Bull & Audi",
-   "url": "https://www.motorsport-total.com/formel-1/news/foto-enthuellt-geheime-bremsscheibe-bei-red-bull-audi-26112806",
-   "published": "2026-11-28T10:44:00+01:00"
-  },
-  {
-   "id": "it-formula1it-audi-qatar-progress-points",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "チーム",
-   "circuit": "lusail",
-   "teams": [
-    "audi"
-   ],
-   "topic": "audi-qatar-progress",
-   "title": "アウディ、カタールでも前進　次は入賞が課題　伊サイト",
-   "summary": "フォーミュラ1・イットは、アウディが中団でトップ4チームとレーシングブルズに次ぐ位置を固めたと伝えた。コンストラクターズ選手権の28点のうち26点は英国GP以降で、ハースとの差は3点に縮まり、残りは2戦だ。カタールの金曜はボルトレートが2回とも11番手、ヒュルケンベルグが13番手で、FP2のボルトレートは10番手のリンドブラッドに0.067秒差だった。アウディは今回唯一、技術アップグレードを申告したチームだった。記事は進歩は本物だが11位では点にならず、今は得点が課題だと論じている。",
-   "orig": "Audi, passi avanti anche in Qatar. Adesso bisogna fare punti",
-   "url": "https://www.formula1.it/news/34284/1/audi-passi-avanti-anche-in-qatar-adesso-bisogna-fare-punti",
-   "published": "2026-11-28T10:35:00+01:00"
-  },
-  {
-   "id": "it-formula1it-hamilton-engine-ko-no-penalty",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "チーム",
-   "circuit": "lusail",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-friday-struggle",
-   "title": "ハミルトンのPU故障、降格は避けられる見通し　問題は性能と伊サイト",
-   "summary": "フォーミュラ1・イットは、カタールGPのFP2でハミルトンのパワーユニットが止まった件を、ペナルティの面から伝えた。ハミルトンはレースペースの確認中に出力を失い、1コーナー付近で停止した。すでに内燃エンジンを6基使っており、7基目を使えば5グリッド降格になるが、チーム筋によれば壊れたのは最も古い部類の1基で、予選前に走行距離の少ない手持ちの1基へ載せ替える。記事はより大きな問題を性能とみる。ルクレールとハミルトンはFP1、FP2とも7番手と8番手で、FP2ではアントネッリに1秒022と1秒139の差をつけられた。",
-   "orig": "Motore KO, ma Hamilton non rischia penalità: il vero problema è la prestazione",
-   "url": "https://www.formula1.it/news/34280/1/motore-ko-ma-hamilton-non-rischia-penalita-il-vero-problema-e-la-prestazione",
-   "published": "2026-11-28T08:25:00+01:00",
-   "new": "ハミルトンはPUを載せ替え、5グリッド降格は避けられる見通しだという。",
-   "before": "ハミルトンはFP2終盤にPUが壊れて止まっていた。"
+   "topic": "qatar-quali-mercedes-front-row",
+   "title": "カタール予選、ラッセルがポール　アントネッリ2番手でメルセデス最前列",
+   "summary": "フォーミュラ1・イットは、カタールGP予選でメルセデスのラッセルがポールポジションを獲得し、チームメートのアントネッリが2番手に入ったと伝えた。3番手はマクラーレンのノリスで、ラッセルとは約0.4秒差と、メルセデスの速さが際立った。4番手ピアストリ、5番手ハジャー、6番手フェルスタッペンと続き、フェラーリはルクレールが7番手、ハミルトンが9番手にとどまった。同誌はフェラーリの出来を「悪かった」と評している。決勝は29日に57周で行われる。",
+   "orig": "GP Qatar - Qualifiche: Pole per Russell, segue Antonelli. Settimo Leclerc",
+   "url": "https://www.formula1.it/news/34290/1/gp-qatar-qualifiche-pole-per-russell-segue-antonelli-settimo-leclerc",
+   "published": "2026-11-28T20:30:00+01:00"
   },
   {
    "id": "ja-voice-ferrari-qatar-more-effort",
@@ -1127,6 +1229,132 @@
    ]
   },
   {
+   "id": "de-motorsporttotal-brundle-russell-verstappen-compliment",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "ドライバー",
+   "teams": [
+    "mercedes",
+    "redbull"
+   ],
+   "topic": "russell-verstappen-vegas-clash",
+   "title": "ブランドル「ラッセルは攻撃を称賛と受け取れ」　フェルスタッペンとの舌戦",
+   "summary": "独モータースポーツ・トータルは、ラスベガスGPで衝突し口論にもなったフェルスタッペンとラッセルについて、元F1ドライバーのブランドルがスカイで語った見方を伝えた。ブランドルは、フェルスタッペンがラッセルを話題にすること自体が速い相手と認めている証拠で、ラッセルは称賛と受け止めてよいと話す。自身もF3時代にセナと接触を繰り返し、ベネトンではシューマッハのチームメートだったと振り返り、言葉だけでなく走りでも主張する姿勢は昔からあると語った。レッドブルのメキースは助言を拒み、毎日「1000％」で臨む姿勢が強さの一部だと述べた。",
+   "orig": "Brundle: Warum Russell die Attacke von Verstappen als Kompliment sehen sollte",
+   "url": "https://www.motorsport-total.com/formel-1/news/brundle-warum-russell-die-attacke-von-verstappen-als-kompliment-sehen-sollte-26112810",
+   "published": "2026-11-28T15:24:00+01:00",
+   "new": "ブランドルが、攻撃的な言動は強さの表れでありラッセルは称賛と受け取るべきだと語った。",
+   "before": "元ドライバーのブルデーらは、フェルスタッペンの姿勢を批判していた。"
+  },
+  {
+   "id": "de-motorsporttotal-v8-drs-pushtopass-2030",
+   "kind": "tech",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "テクニカル",
+   "topic": "overtake-aids-2030",
+   "title": "2030年のV8でDRSが復活か　FIAがプッシュ・トゥ・パスとの併用を検討",
+   "summary": "独モータースポーツ・トータルによると、FIAは2030年に導入するV8エンジンの規則に合わせ、DRSとプッシュ・トゥ・パスを組み合わせた追い抜き支援を検討している。FIAのトンバジスは「そうなるかもしれない」と認めつつ、「必ずそうなると言ったわけではない」と釘を刺した。次の規則では、2026年のストレートモードの区間は不要になる。電気出力は最大200kWで、うち100kWを通常用、100kWをプッシュ・トゥ・パス用とする案が初期段階にあり、インディカのようにレースごとの秒数を決める方式も候補だ。細部はシミュレーションで詰めており、DRSが必要かどうかも未定という。",
+   "orig": "Mit V8-Einführung: Das klassische DRS könnte Overtake-Modus wieder ersetzen",
+   "url": "https://www.motorsport-total.com/formel-1/news/mit-v8-einfuehrung-das-klassische-drs-koennte-overtake-modus-wieder-ersetzen-26112808",
+   "published": "2026-11-28T13:18:00+01:00"
+  },
+  {
+   "id": "it-motorionline-norris-qatar-quali-mercedes-other-category",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "予選",
+   "circuit": "lusail",
+   "teams": [
+    "mclaren",
+    "mercedes"
+   ],
+   "topic": "qatar-quali-mercedes-front-row",
+   "title": "ノリス「メルセデスは別カテゴリー」　カタール予選3番手でも収穫",
+   "summary": "モータリオンラインは、カタールGP予選で3番手に入ったマクラーレンのノリスの談話を伝えた。ノリスは3・4番手を占めたチームについて「良い仕事をした」と話し、メルセデスのドライバーたちは「速すぎた」と認めた。ポールのラッセルとは0.480秒差で、メルセデスの優位は0.4〜0.5秒ほどと見積もる。差が出たのは全開で走れる高速区間で、マクラーレンにはそれができなかったという。自身のラップは最後が堅実だったとしつつ、長いレースならチャンスはあるとも語った。",
+   "orig": "F1 GP Qatar | McLaren, Norris: \"Abbiamo fatto un buon lavoro, Mercedes in un'altra categoria\"",
+   "url": "https://f1grandprix.motorionline.com/f1-gp-qatar-mclaren-norris-buon-lavoro-mercedes-altra-categoria/",
+   "published": "2026-11-28T12:00:00+01:00"
+  },
+  {
+   "id": "it-motorionline-leclerc-qatar-quali-smooth-asphalt",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "予選",
+   "circuit": "lusail",
+   "teams": [
+    "ferrari",
+    "racingbulls"
+   ],
+   "topic": "ferrari-qatar-quali-flop",
+   "title": "ルクレール「根本的に何かがおかしい」　カタール予選7番手、ライバルはレーシングブルズ",
+   "summary": "モータリオンラインは、カタールGP予選で7番手だったフェラーリのルクレールの談話を伝えた。ポールのラッセルとは約1.3秒差で、9番手のハミルトンはその0.2秒後ろだった。ルクレールは非常に滑らかなロサイルの舗装が原因だとして「根本的に機能していないものがある」と話した。前を走る車とは差が大きすぎ、争う現実味はないとし、近いのは8番手と10番手のレーシングブルズだと語った。決勝は長いレースになり、予選順位を上回るペースはないとみている。",
+   "orig": "F1 GP Qatar | Disastro Ferrari, Leclerc in quarta fila: \"La nostra lotta è con la Racing Bulls\"",
+   "url": "https://f1grandprix.motorionline.com/leclerc-qatar-qualifiche-settimo-asfalto-liscio-ferrari-russell-pole/",
+   "published": "2026-11-28T12:00:00+01:00"
+  },
+  {
+   "id": "it-formula1it-ben-sulayem-qatar-brazil-safety-remark",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "カルチャー",
+   "circuit": "lusail",
+   "topic": "qatar-middle-east-safety",
+   "title": "FIA会長「ここの方が安全かブラジルか」　カタールで発言が波紋",
+   "summary": "フォーミュラ1・イットは、カタールGP予選のQ3後にFIAのベン・スレイエム会長がノリスとフェルスタッペンに「こことブラジルやメキシコ、どちらが安全か」と尋ねたと伝えた。ノリスは笑顔を見せ、近くにいたラッセルも同じような反応だったという。中東情勢をめぐり、カタールとアブダビの開催には疑問の声があった。会長は以前、子どもたちがUAEで問題なく暮らしていると語っていた。同誌によれば、記者や放送関係者の一部は現地入りを見送り、ファンはSNSで発言を批判した。",
+   "orig": "«È più sicuro qui o in Brasile?»: Ben Sulayem scatena la polemica in Qatar",
+   "url": "https://www.formula1.it/news/34295/1/e-piu-sicuro-qui-o-in-brasile-ben-sulayem-scatena-la-polemica-in-qatar",
+   "published": "2026-11-28T12:00:00+01:00",
+   "new": "FIA会長が予選後にドライバーへ、カタールとブラジルのどちらが安全かと尋ねた。",
+   "before": "開催側は安全性を強調し、絶対の保証はないと認めていた。"
+  },
+  {
+   "id": "de-motorsporttotal-audi-brembo-perforated-disc",
+   "kind": "tech",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "テクニカル",
+   "circuit": "lusail",
+   "teams": [
+    "audi",
+    "redbull"
+   ],
+   "topic": "brembo-perforated-disc",
+   "title": "アウディが新型ブレーキディスクを試す　ブレンボ製、盤面に丸い肉抜き",
+   "summary": "独モータースポーツ・トータルは、カタールのルサイルでアウディR26がフロントに付けた新型カーボンブレーキディスクの写真を伝えた。ブレンボがレッドブルとアウディと試している部品で、撮影したのはAG Galliのカメラマンだ。当初はレッドブルRB22に注目が集まっていたが、驚きはアウディ側から出た。盤面には貫通しない丸い肉抜きが放射状に並び、外周の冷却穴は従来の5列から6列になって小さくなった。記事は軽量化と表面温度の安定が狙いとみる。2026年車はダウンフォースが小さく最大制動Gは低いが、制動距離とペダルを踏む時間が延びたことが背景だと説明している。",
+   "orig": "Foto enthüllt geheime Bremsscheibe bei Red Bull & Audi",
+   "url": "https://www.motorsport-total.com/formel-1/news/foto-enthuellt-geheime-bremsscheibe-bei-red-bull-audi-26112806",
+   "published": "2026-11-28T10:44:00+01:00"
+  },
+  {
+   "id": "it-formula1it-audi-qatar-progress-points",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "チーム",
+   "circuit": "lusail",
+   "teams": [
+    "audi"
+   ],
+   "topic": "audi-qatar-progress",
+   "title": "アウディ、カタールでも前進　次は入賞が課題　伊サイト",
+   "summary": "フォーミュラ1・イットは、アウディが中団でトップ4チームとレーシングブルズに次ぐ位置を固めたと伝えた。コンストラクターズ選手権の28点のうち26点は英国GP以降で、ハースとの差は3点に縮まり、残りは2戦だ。カタールの金曜はボルトレートが2回とも11番手、ヒュルケンベルグが13番手で、FP2のボルトレートは10番手のリンドブラッドに0.067秒差だった。アウディは今回唯一、技術アップグレードを申告したチームだった。記事は進歩は本物だが11位では点にならず、今は得点が課題だと論じている。",
+   "orig": "Audi, passi avanti anche in Qatar. Adesso bisogna fare punti",
+   "url": "https://www.formula1.it/news/34284/1/audi-passi-avanti-anche-in-qatar-adesso-bisogna-fare-punti",
+   "published": "2026-11-28T10:35:00+01:00"
+  },
+  {
    "id": "it-formula1it-hankook-pirelli-tender",
    "kind": "news",
    "lang": "it",
@@ -1139,68 +1367,6 @@
    "orig": "Pirelli non è più sola: Hankook fa sul serio e punta alla F1",
    "url": "https://www.formula1.it/news/34281/1/pirelli-non-e-piu-sola-hankook-fa-sul-serio-e-punta-alla-f1",
    "published": "2026-11-28T10:00:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-hankook-f1-tyre-bid",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ビジネス",
-   "topic": "f1-tyre-supplier-2029",
-   "title": "ハンコック、2029年からのF1タイヤ契約へ入札準備　独サイト",
-   "summary": "モータースポーツ・トータルは、WRCの独占供給元であるハンコックが、F1のタイヤ供給契約への入札を準備していると報じた。入札は来年に始まり、対象は2029年以降のシーズンだ。ピレリは2011年から唯一の供給元で、現契約は2025〜2028年。ブリヂストンも再び入札を準備していると伝えられる。ハンコックは2018年の入札で敗れており、モータースポーツ責任者がここ2シーズンに複数のGPを訪れ、F2ベースの試験車でタイヤの試作品も試したという。",
-   "orig": "Nach 18 Jahren Pirelli: Bekommt die Formel 1 einen neuen Reifenlieferanten?",
-   "url": "https://www.motorsport-total.com/formel-1/news/nach-18-jahren-pirelli-bekommt-die-formel-1-einen-neuen-reifenlieferanten-26112803",
-   "published": "2026-11-28T09:00:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-pirelli-alarm-qatar-tyres",
-   "kind": "tech",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "テクニカル",
-   "circuit": "lusail",
-   "topic": "qatar-tyre-wear-friday",
-   "title": "カタールのタイヤ、15周で摩耗限界に　ピレリが警鐘　独サイト",
-   "summary": "モータースポーツ・トータルは、ルサイルの金曜走行でタイヤの摩耗がピレリの想定を大きく上回ったと伝えた。一部のタイヤは15周で摩耗率が100%に達し、グレイニングは3種類すべてのコンパウンドに出た。ピレリのベラ技術者は、長いスティントでは1周あたり約0.2秒落ちると説明し、19周ずつ3スティントが有利とのシミュレーションを示した。砂利によるカットも一部は骨格まで達していた。ピレリは使用済みタイヤを切開して調べ、27周の上限と最低内圧を決める。",
-   "orig": "Pirelli schlägt Alarm: Reifen in Katar sind schon nach 15 Runden komplett kaputt",
-   "url": "https://www.motorsport-total.com/formel-1/news/pirelli-schlaegt-alarm-reifen-in-katar-sind-schon-nach-15-runden-komplett-kaputt-26112802",
-   "published": "2026-11-28T07:45:00+01:00"
-  },
-  {
-   "id": "it-formula1it-qatar-tyre-alarm-pirelli",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "テクニカル",
-   "circuit": "lusail",
-   "topic": "qatar-tyre-wear-friday",
-   "title": "カタールのタイヤに警報　ピレリがさらなる制限を検討　伊サイト",
-   "summary": "フォーミュラ1・イットは、ルサイルのタイヤ消耗が想定以上で、ピレリが追加の制限を検討していると伝えた。今年は上限を25周から27周に延ばしたが、左フロントの一部は決勝想定の15周で局所摩耗が100%に達した。フロントの最低内圧はすでに29psiで、さらに上げればグレイニングが悪化する恐れもある。ピレリのベラ氏は「カタールは今季タイヤに最も厳しいサーキットだ」と述べた。工場での分析次第で現行の上限は維持され、ハードを2セット残す戦略が有力だという。",
-   "orig": "Allarme gomme in Qatar: Pirelli valuta ulteriori restrizioni",
-   "url": "https://www.formula1.it/news/34279/1/allarme-gomme-in-qatar-pirelli-valuta-ulteriori-restrizioni",
-   "published": "2026-11-28T08:00:00+01:00"
-  },
-  {
-   "id": "it-formula1it-stroll-back-pain-qatar",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "ドライバー",
-   "circuit": "lusail",
-   "teams": [
-    "astonmartin"
-   ],
-   "topic": "stroll-back-pain-qatar",
-   "title": "ストロール、カタール走行中に腰の痛み　決勝出場に不安　伊サイト",
-   "summary": "フォーミュラ1・イットは、アストンマーティンのストロールがカタールのFP2で強い腰の痛みを感じたと伝えた。チームの公式発表にはなかった内容で、本人は腰の筋肉の問題だと話し、コース外への飛び出しとは無関係だと述べた。原因はルサイルの最終セクターにある右コーナーの高いGだという。ストロールは両セッションで20番手で、FP2は15周しか走れなかった。出走できない場合は、FP1でアロンソ車に乗ったクロフォードが代役の有力候補だが、交代の発表はない。",
-   "orig": "Qatar, allarme Stroll: un problema fisico mette a rischio la gara",
-   "url": "https://www.formula1.it/news/34278/1/qatar-allarme-stroll-un-problema-fisico-mette-a-rischio-la-gara",
-   "published": "2026-11-28T08:10:00+01:00"
   },
   {
    "id": "it-formula1it-hamilton-verstappen-qatar-fp2-fia",
@@ -1222,40 +1388,86 @@
    "published": "2026-11-28T09:45:00+01:00"
   },
   {
-   "id": "it-motorionline-redbull-qatar-understeer",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "チーム",
-   "circuit": "lusail",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "redbull-qatar-friday-understeer",
-   "title": "レッドブル、金曜はアンダーステアに苦戦　フェルスタッペンは5番手　伊サイト",
-   "summary": "モーターオンラインは、レッドブルがカタールの金曜にアンダーステアとバランス不足に苦しんだと伝えた。フェルスタッペンはFP2で5番手、ハジャーは7/1000秒差の6番手で、ハジャーはFP1では3番手につけた。ワシェ技術責任者は、アンダーステアは予想以上に強く、特にFP1で顕著だったと認め、高速コーナーを中心にやるべきことが多いと話した。フェルスタッペンはメルセデスが1周でもレースペースでもかなり先にいると語り、ハジャーは予選で2列目を現実的な目標に挙げた。",
-   "orig": "F1 GP Qatar | Red Bull, il sottosterzo condiziona il venerdì di Verstappen e Hadjar",
-   "url": "https://f1grandprix.motorionline.com/red-bull-venerdi-qatar-verstappen-hadjar-bilanciamento/",
-   "published": "2026-11-27T12:00:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-redbull-hadjar-pitlane-fine",
+   "id": "de-motorsporttotal-hankook-f1-tyre-bid",
    "kind": "news",
    "lang": "de",
    "region": "ドイツ",
    "source": "Motorsport-Total.com",
+   "cat": "ビジネス",
+   "topic": "f1-tyre-supplier-2029",
+   "title": "ハンコック、2029年からのF1タイヤ契約へ入札準備　独サイト",
+   "summary": "モータースポーツ・トータルは、WRCの独占供給元であるハンコックが、F1のタイヤ供給契約への入札を準備していると報じた。入札は来年に始まり、対象は2029年以降のシーズンだ。ピレリは2011年から唯一の供給元で、現契約は2025〜2028年。ブリヂストンも再び入札を準備していると伝えられる。ハンコックは2018年の入札で敗れており、モータースポーツ責任者がここ2シーズンに複数のGPを訪れ、F2ベースの試験車でタイヤの試作品も試したという。",
+   "orig": "Nach 18 Jahren Pirelli: Bekommt die Formel 1 einen neuen Reifenlieferanten?",
+   "url": "https://www.motorsport-total.com/formel-1/news/nach-18-jahren-pirelli-bekommt-die-formel-1-einen-neuen-reifenlieferanten-26112803",
+   "published": "2026-11-28T09:00:00+01:00"
+  },
+  {
+   "id": "it-formula1it-hamilton-engine-ko-no-penalty",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
    "cat": "チーム",
    "circuit": "lusail",
    "teams": [
-    "redbull"
+    "ferrari"
    ],
-   "topic": "hadjar-pitlane-fine-qatar",
-   "title": "ハジャー発進で作業員の足に接触　レッドブルに罰金3万ユーロ　独サイト",
-   "summary": "モータースポーツ・トータルは、カタールGPのFP1後にレッドブルが3万ユーロの罰金を科されたと伝えた。ハジャーがメカニックの作業中にピットボックスを出て、左リアのタイヤが作業員の足に軽く当たったためだ。うち2万ユーロは12カ月の執行猶予付きで、実際の支払いは1万ユーロとなる。レッドブルは、新しい作業員がブレーキ冷却用のファンを置いたが、ピットリリースの前に外されなかったと手順のミスを認め、けが人はなかった。スチュワードは「負傷につながる可能性があった」と指摘した。",
-   "orig": "Teammitglied gefährdet: Geldstrafe für Red Bull nach Boxengassen-Vorfall",
-   "url": "https://www.motorsport-total.com/formel-1/news/teammitglied-gefaehrdet-geldstrafe-fuer-red-bull-nach-boxengassen-vorfall-26112720",
-   "published": "2026-11-27T19:00:00+01:00"
+   "topic": "ferrari-qatar-friday-struggle",
+   "title": "ハミルトンのPU故障、降格は避けられる見通し　問題は性能と伊サイト",
+   "summary": "フォーミュラ1・イットは、カタールGPのFP2でハミルトンのパワーユニットが止まった件を、ペナルティの面から伝えた。ハミルトンはレースペースの確認中に出力を失い、1コーナー付近で停止した。すでに内燃エンジンを6基使っており、7基目を使えば5グリッド降格になるが、チーム筋によれば壊れたのは最も古い部類の1基で、予選前に走行距離の少ない手持ちの1基へ載せ替える。記事はより大きな問題を性能とみる。ルクレールとハミルトンはFP1、FP2とも7番手と8番手で、FP2ではアントネッリに1秒022と1秒139の差をつけられた。",
+   "orig": "Motore KO, ma Hamilton non rischia penalità: il vero problema è la prestazione",
+   "url": "https://www.formula1.it/news/34280/1/motore-ko-ma-hamilton-non-rischia-penalita-il-vero-problema-e-la-prestazione",
+   "published": "2026-11-28T08:25:00+01:00",
+   "new": "ハミルトンはPUを載せ替え、5グリッド降格は避けられる見通しだという。",
+   "before": "ハミルトンはFP2終盤にPUが壊れて止まっていた。"
+  },
+  {
+   "id": "it-formula1it-stroll-back-pain-qatar",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "ドライバー",
+   "circuit": "lusail",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "stroll-back-pain-qatar",
+   "title": "ストロール、カタール走行中に腰の痛み　決勝出場に不安　伊サイト",
+   "summary": "フォーミュラ1・イットは、アストンマーティンのストロールがカタールのFP2で強い腰の痛みを感じたと伝えた。チームの公式発表にはなかった内容で、本人は腰の筋肉の問題だと話し、コース外への飛び出しとは無関係だと述べた。原因はルサイルの最終セクターにある右コーナーの高いGだという。ストロールは両セッションで20番手で、FP2は15周しか走れなかった。出走できない場合は、FP1でアロンソ車に乗ったクロフォードが代役の有力候補だが、交代の発表はない。",
+   "orig": "Qatar, allarme Stroll: un problema fisico mette a rischio la gara",
+   "url": "https://www.formula1.it/news/34278/1/qatar-allarme-stroll-un-problema-fisico-mette-a-rischio-la-gara",
+   "published": "2026-11-28T08:10:00+01:00"
+  },
+  {
+   "id": "it-formula1it-qatar-tyre-alarm-pirelli",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "テクニカル",
+   "circuit": "lusail",
+   "topic": "qatar-tyre-wear-friday",
+   "title": "カタールのタイヤに警報　ピレリがさらなる制限を検討　伊サイト",
+   "summary": "フォーミュラ1・イットは、ルサイルのタイヤ消耗が想定以上で、ピレリが追加の制限を検討していると伝えた。今年は上限を25周から27周に延ばしたが、左フロントの一部は決勝想定の15周で局所摩耗が100%に達した。フロントの最低内圧はすでに29psiで、さらに上げればグレイニングが悪化する恐れもある。ピレリのベラ氏は「カタールは今季タイヤに最も厳しいサーキットだ」と述べた。工場での分析次第で現行の上限は維持され、ハードを2セット残す戦略が有力だという。",
+   "orig": "Allarme gomme in Qatar: Pirelli valuta ulteriori restrizioni",
+   "url": "https://www.formula1.it/news/34279/1/allarme-gomme-in-qatar-pirelli-valuta-ulteriori-restrizioni",
+   "published": "2026-11-28T08:00:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-pirelli-alarm-qatar-tyres",
+   "kind": "tech",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "テクニカル",
+   "circuit": "lusail",
+   "topic": "qatar-tyre-wear-friday",
+   "title": "カタールのタイヤ、15周で摩耗限界に　ピレリが警鐘　独サイト",
+   "summary": "モータースポーツ・トータルは、ルサイルの金曜走行でタイヤの摩耗がピレリの想定を大きく上回ったと伝えた。一部のタイヤは15周で摩耗率が100%に達し、グレイニングは3種類すべてのコンパウンドに出た。ピレリのベラ技術者は、長いスティントでは1周あたり約0.2秒落ちると説明し、19周ずつ3スティントが有利とのシミュレーションを示した。砂利によるカットも一部は骨格まで達していた。ピレリは使用済みタイヤを切開して調べ、27周の上限と最低内圧を決める。",
+   "orig": "Pirelli schlägt Alarm: Reifen in Katar sind schon nach 15 Runden komplett kaputt",
+   "url": "https://www.motorsport-total.com/formel-1/news/pirelli-schlaegt-alarm-reifen-in-katar-sind-schon-nach-15-runden-komplett-kaputt-26112802",
+   "published": "2026-11-28T07:45:00+01:00"
   },
   {
    "id": "en-planetf1-sainz-fia-penalty-rules-rethink",
@@ -1273,23 +1485,6 @@
    "orig": "Carlos Sainz calls on FIA to rewrite F1 penalty rules after Qatar driver talks",
    "url": "https://www.planetf1.com/news/carlos-sainz-fia-rethink-f1-penalty-rules-hamilton",
    "published": "2026-11-28T06:38:00+00:00"
-  },
-  {
-   "id": "nl-gpblog-leclerc-not-now-ferrari",
-   "kind": "rumor",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "GPblog",
-   "cat": "うわさ",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "leclerc-ferrari-future",
-   "title": "ルクレール「今は離れない」　フェラーリの将来に含みがあると蘭サイト",
-   "summary": "GPブログは、ルクレールがカタールGP前日にフェラーリを離れる考えはないとしつつ、将来の可能性を完全には否定しなかったと報じた。ルクレールは数カ月前に新契約を結んだばかりで「今は当然ない」と話し、フェラーリは愛するチームだと述べた。同サイトは「今は」という言葉選びから、将来は別のチームもあり得ると読んでいる。ラスベガスでの接触後の緊張が背景にあり、契約前に代理人が他の選択肢を探り、アストンマーティンの名も噂されたが確認はされていないという。",
-   "orig": "Charles Leclerc zet deur op een kier voor vertrek bij Ferrari",
-   "url": "https://www.gpblog.com/nl/nieuws/charles-leclerc-zet-deur-op-een-kier-voor-vertrek-bij-ferrari",
-   "published": "2026-11-27T12:35:00+01:00"
   },
   {
    "id": "it-formula1it-aston-martin-qatar-black-friday",
@@ -1424,6 +1619,24 @@
    "orig": "Qatar Grand Prix: Kimi Antonelli tops FP2 amid Ferrari drama",
    "url": "https://www.planetf1.com/news/2026-qatar-grand-prix-fp2-report",
    "published": "2026-11-27T18:17:00+00:00"
+  },
+  {
+   "id": "de-motorsporttotal-redbull-hadjar-pitlane-fine",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "チーム",
+   "circuit": "lusail",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "hadjar-pitlane-fine-qatar",
+   "title": "ハジャー発進で作業員の足に接触　レッドブルに罰金3万ユーロ　独サイト",
+   "summary": "モータースポーツ・トータルは、カタールGPのFP1後にレッドブルが3万ユーロの罰金を科されたと伝えた。ハジャーがメカニックの作業中にピットボックスを出て、左リアのタイヤが作業員の足に軽く当たったためだ。うち2万ユーロは12カ月の執行猶予付きで、実際の支払いは1万ユーロとなる。レッドブルは、新しい作業員がブレーキ冷却用のファンを置いたが、ピットリリースの前に外されなかったと手順のミスを認め、けが人はなかった。スチュワードは「負傷につながる可能性があった」と指摘した。",
+   "orig": "Teammitglied gefährdet: Geldstrafe für Red Bull nach Boxengassen-Vorfall",
+   "url": "https://www.motorsport-total.com/formel-1/news/teammitglied-gefaehrdet-geldstrafe-fuer-red-bull-nach-boxengassen-vorfall-26112720",
+   "published": "2026-11-27T19:00:00+01:00"
   },
   {
    "id": "en-planetf1-audi-tsunoda-monza-appeal-rejected",
@@ -1606,151 +1819,6 @@
    "orig": "Ferrari in scacco, Hamilton detta le regole del gioco: le clausole del contratto",
    "url": "https://www.formula1.it/news/34261/1/ferrari-in-scacco-hamilton-detta-le-regole-del-gioco-le-clausole-del-contratto",
    "published": "2026-11-27T13:20:00+01:00"
-  },
-  {
-   "id": "en-planetf1-qatar-upgrades-audi-only",
-   "kind": "tech",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "PlanetF1",
-   "cat": "テクニカル",
-   "circuit": "lusail",
-   "teams": [
-    "audi"
-   ],
-   "topic": "qatar-upgrades-audi",
-   "title": "カタールGPの持ち込みアップデートはアウディだけ　他10チームは提出なし",
-   "summary": "PlanetF1によると、FIAに提出されたカタールGPのアップデート一覧で、新パーツを持ち込んだのはアウディだけだった。内容はフロントのブレーキダクト・ディフレクターの変更で、車全体への気流の質を高める狙いとされ、区分は「性能」だ。アウディは前戦ラスベガスでもリアのブレーキダクト・ディフレクターを更新している。ほかの10チームは「提出なし」で、残り2戦でコストキャップを使い切ったか、来季型に集中していることが背景だという。アウディはコンストラクターズ8位の28点で、7位ハースとは3点差だ。",
-   "orig": "Audi goes it alone with F1 upgrade as 10 rivals bring nothing to Qatar",
-   "url": "https://www.planetf1.com/news/fia-upgrades-2026-qatar-grand-prix",
-   "published": "2026-11-27T11:35:00+00:00"
-  },
-  {
-   "id": "de-f1insider-leclerc-no-number-one-clause",
-   "kind": "rumor",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "F1-Insider.com",
-   "cat": "うわさ",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "leclerc-number-one-clause",
-   "title": "ルクレール契約に「第1ドライバー条項」のうわさ、本人は否定　独サイトが報道",
-   "summary": "独F1インサイダーは、ラスベガスGPでルクレールとハミルトンが再び接触した後、ルクレールの契約に第1ドライバーの地位を保証する条項があるとのうわさが流れたと伝えた。ルクレールはカタールGPの前に「そのような条項はまったくない」と否定し、ハミルトンより優遇されることには関心がなかったと話した。接触はルクレールが追い抜きの際にハミルトンの後輪に当たってスピンさせたもので、10秒のペナルティを受けた。本人は責任を認め、チームの雰囲気は今あまり明るくないとも述べ、フェラーリ離脱のうわさも新契約を理由に退けた。",
-   "orig": "Spezialklausel im Leclerc-Vertrag? Ferrari-Star wird deutlich",
-   "url": "https://f1-insider.com/formel-1-spezialklausel-leclerc-vertrag-84252/",
-   "published": "2026-11-27T12:11:00+01:00"
-  },
-  {
-   "id": "it-motorionline-ferrari-qatar-friday-struggle",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "チーム",
-   "circuit": "lusail",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-friday-struggle",
-   "title": "フェラーリ、カタール金曜は苦戦　ルクレール7番手、ハミルトン8番手と伊サイト",
-   "summary": "モトーリオンラインは、カタールGPの金曜にフェラーリが苦戦し、SF-26はメルセデス、マクラーレン、レッドブルに次ぐ4番手の速さだと伝えた。ルクレールが7番手、ハミルトンが8番手で、2人の差は0.1秒ほどだった。ルクレールはFP2序盤にグラベルへスピンしてフロアを傷め、ガレージで修復した。ハミルトンはFP2終盤のロングラン中にパワーユニットが壊れて走行を終えた。2台のベストはルクレールが1分24秒099、ハミルトンが1分24秒216で、ハミルトンはセッション間の変更後に車が悪化したと話した。",
-   "orig": "F1 GP Qatar | Ferrari in grossa difficoltà: Leclerc rompe il fondo, Hamilton con problemi al motore",
-   "url": "https://f1grandprix.motorionline.com/ferrari-difficolta-venerdi-qatar-leclerc-hamilton/",
-   "published": "2026-11-27T12:00:00+01:00"
-  },
-  {
-   "id": "it-formula1it-qatar-president-no-absolute-guarantees",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "カレンダー",
-   "circuit": "lusail",
-   "topic": "qatar-middle-east-safety",
-   "title": "「誰も絶対的な保証はできない」　カタール連盟会長が中東情勢下の開催に言及",
-   "summary": "フォーミュラ1・イットは、カタールのモータースポーツ連盟のアルマンナイ会長が、中東情勢を受けた開催の安全性について「今日、世界の誰も絶対的な保証はできない」と語ったと伝えた。会長は11チームすべてに安全を約束したと説明し、非常時の対応は政府と協力して準備したが、詳細は明かさず通常の大会と変わらないとした。開催の判断は政府が行い、主催者はその評価に従うという。11月初めのMotoGP戦は無事に終わったが、ヤマハは参加しなかった。出回った7項目の緊急計画は真偽が不明で、主催者やサーキット発ではないと述べた。",
-   "orig": "GP Qatar, il presidente gela tutti: «Nessuno può dare garanzie assolute»",
-   "url": "https://www.formula1.it/news/34259/1/gp-qatar-il-presidente-gela-tutti-nessuno-puo-dare-garanzie-assolute",
-   "published": "2026-11-27T10:40:00+01:00",
-   "new": "主催側が「誰も絶対的な保証はできない」と明言した",
-   "before": "フェルスタッペンは「家にいる方がいい」と語りつつ保証は信頼していた"
-  },
-  {
-   "id": "nl-rn365-lindblad-mercedes-rocket-vegas",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "RacingNews365",
-   "cat": "決勝",
-   "circuit": "lasvegas",
-   "teams": [
-    "racingbulls",
-    "mercedes",
-    "redbull"
-   ],
-   "topic": "lasvegas-race-spectacle-debate",
-   "title": "「メルセデスが本物のロケットだった」　リンドブラッドがベガスのフェルスタッペン苦戦を分析",
-   "summary": "レーシング・ブルズのリンドブラッドは、ラスベガスGPでフェルスタッペンが苦戦した理由について、メルセデスのパワーが本物のロケットだったと語ったとレーシングニュース365が伝えた。同じレッドブル・フォード製PUを積む自分たちも良いエンジンだったが、ストレートではメルセデスがフェルスタッペンを悪く見せたという。12コーナーで約1秒先行したフェルスタッペンを、ラッセルが毎回詰め直したと説明した。最終周まで勝負が分からないのは「スポーツにとって素晴らしい」と評価し、約90%のレースは2コーナーで勝者が分かると述べた。",
-   "orig": "Lindblad verbaasd: \"Mercedes liet Verstappen er slecht uitzien\"",
-   "url": "https://racingnews365.nl/lindblad-verbaasd-mercedes-liet-verstappen-er-slecht-uitzien",
-   "published": "2026-11-27T10:00:00+01:00",
-   "new": "リンドブラッドが「メルセデスが本物のロケット」と述べた",
-   "before": "フェルスタッペンは「F1とは関係ない」と語っていた"
-  },
-  {
-   "id": "en-planetf1-hamilton-leclerc-offseason-talk",
-   "kind": "news",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "PlanetF1",
-   "cat": "ドライバー",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-vegas-collision",
-   "title": "ハミルトン、ルクレールと冬に腹を割って話す考え　フェラーリの確執に言及",
-   "summary": "ハミルトンは、ルクレールとの間にある不和を冬の休みの間に解消できると語った。2人は今季すでに何度か接触しており、直近3戦のうち2戦で絡んでいる。メキシコでは1周目の接触で優勝の可能性を逃し、ラスベガスでは38周目にルクレールが仕掛けた際にぶつかり、ハミルトンは6番手から10番手へ後退して7位まで戻した。ハミルトンは残り2戦も自由に争えるとし、オフには主に個人的な付き合いとして連絡を取るつもりだと話した。ルクレールは最近子どもが生まれたばかりで、最終戦はアブダビGPだ。",
-   "orig": "Lewis Hamilton reveals plan to 'shoot the s**t' with Leclerc over Ferrari differences",
-   "url": "https://www.planetf1.com/news/lewis-hamilton-reveals-charles-leclerc-ferrari-differences-plan",
-   "published": "2026-11-27T07:51:00+00:00",
-   "new": "ハミルトンが、冬の間にルクレールと個人的に連絡を取る考えを明かした。",
-   "before": "ラスベガスGPでの接触後、フェラーリ側が再発防止策を検討していると伝えられていた。"
-  },
-  {
-   "id": "de-motorsport-total-antonelli-focus-after-title",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ドライバー",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "antonelli-focus-after-title",
-   "title": "アントネッリ「王者になって集中力が落ちた」　ブラジルとラスベガスの失敗を自己分析",
-   "summary": "19歳のアントネッリは、メキシコGPの3位で終了4戦前に今季のタイトルを決めた後、集中力と強度が落ちたと認めた。決まった状況に「少し不思議な感覚」があったという。ブラジルでは先頭を走りながら1コーナーでスピンして5位、ラスベガスでは前に出ないよう早めにアクセルを戻してバッテリーを消耗し、勝利を逃して4位だった。本人はやや自信過剰で、肝心な場面の集中が足りなかったと振り返る。一方、プレッシャーがあるほうが集中できる感覚もあるとし、来季のタイトル争いに向けて意欲を示した。",
-   "orig": "Kimi Antonelli gibt zu: Fokus hat nachgelassen, seit ich Weltmeister bin",
-   "url": "https://www.motorsport-total.com/formel-1/news/kimi-antonelli-gibt-zu-fokus-hat-nachgelassen-seit-ich-weltmeister-bin-26112703",
-   "published": "2026-11-27T08:04:00+01:00"
-  },
-  {
-   "id": "it-formula1it-hamilton-media-strategy-leclerc",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "分析",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-vegas-collision",
-   "title": "ハミルトンはメディアを使う名手　ルクレールに勝ち目は薄いと伊サイト",
-   "summary": "イタリアのFormula1.itは、ハミルトンが長年メディアを自分に有利に使ってきたと論じるコラムを載せた。筆者は、ハミルトンが対立を報道陣の前に持ち出す時機も、収める時機も心得ていると見る。例として、メキシコGP後にチームメイトを批判し、SNSでも続け、インテルラゴスの金曜になって引いた経緯を挙げた。メルセデス時代のロズベルグとの争いも、一部はカメラとマイクの前で戦われたと指摘する。そして、争いがメディアの舞台に移れば、そこが不得手なルクレールの敗北はほぼ確実だと結んでいる。筆者個人の解釈による意見記事である。",
-   "orig": "Hamilton accende la miccia, poi si lamenta dell'incendio. Un classico",
-   "url": "https://www.formula1.it/news/34256/1/hamilton-accende-la-miccia-poi-si-lamenta-dell-incendio-un-classico",
-   "published": "2026-11-27T07:00:00+01:00"
   }
  ]
 }
