@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T00:30:00+09:00",
+ "updatedAt": "2026-12-01T06:30:00+09:00",
  "topics": {
   "bearman-haas-contract-2027": {
    "title": "ハース、ベアマンとの契約を2027年まで更新　カマラと来季布陣が確定",
@@ -64,9 +64,96 @@
   "audi-brembo-brake-discs-2027": {
    "title": "アウディ、ブレンボ製の新型ブレーキディスクをカタールで試験",
    "summary": "アウディはカタールGPで、貫通しない穴を摩擦面に設けたブレンボ製の試作ディスクをR26で試した。軽量化と放熱の均一化、ブレーキフェード対策が狙いとみられ、同じ技術はレッドブルも10月のアメリカGPで試している。両チームの共同開発ではなく、共通サプライヤーのブレンボによる開発とされる。アブダビでさらに試験が行われる可能性がある。"
+  },
+  "mercedes-qatar-dominance": {
+   "title": "メルセデス、カタールで圧勝　新フロントウイングの噂と好調の理由",
+   "summary": "カタールGPでメルセデスは1-2を達成し、アントネッリが今季10勝目を挙げた。ラッセルは速いコーナー、電力配分、滑らかな路面、低温の4条件が重なったと説明し、ハミルトンも「全員を壊滅させた」と称賛した。伊メディアはバクーで投入したアップデートと、フロントウイングがしなる可能性を指摘する。低速コーナーの多いアブダビでの再現性が焦点だ。"
+  },
+  "mclaren-redbull-constructors-abudhabi": {
+   "title": "マクラーレンとレッドブル、456点で並びアブダビで3位決戦",
+   "summary": "カタールGP後、マクラーレンとレッドブルはコンストラクターズ3位を456点で分け合い、勝利数の差でレッドブルが4勝対3勝とリードする。マクラーレンは最終戦で相手より1点以上多く取れば順位が入れ替わる。両者の賞金差は約1100万ドルとされ、ピアストリは2戦連続の表彰台で勢いがある一方、レッドブルはフェルスタッペンの好調が続く。決着は最終戦に持ち越された。"
   }
  },
  "articles": [
+  {
+   "id": "de-motorsporttotal-hamilton-mercedes-destroyed-everyone-qatar",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "分析",
+   "teams": [
+    "mercedes",
+    "ferrari"
+   ],
+   "topic": "mercedes-qatar-dominance",
+   "circuit": "lusail",
+   "title": "ハミルトン「メルセデスは全員を壊滅させた」　カタールの圧勝に古巣へ賛辞",
+   "summary": "ハミルトンはカタールGPのメルセデス1-2について、古巣は今年みんなを打ち負かし、それに値すると語った。アントネッリは今季10勝目で、2位ピアストリより1周平均0.58秒速かった。ラッセルは速いコーナーが多いこと、電力配分への敏感さ、滑らかな路面、低温の4条件が重なったと説明し、ウォルフは車が1秒以上速い場面もあったと述べた。アブダビは低速コーナーが増えるため、ラッセルは「今回ほどは良くない」と見ており、真価が問われる。",
+   "orig": "Sogar Lewis Hamilton sagt nach Katar: \"Mercedes hat alle zerstört\"",
+   "url": "https://www.motorsport-total.com/formel-1/news/sogar-lewis-hamilton-sagt-nach-katar-mercedes-hat-alle-zerstoert-26113013",
+   "published": "2026-11-30T17:09:00+01:00",
+   "new": "ラッセルが好調の4条件を挙げ、アブダビでは苦戦すると見通した",
+   "before": "メルセデスの圧勝の理由は、まだ整理されていなかった"
+  },
+  {
+   "id": "it-formula1it-mercedes-front-wing-flex-qatar",
+   "kind": "tech",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "テクニカル",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "mercedes-qatar-dominance",
+   "circuit": "lusail",
+   "title": "メルセデスのカタール圧勝の裏に新フロントウイング？　しなりを使う「いつもの手」",
+   "summary": "フォーミュラ1イットは、バクーで投入したメルセデスの大型アップデートがカタールで頂点に達したと伝えた。ネット上の映像から、新しいフロントウイングのフラップが閉じた状態でわずかにしなり、コーナーごとの速度に合わせて動くように見えるという見立てを紹介している。カーボンの積層で荷重の向きごとに剛性を変える構造なら、荷重試験を通るため規則上は問題ないと分析する。狙いは直線の抵抗減ではなく、各コーナーで最適なダウンフォースを得ることだとし、来季への優位にもなり得ると記す。",
+   "orig": "Mecerdes incollata all'asfalto in Qatar grazie al «solito» trucco",
+   "url": "https://www.formula1.it/news/34349/1/mecerdes-incollata-all-asfalto-in-qatar-grazie-al-solito-trucco",
+   "published": "2026-11-30T20:00:00+01:00"
+  },
+  {
+   "id": "it-formula1it-mclaren-redbull-third-abudhabi-wolff",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "チーム",
+   "teams": [
+    "mclaren",
+    "redbull",
+    "mercedes"
+   ],
+   "topic": "mclaren-redbull-constructors-abudhabi",
+   "circuit": "yasmarina",
+   "title": "マクラーレンとレッドブル、アブダビで3位決戦　賞金差は約1100万ドル",
+   "summary": "コンストラクターズ3位はマクラーレンとレッドブルが456点で並び、最終戦アブダビで決まる。両者の賞金の差は約1100万ドルとされる。レッドブルは直近10戦でフェルスタッペンが表彰台9回、うち4勝と盛り返し、マクラーレンも改良型のブラジルでのノリス優勝など上向きだと記事は伝える。首位メルセデスは709点で、2位フェラーリの531点を大きく上回る。記事は、この接戦がウォルフ代表にとって来季に向けた追い風になり得ると見ている。",
+   "orig": "La McLaren ci crede, Verstappen non cede. Il finale atteso da Wolff",
+   "url": "https://www.formula1.it/news/34351/1/la-mclaren-ci-crede-verstappen-non-cede-il-finale-atteso-da-wolff",
+   "published": "2026-11-30T20:15:00+01:00",
+   "new": "両チームの賞金差が約1100万ドルに及ぶことが示された",
+   "before": "カタール後に両者が同点で並んだことが報じられていた"
+  },
+  {
+   "id": "de-motorsporttotal-lindblad-lawson-unhoeflich-qatar",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "ドライバー",
+   "teams": [
+    "racingbulls"
+   ],
+   "topic": "racing-bulls-lindblad-lawson-qatar",
+   "circuit": "lusail",
+   "title": "リンドブラッド、ローソンの動きを「やや無礼」　カタールでチームメート同士が接触",
+   "summary": "カタールGPのレース序盤、レーシングブルズのローソンとリンドブラッドが接触した。ローソンは2ポイントを獲得し、リンドブラッドは中団に落ちてその後リタイアした。リンドブラッドは1コーナーでハミルトンに内側へ押されたと述べたうえで、ローソンの動きは「少し無礼だった」と語り、話し合う必要は特にないとした。ローソンは相手が見えていなかったとして謝罪した。元F1ドライバーのクリエンは、ローソンはもう少し譲れたはずだと見ている。",
+   "orig": "Drama bei Racing Bulls? Lindblad bezeichnet Lawson als \"unhöflich\"",
+   "url": "https://www.motorsport-total.com/formel-1/news/drama-bei-racing-bulls-lindblad-bezeichnet-lawson-als-unhoeflich-26113012",
+   "published": "2026-11-30T16:15:00+01:00"
+  },
   {
    "id": "ja-voice-russell-debris-vsc-qatar",
    "kind": "voice",
@@ -1655,170 +1742,6 @@
    "orig": "FIA confirms final decision as Audi F1 team loses Yuki Tsunoda appeal",
    "url": "https://www.planetf1.com/news/fia-audi-yuki-tsunoda-appeal",
    "published": "2026-11-27T17:42:00+00:00"
-  },
-  {
-   "id": "ja-voice-ferrari-leclerc-hamilton-solution",
-   "kind": "voice",
-   "lang": "ja",
-   "region": "日本",
-   "source": "F1 Grid Walk",
-   "cat": "ファンの声",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-hamilton-leclerc-rift",
-   "title": "『チームメイトにぶつけるな』　ルクレールとハミルトンの「解決策」に冷めた声",
-   "summary": "ルクレールとハミルトンがラスベガスの接触後に解決策の必要性を語ったことについて、Yahoo!ニュースのコメント欄ではルクレールへの厳しい声が目立った。ハミルトンの落ち着いた対応を評価する意見もあった。",
-   "url": "https://news.yahoo.co.jp/articles/43753086fa6a4c4a6ddfef8df013ad285487b0a6/comments",
-   "published": "2026-11-28T00:15:00+09:00",
-   "note": "読めたコメントは各記事とも10件前後で、傾向を断定はできない。ルクレールの言葉への不信とハミルトンの対応への評価が並び、将来の優勝争いで再燃することを案じる声もあった。海外の反応は読める記事が見つからなかった。5chは404で、Blueskyも403で読めなかった。",
-   "voices": [
-    {
-     "side": "日本",
-     "text": "解決策なんて簡単 「チームメイトにぶつけるな」 たったこれだけ",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/43753086fa6a4c4a6ddfef8df013ad285487b0a6/comments",
-     "quote": true,
-     "comment": "ルクレールは「解決策を見つけることが必要」と語り、ハミルトンも同様の考えを示した。ラスベガスでは38周目に接触し、ルクレールが10秒加算を受けた。",
-     "mood": "否",
-     "big": true
-    },
-    {
-     "side": "日本",
-     "text": "ルクレールが解決策とか言ってるようじゃ一生解決しないな",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/43753086fa6a4c4a6ddfef8df013ad285487b0a6/comments",
-     "quote": true,
-     "comment": "記事はルクレールとハミルトンが口をそろえて解決策の必要性を語ったと伝えるが、フェラーリの緊張が収まる様子は見えないとしている。",
-     "mood": "否"
-    },
-    {
-     "side": "日本",
-     "text": "そもそもルクレールは自分が悪いと思ってないんじゃないかな⋯",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/43753086fa6a4c4a6ddfef8df013ad285487b0a6/comments",
-     "quote": true,
-     "comment": "ルクレールはラスベガスの接触について、自らの責任を認めたと伝えられている。それでも言葉への不信感を口にする声が出た。",
-     "mood": "否"
-    },
-    {
-     "side": "日本",
-     "text": "何度も言うが確実にまたやるよ。",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/622e9e0087ccb2c64dabe00fb671aac4c01c971c/comments",
-     "quote": true,
-     "comment": "ルクレールは「個人的にナンバー1待遇を求めたことは1度もない」と述べ、契約に「ナンバー1条項」はないとも説明した。再発を心配する声だ。",
-     "mood": "心配"
-    },
-    {
-     "side": "日本",
-     "text": "ルクレールがナンバーワン待遇ならそもそもフェラーリはハミルトンを連れてきていない。",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/622e9e0087ccb2c64dabe00fb671aac4c01c971c/comments",
-     "quote": true,
-     "comment": "ルクレールの契約は6月に更新され2030年まで。ハミルトンは2025年初めに2年契約で加入しており、起用の経緯を踏まえた見方だ。",
-     "mood": "賛"
-    },
-    {
-     "side": "日本",
-     "text": "こういう時のコメントからもハミルトンの方がリーダーシップがあると感じますね。",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/adf15d683218ab11ac1dd8887e21cdf2309a8d6b/comments",
-     "quote": true,
-     "comment": "ハミルトンは自由なレースが今も認められていると述べ、ルクレールとも腰を据えて話したと語った。外から見えるほど深刻ではないとの認識だ。",
-     "mood": "賛",
-     "big": true
-    },
-    {
-     "side": "日本",
-     "text": "ルクレールの無理な追い抜きを問題視する声が多数",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/622e9e0087ccb2c64dabe00fb671aac4c01c971c/comments",
-     "mood": "否"
-    },
-    {
-     "side": "日本",
-     "text": "両者が競う以上、衝突は避けられないと諦める声も",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/43753086fa6a4c4a6ddfef8df013ad285487b0a6/comments",
-     "mood": "心配"
-    },
-    {
-     "side": "日本",
-     "text": "ナンバー1待遇を求めないことこそ問題、と見る人も",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/622e9e0087ccb2c64dabe00fb671aac4c01c971c/comments"
-    },
-    {
-     "side": "日本",
-     "text": "今は優勝争いでないから穏やかでいられる、と先行きを案じる声",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/adf15d683218ab11ac1dd8887e21cdf2309a8d6b/comments",
-     "mood": "心配"
-    },
-    {
-     "side": "日本",
-     "text": "ハミルトンは大人の対応、と評価する書き込みが目立つ",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/adf15d683218ab11ac1dd8887e21cdf2309a8d6b/comments",
-     "mood": "賛"
-    }
-   ]
-  },
-  {
-   "id": "it-formula1it-qatar-fp1-antonelli-leader",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "分析",
-   "circuit": "lusail",
-   "teams": [
-    "mercedes",
-    "ferrari"
-   ],
-   "topic": "qatar-fp1-mercedes",
-   "title": "カタールFP1はアントネッリ首位、ラッセル2番手　メルセデスの速さに伊サイトが注目",
-   "summary": "フォーミュラ1・イットは、カタールGPのFP1でアントネッリが首位、ラッセルが2番手に入り、メルセデスが1-2になったと伝えた。2台と3番手以下の差が、メルセデス同士の差より大きかったことから、ロサイルの高速コーナーに合ったマシンだと見ている。3番手以下はハジャー、ノリス、ピアストリ、フェルスタッペンの順で、ルクレールは7番手、ハミルトンは8番手だった。ルクレールはソフトでレースシミュレーションを行ったが、大きな改善はなかった。記事は、フェラーリとマクラーレンも近く、今後のセッションで差を詰める可能性があると結んでいる。",
-   "orig": "GP Qatar - FP1: Antonelli leader indiscusso, Mercedes fa già paura",
-   "url": "https://www.formula1.it/news/34262/1/gp-qatar-fp1-antonelli-leader-indiscusso-mercedes-fa-gia-paura",
-   "published": "2026-11-27T15:39:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-qatar-fp1-antonelli-medium",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "分析",
-   "circuit": "lusail",
-   "teams": [
-    "mercedes",
-    "redbull"
-   ],
-   "topic": "qatar-fp1-mercedes",
-   "title": "カタールFP1はアントネッリが最速　ミディアムで1分23秒217、メルセデスが圧倒",
-   "summary": "モータースポーツ・トータルは、カタールGPのFP1でメルセデスが圧倒し、アントネッリが1分23秒217で最速だったと伝えた。22人のうち、ベストタイムを硬い側のミディアムで出したのは同選手だけだった。ハジャー（レッドブル）は+0.661秒、ノリスは+0.850秒、フェルスタッペンは6番手の+0.916秒で、ルクレールは7番手、ハミルトンは8番手だった。ピレリはタイヤ1セットの最大周回を27周とし、決勝は最低2回のピット作業が必要になる。ハジャーはピット出口で作業員が残るうちに発進し、審議の対象となった。",
-   "orig": "Einziger Fahrer mit härteren Reifen: Antonelli Schnellster im Katar-FT1",
-   "url": "https://www.motorsport-total.com/formel-1/news/einziger-fahrer-mit-haerteren-reifen-antonelli-schnellster-im-katar-ft1-26112713",
-   "published": "2026-11-27T15:32:00+01:00"
-  },
-  {
-   "id": "it-formula1it-ferrari-scacco-hamilton-clausole",
-   "kind": "rumor",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "うわさ",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "hamilton-2028-option",
-   "title": "ハミルトンの契約条項とヴァッスール代表の立場　伊サイトが論評",
-   "summary": "フォーミュラ1・イットは、ハミルトンとルクレールの確執に揺れるフェラーリで、ヴァッスール代表の契約上の立場が最も弱いと論じた。ルクレールの契約は6月に更新が発表され2030年までで、ハミルトンは2025年初めに2年契約で加入し、更新の選択権は主にハミルトン側に有利だと報じられてきた。ザ・レースのマーク・ヒューズ氏は、ハミルトンに2028年まで続けるオプションがあると書いている。ヴァッスール代表の去就は噂の段階で、フェラーリは確認していない。ベアマンがハースと更新したことで、フェラーリ昇格を待つ道も難しくなった。",
-   "orig": "Ferrari in scacco, Hamilton detta le regole del gioco: le clausole del contratto",
-   "url": "https://www.formula1.it/news/34261/1/ferrari-in-scacco-hamilton-detta-le-regole-del-gioco-le-clausole-del-contratto",
-   "published": "2026-11-27T13:20:00+01:00"
   }
  ]
 }
