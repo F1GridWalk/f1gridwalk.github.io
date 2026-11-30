@@ -3967,6 +3967,71 @@ def gd_link(a):
     return (f'<p class="ent-more"><a href="/gp/{slug}/data/{q}" data-track="click/news/gpdata">{e(lab)}（順位・ペース・タイヤ）→</a></p>')
 
 
+def gq_link(a):
+    """NEWS -> qualifying DATA: a qualifying news of a GP whose qualifying analysis is out links to it (owner's OK, 30 Nov 2026)."""
+    slug = GP_OF.get(a['id'])
+    if not slug or a['id'] in DUP_OF or '予選' not in a.get('title', '') or not os.path.exists(os.path.join(ROOT, 'gpdata', f'{slug}-quali.html')):
+        return ''
+    return f'<p class="ent-more"><a href="/gp/{slug}/quali/" data-track="click/news/gpdata-quali">この予選をデータで見る（ポールとの差・区間・チームメイト）→</a></p>'
+
+
+def gd_data(path):
+    """The data object (const D=...) inside an analysis page made by the data desk, or None."""
+    try:
+        h = open(path, encoding='utf-8').read()
+        i = h.index('const D=') + len('const D=')
+        return json.JSONDecoder().raw_decode(h[i:])[0]
+    except Exception:
+        return None
+
+
+RES_CSS = ('.res{margin:14px 0}.res table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}'
+           '.res caption{text-align:left;font-weight:800;font-size:15px;padding:0 0 6px}.res td:nth-child(3){font-size:12.5px;color:var(--muted)}.res th,.res td{padding:6px 5px;border-bottom:1px solid var(--line);text-align:left}'
+           '.res th{font-size:12px;color:var(--muted);font-weight:700}.res td.n,.res th.n{text-align:right}.res .note{font-size:12.5px;color:var(--muted);margin:6px 0 0}')
+
+
+def res_tables(slug, gp, kinds=('race', 'quali')):
+    """Plain HTML result tables (qualifying and race) from the analysis pages' data, so the results read without JS
+    and are found by 「〜GP 結果」 searches (owner's OK, 30 Nov 2026). Returns ''. when there is no data."""
+    out = ''
+    rd = gd_data(os.path.join(ROOT, 'gpdata', f'{slug}.html')) if 'race' in kinds else None
+    if rd and rd.get('drivers'):
+        ds = sorted(rd['drivers'], key=lambda d: (d.get('f') is None, d.get('f') or 99))
+        off = rd.get('off') or {}
+        def gap(d):
+            o = off.get(d['a']) or {}
+            if d.get('f') is None:
+                return 'DNF' if any(x is not None for x in (rd.get('lap') or {}).get(d['a'], [])) else 'DNS'
+            if d['f'] == 1:
+                return '優勝'
+            if o.get('lapped'):
+                return f'+{o["lapped"]}周'
+            return f'+{o["gap"]:.3f}秒' if o.get('gap') is not None else ''
+        rows = ''.join(f'<tr><td class="n">{d["f"] if d.get("f") else "—"}</td><td>{e(d["n"])}</td><td>{e(d["t"])}</td>'
+                       f'<td class="n">{d.get("g") or "—"}</td><td class="n">{gap(d)}</td></tr>' for d in ds)
+        out += (f'<div class="res"><table><caption>{e(gp)} 決勝の結果</caption><thead><tr><th class="n">順位</th><th>ドライバー</th><th>チーム</th>'
+                f'<th class="n">グリッド</th><th class="n">差</th></tr></thead><tbody>{rows}</tbody></table>'
+                '<p class="note">データ：OpenF1（F1のタイミングをもとにした非公式の公開データ）。差は公式結果の差です。</p></div>')
+    qd = gd_data(os.path.join(ROOT, 'gpdata', f'{slug}-quali.html')) if 'quali' in kinds else None
+    if qd and qd.get('drivers'):
+        ds = sorted(qd['drivers'], key=lambda d: (d.get('p') is None, d.get('p') or 99))
+        def best(d):
+            v = [x for x in (d.get('q') or []) if x]
+            if not v:
+                return '—'
+            t = min(v)
+            return f'{int(t // 60)}:{t - 60 * int(t // 60):06.3f}'
+        def part(d):
+            q = d.get('q') or []
+            return 'Q3' if len(q) > 2 and q[2] else 'Q2' if len(q) > 1 and q[1] else 'Q1'
+        rows = ''.join(f'<tr><td class="n">{d.get("p") or "—"}</td><td>{e(d["n"])}</td><td>{e(d["t"])}</td>'
+                       f'<td class="n">{best(d)}</td><td>{part(d)}</td></tr>' for d in ds)
+        out += (f'<div class="res"><table><caption>{e(gp)} 予選の結果</caption><thead><tr><th class="n">順位</th><th>ドライバー</th><th>チーム</th>'
+                f'<th class="n">ベスト</th><th>到達</th></tr></thead><tbody>{rows}</tbody></table>'
+                '<p class="note">データ：OpenF1。順位は公式結果と照らし合わせています。グリッド降格などは反映していません。</p></div>')
+    return out
+
+
 # 操作の計測 (owner's instruction list item 16): which parts of the analysis page get used. Each kind counts once a page view.
 GD_TRACK_JS = """<script>
 (function(){var r=document.querySelector('.gd');if(!r)return;var s=(location.pathname.split('/')[2]||'')+(/\/quali\//.test(location.pathname)?'-quali':''),done={};
@@ -4032,6 +4097,9 @@ def build_gp_pages(flag_of, circuits):
         if has_gq:
             b.append(f'<a class="gd-go" href="/gp/{slug}/quali/" data-track="click/gp/{slug}/quali"><small>DATA · 予選を図で見る</small>'
                      '<b>ポールとの差、チームメイト対決、区間ごとの強さ</b><span>名前を押すと、その人の Q1〜Q3 と区間の数字が開きます →</span></a>')
+        rt_ = res_tables(slug, x['gp'])
+        if rt_:
+            b.append(f'<style>{RES_CSS}</style>' + rt_)
         wk = (load('season.json') or {}).get('weekend') or {}
         now_wk = bool(wk.get('sessions') and wk.get('round') == x.get('round') and _gp_base(wk.get('gp', '')) == _gp_base(x['gp']))
         if now_wk:
@@ -4071,7 +4139,7 @@ def build_gp_pages(flag_of, circuits):
             durl = f'{SITE}/gp/{slug}/data/'
             frag = open(gd_src, encoding='utf-8').read()
             dbody = (f'<nav class="crumbs" aria-label="現在地"><a href="/">トップ</a> › <a href="/gp/">GPごとに読む</a> › <a href="/gp/{slug}/">{e(x["gp"])}</a> › データ</nav>'
-                     + frag + GD_TRACK_JS + f'<p class="ent-more"><a href="/gp/{slug}/" data-track="click/gpdata/{slug}/gp">{e(x["gp"])}のニュースとコラム</a>'
+                     + frag + GD_TRACK_JS + f'<style>{RES_CSS}</style>' + res_tables(slug, x['gp'], ('race',)) + f'<p class="ent-more"><a href="/gp/{slug}/" data-track="click/gpdata/{slug}/gp">{e(x["gp"])}のニュースとコラム</a>'
                      + (f'<a href="/gp/{slug}/quali/" data-track="click/gpdata/{slug}/quali">予選のデータ</a>' if has_gq else '') + '<a href="/gp/">ほかのGPを見る</a></p>')
             dhead = '<style>' + ENT_CSS + '</style>\n' + _crumbs_ld([('F1 Grid Walk', SITE + '/'), ('GPごとに読む', SITE + '/gp/'), (x['gp'], url), ('データ', durl)])
             # Dataset (owner's instruction list item 15): what the page's numbers are and where they come from; no licence is claimed
@@ -4095,7 +4163,7 @@ def build_gp_pages(flag_of, circuits):
             qurl = f'{SITE}/gp/{slug}/quali/'
             qfrag = open(gq_src, encoding='utf-8').read()
             qbody = (f'<nav class="crumbs" aria-label="現在地"><a href="/">トップ</a> › <a href="/gp/">GPごとに読む</a> › <a href="/gp/{slug}/">{e(x["gp"])}</a> › 予選のデータ</nav>'
-                     + qfrag + GD_TRACK_JS + f'<p class="ent-more"><a href="/gp/{slug}/" data-track="click/gpdata/{slug}-quali/gp">{e(x["gp"])}のニュースとコラム</a>'
+                     + qfrag + GD_TRACK_JS + f'<style>{RES_CSS}</style>' + res_tables(slug, x['gp'], ('quali',)) + f'<p class="ent-more"><a href="/gp/{slug}/" data-track="click/gpdata/{slug}-quali/gp">{e(x["gp"])}のニュースとコラム</a>'
                      + (f'<a href="/gp/{slug}/data/" data-track="click/gpdata/{slug}-quali/race">決勝のデータ</a>' if has_gd else '') + '<a href="/gp/">ほかのGPを見る</a></p>')
             qhead = '<style>' + ENT_CSS + '</style>\n' + _crumbs_ld([('F1 Grid Walk', SITE + '/'), ('GPごとに読む', SITE + '/gp/'), (x['gp'], url), ('予選のデータ', qurl)])
             qhead += ld({'@context': 'https://schema.org', '@type': 'Dataset', 'name': f'{title} 予選のタイムデータ（図で見る）',
@@ -5085,7 +5153,7 @@ def main():
         if a.get('topic') in REACT and a['id'] not in DUP_OF:
             n_, r_ = react_line(a['topic'])
             body.append(f'<p class="ent-more"><a href="/reaction/{a["topic"]}/" data-track="click/news/reaction">この話題を各国はどう報じたか（{n_}媒体・{r_}つの国と地域）→</a></p>')
-        gdl = gd_link(a)
+        gdl = gd_link(a) or gq_link(a)
         if gdl:
             body.append(gdl)
         if a.get('voices'):
