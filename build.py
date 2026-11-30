@@ -3238,6 +3238,8 @@ SHARE_CSS = """
 .sk-box button.ok{background:var(--ink);color:var(--paper)}
 .sk-w{font-size:12px;color:var(--muted);margin-left:8px}
 .sk a.sk-x,.sk a.sk-x:visited{display:inline-block;margin:10px 0 4px;font-size:15px;font-weight:700;padding:10px 18px;border-radius:999px;background:var(--ink);color:var(--paper)!important;text-decoration:none}
+.sk a.sk-dl,.sk a.sk-dl:visited{display:inline-block;margin:10px 10px 4px 0;font-size:15px;font-weight:700;padding:10px 18px;border-radius:999px;border:2px solid var(--ink);color:var(--ink)!important;text-decoration:none}
+.sk-old{margin:10px 0 0;font-size:13px;color:var(--muted)}.sk-old summary{cursor:pointer;font-weight:700;padding:6px 0}
 """
 
 SHARE_JS = """<script>
@@ -3328,10 +3330,21 @@ def build_share_kit(days=7, req_days=4):
         ogp = os.path.join(ROOT, url.strip('/'), 'og.png')
         card = (f'<a class="sk-card" href="{e(xurl)}" target="_blank" rel="noopener"><img src="{e(url)}og.png" alt="" loading="lazy"><span>X ではこの画像のカードになります。画像を押すと記事に飛びます。</span></a>'
                 if os.path.exists(ogp) else '<p class="note">この記事には専用のカード画像がありません（サイト共通の画像になります）。</p>')
+        # X: the post itself without a link (a link post is said to reach fewer people), the picture attached,
+        # and the link as a reply to it (owner's OK, 30 Nov 2026). The one-post version stays folded.
+        lead1 = re.sub(r'\s+', ' ', dek).strip()
+        while lead1 and x_weight(f'{head}\n\n{lead1}') > 270:
+            lead1 = lead1[:-2].rstrip('、。 ') + '…'
+        x1 = f'{head}\n\n{lead1}' if lead1 and lead1 != '…' else head
+        x2 = f'記事はこちら → {xurl}'
+        img = (f'<a class="sk-dl" href="{e(url)}og.png" download="{e(slug)}.png">② 画像を保存する（投稿に添付）↓</a>' if os.path.exists(ogp) else '')
         blocks.append(f'<div class="sk-i"><span class="k">{e(label)} · {e(jst_text(dt))}</span><b>{e(title)}</b>'
                       + card
-                      + box('X に投稿（画像は付けずに、この文だけを投稿）', xt, True)
-                      + f'<a class="sk-x" href="https://x.com/intent/post?text={urllib.parse.quote(xt)}" target="_blank" rel="noopener">X の投稿画面を開く ↗</a>'
+                      + box('① X に投稿する文（リンクなし）', x1, True)
+                      + img
+                      + f'<a class="sk-x" href="https://x.com/intent/post?text={urllib.parse.quote(x1)}" target="_blank" rel="noopener">X の投稿画面を開く ↗（画像を添付してから投稿）</a>'
+                      + box('③ 投稿したら、自分の投稿に返信してこのリンクを貼る', x2)
+                      + '<details class="sk-old"><summary>1回で投稿する場合（リンク付きの文）</summary>' + box('X に投稿（リンク付き）', xt, True) + '</details>'
                       + box('note の本文に入れるリンク', f'続きは F1 Grid Walk で → {nurl}')
                       + '</div>')
     req = [SITE + u for dt, lb_, u, _, _, _ in items if dt >= now - timedelta(days=req_days) and lb_ != 'ニュース']
