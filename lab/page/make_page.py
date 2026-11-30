@@ -16,7 +16,7 @@ The race file (lab/page/races/<id>.json) holds only what a person chooses:
 Everything else comes from the data. The page has the same shape as before
 (one <style>, markup in .wrap, one <script> with const D), so tools/gpdata_import.py on main still works.
 """
-import datetime as dt, json, os, statistics as st, sys
+import datetime as dt, json, os, re, statistics as st, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -32,7 +32,7 @@ def safety_cars(rc, N):
         m, n = (x.get('msg') or '').upper(), x.get('n')
         if n is None:
             continue
-        kind = 'VSC' if 'VIRTUAL SAFETY CAR' in m else 'SC' if 'SAFETY CAR' in m else None
+        kind = 'VSC' if ('VIRTUAL SAFETY CAR' in m or re.search(r'\bVSC\b', m)) else 'SC' if 'SAFETY CAR' in m else None
         if not kind:
             continue
         if 'DEPLOYED' in m and kind not in open_:
@@ -57,6 +57,12 @@ def main(data_path, race_path, out_path):
     for l in d['laps']:
         laps.setdefault(l['d'], {})[l['n']] = l
     win = min(res.values(), key=lambda r: r['p'] or 99)['d']
+    # OpenF1 sometimes opens one more lap after the flag (the cool-down lap, no time): drop laps past the official count
+    offl = {r['d']: r['laps'] for r in ((d.get('official') or {}).get('results') or []) if r.get('laps')}
+    for a, m in laps.items():
+        for n in [n for n in m if a in offl and n > offl[a] and not m[n].get('t')]:
+            print(f'  dropped lap {n} of {a}: after the official {offl[a]} laps, no time')
+            del m[n]
     N = max(laps[win])
     abbrs = sorted({x['abbr'] for x in d['drivers']}, key=lambda a: (res.get(a, {}).get('p') or 99, -len([l for l in laps.get(a, {}).values() if l.get('t')]), a))
     info = {x['abbr']: x for x in d['drivers']}
