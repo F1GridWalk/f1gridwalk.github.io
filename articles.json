@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T00:40:00+09:00",
+ "updatedAt": "2026-12-02T06:40:00+09:00",
  "topics": {
   "bearman-haas-contract-2027": {
    "title": "ハース、ベアマンとの契約を2027年まで更新　カマラと来季布陣が確定",
@@ -68,9 +68,242 @@
   "aston-stroll-abudhabi-doubt": {
    "title": "ストロールの背中痛でアブダビ出場に黒信号　代役はクロフォードかオコンか",
    "summary": "アストンマーティンのストロールはカタールGPで背中の痛みを抱えてリタイアし、最終戦アブダビGPの出場が不透明になっている。本人は重傷ではないとみるが、回復には時間が必要で猶予は数日しかない。代役は、リザーブのクロフォードの名前が挙がるほか、ドイツのサイトはオコンの復帰を報じたが、公式発表はなく未確認の情報だ。"
+  },
+  "hamilton-season-end-fatigue": {
+   "title": "ハミルトン、シーズン終盤の疲労を告白　「体中が痛い」「早くクリスマスを」",
+   "summary": "ハミルトンはカタールGPを6位で終えた後、シーズン終盤の消耗についてSky Sportsに語った。筋肉と体重が落ち、体中が痛いと話し、家族に会えないことも辛いと明かした。最後の9戦は3戦ずつ3ブロックで、間は1週間しかない。来年1月に42歳になる同選手はドライバーズ3位争いでラッセルに7点差で、最終戦アブダビに臨む。"
+  },
+  "verstappen-daytona-2027": {
+   "title": "フェルスタッペン、2027年1月のデイトナ24時間参戦へ　米紙報道、公式発表は未了",
+   "summary": "米The Athletic（ニューヨーク・タイムズ）は、フェルスタッペンが2027年1月30〜31日のデイトナ24時間にメルセデスAMG GT3のGTDプロクラスで出ると報じた。メルセデスAMGの広報は火曜夜の時点で確認も否定もしていない。オランダ紙は今週中の発表を見込み、自身のフェルスタッペン・レーシングが2シーズ・モータースポーツと組む見通しと伝えた。いずれも未確認の報道で、正式発表を待つ段階にある。"
   }
  },
  "articles": [
+  {
+   "id": "ja-voice-hamilton-pu-gap-tired-dec2",
+   "kind": "voice",
+   "lang": "ja",
+   "region": "日本",
+   "source": "F1 Grid Walk",
+   "cat": "ファンの声",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-engine-deficit-hamilton",
+   "circuit": "lusail",
+   "title": "『言い方があつかましい』　ハミルトンの馬力不足発言、ファンは賛否",
+   "summary": "ハミルトンが「フェラーリのPUは30〜40馬力足りない」と語ったことに、Yahoo!ニュースのコメント欄ではPUの差を認める声と、言い方に反発する声が並んだ。シーズンが12月まで続く日程の長さを嘆く声も目立った。",
+   "url": "https://news.yahoo.co.jp/articles/1d6f7d59a4b1a98e996d94d242011dd05b889f32/comments",
+   "published": "2026-12-02T06:10:00+09:00",
+   "note": "読めたのはYahoo!ニュース2記事のコメント計約17件で、傾向の断定はできない。PUの発言には賛否が割れ、疲労の話題では日程の長さへの不満が目立った。海外の反応は読める記事が見つからず、Blueskyは403、5chは404で読めなかった。",
+   "voices": [
+    {
+     "side": "日本",
+     "text": "言い方があつかましい",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/1d6f7d59a4b1a98e996d94d242011dd05b889f32/comments",
+     "quote": true,
+     "comment": "ハミルトンは今季ずっと30〜40馬力足りなかったと語った。ヴァスール代表は数字を挙げず、個人の見立てだと受け止めている。",
+     "mood": "否",
+     "big": true
+    },
+    {
+     "side": "日本",
+     "text": "フェラーリは簡単に抜かれるし全然抜けないもんなぁ実際PUが劣ってるとしか。",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/1d6f7d59a4b1a98e996d94d242011dd05b889f32/comments",
+     "quote": true,
+     "comment": "カタールのレースペースはメルセデスより1周約0.8秒遅かったとヴァスール代表は話した。ただし出力だけが理由ではないとも述べている。",
+     "mood": "賛",
+     "big": true
+    },
+    {
+     "side": "日本",
+     "text": "フェラーリはチーム批判したら解雇されるのでは？ プロストの様に。",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/1d6f7d59a4b1a98e996d94d242011dd05b889f32/comments",
+     "quote": true,
+     "comment": "ハミルトンは自分が提案した変更が開発に役立ったとも語り、今季を「良い年」と振り返った。批判一辺倒の発言ではなかった。",
+     "mood": "心配"
+    },
+    {
+     "side": "日本",
+     "text": "もう12月なのに、まだF1やってる。 いい加減シーズン長すぎるでしょう。そりゃあ疲労困憊にもなるよ。",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/398083073ecf315f5aaadc874fa38df80b1dae9b/comments",
+     "quote": true,
+     "comment": "ハミルトンは最後の9戦が3戦ずつ3ブロックで、間は1週間だけだと語った。筋肉も体重も落ちて体中が痛いという。",
+     "mood": "賛"
+    },
+    {
+     "side": "日本",
+     "text": "憧れのフェラーリでポールと優勝したんだからもう満足でないかって気はする。",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/398083073ecf315f5aaadc874fa38df80b1dae9b/comments",
+     "quote": true,
+     "comment": "ハミルトンは今季フェラーリで初優勝を挙げた。最終戦はドライバーズ3位をラッセルと7点差で争う。"
+    },
+    {
+     "side": "日本",
+     "text": "PUのパワー不足は明らかだという声",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/1d6f7d59a4b1a98e996d94d242011dd05b889f32/comments"
+    },
+    {
+     "side": "日本",
+     "text": "発言の言い方に反感を示す人も",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/1d6f7d59a4b1a98e996d94d242011dd05b889f32/comments"
+    },
+    {
+     "side": "日本",
+     "text": "12月まで続く日程は長すぎるという声が多数",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/398083073ecf315f5aaadc874fa38df80b1dae9b/comments"
+    },
+    {
+     "side": "日本",
+     "text": "疲れに理解を示す一方、引退を促す人もいた",
+     "src": "Yahoo!ニュース コメント欄",
+     "url": "https://news.yahoo.co.jp/articles/398083073ecf315f5aaadc874fa38df80b1dae9b/comments"
+    }
+   ]
+  },
+  {
+   "id": "it-formula1it-verstappen-daytona-nyt-report",
+   "kind": "rumor",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "うわさ",
+   "topic": "verstappen-daytona-2027",
+   "title": "フェルスタッペン、デイトナ24時間参戦か　米紙報道、ニュル24時間に続く挑戦",
+   "summary": "フォーミュラ1イットは、フェルスタッペンが来年1月のデイトナ24時間に出場する見通しだと、米紙ニューヨーク・タイムズ（The Athletic）の報道を引いて伝えた。ニュルブルクリンク24時間に続く耐久レースで、メルセデスAMG GT3を駆りGTDプロクラスに出るという。決勝は2027年1月30〜31日の予定。公式な確認はまだ届いておらず、記事は数時間以内の発表を見込んでいる。アロンソはすでにアストンマーティンでダカール・ラリーに参戦する予定だと添えている。",
+   "orig": "Dalla Formula 1 a Daytona, Verstappen prepara l'impresa",
+   "url": "https://www.formula1.it/news/34372/1/dalla-formula-1-a-daytona-verstappen-prepara-l-impresa",
+   "published": "2026-12-01T20:40:00+01:00"
+  },
+  {
+   "id": "de-motorsportmagazin-verstappen-daytona-athletic",
+   "kind": "rumor",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Magazin",
+   "cat": "うわさ",
+   "topic": "verstappen-daytona-2027",
+   "title": "フェルスタッペン、デイトナ24時間デビューへ　米報道にメルセデスAMGは肯定も否定もせず",
+   "summary": "モータースポーツ・マガジンは、フェルスタッペンが2027年1月30〜31日のデイトナ24時間でデビューする準備をしていると、米The Athletic（ニューヨーク・タイムズ）が3人の情報源を挙げて報じたと伝えた。車両はメルセデスAMG GT3で、GTDプロクラスに出るという。メルセデスAMGの広報は火曜夜、現時点では確認も否定もせず、体制が固まり次第発表すると述べた。チーム名は報じられていないが、同誌は2026年のニュルで組んだウィンワード・レーシングが有力とみる。総合優勝はハイパーカークラスが争うため、GT3での総合争いは現実的でないとも指摘した。",
+   "orig": "US-Medium berichtet: Formel-1-Star Max Verstappen startet bei 24h Daytona 2027",
+   "url": "https://www.motorsport-magazin.com/formel1/news-301505-us-medium-berichtet-formel-1-star-max-verstappen-startet-bei-24h-daytona-2027/",
+   "published": "2026-12-01T18:55:00+01:00"
+  },
+  {
+   "id": "nl-f1maximaal-verstappen-daytona-announcement",
+   "kind": "rumor",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "F1Maximaal",
+   "cat": "うわさ",
+   "topic": "verstappen-daytona-2027",
+   "title": "フェルスタッペン、今週中に発表か　デイトナ24時間はGTDプロ参戦と報道",
+   "summary": "F1マキシマールは、フェルスタッペンがデイトナ24時間に出ると米The Athleticが複数の情報源をもとに報じたと伝え、公式発表は今週中とみている。フロリダでの日程は1月28〜31日、決勝は30〜31日で、メルセデスAMG GT3のGTDプロクラスとされる。確定すれば2027年の24時間レースは3戦目で、5月のニュルブルクリンクとその4週間後のスパは本人が認めている。体制は自身のフェルスタッペン・レーシングで、2シーズ・モータースポーツと組む見通しという。本人は予算について「いつも予算から始まる」と話し、「勝つために行く」とも語っていた。",
+   "orig": "'Verstappen komt deze week met bekendmaking'",
+   "url": "https://www.f1maximaal.nl/max-verstappen/verstappen-komt-deze-week-met-bekendmaking",
+   "published": "2026-12-01T18:34:00+01:00"
+  },
+  {
+   "id": "de-f1insider-hamilton-pain-after-qatar",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "F1-Insider.com",
+   "cat": "ドライバー",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "hamilton-season-end-fatigue",
+   "circuit": "lusail",
+   "title": "ハミルトン「体中が痛い」　シーズン終盤の疲労を告白、「早くクリスマスを」",
+   "summary": "F1インサイダーは、ハミルトンがカタールGPを6位で終えた後、シーズン終盤の体の負担についてSky Sportsに語ったと伝えた。来年1月に42歳になる同選手は、元トレーナーのカレンに「どうして続けられているか分からない」と漏らしたという。最後の9戦は3戦ずつ3ブロックに分かれ、ブロックの間は1週間しかない。筋肉も体重も落ち、疲れ果てて体中が痛いと話し、家族に会えないことも辛いと明かした。ドライバーズ3位争いではラッセルに7点差で、最終戦アブダビに臨む。",
+   "orig": "Hamilton mit besorgniserregendem Geständnis nach Katar",
+   "url": "https://f1-insider.com/formel-1-hamilton-packt-schmerzen-aus-84469/",
+   "published": "2026-12-01T15:28:00+01:00",
+   "new": "元トレーナーのカレンに「どうして続けられるか分からない」と漏らした",
+   "before": "ハミルトンはシーズン終盤の疲労を打ち明けていた"
+  },
+  {
+   "id": "de-f1insider-hadjar-quali-record-verstappen",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "F1-Insider.com",
+   "cat": "予選",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "hadjar-quali-record-qatar",
+   "circuit": "lusail",
+   "title": "ハジャー、予選でフェルスタッペンに6度目の先着　2018年リカルド以来の記録",
+   "summary": "F1インサイダーは、レッドブル新加入のハジャーがカタールGP予選でフェルスタッペンを上回り、今季6度目の先着を果たしたと伝えた。22歳のハジャーは1分22秒291で5番手、フェルスタッペンは0.041秒差の6番手だった。フェルスタッペンのチームメイトが1シーズンに6回以上予選で先着するのは、2018年のリカルド以来になる。2016年はリカルドが11対6、2015年はトロロッソ時代にサインツが10対9で、いずれもフェルスタッペンを上回った。決勝の直接対決はフェルスタッペンが12対3でリードしている。",
+   "orig": "Verstappen-Teamkollege gelingt besonderes Kunststück",
+   "url": "https://f1-insider.com/formel-1-verstappen-teamkollege-kunststueck-84485/",
+   "published": "2026-12-01T18:44:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-hamilton-ferrari-engine-deficit",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "チーム",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-engine-deficit-hamilton",
+   "circuit": "lusail",
+   "title": "ハミルトン「フェラーリPUは30〜40馬力不足」　ヴァスール代表は数字に触れず",
+   "summary": "モータースポーツ・トータルは、ハミルトンがフェラーリのパワーユニットは今季ずっと競合より30〜40馬力足りなかったと語ったと伝えた。ブラジル、ラスベガス、カタールの3戦でハミルトンとルクレールが稼いだのは合計27点で、出力不足を「大きな障害」と呼んだ。10戦中7戦でタイヤを適温に入れるのに苦労するとも話している。ヴァスール代表は具体的な数字は挙げないとし、出力・空力・重量の折り合いの問題だと説明した。カタールのレースペースはメルセデスより1周約0.8秒遅く、出力だけが理由ではないと述べた。",
+   "orig": "Lewis Hamilton nennt konkrete Zahl: So viel PS sollen dem Ferrari-Motor fehlen",
+   "url": "https://www.motorsport-total.com/formel-1/news/lewis-hamilton-nennt-konkrete-zahl-so-viel-ps-sollen-dem-ferrari-motor-fehlen-26120111",
+   "published": "2026-12-01T12:00:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-stella-pizza-bet-qatar",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "チーム",
+   "teams": [
+    "mclaren"
+   ],
+   "topic": "mclaren-stella-qatar-tyres",
+   "circuit": "lusail",
+   "title": "マクラーレンのステラ代表、追い抜きの賭けに負けピザ代負担へ　カタールはダーティエアが大きく影響",
+   "summary": "モータースポーツ・トータルは、マクラーレンのステラ代表がカタールGPで「追い抜ける」とエンジニアとピザ1枚を賭けて負けたと伝えた。ルサイルはダーティエアの影響が非常に大きく、「ピザをたくさん払うことになりそうだ」と笑った。ハミルトンは3〜4秒後方でも影響を感じたと話し、ラスベガスの市街地コースは前走車に近づきやすかったという。タイヤでは、土曜の夜にミディアムとハードの差は小さいと見ていたが、結果的にハードが良いレース用タイヤだったと認めた。やり直せるならハード2セットを選ぶとしつつ、順位が上がったかは分からないと述べた。",
+   "orig": "McLaren-Teamchef Stella verliert Wette: \"Jetzt muss ich viele Pizzen bezahlen!\"",
+   "url": "https://www.motorsport-total.com/formel-1/news/mclaren-teamchef-stella-verliert-wette-jetzt-muss-ich-viele-pizzen-bezahlen-26120112",
+   "published": "2026-12-01T12:00:00+01:00"
+  },
+  {
+   "id": "nl-f1maximaal-montoya-russell-mclaren",
+   "kind": "rumor",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "F1Maximaal",
+   "cat": "うわさ",
+   "teams": [
+    "mercedes",
+    "mclaren"
+   ],
+   "topic": "russell-mclaren-montoya",
+   "circuit": "lusail",
+   "title": "モントーヤ氏、ラッセルのマクラーレン移籍に言及「良い環境」　アントネッリ10勝目を受け",
+   "summary": "F1マキシマールは、元F1ドライバーのモントーヤ氏がBetVictorの取材に、ラッセルがメルセデスを離れるならマクラーレンは良い環境だと話したと伝えた。移籍が決まったわけではなく、同氏の見立てにとどまる。ラッセルは勝てる上位4チームにとどまる必要があるとし、記事はマクラーレンではノリスとの社内競争が厳しくなると指摘する。アントネッリはカタールで今季10勝目を挙げ、1シーズン10勝以上はシューマッハ、ベッテル、ハミルトン、フェルスタッペンに続き史上5人目になった。モントーヤ氏は来季のメルセデスの優位は縮むとみている。",
+   "orig": "Montoya houdt rekening met toptransfer: \"McLaren is een goede omgeving voor hem\"",
+   "url": "https://www.f1maximaal.nl/opinie/montoya-houdt-rekening-met-toptransfer-mclaren-is-een-goede-omgeving-voor-hem",
+   "published": "2026-12-01T21:38:00+01:00"
+  },
   {
    "id": "nl-f1maximaal-bleekemolen-antonelli-offer-russell",
    "kind": "news",
@@ -1496,252 +1729,6 @@
    "orig": "Verstappen verschaft duidelijkheid over belangrijkste Red Bull-probleem",
    "url": "https://racingnews365.nl/verstappen-verschaft-duidelijkheid-over-belangrijkste-red-bull-probleem",
    "published": "2026-11-28T20:48:00+01:00"
-  },
-  {
-   "id": "nl-rn365-wolff-contradicts-antonelli",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "RacingNews365",
-   "cat": "予選",
-   "circuit": "lusail",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "antonelli-qatar-q3-radio",
-   "title": "ウォルフ「約束はしていない」　怒るアントネッリに反論",
-   "summary": "レーシングニュース365は、カタールGP予選でポールを逃したアントネッリの不満に、メルセデスのウォルフ代表が答えたと伝えた。アントネッリはQ3最後の走行で最初に出ないよう頼んでいたが、チームは先に送り出した。ウォルフはスカイに、要望は約束ではなく「ただの希望」だったと述べ、叶う時と叶わない時があると説明した。妥協点を探る余地はあったが、リスクを伴ったとも語った。一方でラッセルについては、毎周「本当に素晴らしかった」と称えた。",
-   "orig": "Wolff spreekt boze Antonelli tegen: 'Hadden geen beloftes gedaan'",
-   "url": "https://racingnews365.nl/wolff-spreekt-boze-antonelli-tegen-hadden-geen-beloftes-gedaan",
-   "published": "2026-11-28T20:33:00+01:00",
-   "new": "ウォルフが、アントネッリの要望は約束ではなく希望だったと述べた。"
-  },
-  {
-   "id": "it-formula1it-qatar-quali-russell-pole",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "予選",
-   "circuit": "lusail",
-   "teams": [
-    "mercedes",
-    "mclaren"
-   ],
-   "topic": "qatar-quali-mercedes-front-row",
-   "title": "カタール予選、ラッセルがポール　アントネッリ2番手でメルセデス最前列",
-   "summary": "フォーミュラ1・イットは、カタールGP予選でメルセデスのラッセルがポールポジションを獲得し、チームメートのアントネッリが2番手に入ったと伝えた。3番手はマクラーレンのノリスで、ラッセルとは約0.4秒差と、メルセデスの速さが際立った。4番手ピアストリ、5番手ハジャー、6番手フェルスタッペンと続き、フェラーリはルクレールが7番手、ハミルトンが9番手にとどまった。同誌はフェラーリの出来を「悪かった」と評している。決勝は29日に57周で行われる。",
-   "orig": "GP Qatar - Qualifiche: Pole per Russell, segue Antonelli. Settimo Leclerc",
-   "url": "https://www.formula1.it/news/34290/1/gp-qatar-qualifiche-pole-per-russell-segue-antonelli-settimo-leclerc",
-   "published": "2026-11-28T20:30:00+01:00"
-  },
-  {
-   "id": "ja-voice-ferrari-qatar-more-effort",
-   "kind": "voice",
-   "lang": "ja",
-   "region": "日本",
-   "source": "F1 Grid Walk",
-   "cat": "ファンの声",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-friday-struggle",
-   "title": "『フェラーリはもっと活躍してもらわないと』　カタール苦戦に募る不満",
-   "summary": "カタールGP金曜でルクレールがメルセデスとの差に困惑し、ハミルトンがPUトラブルで止まったことについて、Yahoo!ニュースのコメント欄ではフェラーリの不振を嘆く声が目立った。メルセデスの速さにはまだ余力があるとの見方も出ていた。",
-   "url": "https://news.yahoo.co.jp/articles/8371ceb879bafcea39e1048c02e3116034313549/comments",
-   "published": "2026-11-29T00:35:00+09:00",
-   "note": "読めたコメントは2記事で計7件と少なく、傾向の断定はできない。フェラーリへの不満と、メルセデスはまだ本気を出していないという見方が並んだ。海外の反応は読める記事が見つからず、5chは404、Blueskyは403で読めなかった。",
-   "voices": [
-    {
-     "side": "日本",
-     "text": "フェラーリはもっと活躍してもらわないと",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/8371ceb879bafcea39e1048c02e3116034313549/comments",
-     "quote": true,
-     "comment": "記事は、ルクレールがメルセデスとの「不可解なタイム差」に困惑し、ハミルトンがPUトラブルで止まったと伝える。フェラーリは2008年を最後にコンストラクターズタイトルから遠ざかっている。",
-     "mood": "否",
-     "big": true
-    },
-    {
-     "side": "日本",
-     "text": "今季終盤にさしかかってフェラーリ失速ぎみだね",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/8371ceb879bafcea39e1048c02e3116034313549/comments",
-     "quote": true,
-     "comment": "金曜はルクレールが7番手、ハミルトンが8番手。FP2ではトップのアントネッリに1秒以上離された。終盤戦の流れを気にする声だ。",
-     "mood": "否"
-    },
-    {
-     "side": "日本",
-     "text": "まさかここまでドライバー同士がトラブるとはね",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/8371ceb879bafcea39e1048c02e3116034313549/comments",
-     "quote": true,
-     "comment": "ラスベガスGPでは、ルクレールとハミルトンが接触した。メキシコGPでも2人の内紛が話題になっており、その影響を振り返る声だ。",
-     "mood": "驚"
-    },
-    {
-     "side": "日本",
-     "text": "メルセデスはまだ余力を残してると思う",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/8371ceb879bafcea39e1048c02e3116034313549/comments",
-     "quote": true,
-     "comment": "アントネッリはFP1、FP2とも最速だった。2位以下との差を見て、まだ本気を出していないとみる人もいた。",
-     "mood": "驚",
-     "big": true
-    },
-    {
-     "side": "日本",
-     "text": "ここはメルセデス速そうだ",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/c4d4ff02d86f5d259cff7096a2c7d1add0feb673/comments",
-     "quote": true,
-     "comment": "アントネッリはFP1、FP2とも最速で、ノリスはメルセデスの速さを「僕たちとはまるで別次元」と語った。",
-     "mood": "驚"
-    },
-    {
-     "side": "日本",
-     "text": "アジャも良いですしね",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/c4d4ff02d86f5d259cff7096a2c7d1add0feb673/comments",
-     "quote": true,
-     "comment": "ハジャーはFP2で6番手に入り、レッドブル勢の中でフェルスタッペンに次ぐ位置にいた。",
-     "mood": "賛"
-    },
-    {
-     "side": "日本",
-     "text": "更迭論が再燃しそうだと、ヴァッスール代表への風当たりを案じる声",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/8371ceb879bafcea39e1048c02e3116034313549/comments",
-     "mood": "心配"
-    },
-    {
-     "side": "日本",
-     "text": "ルクレールのアストンマーティン移籍説は本当なのかと気にする人も",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/8371ceb879bafcea39e1048c02e3116034313549/comments"
-    },
-    {
-     "side": "日本",
-     "text": "フェルスタッペンはレースで余裕で勝つだろうという見方",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/c4d4ff02d86f5d259cff7096a2c7d1add0feb673/comments"
-    },
-    {
-     "side": "日本",
-     "text": "まずは予選を見てから判断したい、と冷静に構える声",
-     "src": "Yahoo!ニュース コメント欄",
-     "url": "https://news.yahoo.co.jp/articles/c4d4ff02d86f5d259cff7096a2c7d1add0feb673/comments"
-    }
-   ]
-  },
-  {
-   "id": "de-motorsporttotal-brundle-russell-verstappen-compliment",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ドライバー",
-   "teams": [
-    "mercedes",
-    "redbull"
-   ],
-   "topic": "russell-verstappen-vegas-clash",
-   "title": "ブランドル「ラッセルは攻撃を称賛と受け取れ」　フェルスタッペンとの舌戦",
-   "summary": "独モータースポーツ・トータルは、ラスベガスGPで衝突し口論にもなったフェルスタッペンとラッセルについて、元F1ドライバーのブランドルがスカイで語った見方を伝えた。ブランドルは、フェルスタッペンがラッセルを話題にすること自体が速い相手と認めている証拠で、ラッセルは称賛と受け止めてよいと話す。自身もF3時代にセナと接触を繰り返し、ベネトンではシューマッハのチームメートだったと振り返り、言葉だけでなく走りでも主張する姿勢は昔からあると語った。レッドブルのメキースは助言を拒み、毎日「1000％」で臨む姿勢が強さの一部だと述べた。",
-   "orig": "Brundle: Warum Russell die Attacke von Verstappen als Kompliment sehen sollte",
-   "url": "https://www.motorsport-total.com/formel-1/news/brundle-warum-russell-die-attacke-von-verstappen-als-kompliment-sehen-sollte-26112810",
-   "published": "2026-11-28T15:24:00+01:00",
-   "new": "ブランドルが、攻撃的な言動は強さの表れでありラッセルは称賛と受け取るべきだと語った。",
-   "before": "元ドライバーのブルデーらは、フェルスタッペンの姿勢を批判していた。"
-  },
-  {
-   "id": "de-motorsporttotal-v8-drs-pushtopass-2030",
-   "kind": "tech",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "テクニカル",
-   "topic": "overtake-aids-2030",
-   "title": "2030年のV8でDRSが復活か　FIAがプッシュ・トゥ・パスとの併用を検討",
-   "summary": "独モータースポーツ・トータルによると、FIAは2030年に導入するV8エンジンの規則に合わせ、DRSとプッシュ・トゥ・パスを組み合わせた追い抜き支援を検討している。FIAのトンバジスは「そうなるかもしれない」と認めつつ、「必ずそうなると言ったわけではない」と釘を刺した。次の規則では、2026年のストレートモードの区間は不要になる。電気出力は最大200kWで、うち100kWを通常用、100kWをプッシュ・トゥ・パス用とする案が初期段階にあり、インディカのようにレースごとの秒数を決める方式も候補だ。細部はシミュレーションで詰めており、DRSが必要かどうかも未定という。",
-   "orig": "Mit V8-Einführung: Das klassische DRS könnte Overtake-Modus wieder ersetzen",
-   "url": "https://www.motorsport-total.com/formel-1/news/mit-v8-einfuehrung-das-klassische-drs-koennte-overtake-modus-wieder-ersetzen-26112808",
-   "published": "2026-11-28T13:18:00+01:00"
-  },
-  {
-   "id": "it-motorionline-norris-qatar-quali-mercedes-other-category",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "予選",
-   "circuit": "lusail",
-   "teams": [
-    "mclaren",
-    "mercedes"
-   ],
-   "topic": "qatar-quali-mercedes-front-row",
-   "title": "ノリス「メルセデスは別カテゴリー」　カタール予選3番手でも収穫",
-   "summary": "モータリオンラインは、カタールGP予選で3番手に入ったマクラーレンのノリスの談話を伝えた。ノリスは3・4番手を占めたチームについて「良い仕事をした」と話し、メルセデスのドライバーたちは「速すぎた」と認めた。ポールのラッセルとは0.480秒差で、メルセデスの優位は0.4〜0.5秒ほどと見積もる。差が出たのは全開で走れる高速区間で、マクラーレンにはそれができなかったという。自身のラップは最後が堅実だったとしつつ、長いレースならチャンスはあるとも語った。",
-   "orig": "F1 GP Qatar | McLaren, Norris: \"Abbiamo fatto un buon lavoro, Mercedes in un'altra categoria\"",
-   "url": "https://f1grandprix.motorionline.com/f1-gp-qatar-mclaren-norris-buon-lavoro-mercedes-altra-categoria/",
-   "published": "2026-11-28T12:00:00+01:00"
-  },
-  {
-   "id": "it-motorionline-leclerc-qatar-quali-smooth-asphalt",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "予選",
-   "circuit": "lusail",
-   "teams": [
-    "ferrari",
-    "racingbulls"
-   ],
-   "topic": "ferrari-qatar-quali-flop",
-   "title": "ルクレール「根本的に何かがおかしい」　カタール予選7番手、ライバルはレーシングブルズ",
-   "summary": "モータリオンラインは、カタールGP予選で7番手だったフェラーリのルクレールの談話を伝えた。ポールのラッセルとは約1.3秒差で、9番手のハミルトンはその0.2秒後ろだった。ルクレールは非常に滑らかなロサイルの舗装が原因だとして「根本的に機能していないものがある」と話した。前を走る車とは差が大きすぎ、争う現実味はないとし、近いのは8番手と10番手のレーシングブルズだと語った。決勝は長いレースになり、予選順位を上回るペースはないとみている。",
-   "orig": "F1 GP Qatar | Disastro Ferrari, Leclerc in quarta fila: \"La nostra lotta è con la Racing Bulls\"",
-   "url": "https://f1grandprix.motorionline.com/leclerc-qatar-qualifiche-settimo-asfalto-liscio-ferrari-russell-pole/",
-   "published": "2026-11-28T12:00:00+01:00"
-  },
-  {
-   "id": "it-formula1it-ben-sulayem-qatar-brazil-safety-remark",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "カルチャー",
-   "circuit": "lusail",
-   "topic": "qatar-middle-east-safety",
-   "title": "FIA会長「ここの方が安全かブラジルか」　カタールで発言が波紋",
-   "summary": "フォーミュラ1・イットは、カタールGP予選のQ3後にFIAのベン・スレイエム会長がノリスとフェルスタッペンに「こことブラジルやメキシコ、どちらが安全か」と尋ねたと伝えた。ノリスは笑顔を見せ、近くにいたラッセルも同じような反応だったという。中東情勢をめぐり、カタールとアブダビの開催には疑問の声があった。会長は以前、子どもたちがUAEで問題なく暮らしていると語っていた。同誌によれば、記者や放送関係者の一部は現地入りを見送り、ファンはSNSで発言を批判した。",
-   "orig": "«È più sicuro qui o in Brasile?»: Ben Sulayem scatena la polemica in Qatar",
-   "url": "https://www.formula1.it/news/34295/1/e-piu-sicuro-qui-o-in-brasile-ben-sulayem-scatena-la-polemica-in-qatar",
-   "published": "2026-11-28T12:00:00+01:00",
-   "new": "FIA会長が予選後にドライバーへ、カタールとブラジルのどちらが安全かと尋ねた。",
-   "before": "開催側は安全性を強調し、絶対の保証はないと認めていた。"
-  },
-  {
-   "id": "de-motorsporttotal-audi-brembo-perforated-disc",
-   "kind": "tech",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "テクニカル",
-   "circuit": "lusail",
-   "teams": [
-    "audi",
-    "redbull"
-   ],
-   "topic": "brembo-perforated-disc",
-   "title": "アウディが新型ブレーキディスクを試す　ブレンボ製、盤面に丸い肉抜き",
-   "summary": "独モータースポーツ・トータルは、カタールのルサイルでアウディR26がフロントに付けた新型カーボンブレーキディスクの写真を伝えた。ブレンボがレッドブルとアウディと試している部品で、撮影したのはAG Galliのカメラマンだ。当初はレッドブルRB22に注目が集まっていたが、驚きはアウディ側から出た。盤面には貫通しない丸い肉抜きが放射状に並び、外周の冷却穴は従来の5列から6列になって小さくなった。記事は軽量化と表面温度の安定が狙いとみる。2026年車はダウンフォースが小さく最大制動Gは低いが、制動距離とペダルを踏む時間が延びたことが背景だと説明している。",
-   "orig": "Foto enthüllt geheime Bremsscheibe bei Red Bull & Audi",
-   "url": "https://www.motorsport-total.com/formel-1/news/foto-enthuellt-geheime-bremsscheibe-bei-red-bull-audi-26112806",
-   "published": "2026-11-28T10:44:00+01:00"
   }
  ]
 }
