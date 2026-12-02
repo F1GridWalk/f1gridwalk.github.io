@@ -1,7 +1,7 @@
 {
  "title": "DEEP GRID ルールブック",
  "dek": "F1の用語とルール、人物を、言葉を入れて引ける辞典。一言の説明から、規則の中身、今季の実例、肩書きまで。",
- "checked": "2026-11-27",
+ "checked": "2026-12-02",
  "cats": [
   "ペナルティ",
   "パワーユニット",
@@ -61,6 +61,10 @@
     {
      "t": "ハジャー、セパン予選3番手もPU部品交換の5グリッド降格で8番手スタート",
      "u": "/news/de-motorsport-total-hadjar-penalty-hope/"
+    },
+    {
+     "t": "アントネッリはラスベガスGPの予選で最速だったが、6基目の内燃機関交換で5グリッド降格となり、決勝は6番手から始める。",
+     "u": "/news/it-motorionline-antonelli-fastest-sixth/"
     }
    ],
    "see": [
@@ -72,11 +76,6 @@
      "name": "RacingNews365",
      "title": "George Russell to start Singapore GP from back of grid after fresh penalty（2026年10月6日、降格は決勝に適用しスプリントは対象外）",
      "url": "https://racingnews365.com/george-russell-to-start-singapore-gp-from-back-of-grid-after-fresh-penalty"
-    },
-    {
-     "name": "FIA",
-     "title": "2026 F1 Regulations Section B (Sporting) Issue 09（2026年10月1日）B2.5.4 b) iv（未消化の降格が12か月で15を超えると、予選で順位がついたほかの全員の後ろ）、v)（順位がつかず出走を認められた車はその後ろ）、B8.2.8（PU部品の追加は1回目10、以後5グリッド降格、累積）",
-     "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
     },
     {
      "name": "FIA",
@@ -92,10 +91,20 @@
      "name": "RacingNews365",
      "title": "Liam Lawson takes responsibility for 'critical error' after Racing Bulls fightback（2026年11月、PU部品交換でピットレーンからスタートし7位）",
      "url": "https://racingnews365.com/liam-lawson-takes-responsibility-for-critical-error-after-racing-bulls-fightback"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations – Section B Sporting（Issue 07、2026年6月25日）",
+     "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations Section B (Sporting) Issue 09（2026年10月1日）B1.9.4 b)（予選などでの違反の降格はその大会の決勝で消化し、スプリント予選での違反ならスプリントのグリッドに適用）、B1.9.5 h)（決勝やスプリントでの違反に、その後12か月の次のスプリントか決勝で何グリッドでも降格を科せる）",
+     "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
     }
    ],
-   "checked": "2026-11-20",
-   "rule": "スポーティングレギュレーション B1.9.4 b)（予選などでの違反の降格）、B1.9.5 h)（決勝やスプリントでの違反の降格）、B2.5.4 b) iv（降格の合計が15を超えたとき）、B8.2.8（PU部品を上限より多く使ったときの降格）（Issue 09 で確認）"
+   "checked": "2026-12-02",
+   "rule": "スポーティングレギュレーション B1.9.4 b)（予選などでの違反の降格）、B1.9.5 h)（決勝やスプリントでの違反の降格）、B2.5.4 b) iv（降格の合計が15を超えたとき）、B8.2.8（PU部品を上限より多く使ったときの降格）（B1.9.4・B1.9.5 は Issue 09、B2.5.4・B8.2.8 は Issue 07〈2026年6月25日版〉で確認）"
   },
   {
    "id": "pu-allocation",
@@ -123,11 +132,11 @@
    "short": "1人のドライバーが1シーズンに使えるパワーユニット部品の数の上限。超えるとグリッド降格。",
    "body": [
     "1人のドライバーが1シーズンに使えるパワーユニット（PU）の部品の数には、上限がある。2026年は、エンジン（ICE）4、ターボ（TC）4、排気系（EX）4、電気モーター（MGU-K）3、バッテリー（ES）3、制御電子機器（CE）3だ。新しいPUの年なので、どの部品も1つずつ多く認められた。FIAは、この数を2027年と2028年も変えないと説明している（RacingNews365）。",
-    "上限を超えると、その部品で初めて超えたときは10グリッド、同じ部品で2回目以降は1回ごとに5グリッドの降格になる。合計が15を超えると、最後尾からのスタートになる。2026年のシンガポールGPでは、メルセデスのラッセルが5つ目のICE、ターボ、排気系と4つ目のMGU-Kを入れ、10グリッドずつ40グリッドの降格を受けた（PlanetF1）。さらに予選中に4つ目のESとCEを入れて20グリッドが加わり、合計60グリッドになった。3台がピットレーンからスタートしたため、ラッセルはグリッドの19番目に並んだ（Motorsport.com）。",
+    "上限を超えると、その部品で初めて超えたときは10グリッド、同じ部品で2回目以降は1回ごとに5グリッドの降格になる。直近12か月に受けてまだ消化していない降格の合計が15を超えると、予選で順位がついたほかのドライバー全員の後ろからのスタートになる（→グリッド降格）。2026年のシンガポールGPでは、メルセデスのラッセルが5つ目のICE、ターボ、排気系と4つ目のMGU-Kを入れ、10グリッドずつ40グリッドの降格を受けた（PlanetF1）。さらに予選中に4つ目のESとCEを入れて20グリッドが加わり、合計60グリッドになった。3台がピットレーンからスタートしたため、ラッセルはグリッドの19番目に並んだ（Motorsport.com）。",
     "ドライバーが交代した場合、代役が使った部品も、元のドライバーの数に含まれる（今季のハジャーの例）。"
    ],
    "tool": "pu",
-   "rule": "スポーティングレギュレーション B8.2.2（部品ごとの基本の数）、B8.2.3（各部品1つずつの追加）（条文番号は Issue 09〈2026年10月1日版〉で確認）",
+   "rule": "スポーティングレギュレーション B8.2.2（部品ごとの基本の数）、B8.2.3（各部品1つずつの追加）、B8.2.8（上限を超えたときの降格）（条文番号は Issue 07〈2026年6月25日版〉で確認）",
    "examples": [
     {
      "t": "ハジャー、セパンで5グリッド降格（ローソンの代役出場分も算入）",
@@ -156,13 +165,17 @@
     {
      "t": "ラッセル、サンパウロGPで新しいICEを入れて5グリッド降格。今季2度目のエンジン交換",
      "u": "/news/en-therace-russell-five-place-penalty/"
+    },
+    {
+     "t": "ウィリアムズのサインツは、5基目のターボ交換で年間の使用上限を超え、ラスベガスGPで10グリッド降格となった。ピアストリもICE交換で4基の上限を超え、同じく10グリッド降格になる。",
+     "u": "/news/en-f1com-sainz-piastri-vegas-penalties/"
     }
    ],
    "see": [
     "grid-penalty",
     "aduo"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "RacingNews365",
@@ -193,6 +206,11 @@
      "name": "FIA",
      "title": "2026 F1 Regulations Section B Sporting (Issue 09, 2026-10-01)",
      "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations – Section B Sporting（Issue 07、2026年6月25日）",
+     "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
     }
    ]
   },
@@ -354,7 +372,7 @@
      "url": "https://www.flashscore.com/news/formula-one-rewrites-the-rule-on-shortened-races-as-new-implementations-revealed-for-2023/GCs4Uymg"
     }
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "rule": "総則（Section A）A2.2.1（決勝）、A2.2.2（スプリント）"
   },
   {
@@ -377,12 +395,12 @@
    ],
    "short": "とても暑くなると予想されるレースで、FIAが出す高温警告。ドライバーを冷やす装置が義務になる。",
    "body": [
-    "決勝やスプリントの間の「ヒートインデックス」（気温と湿度を合わせた体感の暑さ）が31.0℃を超えると予想されるときなどに、開始の24時間前までに宣言されることがある。",
+    "決勝やスプリントの間の「ヒートインデックス」（気温と湿度を合わせた体感の暑さ）が31.0℃を超えると予想されるときなどに、大会が始まる予定の24時間前に宣言されることがある。",
     "各車は、冷たい液体をドライバーの服に流す冷却装置を、使える状態で積まなければならない。宣言が出ると、ベストを使うかどうかに関係なく、全車の最低重量が増える（スプリントと決勝は5kg、練習、スプリント予選、予選は2kg）。ドライバーがベストを着けない場合は、装備の重さの差を補うため、コクピットに0.5kgの重りを積む。2023年のカタールGPで体調を崩すドライバーが相次いだことがきっかけ。",
     "2026年は、10月のシンガポールGPが今季4回目のヒートハザードの週末になった（The Race）。ベストを着るかどうかはドライバーが選べるため、ドライバーの意見は割れている。ハジャーは「タフであるべきものだから、禁止すべきだ」と話し、フェルスタッペンは自分には必要なく、管が動きのじゃまになると言う。ラッセルは、ラスベガスのような寒いレースを除けば毎週でも使いたいと話した。",
     "装置の性能にも課題がある。オコンは、自分のシステムは40分ほどで冷たさが切れ、あとは熱い液体が回るだけになると説明した（The Race）。ニュースでヒートハザードの宣言が出たら、全車の最低重量が増えることと、各ドライバーがベストを着るかどうかに注目すると、チームの考え方が見えてくる。"
    ],
-   "rule": "スポーティングレギュレーション B1.5.10",
+   "rule": "スポーティングレギュレーション B1.5.10（Issue 07 で確認）、技術規則 C4.1・C4.6（最低重量の増え方。Issue 17 で確認）",
    "examples": [
     {
      "t": "マレーシア復帰のF1、FIAが熱中症への警告を発令",
@@ -413,7 +431,7 @@
     "minimum-weight",
     "ballast"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "Crash.net",
@@ -449,6 +467,11 @@
      "name": "FIA",
      "title": "2026 F1 Regulations – Section C [Technical] Issue 17（2026年4月28日）",
      "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_17_-_2026-04-28.pdf"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations – Section B Sporting（Issue 07、2026年6月25日）",
+     "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
     }
    ]
   },
@@ -714,7 +737,7 @@
      "url": "https://www.williamsf1.com/articles/38efd2e4-0901-47c5-85c0-7e48011f4a4f/agreed-changes-to-2026-f1-regulations-to-debut-in-miami"
     }
    ],
-   "checked": "2026-11-20"
+   "checked": "2026-12-02"
   },
   {
    "id": "active-aero",
@@ -861,6 +884,10 @@
     {
      "t": "FIAが人為ミスを認める。シンガポールのSQ1で、赤旗のあとオーバーテイクモードが正しく戻らず、27秒だけ作動した",
      "u": "/news/es-motorsport-fia-human-error-sq1/"
+    },
+    {
+     "t": "アントネッリはラスベガスGPの最終盤、オーバーテイクモードを残そうと14コーナーで一度アクセルを戻したが、再加速で電力が回収されずに消費され、終盤の2位から4位に落ちて表彰台を逃した。",
+     "u": "/news/de-motorsporttotal-antonelli-lupfer-vegas/"
     }
    ],
    "see": [
@@ -884,7 +911,7 @@
      "url": "https://www.planetf1.com/news/singapore-grand-prix-2026-sprint-qualiffying-engine-issue"
     }
    ],
-   "checked": "2026-11-20"
+   "checked": "2026-12-02"
   },
   {
    "id": "degradation",
@@ -906,7 +933,7 @@
    ],
    "short": "タイヤが走るうちに性能を落としていくこと。",
    "body": [
-    "Autosportの説明では、デグラデーションは、温度がタイヤのゴム（コンパウンド）に与える影響のことだ。路面と触れてタイヤの表面がすり減っていく「摩耗」とは分けて考える。温度が上がりすぎるとゴムが早く崩れ、グリップが変わる。過熱したタイヤには、1周を走り切る前にブリスターが出ることもある。デグの出方で、1回ストップか複数回かが決まる。デグが大きいと、早めに新しいタイヤに替えるアンダーカットが効きやすい。",
+    "Autosportの説明では、デグラデーションは、温度がタイヤのゴム（コンパウンド）に与える影響のことだ。路面と触れてタイヤの表面がすり減っていく「摩耗」とは分けて考える。温度が上がりすぎるとゴムが早く崩れ、グリップが変わる。過熱したタイヤには、1周を走り切る前にブリスターが出ることもある。GPblogは、1回ストップか複数回かはデグの出方で決まり、デグが大きいと、早めに新しいタイヤに替えるアンダーカットが効きやすいと書いている。",
     "路面の温度も効く。Autosportによると、熱い路面ではデグが大きくなりやすく、冷えた路面ではタイヤが滑って摩耗が増えやすい。路面の粗さもコースごとに違い、目の粗さの違う紙やすりのような路面もある。",
     "2026年も、デグの大きさが作戦を左右した。6月のバルセロナでは、ピレリのベラ氏が、最大で0.2〜0.3秒という大きなデグの数字が出たと説明し、2ストップが最も有力で、3ストップもありうると見た（F1公式）。",
     "同じ車でも、気温と路面温度でデグの出方は大きく変わる。サンパウロGPを勝ったマクラーレンのステラ代表は、練習ではタイヤを過熱させがちだったが、決勝は練習よりずっと寒く、タイヤの温度を抑えられたと説明した。暑い条件のロングランでもっと安定させる必要があるとも話している（F1公式）。",
@@ -959,7 +986,7 @@
      "url": "https://www.autosport.com/f1/news/f1-tyre-saving-what-why-how-is-it-done/10535074/"
     }
    ],
-   "checked": "2026-11-20"
+   "checked": "2026-12-02"
   },
   {
    "id": "undercut",
@@ -1052,7 +1079,7 @@
      "note": "開幕2戦（オーストラリア、中国）のあとの記事で、新しい規則の始まりの2026年はタイヤの摩耗が小さく耐久性が高いと書いたこと（報道）"
     }
    ],
-   "checked": "2026-11-20"
+   "checked": "2026-12-02"
   },
   {
    "id": "red-flag",
@@ -1106,6 +1133,10 @@
     {
      "t": "セーフティカーで勝機を失ったと感じたフェルスタッペンは、その後の赤旗でタイヤを替えることができた。",
      "u": "/news/de-motorsporttotal-redbull-key-decision-mexico/"
+    },
+    {
+     "t": "カタールGPのFP2は2度の赤旗を受け、FIAがセッションを13分延長した。",
+     "u": "/news/en-planetf1-qatar-fp2-antonelli-ferrari-drama/"
     }
    ],
    "see": [
@@ -1134,10 +1165,15 @@
      "name": "FIA",
      "title": "2026 F1 Regulations – Section B Sporting (Issue 09, 2026-10-01)",
      "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations – Section B Sporting（Issue 07、2026年6月25日）",
+     "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
     }
    ],
-   "checked": "2026-11-20",
-   "rule": "スポーティングレギュレーション B5.14（中断の手順）、B5.15（再開の手順）"
+   "checked": "2026-12-02",
+   "rule": "スポーティングレギュレーション B5.14（中断の手順）、B5.15（再開の手順）（Issue 07〈2026年6月25日版〉で確認）"
   },
   {
    "id": "safety-car",
@@ -1277,10 +1313,15 @@
      "name": "GPFans",
      "title": "F1 shake up sees 'parc ferme disappear' but only in one scenario（2026年3月3日）",
      "url": "https://www.gpfans.com/en/f1-news/1077546/f1-2026-fia-parc-ferme-changes"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations – Section B Sporting（Issue 07、2026年6月25日）",
+     "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
     }
    ],
-   "rule": "スポーティングレギュレーション Issue 09：B3.5.1（期間）、B3.5.3（作業の制限とピットレーンスタート）、B1.5.11（雨の宣言（レインハザード）のときの作業）",
-   "checked": "2026-11-20"
+   "rule": "スポーティングレギュレーション：B3.5.1（期間）、B3.5.3（作業の制限とピットレーンスタート）、B1.5.11（雨の宣言（レインハザード）のときの作業）（Issue 07〈2026年6月25日版〉で確認）",
+   "checked": "2026-12-02"
   },
   {
    "id": "yellow-flag",
@@ -1306,7 +1347,7 @@
     "旗はコース脇のライトパネルにも表示され、意味は旗と同じだ。守ったかどうかは、スチュワードがデータで調べる。FIAの2026年のガイドラインでは、減速したことを示す責任はドライバー側にある。目安の一つは、旗が出ている区間を通る時間が、そのドライバーの前の周と比べて5%以上長いことだ（The Raceによる）。このガイドラインは規則そのものではなく、判断の目安だ。",
     "今季のバクーでは、予選Q3でサインツがノリスのコースオフで出た黄旗を無視したとして5グリッド降格を受けた。決勝ではボルトレートが、最初のセーフティカー明けの再スタート後、黄旗が振られている区間でペレスを抜き、10秒加算を受けた。このときはSCを示すボードと無線・ハンドルの表示が食い違っていたが、スチュワードは「振られた黄旗は、それだけで独立した指示だ」として、守らなければならないと判断した。"
    ],
-   "rule": "スポーティングレギュレーション B1.8.4（Issue 09で確認）／国際スポーティングコード付則H 2.5.5 b)（2026年版で確認）",
+   "rule": "スポーティングレギュレーション B1.8.4（Issue 07〈2026年6月25日版〉で確認）／国際スポーティングコード付則H 2.5.5 b)（2026年版で確認）",
    "examples": [
     {
      "t": "サインツ、バクー予選で黄旗を無視したとして5グリッド降格",
@@ -1333,13 +1374,8 @@
     "time-penalty",
     "grid-penalty"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
-    {
-     "name": "FIA",
-     "title": "国際スポーティングコード 付則H（2024年版）第2.5条 旗の合図",
-     "url": "https://www.fia.com/sites/default/files/appendix_h_2024_published_23.12.2024.pdf"
-    },
     {
      "name": "FPAK（FIA付則H 2026年版のポルトガル語・フランス語版）",
      "title": "Anexo H ao CDI 2026",
@@ -1384,6 +1420,11 @@
      "name": "FIA",
      "title": "国際スポーティングコード 付則H（2026年版、2026年6月23日公表）2.5.5 b) 黄旗",
      "url": "https://api.fia.com/system/files/documents/appendix_h_2026_published_23062026.pdf"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations – Section B Sporting（Issue 07、2026年6月25日）",
+     "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
     }
    ]
   },
@@ -1415,7 +1456,7 @@
     "ダブルイエローだけで事故を処理する場合もある。今季のバクー決勝の最終盤、ボッタスが15コーナーでクラッシュしたとき、FIAは低速コーナーで他車が避けて通れたため、SCやVSCは出さずにダブルイエローで対応できたと説明した。",
     "今季のメキシコシティGPでは、アルピーヌの2人が黄旗の違反で罰を受けた。コラピントは黄旗1本の区間で十分に減速しなかったとして10秒加算だった。ガスリーはダブルイエローの区間での違反で、ストップ＆ゴーペナルティに代わる30秒加算と、ペナルティポイント2点を受けた。ガスリーの罰が重くなったのはダブルイエローでの違反だったからだと、The Raceは伝えた。"
    ],
-   "rule": "スポーティングレギュレーション B1.8.4、B5.12（VSCを使う場面）",
+   "rule": "スポーティングレギュレーション B1.8.4（Issue 07〈2026年6月25日版〉で確認）、B5.12（VSCを使う場面、Issue 09 で確認）／国際スポーティングコード付則H 2.5.5 b)（2026年版で確認）",
    "examples": [
     {
      "t": "アルピーヌ、黄旗違反の2件のペナルティでメキシコGPの得点をすべて失う",
@@ -1429,23 +1470,8 @@
     "red-flag",
     "stewards"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
-    {
-     "name": "FIA",
-     "title": "2026 Formula 1 Regulations Section B Sporting（Issue 05）",
-     "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_05_-_2026-02-27.pdf"
-    },
-    {
-     "name": "StatsF1（FIA規則の転載）",
-     "title": "2026 F1 Sporting Regulations（Issue 06、2026年4月28日付）",
-     "url": "https://www.statsf1.com/reglement/sportif.pdf"
-    },
-    {
-     "name": "FIA",
-     "title": "国際スポーティングコード 付則H（2024年版）第2.5条 旗の合図",
-     "url": "https://www.fia.com/sites/default/files/appendix_h_2024_published_23.12.2024.pdf"
-    },
     {
      "name": "FIA",
      "title": "2026 Hungarian Grand Prix Race Director's Competition Notes",
@@ -1475,6 +1501,16 @@
      "name": "FIA",
      "title": "2026 F1 Regulations – Section B Sporting (Issue 09, 2026-10-01)",
      "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations – Section B Sporting（Issue 07、2026年6月25日）",
+     "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
+    },
+    {
+     "name": "FIA",
+     "title": "国際スポーティングコード 付則H（2026年版、2026年6月23日公表）2.5.5 b) 黄旗",
+     "url": "https://api.fia.com/system/files/documents/appendix_h_2026_published_23062026.pdf"
     }
    ]
   },
@@ -1502,19 +1538,15 @@
     "## 決勝と、フリー走行・予選での違い",
     "国際モータースポーツ競技規則の付則H（2026年版）は、青旗の意味を練習走行とレースで分けている。レースでは、周回遅れになりそうな車のドライバーが、後ろをミラーで十分に見ていないように見えるときに示すのがふつうだ。フリー走行や予選では、速い車がすぐ後ろにいて、抜こうとしているという知らせだ。ピット出口では、旗を振らずに止めたまま出す。スポーティングレギュレーションも、ピット出口の道に青旗か点滅する青いライト（または両方）を出して、ピットレーンを出る車に、コース上を車が来ていることを知らせると定めている。",
     "## 合図の出方と、譲るまでの目安",
-    "今のF1は、コース脇のライトパネルと、車内の表示で伝える。規則では、ライトパネルの表示も、FIAの標準ECUがハンドルの表示に出す合図も、旗と同じ意味を持つ。今季のハンガリーGPのレースディレクターのノートによると、速い車が3.0秒以内に近づくと事前の警告が出る。周回遅れになる車のチームが、ドライバーに知らせるためのものだ。1.2秒以内になると、ライトパネルに青い表示が出て、車内の青いライトとタイミングモニターのメッセージも出る。パネルではその車の番号が点滅する（RacingNews365）。いつまでに譲るかについて、付則Hは「できるだけ早い機会に」、ノートは「最初の機会に」と書く。英RacingNews365は、ライトパネルを3枚過ぎるまでに道を譲らなければならないと伝えた。英The Raceも、「最初の機会」はふつうはおよそ3回の青旗を過ぎることにあたると説明している。",
+    "今のF1は、コース脇のライトパネルと、車内の表示で伝える。規則では、コース脇のライトパネルの表示は、旗と同じ意味を持つ。今季のハンガリーGPのレースディレクターのノートによると、速い車が3.0秒以内に近づくと事前の警告が出る。周回遅れになる車のチームが、ドライバーに知らせるためのものだ。1.2秒以内になると、ライトパネルに青い表示が出て、車内の青いライトとタイミングモニターのメッセージも出る。パネルではその車の番号が点滅する（RacingNews365）。いつまでに譲るかについて、付則Hは「できるだけ早い機会に」、ノートは「最初の機会に」と書く。英RacingNews365は、ライトパネルを3枚過ぎるまでに道を譲らなければならないと伝えた。英The Raceも、「最初の機会」はふつうはおよそ3回の青旗を過ぎることにあたると説明している。",
     "## 無視したときの罰",
     "罰の重さは、FIAの2026年のペナルティ・ガイドラインに目安がある。決勝とスプリントで青旗やライトに従わなかったときは、5秒か10秒の加算、またはドライブスルーペナルティだ。ペナルティポイントはつかない。フリー走行と予選では、走行妨害と同じ目安を使うとされている。その目安は、フリー走行なら警告、予選なら3グリッド降格だ。危険な邪魔や、わざとと見られる邪魔なら、どちらも5グリッド降格になる（→予選での走行妨害（インピーディング））。どれも、ふつうの状況で科されてきた罰の目安で、実際の罰はスチュワードが決める。",
     "## 今季の例",
     "ハンガリーGPの決勝では、ベアマン（ハース）が、後ろから来たハジャー（レッドブル）に対する青旗を無視したとして、5秒加算を受けた（RacingNews365）。このレースではライトパネルが車番を出さず、青い表示だけが出る不具合があったと伝えられている（RacingNews365、Autosport）。ベアマンは、6周目から70周目まで「毎周」青旗が出ていて、「今回はただの青だった」と話し、どれが自分に向けたものか分からなかったと説明した（RacingNews365）。英The Raceは、車内の青いライトも働かなかったと書いた。",
     "シンガポールGPでは、青旗をめぐる不満が2つ伝えられた。57周目、2番手のルクレールはセクター2で周回遅れのペレスに追いついた。ペレスが道を譲ったのは5回目の青旗のあとで、この間にルクレールは首位のフェルスタッペンに対して約0.6秒を失った（GPblog）。一方、ペレスと争っていた周回遅れのアロンソは、青旗で首位のフェルスタッペンに道を譲った。そのフェルスタッペンが数コーナー先でピットに入ったため、アロンソは無線で「1周に0.1秒ずつ稼いでいるのに、2秒も失う」「彼が止まるって分からないのか？」と不満を述べた（RacingNews365）。"
    ],
-   "rule": "国際スポーティングコード付則H（2026年版）2.5.5 e)、スポーティングレギュレーション B1.6.3 e)（ピット出口の青旗・青いライト）、B1.8.4（ライトパネルとハンドルの表示）",
+   "rule": "国際スポーティングコード付則H（2026年版）2.5.5 e)、スポーティングレギュレーション B1.6.3 e)（ピット出口の青旗・青いライト）、B1.8.4（コース脇のライトパネルの表示）（スポーティングレギュレーションの条文番号は Issue 07〈2026年6月25日版〉で確認）",
    "examples": [
-    {
-     "t": "アメリカGPの36周目、周回遅れにされるサインツの後ろでアントネッリがロックアップ。サインツは「道を譲る側は簡単じゃない」と話した。",
-     "u": "/lens/sainz-blue-flags-20261030/"
-    },
     {
      "t": "アメリカGPで、周回遅れのサインツが青旗をめぐるアントネッリの不満に「周回遅れは簡単ではない」と反論",
      "u": "/news/en-planetf1-sainz-blue-flag-antonelli/"
@@ -1530,19 +1562,13 @@
     "drive-through",
     "race-director"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "FIA",
      "title": "国際スポーティングコード 付則H（2026年版、2026年6月23日公表）2.5.5 e) 青旗、2.5.3.3",
      "url": "https://api.fia.com/system/files/documents/appendix_h_2026_published_23062026.pdf",
      "note": "2026年の今の規則：練習走行とレースで意味が違うこと、レースでは周回遅れになりそうな車のドライバーがミラーを十分に見ていないように見えるときに示すこと、「できるだけ早い機会に」譲ること、ピット出口では止めたまま出すこと（2.5.5 e)）"
-    },
-    {
-     "name": "FIA",
-     "title": "2026 F1 Regulations – Section B [Sporting] – Issue 09（2026年10月1日）B1.6.3 e)、B1.8.4",
-     "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf",
-     "note": "ピット出口の道に青旗か点滅する青いライト（または両方）を出し、ピットレーンを出る車にコース上の車を知らせること（B1.6.3 e)）、ライトパネルとハンドルの表示が旗と同じ意味を持つこと（B1.8.4）"
     },
     {
      "name": "FIA",
@@ -1582,6 +1608,17 @@
      "name": "Autosport",
      "title": "How blue flag malfunction caused chaos in F1 Hungarian GP（2026年7月26日）",
      "url": "https://www.autosport.com/f1/news/how-blue-flag-malfunction-caused-chaos-in-f1-hungarian-gp/10842154/"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations – Section B [Sporting] – Issue 09（2026年10月1日）B1.6.3 e)、B1.8.4",
+     "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf",
+     "note": "ピット出口の道に青旗か点滅する青いライト（または両方）を出し、ピットレーンを出る車にコース上の車を知らせること（B1.6.3 e)）、コース脇のライトパネルの表示が旗と同じ意味を持つこと（B1.8.4）。条文の文言は Issue 07（2026年6月25日）で読んだもの"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations – Section B [Sporting] – Issue 07（2026年6月25日）B1.6.3 e)、B1.8.4",
+     "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
     }
    ]
   },
@@ -1620,7 +1657,7 @@
     "red-flag",
     "disqualification"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "FIA",
@@ -1689,7 +1726,7 @@
     "黒白旗を走り方の違反にも広く使うようになったのは、比較的新しい。2024年、FIAは国際スポーティングコード付則Hを改め、黒白旗をスポーツマンらしくない行為に限らず、繰り返せば罰になる行為への警告として1回だけ示すものにした。同じ年のオーストリアGPでは、フェルスタッペンがブレーキング中に何度も動き、終盤にノリスと接触した。FIAはあとで、フェルスタッペンに黒白旗を示すべきだったと認め、レースディレクターのヴィティヒ氏がイギリスGPのチームマネージャー会議で伝えた（Autosport）。",
     "黒白旗が出たドライバーは、次に同じ違反をすればペナルティになる。中継でレースコントロールのメッセージに黒白旗が出たら、そのドライバーがそこから先、縁石やコースの外側の使い方を控えめにするかどうかに注目したい。"
    ],
-   "rule": "国際スポーティングコード付則H 2.5.4.1 f)／スポーティングレギュレーション B1.8.6（トラックリミット）",
+   "rule": "国際スポーティングコード付則H 2.5.4.1 f)（2026年版で確認）／スポーティングレギュレーション B1.8.6（トラックリミット。Issue 09〈2026年10月1日版〉で確認）",
    "examples": [
     {
      "t": "FIAはオースティンで白線を広げた。決勝では3回の違反で黒白旗、4回目で5秒加算となる。",
@@ -1707,7 +1744,7 @@
     "time-penalty",
     "stewards"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "FIA",
@@ -1771,14 +1808,14 @@
     "旗を出すかどうかは、ふつうはコース側の責任者（競技長）が決め、スチュワードが決めることもある。危険かどうかの判断が、チームの考えと食い違うことがある。2022年のシンガポールGPでは、フロントウイングの翼端板が壊れたマグヌッセンに示され、本人とハースが「やりすぎだ」と反発した。同じ年には複数の場面で使われて議論になり、FIAは使用を減らす見通しだと報じられた。",
     "2022年は、ハースがレッドブルのペレスやアルピーヌのアロンソの壊れた車に抗議し、この旗の使い方が争点になった。Motorsport.comによると、その後FIAは、部品が壊れていてもチームはデータで安全を示せるとして、自動的に旗を出すことを控え、車を安全に保つ責任をチームに求める方向にした。ただし、壊れているのがはっきり見えるときは、すぐに問い合わせるという。規則そのものは変えていない。"
    ],
-   "rule": "国際スポーティングコード付則H 2.5.4.1 e)",
+   "rule": "国際スポーティングコード付則H 2.5.4.1 e)（2026年版で確認）",
    "examples": [],
    "see": [
     "black-flag",
     "black-white-flag",
     "stewards"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "FIA",
@@ -1842,17 +1879,17 @@
     "レースの距離は、原則として305kmを超える最も少ない周回数だ。スタートから2時間がたっても終わらないときは、2時間が過ぎた次の周で、トップの車にチェッカーが出る。赤旗の中断を含めても、全体で最長3時間とされている。",
     "チェッカーを受けた順位が、そのまま最終結果になるとは限らない。レース後にスチュワードの裁定でタイム加算などが決まると、順位が入れ替わる。今季のバクーでは、ボルトレートが10秒加算で13位から15位になった。",
     "チェッカーを出す時を間違えたときの扱いも決まっている。予定より早く出されたときは、先頭がその合図の前に最後にラインを越えた時点で終わったものとし、遅れたときは、本来出すべきだった時点で終わったものとする（B5.16.2）。2014年の中国GPでは、56周の予定のところチェッカーが1周早く出され、結果は54周目の時点で決まった。最後の周に17位に上がっていた小林可夢偉は、18位に戻された（Autosport）。",
-    "チェッカーのあと、各車はまっすぐパルクフェルメへ向かい、途中で物を受け取ったり助けを借りたりしてはいけない。優勝者は、安全で、表彰式を遅らせない範囲で喜びを表してよい（B5.16.3）。今季のイタリアGPは、アウディが控訴したため11月になっても結果が確定しておらず、FIAの国際控訴裁判所が11月25日にパリで審理する（The Race）。"
+    "チェッカーのあと、各車はまっすぐパルクフェルメへ向かい、途中で物を受け取ったり助けを借りたりしてはいけない。優勝者は、安全で、表彰式を遅らせない範囲で喜びを表してよい（B5.16.3）。今季のイタリアGPは、アウディが控訴したため、結果が11月まで確定しなかった。FIAの国際控訴裁判所は11月25日にパリで審理し（The Race）、控訴を受理したうえで退けて、スチュワードの裁定を支持した。角田裕毅の10位はそのまま確定した（PlanetF1）。"
    ],
-   "rule": "国際スポーティングコード付則H 2.5.4.1 c)／スポーティングレギュレーション B2.5.2、B2.5.3、B5.16.1〜B5.16.3",
+   "rule": "国際スポーティングコード付則H 2.5.4.1 c)（2026年版で確認）／スポーティングレギュレーション B2.5.2、B2.5.3（Issue 07〈2026年6月25日版〉で確認）、B5.16.1〜B5.16.3（Issue 09〈2026年10月1日版〉で確認）",
    "examples": [
     {
      "t": "バクー決勝後の裁定。ボルトレートは10秒加算で13位から15位に降格",
      "u": "/news/ja-f1data-baku-stewards-verdict/"
     },
     {
-     "t": "イタリアGPの結果は、アウディの抗議で11月になっても確定していない。国際控訴裁判所は25日に審理する。",
-     "u": "/news/nl-f1maximaal-italy-gp-result-audi-protest/"
+     "t": "FIAの国際控訴院がアウディの申し立てを退け、イタリアGPでの角田裕毅の10位が確定",
+     "u": "/news/en-planetf1-audi-tsunoda-monza-appeal-rejected/"
     }
    ],
    "see": [
@@ -1864,7 +1901,7 @@
     "right-of-review",
     "winner-celebration"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "FIA",
@@ -1905,6 +1942,11 @@
      "name": "The Race",
      "title": "Hearing set for Audi appeal against rival",
      "url": "https://www.the-race.com/formula-1/audi-appeal-f1-italian-gp-yuki-tsunoda/"
+    },
+    {
+     "name": "PlanetF1",
+     "title": "FIA confirms final decision as Audi F1 team loses Yuki Tsunoda appeal（2026年11月27日）",
+     "url": "https://www.planetf1.com/news/fia-audi-yuki-tsunoda-appeal"
     }
    ]
   },
@@ -1936,8 +1978,9 @@
     "ドライバーは、コースを分けたマーシャルセクターごとと2本のセーフティカーラインで、FIAのECU（電子制御ユニット）が決めた最低タイムより遅く走らなければならない。ライトパネルが緑に変わるときも同じだ。走りながら、その目標との差（デルタ）が知らされる。守れなかった車には罰が出る。今季のカナダGPでは、ボルトレートがデルタを超えたとして5秒加算を受けた。",
     "終わるときは「VSC ENDING」のメッセージが送られ、その10〜15秒後にライトパネルのVSCが緑に変わって、通常のレースに戻る。緑のライトは30秒後に消える。VSCの間に走った周も、レースの周回に数える。",
     "## VSC中のピットストップ",
-    "VSC中でもピットインはできる。ただし、規則ではタイヤを交換するときに限られる。ピット入口を過ぎる前にVSCが出た車は、ピットストップの損失が小さくなる。今季のスペインGP（マドリード）では、トップのノリスがVSC導入の直前にピット入口を過ぎていて、先にピットに入れなかった。後ろのアントネッリやフェルスタッペンはVSC中に入り、ノリスは3位になった。ノリスは不公平だと不満を述べ、マクラーレンのステラ代表は、FIAの諮問委員会で議題になり得ると話した。F1 Oversteerは9月22日、英BBCの報道として、VSCの規則の見直しがFIAの諮問委員会とF1コミッションで話し合われたが、意見はまとまらず、すぐに規則が変わる見込みはないと伝えた。",
-    "損失が小さくなるのは、コースに残った車が遅いペースで走っているあいだに、ピットを済ませられるからだ。それでも、抜きにくいコースで順位を守りたいときや、もう一度VSCが出るのを待つときは、入らずにコースに残る（→ステイアウト）のが正しい時もある。その分かれ目は、DEEP GRID #11「VSCで『入らない』のが正しい時はあるのか」でくわしく書いた（下の実例から読める）。"
+    "VSC中でもピットインはできる。ただし、規則ではタイヤを交換するときに限られる。ピット入口を過ぎる前にVSCが出た車は、ピットストップの損失が小さくなる。今季のスペインGP（マドリード）では、トップのノリスがVSC導入の直前にピット入口を過ぎていて、先にピットに入れなかった。後ろのアントネッリやフェルスタッペンはVSC中に入り、ノリスは3位になった。ノリスは不公平だと不満を述べ、マクラーレンのステラ代表は、FIAの諮問委員会で議題になり得ると話した。英The Raceは9月16日、この問題はスポーティング諮問委員会の次の会合の議題にほぼ確実に入るが、意見は分かれうるとし、VSCの規則の完全な解決策は見つからないかもしれないと伝えた。",
+    "カタールGPでは、11周目にデブリでVSCが出て、メルセデスは2台を同じ周に続けてピットに入れた（F1公式サイト）。",
+    "損失が小さくなるのは、コースに残った車が遅いペースで走っているあいだに、ピットを済ませられるからだ。それでも、抜きにくいコースで順位を守りたいときや、もう一度VSCが出るのを待つときは、入らずにコースに残る（→ステイアウト）のが正しい時もある。"
    ],
    "rule": "スポーティングレギュレーション B5.12.1〜B5.12.5（バーチャルセーフティカー）、B5.13（セーフティカー）（条文番号は Issue 09〈2026年10月1日版〉で確認）",
    "examples": [
@@ -1956,6 +1999,10 @@
     {
      "t": "アメリカGP、ハミルトンはボッタスの停止で出たVSCで2回目のピットが裏目に出て、表彰台に届かず",
      "u": "/news/it-fanpage-antonelli-wins-title-postponed/"
+    },
+    {
+     "t": "カタールGP、11周目のVSCでメルセデスは2台を同時にピットへ入れた。アントネッリが今季10勝目、ラッセルはマシン損傷で2位",
+     "u": "/news/en-formula1-qatar-race-report-antonelli-win/"
     }
    ],
    "see": [
@@ -2054,12 +2101,6 @@
      "note": "VSCでは決められたタイムより遅く走る（プラスのデルタを保つ）必要があり、守れているかをレースコントロールが走行中に伝えること"
     },
     {
-     "name": "F1 Oversteer",
-     "title": "F1 teams disagree on VSC rule changes in FIA meeting after Lando Norris' 'unfair' criticism（2026年9月22日）",
-     "url": "https://www.f1oversteer.com/news/f1-teams-disagree-on-vsc-rule-changes-in-fia-meeting-after-lando-norris-unfair-criticism/",
-     "note": "BBCの報道として、VSCの規則の見直しがFIAの諮問委員会とF1コミッションで話し合われたが意見がまとまらず、すぐの変更は見込まれないこと（報道）"
-    },
-    {
      "name": "Formula1.com",
      "title": "'A painful lesson': Hamilton apologises as he takes responsibility for strategy gamble in Singapore（2026年10月11日）",
      "url": "https://www.formula1.com/en/latest/article/a-painful-lesson-hamilton-apologises-as-he-takes-responsibility-for-strategy-gamble-in-singapore.6NUbQvdet1DQa5ElDtonw1",
@@ -2070,9 +2111,19 @@
      "title": "No regrets from Ferrari drivers after staying out during VSC（2026年3月8日）",
      "url": "https://racer.com/2026/03/08/no-regrets-from-ferrari-drivers-after-staying-out-during-vsc",
      "note": "残る理由の例：2026年オーストラリアGPで、ルクレールがこのレースでVSCがもう一度出る見込みが高いと見て、次を待ったこと"
+    },
+    {
+     "name": "The Race",
+     "title": "F1's huge dilemma over VSC lottery rule（2026年9月16日）",
+     "url": "https://www.the-race.com/formula-1/f1-virtual-safety-car-rule-lando-norris-no-easy-fix/"
+    },
+    {
+     "name": "Formula1.com",
+     "title": "Antonelli wins Qatar Grand Prix as car damage denies Mercedes team mate Russell a shot at victory（2026年11月29日）",
+     "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
     }
    ],
-   "checked": "2026-11-20"
+   "checked": "2026-12-02"
   },
   {
    "id": "stewards",
@@ -2101,7 +2152,7 @@
     "2026年は、国際スポーティングコードの改定で、スチュワードが「決定のときになかった重要な新しい事実」を見つけたとき、自分たちの判断で裁定を見直せるようになった。それまでは、見直しは当事者などの請求（対象の競技会の終了から96時間以内）によるものだけだった。また、FIAは2026年3月にペナルティとドライビング基準のガイドラインを公表した。ペナルティポイントは、危険・無謀な行為や、衝突につながる故意の行為、スポーツマンらしくない行為に限って付ける。12か月で12点になると、出場停止になる。",
     "2026年11月、FIAは2027年からF1に専任のスチュワードを置くと決めた。最初は少人数で始め、2028年に規模を広げ、いずれは12〜15人をそろえる計画だ。当面は、専任と非常勤のスチュワードを組み合わせて使う（The Race）。"
    ],
-   "rule": "スポーティングレギュレーション B1.3.1 a)、B1.3.2 a)、B1.9（Issue 09 で確認）／国際スポーティングコード 14条（再審査。14.1.2 スチュワード自身の見直し、14.4.1 期限）（2026年版）",
+   "rule": "スポーティングレギュレーション B1.3.1 a)、B1.3.2 a)（Issue 07〈2026年6月25日版〉で確認）、B1.9（Issue 09 で確認）／国際スポーティングコード 14条（再審査。14.1.2 スチュワード自身の見直し、14.4.1 期限）（2026年版）",
    "examples": [
     {
      "t": "バクー決勝後の裁定。ハジャーとサインツは警告、ボルトレートは10秒加算",
@@ -2114,6 +2165,10 @@
     {
      "t": "コラピント、10秒加算をリタイアで消化できず、次戦で5グリッド降格",
      "u": "/news/es-infobae-colapinto-penalty/"
+    },
+    {
+     "t": "カタールGP予選でボルトレートを妨害したハースのカマラに3グリッド降格。スチュワードは「不必要な妨害の明白な例」と判断",
+     "u": "/news/pt-gp-camara-grid-penalty-bortoleto-block/"
     }
    ],
    "see": [
@@ -2124,7 +2179,7 @@
     "black-flag",
     "safety-car"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "FIA",
@@ -2216,7 +2271,7 @@
     "## 白線が基準になるまで",
     "「白線で決める」という基準は、2022年にレースディレクターが明確にした。2023年のオーストリアGPでは、決勝で違反の疑いが1,200件を超えた。2024年のオーストリアでは、9・10コーナーの出口に狭い砂利帯を置き、はみ出しにくくする対策が取られた。",
     "## 回数に数えないこともある",
-    "2026年のガイドラインでは、衝突を避けようとしたとき、明らかにコントロールを失ったとき、他車に押し出されたとスチュワードが認めたときなどは、違反の回数に数えるかどうかをスチュワードが判断できる。追い越しの途中でコースの外に出ても、はっきりした利益がなければ、数えないことができる（Pit Debrief、The Raceによる）。今季のシンガポールGPでは、アントネッリが決勝で4周分のタイムを取り消された。しかし、4回目とされた7コーナーの違反は、ブレーキの不具合が正当な理由とスチュワードに認められて数えられず、5秒加算を免れた（The Race、Motorsport-Total.com）。"
+    "2026年のガイドラインでは、衝突を避けようとしたとき、明らかにコントロールを失ったとき、他車に押し出されたとスチュワードが認めたときなどは、違反の回数に数えるかどうかをスチュワードが判断できる。追い越しの途中でコースの外に出ても、はっきりした利益がなければ、数えないことができる（FIAのドライビング基準ガイドライン、The Race）。今季のシンガポールGPでは、アントネッリが決勝で4周分のタイムを取り消された。しかし、4回目とされた7コーナーの違反は、ブレーキの不具合が正当な理由とスチュワードに認められて数えられず、5秒加算を免れた（The Race、Motorsport-Total.com）。"
    ],
    "rule": "スポーティングレギュレーション（2026年 Issue 09）B1.8.6",
    "examples": [
@@ -2343,12 +2398,6 @@
      "note": "2023年オーストリアGP決勝で違反の疑いが1,200件超、2024年に9・10コーナー出口へ狭い砂利帯を置いたこと"
     },
     {
-     "name": "Pit Debrief",
-     "title": "FIA shares tweaks to F1 2026 driver guidelines after Qatar meet（2026年3月6日）",
-     "url": "https://www.pitdebrief.com/post/fia-shares-tweaks-to-f1-2026-driver-guidelines-after-qatar-meet/",
-     "note": "2026年のガイドライン：衝突を避けたとき、明らかにコントロールを失ったとき、押し出されたとき、利益のない追い抜きの途中などは、回数に数えないことができる"
-    },
-    {
      "name": "The Race",
      "title": "F1 changes penalty and racing rules for 2026（2026年3月6日）",
      "url": "https://www.the-race.com/formula-1/f1-2026-penalty-driving-guidelines-changes/",
@@ -2380,9 +2429,15 @@
      "name": "Crónica",
      "title": "La FIA inaugura un centro de operaciones remotas para control de las carreras de F1（2026年10月21日）",
      "url": "https://www.cronica.com.mx/deportes/2026/10/21/la-fia-inaugura-un-centro-de-operaciones-remotas-para-control-de-las-carreras-de-f1/"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 Formula 1: Driving Standards Guidelines（v01、2026年2月26日）D トラックリミット",
+     "url": "https://www.fia.com/sites/default/files/2026_f1_driving_standards_guidelines.pdf",
+     "note": "決勝・スプリントで回数に数えない例外：明らかなコントロール喪失、衝突の回避、他車に押し出されたとスチュワードが判断したとき、はっきりした利益がないときのスチュワードの裁量"
     }
    ],
-   "checked": "2026-11-20"
+   "checked": "2026-12-02"
   },
   {
    "id": "qualifying",
@@ -2411,7 +2466,7 @@
     "2025年までは20台で、Q1とQ2で落ちるのは5台ずつだった。Q3の長さも12分間だった。2026年はキャデラックが11チーム目として加わって22台になり、これに合わせて脱落する台数が6台に、Q3が13分間に変わった。",
     "予選のエネルギー回生（充電）の上限は、2026年5月のマイアミGPから、大会によって8MJから7MJまで下げられるようになった。一律の引き下げではなく、マイアミの予選は8MJのままだった（PlanetF1）。予選が始まるとマシンの設定は基本的に変えられない（パルクフェルメ）。Q1で極端に遅いと決勝に出られなくなることもある（107%ルール）。"
    ],
-   "rule": "B2.4.2",
+   "rule": "スポーティングレギュレーション B2.4.2（Issue 07〈2026年6月25日版〉で確認）",
    "examples": [
     {
      "t": "バクー予選：ランキング首位のアントネッリはQ1でクラッシュし、決勝は16番手から。",
@@ -2428,6 +2483,10 @@
     {
      "t": "ヒュルケンベルグ、0.028秒差でQ3を逃す　ローソン失格で10番手に繰り上がり",
      "u": "/news/de-motorsportmagazin-huelkenberg-q3-miss/"
+    },
+    {
+     "t": "カタールGP予選はラッセルがポール、アントネッリが2番手でメルセデスが最前列",
+     "u": "/news/it-formula1it-qatar-quali-russell-pole/"
     }
    ],
    "see": [
@@ -2437,7 +2496,7 @@
     "parc-ferme",
     "grid-penalty"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "FIA",
@@ -2574,7 +2633,7 @@
     "2026年のスプリントは6戦で、中国、マイアミ、カナダ、イギリス、オランダ、シンガポール。10月10日のシンガポールが、今季最後のスプリントだった。雨でスタートが約30分遅れ、予定の21周は20周になった。1周目に首位のラッセルがクラッシュしてセーフティカーが出て、最後はピアストリまで9台がリタイアした。勝ったのはフェルスタッペンだ（PlanetF1）。",
     "9月に発表された2027年のカレンダーでは、スプリントが6戦から10戦に増える。F1公式サイトは、形式の成功と強い要望を理由に挙げている。開くのは、バーレーン、オーストラリア、日本、モナコ、アブダビ、カナダ、イギリス、イタリア（モンツァ）、ブラジル（サンパウロ）、カタールだ。"
    ],
-   "rule": "スポーティングレギュレーション B2.3.2（距離。Issue 09で確認）",
+   "rule": "スポーティングレギュレーション B2.3.2（距離。Issue 07〈2026年6月25日版〉で確認）",
    "examples": [
     {
      "t": "フェルスタッペン、シンガポールのスプリントを制す。リタイア数はスプリントの記録に",
@@ -2590,7 +2649,7 @@
     "points-system",
     "qualifying"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "Red Bull",
@@ -2653,7 +2712,7 @@
     "そのシンガポールでは、SQ1の赤旗のあと、レースコントロールの人為ミスでオーバーテイクモードが使えない状態になった。FIAは、再開後に27秒間だけ有効にしたあと、また無効になったと説明し、一部の車の性能に影響したと認めた。SQ2とSQ3には影響がなかったという（PlanetF1）。",
     "スプリント予選は区切りが短く、SQ3は8分しかない。赤旗や黄旗が出ると取り返す時間がほとんどないので、いつコースに出るかの判断が順位を大きく左右する。"
    ],
-   "rule": "スポーティングレギュレーション B2.2.1、B2.2.2（スプリント予選の時間と脱落）、B6.3.9 a（タイヤ）",
+   "rule": "スポーティングレギュレーション B2.2.1、B2.2.2（スプリント予選の時間と脱落）、B6.3.9 a（タイヤ）（Issue 07〈2026年6月25日版〉で確認）",
    "examples": [
     {
      "t": "シンガポールのスプリント予選はフェルスタッペンがポール、アントネッリは期待外れの7番手",
@@ -2679,7 +2738,7 @@
     "red-flag",
     "overtake-mode"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "FIA",
@@ -2690,11 +2749,6 @@
      "name": "FIA",
      "title": "2026 F1 Regulations – Section B Sporting (Issue 05, 2026-02-27)",
      "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_05_-_2026-02-27.pdf"
-    },
-    {
-     "name": "Formula 1",
-     "title": "The beginner's guide to the F1 Sprint",
-     "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-print.55yJBEiF7vYkZEwSV9lZJ9"
     },
     {
      "name": "Sports Digest",
@@ -2710,11 +2764,6 @@
      "name": "GPFans",
      "title": "F1 Qualifying explained: The new rules for 2026",
      "url": "https://www.gpfans.com/en/f1-news/1076792/f1-qualifying-rules"
-    },
-    {
-     "name": "FIA",
-     "title": "2026 F1 Regulations Section B Sporting (Issue 09, 2026-10-01)",
-     "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
     },
     {
      "name": "Pirelli",
@@ -2735,6 +2784,11 @@
      "name": "PlanetF1",
      "title": "FIA issues statement after 'human error' sparks Singapore GP qualifying issue",
      "url": "https://www.planetf1.com/news/singapore-grand-prix-2026-sprint-qualiffying-engine-issue"
+    },
+    {
+     "name": "Formula 1",
+     "title": "The beginner's guide to the F1 Sprint",
+     "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-sprint.55yJBEiF7vYkZEwSV9lZJ9"
     }
    ]
   },
@@ -2758,15 +2812,15 @@
     "予選最速",
     "ポール獲得"
    ],
-   "short": "決勝のスタートグリッドの一番前の位置。ふつうは予選Q3の最速者が得るが、グリッド降格で別の人に移ることがある。",
+   "short": "決勝のスタートグリッドの一番前の位置。ふつうは予選Q3の最速者が得るが、そのドライバーがグリッド降格を受けると、繰り上がって1番手から出るドライバーのものになる。",
    "body": [
     "ポールポジション（ポール）は、決勝のスタートグリッドの1番手の位置だ。ふつうは予選のQ3でいちばん速いタイムを出したドライバーが得る。規則の文書でも、ポールポジションはグリッドの位置を指す言葉として使われ、フォーメーションラップはポールポジションのドライバーを先頭に始まる（B5.6.1）。ポールそのものにポイントはない。",
     "規則では、予選Q3に進んだ10人に1〜10番手が割り当てられ、Q3のベストタイムが最も速い人が1番手になる。同じタイムが並んだときは、先にそのタイムを出した人が上になる（B2.4.3 a）。",
     "グリッド降格などの罰があるときは、並び順が入れ替わる。規則では、空のグリッドに順に位置を割り当てる。降格のあるドライバーには予選の順位に降格の数を足した仮の位置を与え、罰のないドライバーが残りの位置を予選の順に埋め、空いた位置があれば降格のあるドライバーを前に詰める（B2.5.4 b）。最終のスタートグリッドは、フォーメーションラップの1時間前に発表される（B2.5.4 c）。",
-    "このため、予選最速とグリッドの1番手が分かれることがある。2026年のラスベガスGPでは、アントネッリ（メルセデス）が予選で最速の1分33秒893を出し、2番手のフェルスタッペンに0.258秒差をつけたが、パワーユニットの交換による5グリッド降格で6番手からのスタートになった。F1公式は予選の記事の見出しで、フェルスタッペンがポールを「受け継ぐ」と書き、決勝の記事でもフェルスタッペンはポールポジションから出たと書いた。フロントロウの2番手はラッセルだった。",
+    "このため、予選最速とグリッドの1番手が分かれることがある。2026年のラスベガスGPでは、アントネッリ（メルセデス）が予選で最速の1分33秒893を出し、2番手のフェルスタッペンに0.258秒差をつけたが、パワーユニットの交換による5グリッド降格で6番手からのスタートになった。F1公式は予選の記事の見出しで、フェルスタッペンがポールを「受け継ぐ」と書き、決勝の記事でもフェルスタッペンはポールポジションから出たと書いた。フロントロウの2番手はラッセルだった。F1公式サイトの記録でも、このポールはフェルスタッペンに数えられている。フェルスタッペンの2026年のポールは3回、通算51回で（F1公式サイト）、シンガポールGPが通算50回目だった（F1公式サイト）。今季の1回目はセパンで開いたバーレーンGPで（RacingNews365）、シンガポールGPのあとにフェルスタッペンが1番手から出たのはラスベガスGPだけだ。アメリカ、メキシコシティ、サンパウロ、カタールのポールは、ほかのドライバーだった（F1公式サイト、Crash.net）。",
     "グリッドでポールが置かれる側（コースの右か左か）は、サーキットごとに決まっている。2026年にマレーシアのセパンで行うバーレーンGPでは、ポールが通常と逆の左側に描かれていた。水曜のコース下見でチームが気づき、木曜に塗り直された。セパンのポールは伝統的に右側だ。",
     "ポールから優勝することを「ポール・トゥ・ウィン」と呼ぶ。",
-    "ポールは大きな有利だが、勝ちを約束するものではない。今季のメキシコシティGPでポールから出たハミルトンは、1周目にルクレールと争って2台ともコースの外に出て、レースはフェルスタッペンが勝った（Crash.net、F1公式）。一方、サンパウロGPでは、雨の予選でポールを取ったノリスが優勝し、21番手から出たフェルスタッペンが2位に入った（Crash.net）。"
+    "ポールは大きな有利だが、勝ちを約束するものではない。今季のメキシコシティGPでポールから出たハミルトンは、1周目にルクレールと争って2台ともコースの外に出て、レースはフェルスタッペンが勝った（Crash.net、F1公式）。一方、サンパウロGPでは、雨の予選でポールを取ったノリスが優勝し、21番手から出たフェルスタッペンが2位に入った（Crash.net）。カタールGPでは、ポールから首位を走ったラッセルがデブリで車を傷めて2位に終わり、2番手から出たアントネッリが勝った（F1公式サイト）。"
    ],
    "examples": [
     {
@@ -2792,6 +2846,14 @@
     {
      "t": "ラスベガスGPの公式ポールはフェルスタッペン。予選最速のアントネッリは新エンジンで5グリッド降格になった。",
      "u": "/news/nl-f1maximaal-red-bull-pole-mekies/"
+    },
+    {
+     "t": "ラスベガスGP予選で最速のアントネッリが降格ペナルティでポールを失い、フェルスタッペンが繰り上がりで先頭、ラッセルが2番手になった（AS紙）。",
+     "u": "/news/es-as-antonelli-rebufo-pole-verstappen/"
+    },
+    {
+     "t": "カタールGP予選でラッセルがポールを取り、アントネッリが2番手。メルセデスが最前列を占めた。",
+     "u": "/news/it-formula1it-qatar-quali-russell-pole/"
     }
    ],
    "see": [
@@ -2802,7 +2864,7 @@
     "pole-to-win",
     "grand-slam"
    ],
-   "checked": "2026-11-27",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "The Race",
@@ -2848,9 +2910,34 @@
      "name": "FIA",
      "title": "2026 F1 Regulations – Section B Sporting (Issue 07, 2026-06-25)",
      "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Max Verstappen（ドライバーページ。2026年のGPのポール3回、通算51回）",
+     "url": "https://formula1.com/en/drivers/max-verstappen"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "The F1 drivers with 50 pole positions or more as Verstappen joins the club（2026年10月10日、シンガポールで通算50回目）",
+     "url": "https://www.formula1.com/en/latest/article/the-f1-drivers-with-50-pole-positions-or-more-as-verstappen-joins-the-club.7yYHrMHRlBIX609WQwlJ8g"
+    },
+    {
+     "name": "RacingNews365",
+     "title": "Max Verstappen ends F1 pole drought in Sepang showdown with Lewis Hamilton",
+     "url": "https://racingnews365.com/max-verstappen-ends-f1-pole-drought-in-sepang-showdown-with-lewis-hamilton"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Antonelli wins Qatar Grand Prix as car damage denies Mercedes team mate Russell a shot at victory（2026年11月29日、今季10勝目、ラッセルはポールから）",
+     "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Antonelli seizes pole position ahead of Verstappen in Qualifying at the United States GP",
+     "url": "https://www.formula1.com/en/latest/article/antonelli-seizes-pole-position-ahead-of-verstappen-in-qualifying-at-the-united-states-gp.4xdH4w09GhNDOJdknowRAk"
     }
    ],
-   "rule": "スポーティングレギュレーション B2.4.3 a（予選の結果による決勝の並び）、B2.5.4 b（罰があるときの並び）、B2.5.4 c（スターティンググリッドの発表）、B5.6.1（フォーメーションラップはポールポジションのドライバーが先頭）（Issue 09 の PDF は開けず、Issue 07 で確認）"
+   "rule": "スポーティングレギュレーション B2.4.3 a（予選の結果による決勝の並び）、B2.5.4 b（罰があるときの並び）、B2.5.4 c（スターティンググリッドの発表）、B5.6.1（フォーメーションラップはポールポジションのドライバーが先頭）（Issue 07 で確認）"
   },
   {
    "id": "points-system",
@@ -2886,6 +2973,10 @@
     {
      "t": "アントネッリのメキシコ戴冠条件　9位以内なら確定、同点なら勝利数で上",
      "u": "/news/en-planetf1-antonelli-title-scenarios/"
+    },
+    {
+     "t": "カタールGP、アントネッリはラッセルに勝利を譲るべきかと無線で尋ねたが、メルセデスは順位を保つよう指示した。仮に勝っても獲得は7点差だった",
+     "u": "/news/de-motorsporttotal-antonelli-offered-russell-win-qatar/"
     }
    ],
    "see": [
@@ -2894,17 +2985,12 @@
     "short-race-points",
     "sprint"
    ],
-   "checked": "2026-11-20",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "RacingNews365",
      "title": "F1 points system",
      "url": "https://racingnews365.com/f1-points-system"
-    },
-    {
-     "name": "Formula 1",
-     "title": "The beginner's guide to the F1 Sprint",
-     "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-print.55yJBEiF7vYkZEwSV9lZJ9"
     },
     {
      "name": "Motor Sport Magazine",
@@ -2925,6 +3011,11 @@
      "name": "ESPN",
      "title": "F1 points system explained: How many points do drivers get for a race and sprint, and why?（2026年8月13日）",
      "url": "https://africa.espn.com/f1/story/_/id/49582865/how-many-points-do-drivers-get-race-sprint-why"
+    },
+    {
+     "name": "Formula 1",
+     "title": "The beginner's guide to the F1 Sprint",
+     "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-sprint.55yJBEiF7vYkZEwSV9lZJ9"
     }
    ],
    "rule": "Section A（一般規定）A2.1.4b、A2.2.1、A2.2.2（Issue 02〈2026年2月27日版〉で確認）"
@@ -13472,7 +13563,7 @@
     }
    ],
    "cat": "サーキットと歴史",
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   {
    "id": "traction-control-ban",
@@ -16269,7 +16360,7 @@
     "eleventh-team",
     "concorde-agreement"
    ],
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "FIA",
@@ -17376,7 +17467,10 @@
     "## 2026年のメルセデス",
     "2026年は11チームで争う。メルセデスは、11月8日の第20戦サンパウロGPで、予定の3戦を残して王座を決めた（TSN、The Race）。雨の中で始まり、雨の中で終わったレースで（ロイター）、ラッセルが4位、アントネッリが5位に入り、22点を取った。フェラーリは、ルクレールが8位、ハミルトンが9位で6点だった（F1公式の結果、FIAの正式結果）。",
     "サンパウロGPの終了時点の点は、メルセデス652点、フェラーリ510点、レッドブル415点、マクラーレン398点だ（F1公式サイト）。差は142点で、残り3戦でチームが取れる最大の129点（43点×3戦）より大きい。残りのラスベガス、カタール、アブダビにスプリントはない（FIA）。",
-    "メルセデスのコンストラクターズ王座は2021年以来で、9回目だ。これでウィリアムズの9回に並んだ（F1公式サイト）。回数は、フェラーリの16回が最も多く、マクラーレンの10回、メルセデスとウィリアムズの9回、ロータスの7回、レッドブルの6回と続く。マクラーレンは、2025年のシンガポールGPで、6戦を残して10回目を決めた（マクラーレン公式）。2025年の最終ポイントは、マクラーレン833点、メルセデス469点、レッドブル451点だった（F1公式サイト）。"
+    "メルセデスのコンストラクターズ王座は2021年以来で、9回目だ。これでウィリアムズの9回に並んだ（F1公式サイト）。回数は、フェラーリの16回が最も多く、マクラーレンの10回、メルセデスとウィリアムズの9回、ロータスの7回、レッドブルの6回と続く。マクラーレンは、2025年のシンガポールGPで、6戦を残して10回目を決めた（マクラーレン公式）。2025年の最終ポイントは、マクラーレン833点、メルセデス469点、レッドブル451点だった（F1公式サイト）。",
+    "## 2位から下の争い（カタールGPを終えた時点で）",
+    "カタールGP（11月29日）を終えた時点の点は、メルセデス709点、フェラーリ531点、レッドブル456点、マクラーレン456点、レーシングブルズ116点、アルピーヌ87点、ハース31点、アウディ29点、ウィリアムズ16点、アストンマーティン7点、キャデラック0点だ（F1公式サイト）。フェラーリは、1戦を残して2位を決めた（Sky Sports）。差の75点は、スプリントのない最終戦アブダビGPでチームが取れる最大の43点（1位と2位）より大きい（F1公式サイト）。",
+    "レッドブルとマクラーレンは456点で並んでいる。点が同じときは、決勝の1位の回数が多いほうが上になる（FIAの規則 A2.1.4 c）。今季の決勝の優勝はレッドブルが4回、マクラーレンが3回で、F1公式の順位表はレッドブルを3位、マクラーレンを4位に置いている（F1公式サイト、Sky Sports）。7位争いは、ハース31点、アウディ29点で2点差だ。カタールGPでは、アウディのボルトレートが10位で1点を取り、ハースは11位のベアマンが最上位で点がなかった（FIAの正式結果、文書50）。どちらの争いも、最終戦のアブダビGP（12月4〜6日）で決まる。"
    ],
    "examples": [
     {
@@ -17390,6 +17484,18 @@
     {
      "t": "メルセデスはブラジル入りの時点でフェラーリに126点差。サンパウロでフェラーリを3点以上上回れば王座が決まる状況だった。",
      "u": "/news/en-planetf1-mercedes-constructors-title-brazil/"
+    },
+    {
+     "t": "カタールGPのあと、マクラーレンとレッドブルはコンストラクターズ3位を456点で分け合い、勝利数でレッドブルが4勝対3勝とリードする。",
+     "u": "/news/it-motorionline-mclaren-qatar-piastri-p3-tied-redbull/"
+    },
+    {
+     "t": "コンストラクターズ7位を争うハースとアウディは、カタールGPでアウディのボルトレートが10位に入り2点差に。決着は最終戦アブダビ。",
+     "u": "/news/it-formula1it-haas-audi-p7-gap-two-points/"
+    },
+    {
+     "t": "フェラーリはカタールGPでハミルトン6位、ルクレール7位の計14点を加え、最終戦を残してコンストラクターズ2位を確定させた。",
+     "u": "/news/it-formula1it-vasseur-team-orders-ferrari-p2-qatar/"
     }
    ],
    "see": [
@@ -17432,11 +17538,6 @@
     },
     {
      "name": "Formula 1 公式",
-     "title": "2026 Teams' Standings（メキシコシティGP後、メルセデス630点、フェラーリ504点）",
-     "url": "https://www.formula1.com/en/results/2026/team"
-    },
-    {
-     "name": "Formula 1 公式",
      "title": "2026 Mexico City Grand Prix – Race Result（2026年11月1日、1位フェルスタッペン、2位ハミルトン、3位アントネッリ、10位平川亮・1点）",
      "url": "https://www.formula1.com/en/results/2026/races/1298/mexico/race-result"
     },
@@ -17469,11 +17570,6 @@
      "name": "Formula 1 公式",
      "title": "FORMULA 1 MSC CRUISES GRANDE PRÊMIO DE SÃO PAULO 2026 - RACE RESULT（ラッセル4位12点、アントネッリ5位10点、ルクレール8位4点、ハミルトン9位2点）",
      "url": "https://www.formula1.com/en/results/2026/races/1299/brazil/race-result"
-    },
-    {
-     "name": "Formula 1 公式",
-     "title": "F1 Schedule 2026（全23戦、第19戦メキシコ、第20戦ブラジル、第23戦アブダビ）",
-     "url": "https://www.formula1.com/en/racing/2026"
     },
     {
      "name": "FIA",
@@ -17514,9 +17610,44 @@
      "name": "The Race",
      "title": "F1 2025 prize money split revealed - McLaren only fourth（2025年3月12日、チームごとの支払いは公表されず推定、過去の成績のボーナスとフェラーリへの支払い）",
      "url": "https://www.the-race.com/formula-1/f1-2025-prize-money-split-revealed-mclaren-only-fourth/"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "2026 Teams' Standings（カタールGP後、メルセデス709点、フェラーリ531点、レッドブル456点、マクラーレン456点、ハース31点、アウディ29点）",
+     "url": "https://www.formula1.com/en/results/2026/team"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - RACE RESULT（1位アントネッリ、2位ラッセル +31.476s、3位ピアストリ、57周）",
+     "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 Qatar Grand Prix – Final Race Classification（文書50、2026年11月29日）",
+     "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf"
+    },
+    {
+     "name": "Sky Sports",
+     "title": "Qatar GP: Kimi Antonelli wins after George Russell slowed by debris and damage（レッドブルとマクラーレンが456点、フェラーリが2位を決める）",
+     "url": "https://www.skysports.com/f1/news/13617913/qatar-gp-kimi-antonelli-wins-after-george-russell-slowed-by-debris-and-damage-on-mercedes-car-in-lusail-race"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 F1 Regulations Section A General Provisions（Issue 02、2026-02-27）A2.1.4 c（同点のときの順位）",
+     "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_a_general_provisions_-_iss_02_-_2026-02-27.pdf"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "F1 Schedule 2026（全23戦、第22戦カタールまで終了、第23戦アブダビ 12月4〜6日）",
+     "url": "https://www.formula1.com/en/racing/2026"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "2026 Abu Dhabi Grand Prix（12月4〜6日、FP1〜3・予選・決勝、スプリントなし）",
+     "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
     }
    ],
-   "checked": "2026-11-20"
+   "checked": "2026-12-02"
   },
   {
    "id": "title-decider",
@@ -17544,9 +17675,9 @@
     "最大のポイントは、決勝1戦で25点。スプリントのある週末は、スプリントの8点が加わって33点になる（ファステストラップの1点は2025年からない）。コンストラクターズ選手権は、2台で1位と2位なら1戦43点、スプリントは15点で数える。",
     "決まるのが早かった記録は、2002年のシューマッハ（フェラーリ）。17戦のうち第11戦のフランスGPで決め、6戦を残していた（PlanetF1、2023年8月時点）。チームでは、2025年のマクラーレンが、24戦のうちシンガポールGPで、6戦を残してコンストラクターズ選手権を決めた。最終戦までもつれる年もある。2025年は、最終戦のアブダビGPでノリスが2点差で決めた。",
     "2026年は、10月25日のアメリカGPでアントネッリが今季9勝目を挙げたが、王座は決まらなかった。この週末に決めるには、ラッセルが9位以下、ハミルトンが5位以下でなければならなかったが、結果はラッセル8位、ハミルトン4位だった（F1公式サイト）。次のメキシコシティGP（11月1日）では、アントネッリは9位に入れば王座が決まる状況だった（F1公式サイト、CNN Brasil）。",
-    "アントネッリは、メキシコシティGPを4番手からスタートして3位に入り、予定の残り4戦を残して、初めての王座を決めた（F1公式サイト、Grande Prêmio）。優勝はフェルスタッペン、2位はハミルトンだった。終了時点の点は、アントネッリが380点、2位のフェルスタッペンが261点で、差は119点だ（F1公式サイト）。予定の残り4戦はどれもスプリントのない週末で、残りの最大は100点なので、もう追いつけない。11月21日のラスベガスGPのあとの点は、アントネッリが402点、2位のフェルスタッペンが304点だ（F1公式サイト）。",
+    "アントネッリは、メキシコシティGPを4番手からスタートして3位に入り、予定の残り4戦を残して、初めての王座を決めた（F1公式サイト、Grande Prêmio）。優勝はフェルスタッペン、2位はハミルトンだった。終了時点の点は、アントネッリが380点、2位のフェルスタッペンが261点で、差は119点だ（F1公式サイト）。予定の残り4戦はどれもスプリントのない週末で、残りの最大は100点なので、もう追いつけない。アントネッリは、11月29日のカタールGPで今季10勝目を挙げた（F1公式サイト）。カタールGPを終えた時点の点は、アントネッリが427点、2位のフェルスタッペンが316点だ（F1公式サイト）。",
     "コンストラクターズ選手権は、11月8日のサンパウロGPで決まった。その前の時点では、メルセデス630点、フェラーリ504点で、差は126点だった。サンパウロでメルセデスは22点、フェラーリは6点を取り、差は142点に広がった（F1公式サイト、FIAの正式結果）。予定の残り3戦はどれもスプリントのない週末で、チームが取れる最大は129点（43点×3戦）なので、もう追いつけない。メルセデスは、3戦を残して王座を決めた（The Race）。",
-    "カタールGP（11月29日）とアブダビGP（12月6日）は、中東情勢のため開催が心配され、開けないときは12月6日にイモラで最終戦を開く予備の案が準備されていた（The Race）。F1は11月10日、2戦を予定どおり開くとチームに伝え（PlanetF1）、イモラには最終戦の開催は要らないと知らせた（The Race）。F1の広報は、地域の状況、とくにカタールとアブダビの状況は、ここ数か月で悪くなっていないと説明した。状況が悪くなれば対応するとしている（Crash.net）。ドライバーズとコンストラクターズの王座は、どちらもすでに決まっている。"
+    "カタールGP（11月29日）とアブダビGP（12月6日）は、中東情勢のため開催が心配され、開けないときは12月6日にイモラで最終戦を開く予備の案が準備されていた（The Race）。F1は11月10日、2戦を予定どおり開くとチームに伝え（PlanetF1）、イモラには最終戦の開催は要らないと知らせた（The Race）。F1の広報は、地域の状況、とくにカタールとアブダビの状況は、ここ数か月で悪くなっていないと説明した。状況が悪くなれば対応するとしている（Crash.net）。カタールGPは予定どおり11月29日に決勝が行われ、カタールGPを終えた時点で残りは最終戦のアブダビGPの1戦だ（F1公式サイト）。ドライバーズとコンストラクターズの王座は、どちらもすでに決まっている。"
    ],
    "examples": [
     {
@@ -17584,6 +17715,10 @@
     {
      "t": "メルセデスは、サンパウロでフェラーリより3点以上多く取れば王座が決まる状況だった",
      "u": "/news/de-motorsportmagazin-mercedes-constructors-title-scenarios/"
+    },
+    {
+     "t": "カタールGP決勝はアントネッリが勝ち、今季10勝目。2位ラッセル、3位ピアストリ。",
+     "u": "/news/en-formula1-qatar-race-report-antonelli-win/"
     }
    ],
    "see": [
@@ -17665,11 +17800,6 @@
      "url": "https://www.formula1.com/en/latest/article/antonelli-surges-to-dominant-victory-in-united-states-grand-prix-ahead-of-leclerc-and-verstappen.6kmBQv9FNTW7LzkDj8S34j"
     },
     {
-     "name": "formula1.com",
-     "title": "2026 Driver Standings（メキシコシティGP後）",
-     "url": "https://www.formula1.com/en/results/2026/drivers"
-    },
-    {
      "name": "GPblog",
      "title": "F1 title within reach: what Antonelli needs to become champion in Mexico（2026年10月）",
      "url": "https://www.gpblog.com/en/news/f1-title-within-reach-what-antonelli-needs-to-become-champion-in-mexico"
@@ -17738,9 +17868,29 @@
      "name": "Formula 1 公式",
      "title": "FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026 - RACE RESULT",
      "url": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "2026 Drivers' Standings（カタールGP後、アントネッリ427点、フェルスタッペン316点、ラッセル282点、ハミルトン275点、ノリス274点、ルクレール256点）",
+     "url": "https://www.formula1.com/en/results/2026/drivers"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - RACE RESULT（1位アントネッリ、2位ラッセル +31.476s、3位ピアストリ、57周）",
+     "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Antonelli wins Qatar Grand Prix as car damage denies Mercedes team mate Russell a shot at victory（2026年11月29日、今季10勝目、ラッセルはポールから）",
+     "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "F1 Schedule 2026（全23戦、第22戦カタールまで終了、第23戦アブダビ 12月4〜6日）",
+     "url": "https://www.formula1.com/en/racing/2026"
     }
    ],
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   {
    "id": "dnf",
@@ -18418,12 +18568,12 @@
     "最終戦はどこ",
     "全何戦"
    ],
-   "short": "1シーズンのグランプリの日程表。2026年は23戦の予定（2026年11月時点）。",
+   "short": "1シーズンのグランプリの日程表。2026年は全23戦で、カタールGPを終えた時点で残り1戦。",
    "body": [
     "レースカレンダーは、1シーズンに開くグランプリの日程表。次のシーズンの分は、前の年にFIAの世界モータースポーツ評議会（WMSC）が承認して発表する。2026年の分は2025年6月に発表され、全24戦だった。3月6〜8日のオーストラリアから、12月4〜6日のアブダビまでだ。",
     "ただし、発表のあとで変わることがある。2026年は、中東の情勢を理由に、4月のバーレーンGP（10〜12日）とサウジアラビアGP（17〜19日）の中止が3月14日に発表され、22戦になった。4月には代わりのレースはなかった。7月26日には、バーレーンGPをマレーシアのセパンで10月2〜4日に開くと発表され、23戦に戻った。",
-    "2026年の予定は23戦。11月21日のラスベガス（第21戦）までに21戦が終わった。残りは、カタール（第22戦、11月27〜29日）とアブダビ（第23戦、12月4〜6日）の2戦だ（F1公式サイト）。",
-    "最後のカタールとアブダビについて、F1のドメニカリ代表は10月初め、「カレンダーは確定で、最後の2戦はカタールとアブダビだ」と述べていた。ただ、中東情勢のため、開けないときに12月6日にイモラで開く予備の案も残されていた（RacingNews365、10月3日）。F1は11月10日、2戦を予定どおり開くとチームに伝え（PlanetF1）、イモラには最終戦の開催は要らないと知らせた（The Race）。F1の広報は、地域の状況はここ数か月で悪くなっていないと説明し、状況が悪くなれば対応するとしている（Crash.net）。",
+    "2026年は全23戦。11月29日のカタール（第22戦）までに22戦が終わり、カタールGPを終えた時点で残り1戦。最終戦はアブダビ（第23戦、12月4〜6日）だ（F1公式サイト）。",
+    "最後のカタールとアブダビについて、F1のドメニカリ代表は10月初め、「カレンダーは確定で、最後の2戦はカタールとアブダビだ」と述べていた。ただ、中東情勢のため、開けないときに12月6日にイモラで開く予備の案も残されていた（RacingNews365、10月3日）。F1は11月10日、2戦を予定どおり開くとチームに伝え（PlanetF1）、イモラには最終戦の開催は要らないと知らせた（The Race）。F1の広報は、地域の状況はここ数か月で悪くなっていないと説明し、状況が悪くなれば対応するとしている（Crash.net）。カタールGPは予定どおり11月27〜29日に開かれ、F1公式サイトの日程では、アブダビGPも12月4〜6日のままだ。",
     "2027年の日程は、2026年9月16日に発表された。24戦で、開幕はバーレーン（3月12〜14日）、最終戦はアブダビ（12月10〜12日）。スプリントは、2026年の6戦から10戦に増える。"
    ],
    "examples": [
@@ -18446,6 +18596,10 @@
     {
      "t": "アロンソ、ラスベガスの日程に疑問「意味が通らない」　中東2連戦へ移動",
      "u": "/news/en-planetf1-alonso-las-vegas-calendar/"
+    },
+    {
+     "t": "レッドブルのメキーズ代表が、カタールとアブダビでの開催を決めたFIAを称賛した。カタールの週末は何事もなく、雰囲気は穏やかだったという。",
+     "u": "/news/nl-f1maximaal-mekies-fia-qatar-calendar/"
     }
    ],
    "see": [
@@ -18508,11 +18662,6 @@
      "url": "https://racingnews365.com/f1-provides-confirmed-update-on-final-rounds-of-calendar"
     },
     {
-     "name": "Formula 1 公式",
-     "title": "2026 F1 Schedule（全23戦。第20戦ブラジルまで終了、第21戦ラスベガス、第22戦カタール、第23戦アブダビ）",
-     "url": "https://www.formula1.com/en/racing/2026"
-    },
-    {
      "name": "The Race",
      "title": "F1 stands Imola down - what it means for 2026 and '27 calendars（2026年11月10日）",
      "url": "https://www.the-race.com/formula-1/f1-stands-imola-down-what-it-means-for-2026-and-27-calendars/"
@@ -18526,9 +18675,19 @@
      "name": "Crash.net",
      "title": "F1 delivers update on Qatar and Abu Dhabi GPs as Imola ruled out（2026年11月10日、F1広報の説明）",
      "url": "https://www.crash.net/f1/news/1110062/1/f1-delivers-update-qatar-and-abu-dhabi-gps-imola-ruled-out"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "F1 Schedule 2026（全23戦、第22戦カタールまで終了、第23戦アブダビ 12月4〜6日）",
+     "url": "https://www.formula1.com/en/racing/2026"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - RACE RESULT（1位アントネッリ、2位ラッセル +31.476s、3位ピアストリ、57周）",
+     "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
     }
    ],
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   {
    "id": "race-weekend-format",
@@ -23232,7 +23391,8 @@
    "body": [
     "ルサイルは、カタールにあるコースだ。F1公式サイトによると、2004年のMotoGPに向けて造られ、F1は2021年に初めて開いた。2023年から10年間の開催契約を結んでいる。1周は5.419km、決勝は57周。コーナーは16（右10、左6）だ（メルセデスF1）。",
     "F1公式サイトは、中速と高速のコーナーが中心の、速くて流れるコースだと紹介している。1kmを超える主直線から入る1コーナーは、追い抜きの場所になる。ラップレコードは、2024年にノリスが出した1分22秒384だ。",
-    "2026年のカタールGPは、第21戦ラスベガスの次の第22戦で、11月27〜29日に予定されている。中東情勢のため開催が心配され、開けないときはイモラで最終戦を開く予備の案が準備されていた（The Race）。F1は11月10日、カタールとアブダビの2戦を予定どおり開くとチームに伝え（PlanetF1）、イモラには最終戦の開催は要らないと知らせた（The Race）。F1の広報は、地域の状況はここ数か月で悪くなっておらず、カタールでは最近MotoGPのレースも開かれたと説明した。状況が悪くなれば対応するとしている（Crash.net）。"
+    "2026年のカタールGPは、第21戦ラスベガスの次の第22戦で、11月27〜29日に開かれた。中東情勢のため開催が心配され、開けないときはイモラで最終戦を開く予備の案が準備されていた（The Race）。F1は11月10日、カタールとアブダビの2戦を予定どおり開くとチームに伝え（PlanetF1）、イモラには最終戦の開催は要らないと知らせた（The Race）。F1の広報は、地域の状況はここ数か月で悪くなっておらず、カタールでは最近MotoGPのレースも開かれたと説明した。状況が悪くなれば対応するとしている（Crash.net）。",
+    "2026年の決勝は、アントネッリ（メルセデス）が2位のラッセルに31.476秒差をつけて勝ち、今季10勝目を挙げた。3位はピアストリだった（F1公式の結果ページ、FIAの正式結果）。ポールから首位を走ったラッセルは、デブリで車を傷めて首位を失った（F1公式サイト）。"
    ],
    "examples": [
     {
@@ -23258,6 +23418,14 @@
     {
      "t": "カタールGP、ピレリは最も硬い3種を投入　1セット27周の上限で最低2回ピットへ",
      "u": "/news/it-motorionline-pirelli-qatar-27-giri/"
+    },
+    {
+     "t": "カタールGP決勝（57周）はアントネッリが2位ラッセルに31.476秒差で勝ち、今季10勝目。ラッセルはポールから首位を走ったが、デブリでフロアを傷めた。",
+     "u": "/news/en-formula1-qatar-race-report-antonelli-win/"
+    },
+    {
+     "t": "ノリスが、ルサイルは低速コーナーと走行ラインの幅が足りず追い抜きがほぼできないと批判し、最終コーナーの見直しを提案した。",
+     "u": "/news/nl-rn365-norris-qatar-circuit-criticism/"
     }
    ],
    "see": [
@@ -23295,10 +23463,25 @@
      "name": "Formula1.it",
      "title": "F1 e MotoGP in Qatar, Lusail conferma i piani: «Preparativi quasi completati»",
      "url": "https://www.formula1.it/news/33396/1/f1-e-motogp-in-qatar-lusail-conferma-i-piani-preparativi-quasi-completati"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - RACE RESULT（1位アントネッリ、2位ラッセル +31.476s、3位ピアストリ、57周）",
+     "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 Qatar Grand Prix – Final Race Classification（文書50、2026年11月29日）",
+     "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Antonelli wins Qatar Grand Prix as car damage denies Mercedes team mate Russell a shot at victory（2026年11月29日、今季10勝目、ラッセルはポールから）",
+     "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
     }
    ],
    "cat": "サーキットと歴史",
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   {
    "id": "circuit-yasmarina",
@@ -23321,8 +23504,8 @@
    "short": "アブダビGPの会場。夕方に始まり夜に終わる、ヤス島のコース。今季も最終戦の予定。",
    "body": [
     "ヤス・マリーナは、アブダビのヤス島にあるコースで、アブダビGPの会場だ。F1公式サイトによると、ティルケが設計し、F1は2009年に初めて開いた。2021年の前にコースが変わり、1周は少し短くなって5.281km。決勝は58周で、反時計回りだ（メルセデスF1）。",
-    "ターン5と6のあいだに約1.2kmの長い直線があり、追い抜きの場所になる（F1公式サイト）。レースは日没の前に始まって暗くなってから終わり、ナイトレースに数えられる（メルセデスF1）。F1公式サイトのコース紹介にはラップレコードが載っていない。2024年の決勝では、マグヌッセンが1分25秒637の最速ラップを記録した（F1公式の結果ページ）。",
-    "2026年のアブダビGPは12月4〜6日の予定で、第23戦、シーズン最終戦にあたる。中東情勢のため開催が心配され、開けないときは12月6日にイモラで最終戦を開く予備の案が準備されていた（The Race）。F1は11月10日、カタールとアブダビの2戦を予定どおり開くとチームに伝え（PlanetF1）、イモラには最終戦の開催は要らないと知らせた（The Race）。F1の広報は、地域の状況、とくにカタールとアブダビの状況は、ここ数か月で悪くなっていないと説明した。状況が悪くなれば対応するとしている（Crash.net）。"
+    "ターン5と6のあいだに約1.2kmの長い直線があり、追い抜きの場所になる（F1公式サイト）。レースは日没の前に始まって暗くなってから終わり、ナイトレースに数えられる（メルセデスF1）。F1公式サイトのコース紹介によると、ラップレコードは、2024年にマグヌッセンが出した1分25秒637だ。",
+    "2026年のアブダビGPは12月4〜6日の予定で、第23戦、シーズン最終戦にあたる。スプリントのない週末で、カタールGPを終えた時点で残るのはこの1戦だ（F1公式サイト）。中東情勢のため開催が心配され、開けないときは12月6日にイモラで最終戦を開く予備の案が準備されていた（The Race）。F1は11月10日、カタールとアブダビの2戦を予定どおり開くとチームに伝え（PlanetF1）、イモラには最終戦の開催は要らないと知らせた（The Race）。F1の広報は、地域の状況、とくにカタールとアブダビの状況は、ここ数か月で悪くなっていないと説明した。状況が悪くなれば対応するとしている（Crash.net）。"
    ],
    "examples": [
     {
@@ -23344,6 +23527,10 @@
     {
      "t": "ノリス、中東でのレースに「懸念なし」　カタールとアブダビへ",
      "u": "/news/de-motorsporttotal-norris-nahost-keine-bedenken/"
+    },
+    {
+     "t": "コンストラクターズ3位はマクラーレンとレッドブルが456点で並び、最終戦アブダビで決まる。",
+     "u": "/news/it-formula1it-mclaren-redbull-third-abudhabi-wolff/"
     }
    ],
    "see": [
@@ -23354,19 +23541,9 @@
    ],
    "src": [
     {
-     "name": "formula1.com",
-     "title": "2026 Abu Dhabi Grand Prix（サーキット情報）",
-     "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
-    },
-    {
      "name": "Mercedes-AMG F1",
      "title": "Abu Dhabi Grand Prix 2025",
      "url": "https://www.mercedesamgf1.com/races/abu-dhabi-grand-prix-2025"
-    },
-    {
-     "name": "formula1.com",
-     "title": "2024 Abu Dhabi Grand Prix - Fastest Laps",
-     "url": "https://www.formula1.com/en/results/2024/races/1252/abudhabi/fastest-laps"
     },
     {
      "name": "formula1.com",
@@ -23392,10 +23569,20 @@
      "name": "F1-Insider.com",
      "title": "FIA gibt Entscheidung für Abu Dhabi und Katar bekannt",
      "url": "https://f1-insider.com/formel-1-fia-entscheidung-abu-dhabi-katar-83911/"
+    },
+    {
+     "name": "formula1.com",
+     "title": "2026 Abu Dhabi Grand Prix（12月4〜6日、58周、5.281km、ラップレコード 1:25.637 マグヌッセン 2024年）",
+     "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "F1 Schedule 2026（全23戦、第22戦カタールまで終了、第23戦アブダビ 12月4〜6日）",
+     "url": "https://www.formula1.com/en/racing/2026"
     }
    ],
    "cat": "サーキットと歴史",
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   {
    "id": "circuit-bahrain",
@@ -30775,7 +30962,7 @@
    "short": "予定の国やコースで開けなくなったレースを、別の場所で行うこと。大会名を残すこともある。",
    "body": [
     "戦争や災害、感染症などで予定のサーキットが使えなくなると、F1はそのレースを中止するか、別の場所で開く。2026年のセパン開催も、FIAの世界モータースポーツ評議会（WMSC）の最終承認を条件として発表された。",
-    "2026年は、2月28日に始まった中東での武力衝突のため、4月のバーレーンGPとサウジアラビアGPが3月に中止になった。その後、7月に、バーレーンGPをマレーシアのセパンで10月2〜4日に開くと発表された。正式な大会名は「フォーミュラ1 ガルフ・エア・バーレーンGP・イン・マレーシア」で、バーレーンGPの名前を残した。サウジアラビアGPの代わりはない。終盤のカタールとアブダビにも不安があり、開けないときは12月6日にイモラで最終戦を開く予備の案が準備されていた（The Race、11月10日）。FIAのビン・スライエム会長は10月20日、「2つのレースは開催される」と述べていた（The Race）。F1は11月10日、2戦を予定どおり開くとチームに伝え（PlanetF1）、イモラには最終戦の開催は要らないと知らせた（The Race）。F1の広報は、状況が悪くなれば対応するとしている（Crash.net）。",
+    "2026年は、2月28日に始まった中東での武力衝突のため、4月のバーレーンGPとサウジアラビアGPが3月に中止になった。その後、7月に、バーレーンGPをマレーシアのセパンで10月2〜4日に開くと発表された。正式な大会名は「フォーミュラ1 ガルフ・エア・バーレーンGP・イン・マレーシア」で、バーレーンGPの名前を残した。サウジアラビアGPの代わりはない。終盤のカタールとアブダビにも不安があり、開けないときは12月6日にイモラで最終戦を開く予備の案が準備されていた（The Race、11月10日）。FIAのビン・スライエム会長は10月20日、「2つのレースは開催される」と述べていた（The Race）。F1は11月10日、2戦を予定どおり開くとチームに伝え（PlanetF1）、イモラには最終戦の開催は要らないと知らせた（The Race）。F1の広報は、状況が悪くなれば対応するとしている（Crash.net）。カタールGPは予定どおり11月27〜29日に開かれ、F1公式サイトの日程では、アブダビGPも12月4〜6日のままだ。",
     "国名と開催地が違うレースは、前にもある。スイスは1955年のル・マン24時間の大事故のあと国内でのレースを禁じ、1982年のスイスGPはフランスのディジョンで開かれた。2020年は新型コロナのためカナダ、アメリカ、メキシコ、ブラジルが中止になり、代わりにニュルブルクリンク（アイフェルGP）、ポルティマン（ポルトガルGP）、イモラ（エミリア・ロマーニャGP）などがカレンダーに入った。"
    ],
    "examples": [
@@ -30810,6 +30997,10 @@
     {
      "t": "ノリス、中東でのレースに「懸念なし」　カタールとアブダビへ",
      "u": "/news/de-motorsporttotal-norris-nahost-keine-bedenken/"
+    },
+    {
+     "t": "F1のドメニカリCEOが、カタールGP開催の判断に眠れない夜を過ごしたと語った。FIA会長や各国政府、情報機関と緊密に連携したという。",
+     "u": "/news/de-motorsporttotal-domenicali-qatar-sleepless-nights/"
     }
    ],
    "see": [
@@ -30820,7 +31011,7 @@
     "wmsc",
     "home-race"
    ],
-   "checked": "2026-11-25",
+   "checked": "2026-12-02",
    "src": [
     {
      "name": "Formula1.com",
@@ -30876,6 +31067,16 @@
      "name": "FIA",
      "title": "FIA and FOM confirm that Malaysia will join the 2026 calendar, as host venue for the Bahrain Grand Prix（2026年7月26日。WMSCの承認が条件、大会名）",
      "url": "https://www.fia.com/news/fia-and-fom-confirm-malaysia-will-join-2026-calendar-host-venue-bahrain-grand-prix"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - RACE RESULT（1位アントネッリ、2位ラッセル +31.476s、3位ピアストリ、57周）",
+     "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "F1 Schedule 2026（全23戦、第22戦カタールまで終了、第23戦アブダビ 12月4〜6日）",
+     "url": "https://www.formula1.com/en/racing/2026"
     }
    ]
   },
@@ -36913,7 +37114,7 @@
    "short": "前の年のワールドチャンピオン。翌年はゼッケン1番を使える。",
    "body": [
     "前年王者（ディフェンディングチャンピオン）は、前の年のワールドチャンピオンのことだ。翌年は1番のカーナンバーを使える。使うかどうかは本人が選べ、ハミルトンのように前の番号を使い続けた例もある。2026年は、2025年の王者ノリスが、4番から1番に替えた（Motorsport.com）。",
-    "2026年のノリスは、アメリカGPとメキシコシティGPで続けて5位に入った。メキシコシティGPのあと、予定では残り4戦の時点で221点のランキング6位、5位のルクレール（245点）とは24点差だった（F1公式サイト）。ノリスは、11月8日のサンパウロGPでポールから勝ち、今季3勝目を挙げた。11月21日のラスベガスGPでは2位に入った（F1公式の結果ページ）。その時点で264点のランキング5位で、4位のラッセルと同じ点、6位のルクレール（250点）とは14点差だ（F1公式サイト）。Motorsport-Total.comによると、6位以下で終えると、前年王者としては、1997年にアロウズで12位だったデイモン・ヒル以来の低い順位になる。1997年よりあとでいちばん低かったのは5位で、1998年のヴィルヌーヴ、初タイトルの翌年のハミルトン、2010年のバトン、2014年のベッテルだ。",
+    "2026年のノリスは、アメリカGPとメキシコシティGPで続けて5位に入った。メキシコシティGPのあと、予定では残り4戦の時点で221点のランキング6位、5位のルクレール（245点）とは24点差だった（F1公式サイト）。ノリスは、11月8日のサンパウロGPでポールから勝ち、今季3勝目を挙げた。11月21日のラスベガスGPでは2位に入った（F1公式の結果ページ）。11月29日のカタールGPでは5位だった（F1公式の結果ページ）。カタールGPを終えた時点で、ノリスは274点のランキング5位で、4位のハミルトン（275点）とは1点差、6位のルクレール（256点）とは18点差だ（F1公式サイト）。Motorsport-Total.comによると、6位以下で終えると、前年王者としては、1997年にアロウズで12位だったデイモン・ヒル以来の低い順位になる。1997年よりあとでいちばん低かったのは5位で、1998年のヴィルヌーヴ、初タイトルの翌年のハミルトン、2010年のバトン、2014年のベッテルだ。",
     "王者が翌年に走らないこともある。2016年の王者ロズベルグは、その年で引退し、タイトルを守る戦いには出なかった（Motorsport-Total.com）。"
    ],
    "examples": [
@@ -36932,6 +37133,10 @@
     {
      "t": "マクラーレン、ラスベガスで表彰台2つ　ステラ代表「歴史に残るレース」",
      "u": "/news/it-motorionline-mclaren-stella-vegas-podio/"
+    },
+    {
+     "t": "マクラーレンのステラ代表が、カタールGPで5位だったノリスに謝罪した。問題は「完全に車に関するもの」だったという。",
+     "u": "/news/en-planetf1-norris-mclaren-apology-qatar/"
     }
    ],
    "see": [
@@ -36953,11 +37158,6 @@
     },
     {
      "name": "formula1.com",
-     "title": "2026 Driver Standings（メキシコシティGP後）",
-     "url": "https://www.formula1.com/en/results/2026/drivers"
-    },
-    {
-     "name": "formula1.com",
      "title": "Antonelli surges to dominant victory in United States Grand Prix ahead of Leclerc and Verstappen（2026年10月25日）",
      "url": "https://www.formula1.com/en/latest/article/antonelli-surges-to-dominant-victory-in-united-states-grand-prix-ahead-of-leclerc-and-verstappen.6kmBQv9FNTW7LzkDj8S34j"
     },
@@ -36975,9 +37175,19 @@
      "name": "Formula 1 公式",
      "title": "FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026 - RACE RESULT",
      "url": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "2026 Drivers' Standings（カタールGP後、アントネッリ427点、フェルスタッペン316点、ラッセル282点、ハミルトン275点、ノリス274点、ルクレール256点）",
+     "url": "https://www.formula1.com/en/results/2026/drivers"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - RACE RESULT（1位アントネッリ、2位ラッセル +31.476s、3位ピアストリ、57周）",
+     "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
     }
    ],
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   {
    "id": "throttle-map",
@@ -38413,7 +38623,7 @@
      "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_17_-_2026-04-28.pdf"
     }
    ],
-   "checked": "2026-11-25"
+   "checked": "2026-12-02"
   },
   {
    "id": "carcass",
@@ -42983,6 +43193,287 @@
     }
    ],
    "checked": "2026-11-25"
+  },
+  {
+   "id": "tyre-tender",
+   "term": "タイヤ供給の入札（テンダー）",
+   "aliases": [
+    "タイヤの入札",
+    "タイヤテンダー",
+    "tyre tender",
+    "tire tender",
+    "たいやのにゅうさつ"
+   ],
+   "cat": "チームとビジネス",
+   "short": "F1にタイヤを1社で供給する会社を選ぶ手続き。FIAが技術の面を審査し、F1が商業の面を交渉する。",
+   "body": [
+    "F1のタイヤは、1社が全チームに同じものを供給する。その1社を選ぶのが入札だ。2025年からの供給を決めた前回の入札は、Motorsport.comによると2023年3月に始まった。ピレリとブリヂストンの2社が詳しい技術の書類をFIAに出し、どちらも承認された。最後はF1のドメニカリCEOとリバティ・メディアがピレリを選び、世界モータースポーツ評議会の承認を経て、ピレリが2025〜2027年の供給元に決まった。",
+    "契約には、2028年の1年を延ばす選択権が付いていた。FIAとF1は2026年6月11日、この権利を使い、ピレリが2028年までF1の唯一のタイヤ供給元を続けると発表した。F2、F3、F1アカデミーへの供給も、2028年シーズンの終わりまでだ（F1公式）。",
+    "次の入札は、2029年からの供給が対象になる。RacingNews365（2026年11月28日）は、FIAが入札を開いて勝者を選んでF1に提案し、F1が商業面を交渉してから決まる流れだと説明し、次の入札は来年（2027年）に開かれる可能性が高いと伝えた。ピレリのモータースポーツ部門の責任者マラフスキは「それについて話すのは、本当にまだ早すぎる」と述べている。",
+    "手を挙げそうな会社も報じられている。The Race（同日）によると、WRCのタイヤを供給する韓国のハンコックは、2029年からの供給を目指してF1用タイヤのテストを始め、チームとの話し合いにも入った。F2相当の車を改造した試験車で今年2回の開発テストを済ませ、44人の専任チームを置いたという。前回敗れたブリヂストンも、復帰を考えていると報じられている（RacingNews365）。The Raceは、次の契約の期間が2030年からのV8の時代への移行にまたがるのはほぼ確実だとし、新しいタイヤは今の18インチより少し小さいホイールになる予定だと書いている。"
+   ],
+   "rule": "",
+   "words": [
+    "タイヤメーカー",
+    "ハンコック",
+    "ブリヂストン",
+    "タイヤの契約",
+    "供給元"
+   ],
+   "see": [
+    "pirelli",
+    "tyre-war",
+    "tyre-compounds",
+    "wmsc"
+   ],
+   "examples": [
+    {
+     "t": "ハンコック、2029年からのF1タイヤ契約へ入札準備",
+     "u": "/news/de-motorsporttotal-hankook-f1-tyre-bid/"
+    },
+    {
+     "t": "韓国ハンコックがF1タイヤ入札へ　ピレリの独占契約は2028年末で切れ、2029年シーズンに向けた入札が始まる",
+     "u": "/news/it-formula1it-hankook-pirelli-tender/"
+    },
+    {
+     "t": "ブリヂストン、F1タイヤ供給への復帰を狙う　蘭メディアが報道",
+     "u": "/news/nl-racingnews365-bridgestone-f1-return-bid/"
+    }
+   ],
+   "src": [
+    {
+     "name": "Motorsport.com",
+     "title": "Pirelli continues as F1's tyre supplier for 2025-27 seasons（2023年10月10日。入札は3月に開始、2社の技術書類をFIAが承認、2028年の選択権）",
+     "url": "https://www.motorsport.com/f1/news/pirelli-continues-as-f1s-tyre-supplier-for-2025-27-seasons/10531264/"
+    },
+    {
+     "name": "F1公式",
+     "title": "Formula 1 and FIA announce extension of Pirelli's Global Tyre Partnership through 2028（2026年6月11日）",
+     "url": "https://www.formula1.com/en/latest/article/formula-1-and-fia-announce-extension-of-pirellis-global-tyre-partnership-through-2028.7zmagtUQMH0KGPsvBcIqAF.7zmagtUQMH0KGPsvBcIqAF"
+    },
+    {
+     "name": "The Race",
+     "title": "Hankook's bid for F1 tyre supply - what you need to know（2026年11月28日）",
+     "url": "https://www.the-race.com/formula-1/hankook-emerges-with-serious-f1-tyre-supply-push/"
+    },
+    {
+     "name": "RacingNews365",
+     "title": "F1 fight looms as another major Asian tyre manufacturer eyes supply（2026年11月28日）",
+     "url": "https://racingnews365.com/f1-fight-looms-as-another-major-asian-tyre-manufacturer-eyes-supply"
+    }
+   ],
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "asn",
+   "term": "ASN（各国のモータースポーツ統括団体）",
+   "aliases": [
+    "国の競技団体",
+    "ナショナル・スポーティング・オーソリティ",
+    "National Sporting Authority",
+    "各国の統括団体",
+    "えーえすえぬ"
+   ],
+   "cat": "レース運営",
+   "short": "FIAから、その国のモータースポーツを治める権限を任された団体。1つの国に1つだけ置かれる。",
+   "body": [
+    "ASNは、FIAに加わる団体のうち、モータースポーツだけを扱い、国全体を受け持つクラブ、協会、連盟のことだ。FIAの規約は、ASNを1つの国に1つだけとしている（FIA規約 3.3）。国によっては、自動車クラブ（ACN）が同じ役目を担う。",
+    "FIAは、国内のモータースポーツを治める権限を、ASNかACNに与える。条件は、例外の場合を除き、少なくとも直近3年、モータースポーツの活動を続けてきたことだ（規約 3.3.1）。権限を持つ団体は、その国でただ一つモータースポーツを治められる団体で、国際モータースポーツ競技規則を国内で守らせる（規約 6.2）。FIAの決定に従わない団体からは、FIAの総会が権限を一時的に、または永久に取り上げられる（規約 6.4）。",
+    "競技の上での役目も大きい。国際モータースポーツ競技規則は、FIAが1つの国で1つのASNだけを、規則を運用する唯一の国際的な権限と認めるとしている（1.4.1）。ドライバーなどのライセンスはASNが出し、自分の国のASNのライセンスがなければ競技に出られない（2.6.1）。競技を開くには、その国のASNが出す開催の許可が要る（3.1）。",
+    "FIAが公開している加盟団体の地域別一覧では、カタールのカタール・モーター・モーターサイクル連盟（QMMF）は「スポーツ」だけを受け持つ団体として、日本のJAFは「スポーツとモビリティ」を受け持つ団体として載っている。QMMFの会長は2026年9月、MotoGPとF1のカタール戦に向けて「計画を止めることはできない。準備ができていなければならない」と話していた（Al Jazeera）。"
+   ],
+   "rule": "国際モータースポーツ競技規則（2026年版、2026年6月25日）1.4.1、2.6.1 c・e、3.1。FIA規約（2026年）3.3、3.3.1、6.2、6.4",
+   "words": [
+    "自動車連盟",
+    "モータースポーツ連盟",
+    "JAF",
+    "ライセンス",
+    "開催の許可"
+   ],
+   "see": [
+    "fia",
+    "international-sporting-code",
+    "stewards",
+    "super-licence",
+    "fia-general-assembly"
+   ],
+   "examples": [
+    {
+     "t": "「誰も絶対的な保証はできない」　カタール連盟会長が中東情勢下の開催に言及",
+     "u": "/news/it-formula1it-qatar-president-no-absolute-guarantees/"
+    }
+   ],
+   "src": [
+    {
+     "name": "FIA",
+     "title": "FIA Statutes 2026（3.3 ASNは1か国に1つ、3.3.1 スポーツ権限の付与、6.2・6.4）",
+     "url": "https://www.fia.com/sites/default/files/2026_fia_statutes_fr-en_0.pdf"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 International Sporting Code（2026年6月25日版。1.4.1、2.6.1、3.1）",
+     "url": "https://www.fia.com/system/files/documents/2026_international_sporting_code_fr-en_clean_version_25.06.2026.pdf"
+    },
+    {
+     "name": "FIA",
+     "title": "Geographical distribution of the FIA ACNs and ASNs（加盟団体の地域別一覧。ファイル名は2021年。ASNとACNの区別は載っていない）",
+     "url": "https://www.fia.com/sites/default/files/repartition_geographique_asn-acn_2021_for_website.pdf"
+    },
+    {
+     "name": "Al Jazeera",
+     "title": "Qatar planning to host Formula One, MotoGP despite Middle East conflict（2026年9月1日）",
+     "url": "https://www.aljazeera.com/amp/sports/2026/9/1/qatar-planning-to-host-formula-one-motogp-despite-middle-east-conflict"
+    }
+   ],
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "entry-list",
+   "term": "エントリーリスト（参加者の一覧）",
+   "aliases": [
+    "entry list",
+    "参加者リスト",
+    "エントリー一覧",
+    "えんとりーりすと"
+   ],
+   "cat": "レース運営",
+   "short": "その年の選手権や、1つの大会に出るチーム、ドライバー、カーナンバーなどを並べたFIAの公式の一覧。",
+   "body": [
+    "エントリーリストは、選手権や大会に出る参加者を並べたFIAの一覧だ。シーズンの前には、その年の選手権の一覧が出る。2026年の一覧は2025年12月に出て、11チームそれぞれについて、カーナンバー、ドライバー、法人の名前、チーム名、シャシーの名前、パワーユニットが載った（Motorsport.com）。",
+    "法人の名前とチーム名は、別のものだ。2026年の一覧で、アウディのチームは「アウディ・レボリュートF1チーム」として載ったが、法人の名前は「ザウバー・モータースポーツAG」のままだった。Motorsport.comは、法人の名前を変える手続きが続いているためだと伝えた。",
+    "大会ごとにも、エントリーリストがFIAの公式文書として出る。2026年の日本GPでは、3月27日（金曜）の朝に、スチュワードからの文書12として出た。列は、カーナンバー、3文字の略称（TLA）、ドライバー、国籍、チーム、コンストラクターの6つだ。たとえば、フェルスタッペンは「3　VER」、ピアストリは「81　PIA」と書かれている。",
+    "正ドライバー以外が載ることもある。日本GPの一覧には、22人の正ドライバーのほかに、FP1を走れるドライバーとして、アストンマーティンのクロフォードが載った。同じ大会で一覧が出し直されることもあり、2026年のオーストラリアGPでは、「エントリーリスト V2」が文書13として3月6日に出ている。"
+   ],
+   "rule": "",
+   "words": [
+    "参加者",
+    "出走者",
+    "登録",
+    "ドライバーの一覧",
+    "TLA"
+   ],
+   "see": [
+    "car-number",
+    "fia-documents",
+    "driver-count",
+    "constructor",
+    "rookie-fp1"
+   ],
+   "examples": [],
+   "src": [
+    {
+     "name": "Motorsport.com",
+     "title": "FIA reveals F1 2026 entry list, Sauber name makes surprise appearance（2025年12月19日）",
+     "url": "https://www.motorsport.com/f1/news/fia-reveals-f1-2026-entry-list-sauber-name-surprise-appearance/10785674/"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 Japanese Grand Prix - Entry List（文書12、2026年3月27日）",
+     "url": "https://www.fia.com/system/files/decision-document/2026_japanese_grand_prix_-_entry_list.pdf"
+    },
+    {
+     "name": "FIA",
+     "title": "2026 Australian Grand Prix - Entry List V2（文書13、2026年3月6日）",
+     "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_entry_list_v2.pdf"
+    }
+   ],
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "flow-separation",
+   "term": "気流のはく離（と再付着）",
+   "aliases": [
+    "気流の剥離",
+    "空気のはく離",
+    "flow separation",
+    "気流の再付着",
+    "きりゅうのはくり"
+   ],
+   "cat": "マシンと空力",
+   "short": "翼の面に沿って流れていた空気が、面から離れてしまうこと。はく離すると、ダウンフォースが大きく減る。",
+   "body": [
+    "翼がダウンフォースを生むのは、空気が翼の面に沿って流れているときだ。アメリカのRACERの解説は、はく離を「空気が翼の面になめらかに沿わなくなること」と説明し、はく離するとダウンフォースが失われるとしている。翼の角度を大きくするとダウンフォースは増えるが、空気抵抗も増える。何枚かの翼を重ねた形は、エンジニアがはく離を抑えるのに役立つ（RACER）。",
+    "2026年は、アクティブエアロでこの話が大事になった。直線でフラップを寝かせたあと、コーナーの前で戻すとき、空気がすぐに翼の下面に戻る（再付着する）必要がある。The Raceの技術解説（ゲイリー・アンダーソン、2026年9月）は、そうならないと、ブレーキをかけ始めたところで車の後ろが不安定になると書いた。",
+    "同じ記事は、フラップの動かし方で再付着のしやすさが違うと見る。メルセデスの方式は、直線モードでも翼の下面に空気が付いたままなので、コーナーモードに戻すときに再付着の問題は起きにくい。フェラーリの回るフラップは、閉じながら角度が増えて再付着を促す。逆向きに回るレッドブルとマクラーレンの方式は、閉じきった瞬間の再付着を求める形だという。アルピーヌの方式はフラップの後ろの縁を下げるだけで、空気が翼から離れることはほとんどない。",
+    "同じ記事は、フェルスタッペンがレッドブル・リンクとシルバーストンで、直線モードのあとのブレーキの始めにコースを外れた2回の件にもふれた。チームは後に、設計の機械的な問題が原因だとしている。"
+   ],
+   "rule": "",
+   "words": [
+    "空気の流れ",
+    "ダウンフォースが抜ける",
+    "翼",
+    "リアが不安定",
+    "失速"
+   ],
+   "see": [
+    "downforce",
+    "rear-wing",
+    "active-aero",
+    "straight-corner-mode",
+    "wing-flap",
+    "regulations-2027"
+   ],
+   "examples": [
+    {
+     "t": "ハースが初試験した2027年向け「フリップフロップ」リアウイング　ゲイリー・アンダーソンは気流が徐々に再付着するフェラーリ型を支持",
+     "u": "/news/en-therace-anderson-haas-flipflop-wing/"
+    }
+   ],
+   "src": [
+    {
+     "name": "RACER",
+     "title": "How do wings on race cars work?（RACERpedia）",
+     "url": "https://racer.com/racerpedia/technical-explainers/how-do-wings-on-race-cars-work"
+    },
+    {
+     "name": "The Race",
+     "title": "How each active F1 rear wing concept works - Gary Anderson explains（2026年9月22日）",
+     "url": "https://www.the-race.com/formula-1/how-each-active-f1-rear-wing-concept-works-gary-anderson-explains/"
+    }
+   ],
+   "checked": "2026-12-02"
+  },
+  {
+   "id": "garage",
+   "term": "ガレージ（ピットガレージ）",
+   "aliases": [
+    "ピットガレージ",
+    "pit garage",
+    "がれーじ"
+   ],
+   "cat": "レース運営",
+   "short": "ピットレーンに面して並ぶ、チームの作業場。走行の前後に、ここでマシンを整備する。",
+   "body": [
+    "ガレージは、ピットレーンに面して並ぶ、チームの作業場だ。走行の前後にマシンを整備し、壊れた部品を替える。",
+    "Motorsport.com（2022年）によると、ピットレーンでの場所は、ふつう前年のコンストラクターズ選手権の順位の順に割り当てられる。ただ、観客が上位のチームを見やすいように変えることもある。どちらのドライバーがガレージのどちら側を使うかに、決まった規則はない。",
+    "表から見える部分には、工具の引き出し、ホイールガンの置き場、モニターが並ぶ。天井の骨組みには、照明、空気の管、排気の吸い出し、電源と、車をデータのサーバーにつなぐケーブルが付く。真ん中のエンジニアの席には、チームマネージャーと、2台それぞれの担当のエンジニアが座る。奥は表よりずっと広く、予備の部品、炭素繊維の部品を直す工房、オイルを調べて故障の兆しを探す設備などがある（Motorsport.com）。",
+    "ガレージは毎戦組み立てる。約20人の設営班が、レースの週の月曜か、それより早く現地に入る。片付けは、ふつうチェッカーフラッグから7時間以内に終わる。会場ごとにガレージの幅は違うが、動かせる壁板で、どの会場でも同じ感覚で働けるようにしている（Motorsport.com）。"
+   ],
+   "rule": "",
+   "words": [
+    "作業場",
+    "ピット",
+    "整備",
+    "メカニック",
+    "ガレージの順番"
+   ],
+   "see": [
+    "pit-lane",
+    "paddock",
+    "pit-crew",
+    "mechanic",
+    "constructors-championship",
+    "fast-lane"
+   ],
+   "examples": [],
+   "src": [
+    {
+     "name": "Motorsport.com",
+     "title": "Insider's guide: What happens in an F1 garage?（2022年2月16日更新）",
+     "url": "https://www.motorsport.com/f1/news/how-does-f1-garage-work/8229824/"
+    }
+   ],
+   "checked": "2026-12-02"
   }
  ],
  "sources": [
