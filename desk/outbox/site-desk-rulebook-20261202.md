@@ -17,3 +17,6 @@ grid-penalty〜double-yellow、blue-flag〜points-system。主な直し：blue-f
 ## サイトの記事について
 - 同点の決まりは 2026年は Section A の A2.1.4 c（Section B ではない）。
 - PlanetF1 の「ノリスがアンダーカットでハジャーの前」は F1 公式の記録と合わない（2人とも11周目にピット、ハジャーは前翼の交換で後退）。サイトの要約に同じ書き方があれば直してほしい。
+
+## 追記（42b1966ae1）
+- person-hiyu-yamakoshi：2027年は DAMS から FIA F2（12/2 の FIA F2 公式発表）を role・short・本文に反映。lens/miyata-f2-finale-abu-dhabi-20261201 の「山越の2027年は発表されていない」は 12/1 時点の記述（追記するかはオーナー判断）。
