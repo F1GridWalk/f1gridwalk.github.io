@@ -2694,7 +2694,7 @@ def story_filters(hs):
 # others, so a reader who came for one young driver can go on to the next (owner's OK to try, 3 Dec 2026).
 JP_YOUNG = [('ritomo-miyata', 'F2'), ('hiyu-yamakoshi', 'F3'), ('taito-kato', 'F3'), ('jin-nakamura', 'F3'),
             ('kanato-le', 'F3'), ('kean-nakamura-berta', 'FRヨーロッパ'), ('yuki-sano', 'FRヨーロッパ'),
-            ('kota-tsuchihashi', 'フランスF4'), ('ayumu-iwasa', 'スーパーフォーミュラ'), ('kakunoshin-ohta', 'スーパーフォーミュラ'),
+            ('kota-tsuchihashi', 'フランスF4'), ('ayumu-iwasa', 'スーパーフォーミュラ'), ('kakunoshin-ohta', 'スーパーフォーミュラ'), ('yuto-nomura', 'スーパーフォーミュラ'),
             ('kiyoshi-umegaki', 'SFライツ')]
 JPY_CSS = (".jpy{margin:18px 0 26px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}"
            ".jpy p{margin:0 0 10px;font-size:14px;color:var(--ink-2)}.jpy ul{list-style:none;margin:0;padding:0;display:grid;"
