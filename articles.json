@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T12:30:00+09:00",
+ "updatedAt": "2026-12-03T18:30:00+09:00",
  "topics": {
   "qatar-middle-east-safety": {
    "title": "中東情勢の中でカタールGP開催　避難計画も共有、ウォルフは「フランスと同じ危険評価」",
@@ -12,10 +12,6 @@
   "ferrari-qatar-team-orders": {
    "title": "フェラーリ、終盤の順位固定でコンストラクターズ2位確定",
    "summary": "フェラーリはカタールGPでハミルトン6位、ルクレール7位となり、最終戦を残してコンストラクターズ2位を確定させた。終盤はルクレールの方が速かったが、ハミルトンの前に出ないよう指示された。ヴァスール代表は無用なリスクを避ける狙いで正しい判断だったと説明したが、序盤の無線では1周目の動きをめぐり両者の見解が食い違った。"
-  },
-  "alonso-qatar-retire-battery": {
-   "title": "アロンソ、カタールで36周目にリタイア　バッテリー不具合とみる",
-   "summary": "アロンソはカタールGPの36周目、ホンダ製パワーユニットの問題で止まった。本人はバッテリーの不具合とみており、安全のため車を降りるよう指示された。今季9度目のリタイアで、シャシーとエンジンの性能の不均衡が大きいと語った。サインツ（ウィリアムズ）は15位でポイントを逃した。"
   },
   "redbull-qatar-race-damage": {
    "title": "レッドブル、カタールで両車損傷　フェルスタッペン4位でランキング2位確定",
@@ -75,6 +71,101 @@
   }
  },
  "articles": [
+  {
+   "id": "it-formula1it-leclerc-alesi-ferrari-tension",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "ドライバー",
+   "circuit": "lusail",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-qatar-team-orders",
+   "title": "ルクレール「もう我慢ならない状態」とアレジが懸念　カタール後のフェラーリ",
+   "summary": "フェラーリはカタールGPでハミルトン6位、ルクレール7位に終わり、コンストラクターズ2位が確定した。同サイトによると、ルクレールはスタートでハミルトンがラスベガスの件を受けた取り決めを守らなかったと主張し、ハミルトンは相手がワイドに膨らんだだけだと反論したという。終盤はピットウォールから攻めないよう指示されたが、ルクレールは直線で左右に蛇行して見せた。元フェラーリのアレジはコリエーレ・デッラ・セーラ紙で、この動きに驚いたと述べ、ルクレールが「もう何も我慢できない」様子でドライバーとチームの両方が心配だと語った。",
+   "orig": "Ferrari, Leclerc «non sopporta più nulla» in squadra. Alesì lancia l'allarme",
+   "url": "https://www.formula1.it/news/34388/1/ferrari-leclerc-non-sopporta-piu-nulla-in-squadra-alesi-lancia-l-allarme-",
+   "published": "2026-12-02T21:00:00+01:00",
+   "new": "アレジが終盤のルクレールの蛇行に驚き、チームの先行きを懸念した",
+   "before": "ヴァスール代表が順位固定を「完璧な実行」と評していた"
+  },
+  {
+   "id": "it-formula1it-aston-martin-abudhabi-fp1-crawford-vandoorne",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "チーム",
+   "circuit": "yasmarina",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "aston-stroll-abudhabi-doubt",
+   "title": "アロンソとストロールがアブダビFP1を欠場　アストンマーティンがクロフォードらを起用",
+   "summary": "アストンマーティンはアブダビGPの金曜フリー走行1回目で、アロンソとストロールの代わりに控えドライバーを走らせると発表した。サード・ドライバーのクロフォードがアロンソ車に、シミュレーター担当のバンドーンがストロール車に乗る。チームがXの投稿で明らかにしたという。規則ではシーズン中に最低2回、レギュラー勢が新人に席を譲る必要があり、今回の交代はその1回分にも当たると同サイトは説明している。セッションは来季マシンの開発に向けた相関作業の好機とされ、FP1は12月4日の現地時間午前10時半から行われる。",
+   "orig": "Alonso e Stroll out, Aston Martin rivoluziona la line-up ad Abu Dhabi",
+   "url": "https://www.formula1.it/news/34390/1/alonso-e-stroll-out-aston-martin-rivoluziona-la-line-up-ad-abu-dhabi",
+   "published": "2026-12-03T08:55:00+01:00",
+   "new": "アロンソとストロールのFP1欠場は控え2人の起用として正式発表された",
+   "before": "ストロールの出走が危ぶまれていると伝えられていた"
+  },
+  {
+   "id": "it-motorionline-aston-honda-battery-2027-risk",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "分析",
+   "circuit": "lusail",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "honda-aston-2027-outlook",
+   "title": "アストンマーティン・ホンダ、バッテリー不具合で2027年も危うい　アロンソはカタールで止まる",
+   "summary": "同サイトはアロンソがカタールGPでリタイアしたのを、ホンダ製パワーユニットの電池トラブルとして伝えた。メキシコシティ、インテルラゴスに続く故障で、ラスベガスで入れた応急策は効かなかったという。不具合は2月のバーレーン・テストから出ていたが、根本原因はまだ特定されていない。ホンダのトラックサイド責任者、折原伸太郎氏は原因が分からなければ来季も同じ限界を引きずるおそれがあると述べた。ホンダは電池の構造を作り直しており、最終戦アブダビでも走行試験で異常を切り分ける計画だ。",
+   "orig": "Formula 1 | Disastro Aston Martin – Honda: anche il 2027 è a forte rischio",
+   "url": "https://f1grandprix.motorionline.com/aston-martin-honda-allarme-batteria-2027-alonso-qatar/",
+   "published": "2026-12-01T12:00:00+01:00",
+   "new": "電池の構造を作り直し、最終戦で異常の切り分け試験を行う方針が伝えられた",
+   "before": "元代表が目標設定の低さと人材流出を指摘していた"
+  },
+  {
+   "id": "nl-f1maximaal-steiner-russell-bad-luck",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "F1Maximaal",
+   "cat": "ドライバー",
+   "circuit": "lusail",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "qatar-russell-debris-lindblad",
+   "title": "「ラッセルの不運は目立つ」とシュタイナー　カタールで車体にデブリ",
+   "summary": "ラッセルは今季「これほど運が悪いシーズンはない」と繰り返してきた。カタールGPでは序盤にリンドブラッドの車の破片を拾い、メルセデスW17の空力バランスが乱れて、チームメイトのアントネッリと優勝を争えなかった。元ハースのシュタイナー氏はポッドキャスト番組で、ラッセルは上位を走るドライバーの中で最も運が悪いと述べた。後方の選手の不運は目立たないが、ラッセルの不運は目に見えるのだという。シュタイナー氏は冗談で、ラッセルが建物や飛行機に来たら自分は逃げ出すとも語った。",
+   "orig": "Steiner steekt de draak met Russell: 'Als ik hoor dat hij het gebouw binnenkomt, ben ik weg'",
+   "url": "https://www.f1maximaal.nl/opinie/steiner-steekt-de-draak-met-russell-als-ik-hoor-dat-hij-het-gebouw-binnenkomt-ben-ik-weg",
+   "published": "2026-12-03T09:00:00+01:00",
+   "new": "シュタイナー氏が「ラッセルの不運は目に見える」と評した",
+   "before": "デブリがラッセルの空力を乱したことが焦点だった"
+  },
+  {
+   "id": "en-planetf1-fia-abudhabi-straight-mode-zones",
+   "kind": "tech",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "PlanetF1",
+   "cat": "テクニカル",
+   "circuit": "yasmarina",
+   "topic": "abudhabi-straight-mode-zones",
+   "title": "FIA、アブダビGPのストレートモードを4区間に設定　最大は豪州の5",
+   "summary": "FIAはアブダビGPで、ストレートモードを使える区間を4つに設定した。今季の最大は開幕のオーストラリアGPの5で、モナコは0だった。ストレートモードは2026年規則のアクティブエアロの一部で、前後ウイングを低抗力の状態にするが、FIAが指定した区間でしか使えない。区間1は16コーナーの70m先から1コーナーの90m先までで、区間3は5コーナーの90m〜140m先と定められた。オーバーテイクモードの検知点は16コーナー出口で、1秒以内に近づいた後続車に追加の0.5MJが与えられる。",
+   "orig": "FIA makes key decision ahead of Abu Dhabi Grand Prix",
+   "url": "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero",
+   "published": "2026-12-03T07:21:00+00:00"
+  },
   {
    "id": "en-therace-ferrari-final-upgrade-regret",
    "kind": "news",
@@ -1661,96 +1752,6 @@
    "orig": "F1 GP Qatar | McLaren sul podio ancora con Piastri, mentre Norris è soltanto quinto",
    "url": "https://f1grandprix.motorionline.com/mclaren-gp-qatar-2026-piastri-terzo-norris-quinto-pari-punti-red-bull/",
    "published": "2026-11-29T22:15:00+01:00"
-  },
-  {
-   "id": "nl-rn365-norris-qatar-circuit-criticism",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "RacingNews365",
-   "cat": "サーキット",
-   "teams": [
-    "mclaren"
-   ],
-   "topic": "qatar-circuit-overtaking-criticism",
-   "circuit": "lusail",
-   "title": "ノリス、ルサイルを一刀両断「他車に付いていくのは今は不可能」　最終コーナーの改修を提案",
-   "summary": "ノリスはカタールGPを3番手スタートから5位で終え、スタートで6位に落ちたのは車の不具合が原因だと話した。原因は伝えられておらず、本人も把握していないという。マクラーレンはメルセデスに次ぐ明確な2番手の速さがあり、表彰台を期待していたと語った。サーキットには低速コーナーと走行ラインの選択幅が足りず、追い抜きはほぼ不可能で、最終コーナーは抜く場面に向かないと批判した。オースティンの広い1コーナーのような形への見直しを提案し、メルセデスは来季倒せるとも述べた。",
-   "orig": "Norris maakt korte metten met circuit Qatar",
-   "url": "https://racingnews365.nl/norris-maakt-korte-metten-met-circuit-qatar",
-   "published": "2026-11-29T22:15:00+01:00"
-  },
-  {
-   "id": "it-motorionline-hamilton-qatar-worked-for-team",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "ドライバー",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-team-orders",
-   "circuit": "lusail",
-   "title": "ハミルトン「戦いたかったがチームのために走った」　VSC中の表示トラブルで5秒ずつ失う",
-   "summary": "ハミルトンはカタールGPを6位で終え、今週末は「今季最も遅かった」と振り返った。VSC中にグリーンフラッグの表示が出ず、他車が加速する間も減速を続けて1周あたり約5秒を失い、ルクレールに抜かれたという。その後ルクレールのピット作業が12秒かかり、ハミルトンは順位を取り戻した。終盤は順位固定の指示が出て、ルクレールは従いつつ手を振って不満を示した。ハミルトンはドライバーズ3位で、ラッセルとノリスに3点差でアブダビ最終戦へ向かう。",
-   "orig": "F1 GP Qatar | Ferrari, Hamilton: \"Volevo lottare, ma ho lavorato per la squadra\"",
-   "url": "https://f1grandprix.motorionline.com/f1-gp-qatar-ferrari-hamilton-volevo-lottare-ma-ho-lavorato-per-la-squadra/",
-   "published": "2026-11-29T22:00:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-ferrari-funk-hamilton-leclerc-qatar",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ドライバー",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-team-orders",
-   "circuit": "lusail",
-   "title": "フェラーリに再び無線の火種　ハミルトン「自分に非なし」、ルクレールは詳細語らず",
-   "summary": "カタールGP決勝の序盤、ルクレールは1周目のハミルトンの動きが事前の取り決めと違うのではと無線で問いかけた。ハミルトンは、ルクレールがターン1で外にはらんだため外側を取ったのであり、譲る必要はなかったと主張し、ルクレール側は特別なことはなかったと詳細を避けた。終盤はルクレールの方が速かったが順位は固定され、ルクレールは直線で蛇行して攻められることを示した。ヴァスール代表はラスベガス後の話し合いが効いたと述べ、鋭い無線のやり取りはレース中の通常の範囲だと擁護した。",
-   "orig": "Neue Funk-Spannungen bei Ferrari: Hamilton sieht sich im Recht",
-   "url": "https://www.motorsport-total.com/formel-1/news/neue-funk-spannungen-bei-ferrari-hamilton-sieht-sich-im-recht-26112915",
-   "published": "2026-11-29T21:00:00+01:00"
-  },
-  {
-   "id": "it-formula1it-aston-martin-fine-stroll-jack-qatar",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "チーム",
-   "teams": [
-    "astonmartin"
-   ],
-   "topic": "aston-qatar-pitstop-fine",
-   "circuit": "lusail",
-   "title": "アストンマーティンに罰金3万ユーロ　ストロールのピットでジャッキ付きのまま発進",
-   "summary": "FIAはカタールGP決勝で、アストンマーティンがストロールのピット作業中にジャッキが付いたままマシンを発進させたとして、チームに3万ユーロの罰金を科した。うち2万ユーロは12カ月間の執行猶予付きで、同じ条項への違反がなければ免除される。チームは右後輪のホイールガンの不具合で作業が手動に切り替わり、ロリポップ担当が合図を出したと説明した。スチュワードは、ストロールが約1メートル先で止まりジャッキを外せたと認めつつ、チーム員が負傷しかねなかったとして重い処分が必要と判断した。なお2台ともエンジントラブルでリタイアしていた。",
-   "orig": "FIA, stangata all'Aston Martin dopo il doppio ritiro in Qatar",
-   "url": "https://www.formula1.it/news/34334/1/fia-stangata-all-aston-martin-dopo-il-doppio-ritiro-in-qatar",
-   "published": "2026-11-29T20:40:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-wolff-schluss-mit-racing-qatar",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "決勝",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "qatar-race-mercedes-duel",
-   "circuit": "lusail",
-   "title": "ウォルフ代表、首位争いに無線で介入「もうレースはやめろ」　メルセデスが2台に自制促す",
-   "summary": "メルセデスのウォルフ代表は、決勝4周目にアントネッリがラッセルを攻めた場面で無線に入り、「ジョージ、もうレースはやめろ」と告げた。ラッセルがアントネッリをコース端へ追いやり、解説者は2016年バルセロナでのハミルトンとロズベルグの接触を引き合いに出した。ウォルフはスカイに、事前にチームオーダーはなく、少し行き過ぎたため1-2を危険にさらしたくなかったと説明した。その後、制限は解かれたが、ラッセルはマシン損傷で勝負にならず、アントネッリは30秒超の差で勝った。",
-   "orig": "\"Schluss mit dem Racing\": Warum Mercedes im Spitzenduell eingriff",
-   "url": "https://www.motorsport-total.com/formel-1/news/schluss-mit-dem-racing-warum-mercedes-im-spitzenduell-eingriff-26112914",
-   "published": "2026-11-29T20:18:00+01:00"
   },
   {
    "id": "en-formula1-qatar-race-report-antonelli-win",
