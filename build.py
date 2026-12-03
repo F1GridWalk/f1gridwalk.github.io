@@ -512,7 +512,7 @@ def prerender_index(data, flag_of, flag_map_ref=None):
             tmeta[k] = m
     sth += '<script type="application/json" id="topicmeta">' + json.dumps(tmeta, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'
     sth += '<script type="application/json" id="srcnames">' + json.dumps(SOURCE_NAMES, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>'  # one outlet, one name (21 Nov 2026)
-    for name, block in (('hero', '\n'.join(hero)), ('feed', feed), ('tech', techh), ('sitetimes', sth), ('reactions', gd_top() + react_top()), ('gpdata', gd_box())):
+    for name, block in (('hero', '\n'.join(hero)), ('feed', feed), ('tech', techh), ('sitetimes', sth), ('reactions', wk_card() + gd_top() + react_top()), ('gpdata', gd_box())):
         if not block and name != 'reactions':  # an empty 「いま各国が報じている話題」 is cleared, not left stale
             continue
         pat = re.compile(r'(<!--pre:' + name + r'-->).*?(<!--/pre:' + name + r'-->)', re.S)
@@ -3974,6 +3974,28 @@ def gd_card(kind, slug, gp, track):
                 '<b>ポールとの差、チームメイト対決、区間ごとの強さ</b><span>名前を押すと、その人の Q1〜Q3 と区間の数字が開きます →</span></a>')
     return (f'<a class="gd-go" href="/gp/{slug}/data/" data-track="{track}"><small>DATA · {e(gp)}の決勝を図で見る</small>'
             '<b>1周ごとの順位、トップとの差、ペース、タイヤ</b><span>名前を押して、ドライバーどうしを比べられます →</span></a>')
+
+
+def wk_card():
+    """During a race week (4 days before the race until the day after), a card on the top page to that GP's page:
+    the Japan-time schedule and the weekend's news (review follow-up, 4 Dec 2026)."""
+    w = (load('season.json', {}) or {}).get('weekend') or {}
+    ss = {x.get('name'): x.get('start') for x in w.get('sessions', [])}
+    if not (w.get('circuit') and ss.get('決勝')):
+        return ''
+    race = datetime.fromisoformat(ss['決勝'].replace('Z', '+00:00'))
+    days = (race.astimezone(JST).date() - RUN_NOW.astimezone(JST).date()).days
+    slug = f"{w['circuit']}-{race.year}"
+    if not (-1 <= days <= 4) or not os.path.exists(os.path.join(ROOT, 'gp', slug, 'index.html')):
+        return ''
+    def t(k):
+        d = datetime.fromisoformat(ss[k].replace('Z', '+00:00')).astimezone(JST)
+        return f'{d.month}/{d.day}（{"月火水木金土日"[d.weekday()]}）{d.hour}:{d.minute:02d}'
+    when_ = '　'.join(f'{k} {t(k)}' for k in ('予選', '決勝') if ss.get(k))
+    lead = '今週末' if days >= 0 else '決勝のあと'
+    return (f'<style>{GD_GO_CSS}</style><a class="gd-go" href="/gp/{slug}/" data-track="click/top/weekend">'
+            f'<small>{lead} · 第{w.get("round", "")}戦 {e(w.get("gp", ""))}</small>'
+            f'<b>日本時間の日程と、週末のニュース・コラム</b><span>{when_} →</span></a>')
 
 
 def gd_top():
