@@ -4885,7 +4885,12 @@ def driver_fan_block(p):
         out += '<div class="rb-h">今季の成績</div><div class="fan-stat">' + ''.join(cells) + '</div>'
     hits = person_news(p, ALLARTS, n=60)
     news = [a for a in hits if a.get('kind', 'news') in ('news', 'tech') and a.get('cat') != '素顔'][:8]
-    gos = [a for a in hits if a.get('kind') == 'rumor' or a.get('cat') == '素顔'][:6]
+    # private-life pieces (素顔) only when this driver is the subject (named in the headline or the opening of the
+    # summary), not a passing mention: Russell congratulating Albon is not Russell gossip (review, 3 Dec 2026).
+    # Transfer rumours stay as before: a driver named in the summary is usually part of the seat story.
+    subj = [x for x in names if x and len(x) >= 2 and x not in PERSON_STOP]
+    gos = [a for a in hits if a.get('kind') == 'rumor' and a.get('cat') != '素顔'
+           or a.get('cat') == '素顔' and any(x in a.get('title', '') or x in a.get('summary', '')[:60] for x in subj)][:6]
     def li(a, tag=''):
         d = when(a).astimezone(JST)
         return (f'<li>{tag}<a href="/news/{e(a["id"])}/" data-track="click/person/{e(p["id"])}/fan">{e(a["title"])}</a>'
