@@ -1912,7 +1912,10 @@ def _rb_page(R, tid, kind, name, cat, al, short, inner, used, ld_term, desc_titl
         {'@type': 'ListItem', 'position': 3, 'name': 'ルールブック', 'item': SITE + '/deep/rules/'},
         {'@type': 'ListItem', 'position': 4, 'name': name, 'item': url}]}
     head = (MONO_FONT + f'<style>{DEEP_CSS}{RULES_CSS}{RULES_ENTRY_CSS}{RBP_CSS}</style>\n' + ld(crumbs_ld) + ld(ld_term))
-    desc = re.sub(r'\s+', ' ', seo or short)  # 'seo': a search snippet that starts with the profile (owner's OK, 29 Nov 2026)
+    desc = re.sub(r'\s+', ' ', seo or short)
+    if tail and kind == 'person':  # owner, 3 Dec 2026: the newest news leads the snippet, a short profile follows
+        write(f'deep/rules/{tid}/index.html', page(desc_title, tail, url, body, head, og_image=og))
+        return  # 'seo': a search snippet that starts with the profile (owner's OK, 29 Nov 2026)
     desc = (desc if len(desc) <= 110 else desc[:108] + '…') + (tail if tail else ' F1人物辞典：経歴と最近の発言を、2026年の報道からまとめています。' if kind == 'person'
                                                               else ' F1の用語とルールを、2026年の規則と今季の実例でやさしく解説。')
     write(f'deep/rules/{tid}/index.html', page(desc_title, desc, url, body, head, og_image=og))
@@ -2074,8 +2077,11 @@ def build_rules():
         tail, lm = None, (p.get('checked') or R['checked']) + 'T09:00:00+09:00'
         if nw and when(nw) > datetime.now(timezone.utc) - timedelta(days=14):
             d = when(nw).astimezone(JST)
-            t = re.sub(r'\s+', ' ', nw['title'])
-            tail = f' 最新ニュース（{d.month}/{d.day}）：{t if len(t) <= 44 else t[:43] + "…"}'
+            t = re.sub(r'\s+', ' ', nw['title']).strip()
+            sm_ = re.sub(r'\s+', ' ', nw.get('summary', '')).strip()
+            sm_ = sm_ if len(sm_) <= 70 else sm_[:68] + '…'
+            org_ = re.sub(r'（.*?）', '', p.get('org', '')).strip()
+            tail = f'【最新ニュース {d.month}/{d.day}】{t}。{sm_} ｜{p["name"]}（{org_}）のプロフィールと最新ニュースをまとめています。'
             lm = max(lm, when(nw).astimezone(JST).isoformat(timespec='seconds'))
         _rb_page(R, tid, 'person', p['name'], '人物', al, p['short'], b, pu, ld_p,
                  person_title(p), og, seo=p.get('seo'), tail=tail)
