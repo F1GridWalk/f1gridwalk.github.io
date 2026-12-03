@@ -60,6 +60,8 @@ scoped = (':root{' + own + '}.gd{font-size:15px;line-height:1.65}'
 markup = re.sub(r'<span class="lab">.*?</span>\s*', '', markup, flags=re.S)
 markup = markup.replace('<div class="wrap">', '<div class="gdw">', 1)  # the site already has a .wrap
 markup = markup.replace('この試作は本サイトには載っていません。', 'ファンによる非営利の分析です。')
+while 'ファンによる非営利の分析です。ファンによる非営利の分析です。' in markup:  # the artifact may already say it
+    markup = markup.replace('ファンによる非営利の分析です。ファンによる非営利の分析です。', 'ファンによる非営利の分析です。')
 os.makedirs('gpdata', exist_ok=True)
 open(f'gpdata/{slug}.html', 'w', encoding='utf-8').write(
     f'<!-- gpdata/{slug}.html: the race-analysis page from the data desk, imported by tools/gpdata_import.py -->\n'
