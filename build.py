@@ -2073,9 +2073,9 @@ def build_rules():
         # the newest news about this person goes into the search snippet and the sitemap date, so a search
         # for「名前 ニュース」finds a page that says it is up to date (preview, 3 Dec 2026)
         nms = [x for x in [p['name'], p['name'].split('・')[-1]] + (p.get('aliases') or []) if len(x) >= 2]
-        nw = next((a for a in person_news(p, ALLARTS, n=20) if a.get('kind', 'news') in ('news', 'tech') and any(x in a['title'] for x in nms)), None)  # named in the headline
+        nw = next((a for a in person_news(p, ALLARTS, n=80) if a.get('kind', 'news') in ('news', 'tech') and any(x in a['title'] or x in a.get('summary', '')[:90] for x in nms)), None)  # named in the headline or the first lines
         tail, lm = None, (p.get('checked') or R['checked']) + 'T09:00:00+09:00'
-        if nw and when(nw) > datetime.now(timezone.utc) - timedelta(days=30):
+        if nw:  # every person with a headline about them (owner, 3 Dec 2026)
             d = when(nw).astimezone(JST)
             t = re.sub(r'\s+', ' ', nw['title']).strip()
             sm_ = re.sub(r'\s+', ' ', nw.get('summary', '')).strip()
