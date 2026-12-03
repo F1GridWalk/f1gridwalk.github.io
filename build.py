@@ -2075,7 +2075,7 @@ def build_rules():
         nms = [x for x in [p['name'], p['name'].split('・')[-1]] + (p.get('aliases') or []) if len(x) >= 2]
         nw = next((a for a in person_news(p, ALLARTS, n=20) if a.get('kind', 'news') in ('news', 'tech') and any(x in a['title'] for x in nms)), None)  # named in the headline
         tail, lm = None, (p.get('checked') or R['checked']) + 'T09:00:00+09:00'
-        if nw and when(nw) > datetime.now(timezone.utc) - timedelta(days=14):
+        if nw and when(nw) > datetime.now(timezone.utc) - timedelta(days=30):
             d = when(nw).astimezone(JST)
             t = re.sub(r'\s+', ' ', nw['title']).strip()
             sm_ = re.sub(r'\s+', ' ', nw.get('summary', '')).strip()
