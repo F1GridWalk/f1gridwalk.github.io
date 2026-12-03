@@ -2690,6 +2690,31 @@ def story_filters(hs):
             + (f'<p class="st-fl">人で絞る</p><div class="st-f">{people}</div>' if people else ''))
 
 
+# Japanese young drivers, top of the ladder first. A STORY about one of them (or about Tsunoda) ends with the
+# others, so a reader who came for one young driver can go on to the next (owner's OK to try, 3 Dec 2026).
+JP_YOUNG = [('ritomo-miyata', 'F2'), ('hiyu-yamakoshi', 'F3'), ('taito-kato', 'F3'), ('jin-nakamura', 'F3'),
+            ('kanato-le', 'F3'), ('kean-nakamura-berta', 'FRヨーロッパ'), ('yuki-sano', 'FRヨーロッパ'),
+            ('kota-tsuchihashi', 'フランスF4'), ('ayumu-iwasa', 'スーパーフォーミュラ'), ('kakunoshin-ohta', 'スーパーフォーミュラ'),
+            ('kiyoshi-umegaki', 'SFライツ')]
+JPY_CSS = (".jpy{margin:18px 0 26px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}"
+           ".jpy p{margin:0 0 10px;font-size:14px;color:var(--ink-2)}.jpy ul{list-style:none;margin:0;padding:0;display:grid;"
+           "grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}.jpy a{display:block;min-height:44px;padding:8px 10px;"
+           "border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}.jpy a b{display:block;font-size:15px}"
+           ".jpy a small{font-size:12px;color:var(--muted)}.jpy a:hover b{text-decoration:underline}")
+
+
+def jp_young_box(H, slug):
+    ids = {q['id'] for q in story_tags(H)['people']}
+    if not ids & ({i for i, _ in JP_YOUNG} | {'yuki-tsunoda'}):
+        return ''
+    byid = {p['id']: p for p in PEOPLE}
+    li = ''.join(f'<li><a href="{e(rb_url("person-" + i))}" data-track="click/hub-jp/{e(slug)}/{e(i)}">'
+                 f'<b>{e(byid[i]["name"])}</b><small>{e(c)}</small></a></li>'
+                 for i, c in JP_YOUNG if i in byid and i not in ids)
+    return (f'<style>{JPY_CSS}</style><h2><i>JAPAN</i>ほかの日本人の若手</h2><div class="jpy">'
+            f'<p>F1をめざす日本人ドライバーたち。名前を押すと、経歴と最新ニュースが読めます。</p><ul>{li}</ul></div>') if li else ''
+
+
 def hub_li(H, track):
     S = H.get('story') or {}
     line = S.get('hook') or H.get('dek', '')
@@ -2931,6 +2956,9 @@ def build_hubs(arch, flag_of):
                                     f'<span>決勝前、注目点に「{e(re.sub(r"^.{1,4}つ目：", "", pv["h2"]).replace("「", "『").replace("」", "』"))}」を挙げていました。当時の文章のまま読めます →</span></a>')
             if pv_links:
                 b.append('<h2><i>BEFORE</i>決勝前は、こう見ていた</h2>' + ''.join(pv_links))
+            jy = jp_young_box(H, slug)
+            if jy:
+                b.append(jy)
             me = story_tags(H)  # same person first, then same team, then newest (STORY desk's proposal, 20 Nov 2026)
             mp, mt = {q['id'] for q in me['people']}, set(me['teams'])
             pool = [x for x in hubs_newest() if x['slug'] != slug]
