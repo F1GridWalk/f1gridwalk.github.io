@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:40:00+09:00",
+  "updatedAt": "2026-12-05T01:10:00+09:00",
   "topics": {
     "qatar-middle-east-safety": {
       "title": "中東情勢の中でカタールGP開催　避難計画も共有、ウォルフは「フランスと同じ危険評価」",
@@ -72,9 +72,238 @@
     "ferrari-engine-deficit-hamilton": {
       "title": "ハミルトン、パワーユニットの差を嘆く　フェラーリの2026年を総括",
       "summary": "ハミルトンは今季のフェラーリについて、パワーユニットの出力不足を考えれば特別な成果を挙げたと述べた。ドイツ側の報道は、馬力の差がレース運びに響いたと伝えている。日本のファンの間では、ハミルトンの疲れやチームの戦い方を気にかける声が出ていた。"
+    },
+    "cadillac-wolff-sale-criticism": {
+      "title": "ウォルフ代表のキャデラック批判　売却のうわさを巡り応酬、代表は一部撤回",
+      "summary": "メルセデスのウォルフ代表は、キャデラックの親会社TWGが株式の一部を売却するとのうわさを受け、カタールGP後に同チームを「すべて見せかけ」と批判した。キャデラックのブドコフスキ代表は不要な発言だと反論し、チームへの影響はないと述べた。ウォルフ代表はアブダビの会見で「少し厳しかったかもしれない」と一部を認めたが、チームの安定性は価値に重要だとの立場は維持した。売却自体は確認されていない。"
     }
   },
   "articles": [
+    {
+      "id": "ja-voice-iwasa-fp1-fifth-dec5",
+      "kind": "voice",
+      "lang": "ja",
+      "region": "日本",
+      "source": "F1 Grid Walk",
+      "cat": "ファンの声",
+      "teams": [
+        "redbull"
+      ],
+      "topic": "iwasa-abudhabi-fp1",
+      "circuit": "yasmarina",
+      "title": "「頼む！岩佐をデビューさせて欲しい！」　FP1で5番手、ファンの期待高まる",
+      "summary": "アブダビGPのFP1でハジャーの代役を務めた岩佐歩夢が5番手に入り、Yahoo!ニュースのコメント欄では走りを称え、決勝出場を望む声が目立った。一方でFP1の順位に意味はないとの冷めた見方や、アストンマーティン・ホンダの遅さを嘆く声もあった。",
+      "url": "https://news.yahoo.co.jp/articles/f9dbe98c1330651728031640e63f3f6ff3b58f34/comments",
+      "published": "2026-12-05T00:50:00+09:00",
+      "note": "読めたのはモータースポーツ.com日本版とTopNewsの記事のコメント欄計約20件で、傾向の断定はできない。岩佐の健闘は多くの人が認める一方、決勝に出られない現実との落差が目立つ。海外側の書き込みは読めるものが見つからず、日本側のみのまとめ。",
+      "voices": [
+        {
+          "side": "日本",
+          "text": "ここにきて岩佐がタイム出すようになってきた！",
+          "src": "Yahoo!ニュース コメント欄",
+          "url": "https://news.yahoo.co.jp/articles/f9dbe98c1330651728031640e63f3f6ff3b58f34/comments",
+          "quote": true,
+          "comment": "岩佐はレッドブルのRB22でハジャーの代役を務め、首位フェルスタッペンから0.342秒差の5番手。ハードタイヤでは一時2番手に上がった。",
+          "mood": "賛",
+          "big": true
+        },
+        {
+          "side": "日本",
+          "text": "頼む！岩佐をデビューさせて欲しい！",
+          "src": "Yahoo!ニュース コメント欄",
+          "url": "https://news.yahoo.co.jp/articles/f9dbe98c1330651728031640e63f3f6ff3b58f34/comments",
+          "quote": true,
+          "comment": "岩佐は今回、ハジャーに代わってFP1だけを走った。週末の決勝はハジャーが走る予定だ。",
+          "mood": "賛",
+          "big": true
+        },
+        {
+          "side": "日本",
+          "text": "FP1で5番手なんなて何の価値もない",
+          "src": "Yahoo!ニュース コメント欄",
+          "url": "https://news.yahoo.co.jp/articles/f9dbe98c1330651728031640e63f3f6ff3b58f34/comments",
+          "quote": true,
+          "comment": "首位との差は0.342秒。同じ走行でフェルスタッペンはミディアムで最速を記録し、高速コーナーの曲がりに不満を訴えていた。",
+          "mood": "否"
+        },
+        {
+          "side": "日本",
+          "text": "岩佐くん、素晴らしいね！",
+          "src": "Yahoo!ニュース コメント欄",
+          "url": "https://news.yahoo.co.jp/articles/2354d0d7aa4b10f54b49f13eba45cfcd5a8875c7/comments",
+          "quote": true,
+          "comment": "同じ走行でアストンマーティン・ホンダは代役のヴァンドーンとクロフォードが走り、20、21番手に終わった。",
+          "mood": "賛"
+        },
+        {
+          "side": "日本",
+          "text": "スポットでいいから岩佐のレースが観てみたいなぁ…",
+          "src": "Yahoo!ニュース コメント欄",
+          "url": "https://news.yahoo.co.jp/articles/2354d0d7aa4b10f54b49f13eba45cfcd5a8875c7/comments",
+          "quote": true,
+          "comment": "岩佐はこれまでも複数回FP1を走っており、今回のタイムが好意的に受け止められた。",
+          "mood": "賛"
+        },
+        {
+          "side": "日本",
+          "text": "岩佐の走りを称える声が多数",
+          "src": "Yahoo!ニュース コメント欄",
+          "url": "https://news.yahoo.co.jp/articles/f9dbe98c1330651728031640e63f3f6ff3b58f34/comments"
+        },
+        {
+          "side": "日本",
+          "text": "決勝で見たいと望む声も多い",
+          "src": "Yahoo!ニュース コメント欄",
+          "url": "https://news.yahoo.co.jp/articles/f9dbe98c1330651728031640e63f3f6ff3b58f34/comments"
+        },
+        {
+          "side": "日本",
+          "text": "FP1の順位に意味はないと見る人も",
+          "src": "Yahoo!ニュース コメント欄",
+          "url": "https://news.yahoo.co.jp/articles/f9dbe98c1330651728031640e63f3f6ff3b58f34/comments"
+        },
+        {
+          "side": "日本",
+          "text": "アストンマーティン・ホンダの遅さを嘆く声も",
+          "src": "Yahoo!ニュース コメント欄",
+          "url": "https://news.yahoo.co.jp/articles/2354d0d7aa4b10f54b49f13eba45cfcd5a8875c7/comments"
+        }
+      ]
+    },
+    {
+      "id": "nl-f1maximaal-wolff-cadillac-too-harsh",
+      "kind": "news",
+      "lang": "nl",
+      "region": "オランダ",
+      "source": "F1Maximaal",
+      "cat": "ビジネス",
+      "circuit": "yasmarina",
+      "teams": [
+        "cadillac",
+        "mercedes"
+      ],
+      "topic": "cadillac-wolff-sale-criticism",
+      "title": "ウォルフ代表、キャデラック批判を一部撤回　「発言は少し厳しかったかも」",
+      "summary": "蘭F1Maximaalは、メルセデスのウォルフ代表がアブダビのFIA会見で、キャデラックを「すべて見せかけ」と評した自身の発言について「少し厳しかったかもしれない」と述べたと伝えた。キャデラックのブドコフスキ代表は、オーナーを巡るうわさに触れたのは不要で不適切だと批判していた。ウォルフ代表はブドコフスキ代表が難しい立場にあると認めつつ、チームの安定性は価値にとって重要だと主張した。親会社TWGが株式の一部を売却するとのうわさに反応したもので、売却を確認したわけではないと強調している。",
+      "orig": "Wolff kreeg kritiek van collega-teambaas: 'Mijn uitspraak was iets te hard'",
+      "url": "https://www.f1maximaal.nl/formule-1/wolff-kreeg-kritiek-van-collega-teambaas-mijn-uitspraak-was-iets-te-hard",
+      "published": "2026-12-04T13:35:00+01:00",
+      "new": "ウォルフ代表がアブダビの会見で、自身の批判を「少し厳しかった」と一部認めた。",
+      "before": "ウォルフ代表の批判に、ブドコフスキ代表が反論していた。"
+    },
+    {
+      "id": "it-formula1it-vasseur-hamilton-not-chief-designer",
+      "kind": "news",
+      "lang": "it",
+      "region": "イタリア",
+      "source": "Formula1.it",
+      "cat": "チーム",
+      "circuit": "yasmarina",
+      "teams": [
+        "ferrari"
+      ],
+      "topic": "vasseur-hamilton-technical-input",
+      "title": "ヴァスール代表、ハミルトンの技術提案に「彼はチーフデザイナーではない」",
+      "summary": "伊Formula1.itは、フェラーリのヴァスール代表がアブダビで、ハミルトンの技術面への提案について問われ、「彼はチーフデザイナーではない」と答えたと伝えた。ハミルトンはフロントサスペンションやブレーキなどについて意見を出しており、ドライバーというよりチーム代表のように語っているとの受け止めが出ていた。ヴァスール代表は戦略責任者でもないと述べ、そうなら予算上限の下で大きな節約になると冗談も交えた。ドライバーの仕事は走ることに加え、技術・運営・戦略面でチームの改善を助けることだとし、加入からの2年間、ハミルトンの意見も聞いてきたと説明した。",
+      "orig": "Vasseur ridimensiona Hamilton: «Non è lui il capo progettista»",
+      "url": "https://www.formula1.it/news/34426/1/vasseur-ridimensiona-hamilton-non-e-lui-il-capo-progettista",
+      "published": "2026-12-04T15:30:00+01:00"
+    },
+    {
+      "id": "it-formula1it-abudhabi-fp2-ferrari-struggle",
+      "kind": "news",
+      "lang": "it",
+      "region": "イタリア",
+      "source": "Formula1.it",
+      "cat": "分析",
+      "circuit": "yasmarina",
+      "teams": [
+        "ferrari",
+        "mclaren"
+      ],
+      "topic": "abudhabi-fp2-ferrari-pace",
+      "title": "アブダビFP2、ノリスが最速　フェラーリはロングランで1秒超の遅れ",
+      "summary": "伊Formula1.itは、アブダビGPのFP2でマクラーレンのノリスがソフトタイヤで1分25秒178を出して最速になったと伝えた。レッドブルのフェルスタッペンは0.141秒差の1分25秒319だった。フェラーリは苦戦し、ルクレールはミディアムでの走り出しで基準タイムより1秒以上遅れ、ハミルトンはリア周りの作業を挟んで序盤は14番手だった。サインツのソフトでの1分27秒054はトラックリミット違反で抹消された。決勝想定のロングランでもルクレールは1分30秒7前後で、マクラーレンとレッドブルの基準より1秒以上遅いと記事は指摘している。",
+      "orig": "GP Abu Dhabi - FP2: Norris davanti a tutti, Ferrari in difficoltà",
+      "url": "https://www.formula1.it/news/34422/1/gp-abu-dhabi-fp2-norris-davanti-a-tutti-ferrari-in-difficolta-",
+      "published": "2026-12-04T15:10:00+01:00"
+    },
+    {
+      "id": "de-motorsporttotal-abudhabi-fp1-verstappen-katastrophe",
+      "kind": "news",
+      "lang": "de",
+      "region": "ドイツ",
+      "source": "Motorsport-Total.com",
+      "cat": "分析",
+      "circuit": "yasmarina",
+      "teams": [
+        "redbull",
+        "ferrari",
+        "mclaren"
+      ],
+      "topic": "abudhabi-fp1-verstappen-handling",
+      "title": "アブダビFP1、フェルスタッペンが最速も無線で「カタストロフ」と不満",
+      "summary": "独Motorsport-Total.comは、アブダビGPのFP1でフェルスタッペンが1分27秒166で最速となった一方、無線で「高速コーナーで車が曲がらない。カタストロフだ」と訴えたと伝えた。約0.3秒差でルクレールとハミルトンのフェラーリ勢が続き、ハジャーの代役を務めた岩佐歩夢は0.342秒差の5番手に入った。ノリスはTurn16のトラックリミット違反で最速ラップが抹消され、8番手に終わった。ハースとアウディは7位争いで2ポイント差にあり、ハースはベアマンの車でリアウイングのテストを続けた。ヒュルケンベルグはピットレーン速度違反で600ユーロの罰金を科された。",
+      "orig": "Training Abu Dhabi: Verstappen fährt Bestzeit, spricht aber von \"Katastrophe\"",
+      "url": "https://www.motorsport-total.com/formel-1/news/training-abu-dhabi-verstappen-faehrt-bestzeit-spricht-aber-von-katastrophe-26120409",
+      "published": "2026-12-04T12:15:00+01:00"
+    },
+    {
+      "id": "de-motorsporttotal-wolff-drivers-traumatized-children",
+      "kind": "news",
+      "lang": "de",
+      "region": "ドイツ",
+      "source": "Motorsport-Total.com",
+      "cat": "ドライバー",
+      "circuit": "yasmarina",
+      "teams": [
+        "mercedes",
+        "ferrari"
+      ],
+      "topic": "wolff-drivers-ego-team",
+      "title": "ウォルフ代表「F1ドライバーは小さな、傷ついた子供」　エゴとチームの両立を語る",
+      "summary": "独Motorsport-Total.comは、メルセデスのウォルフ代表がアブダビで、F1ドライバーがなぜチームのために戦うのが難しいのかを語ったと伝えた。代表は、ドライバーは8歳ごろのカートから自分のために戦うよう育てられ、F1では突然チームプレーヤーになることを求められると指摘し、「小さな、傷ついた子供」と表現した。エゴは「正しく導かれれば好ましい」とし、チームの役割はそれがレース結果を危うくしないよう導くことだと述べた。記事はフェラーリ内の緊張と結び付け、サンパウロの話し合いの約2週間後にラスベガスで再び接触があったと触れ、ウォルフ代表自身はカタールで「レースはもう十分」と無線で伝えたことにも言及している。",
+      "orig": "Toto Wolff: Formel-1-Fahrer sind letztlich kleine, traumatisierte Kinder!",
+      "url": "https://www.motorsport-total.com/formel-1/news/toto-wolff-formel-1-fahrer-sind-letztlich-kleine-traumatisierte-kinder-26120415",
+      "published": "2026-12-04T12:00:00+01:00"
+    },
+    {
+      "id": "nl-f1maximaal-vasseur-villeneuve-pironi-comparison",
+      "kind": "news",
+      "lang": "nl",
+      "region": "オランダ",
+      "source": "F1Maximaal",
+      "cat": "チーム",
+      "circuit": "yasmarina",
+      "teams": [
+        "ferrari"
+      ],
+      "topic": "ferrari-leclerc-hamilton-rivalry-risk",
+      "title": "ヴァスール代表、ルクレールとハミルトンを82年のヴィルヌーブ対ピローニに重ねる問いに反発",
+      "summary": "蘭F1Maximaalは、アブダビのFIA会見でフェラーリのヴァスール代表が、ルクレールとハミルトンの対立が1982年のヴィルヌーブとピローニの確執のように悪化しかねないかと問われたと伝えた。ヴィルヌーブはその年、サンマリノGPの約2週間後にゾルダーで亡くなっている。代表はこの比較は適切でないとし、ドライバーへの敬意が大きいと述べた。ハミルトンとルクレールの争いに、フェルスタッペンやノリスとの争い以上の危険は見ていないとも語った。ルクレールとフェルスタッペンの比較には、車やエンジンが違うため意味は薄いとして、直接比べられるのはチームメイトだけだと答えた。",
+      "orig": "Vasseur reageert nors: 'Als je Leclerc met Verstappen wilt vergelijken, prima'",
+      "url": "https://www.f1maximaal.nl/formule-1/vasseur-reageert-nors-als-je-leclerc-met-verstappen-wil-vergelijken-prima",
+      "published": "2026-12-04T15:21:00+01:00"
+    },
+    {
+      "id": "en-planetf1-stroll-piastri-fia-investigation-fp2",
+      "kind": "news",
+      "lang": "en",
+      "region": "イギリス",
+      "source": "PlanetF1",
+      "cat": "分析",
+      "circuit": "yasmarina",
+      "teams": [
+        "astonmartin",
+        "mclaren"
+      ],
+      "topic": "stroll-piastri-fp2-incident",
+      "title": "ストロール、FP2でピアストリの走行を妨害か　FIAが調査",
+      "summary": "英PlanetF1は、アストンマーティンのストロールがアブダビGPのFP2終盤、マクラーレンのピアストリを妨害した疑いでスチュワードの調査を受けると伝えた。ストロールはTurn1で膨らんでラップを失い、スロー走行中にレコードライン上でピアストリと鉢合わせ、ピアストリは回避のため芝生を横切ってコースに戻った。ストロールは無線でスロットルペダルの異常を訴え、ピットに戻ってフロント周りの作業を受けた。ピアストリは7番手、ストロールは22番手で、審議は現地18時55分に設定された。ストロールはカタール後に背中の不調を訴えていたが、出走できると語っていた。",
+      "orig": "Lance Stroll under FIA investigation after Oscar Piastri incident at Abu Dhabi GP",
+      "url": "https://www.planetf1.com/news/lance-stroll-oscar-piastri-fia-abu-dhabi-grand-prix-2026-investigation",
+      "published": "2026-12-04T14:43:00+00:00"
+    },
     {
       "id": "it-formula1it-krack-aston-martin-exit-rumor",
       "kind": "rumor",
@@ -1580,156 +1809,6 @@
       "orig": "Lo sfogo di Hamilton: «Sono sfinito, non vedo l'ora che arrivi Natale»",
       "url": "https://www.formula1.it/news/34357/1/lo-sfogo-di-hamilton-sono-sfinito-non-vedo-l-ora-che-arrivi-natale",
       "published": "2026-12-01T08:30:00+01:00"
-    },
-    {
-      "id": "it-formula1it-leclerc-wave-gesture-ferrari-column",
-      "kind": "news",
-      "lang": "it",
-      "region": "イタリア",
-      "source": "Formula1.it",
-      "cat": "チーム",
-      "circuit": "lusail",
-      "teams": [
-        "ferrari"
-      ],
-      "topic": "ferrari-qatar-team-orders",
-      "title": "ルクレールの「手を振る仕草」は何を示すか　伊サイトの論評",
-      "summary": "フォーミュラ1イットの論評は、カタールGP後のルクレールの仕草を冗談ではなく幻滅の表れと読み解いた。筆者は、ラスベガスでのペナルティや批判による屈辱が背景にあるとみる。決勝でルクレールはチームのミスでタイヤ交換に約12秒を失ったが、それを取り戻して僚友に追いつき、順位維持の指示も受け入れた。筆者は、フェラーリの問題は選手ではなく首脳陣とマシンにあるとし、2027年のマシンが競争力を持たねばならないと結んだ。なお記事は筆者の見解である。",
-      "orig": "Onde nel deserto: il gesto di Leclerc anticipa una tempesta più grande",
-      "url": "https://www.formula1.it/news/34355/1/onde-nel-deserto-il-gesto-di-leclerc-anticipa-una-tempesta-piu-grande",
-      "published": "2026-12-01T08:00:00+01:00"
-    },
-    {
-      "id": "it-formula1it-hamilton-ferrari-salary-cut-report",
-      "kind": "rumor",
-      "lang": "it",
-      "region": "イタリア",
-      "source": "Formula1.it",
-      "cat": "うわさ",
-      "teams": [
-        "ferrari"
-      ],
-      "topic": "hamilton-ferrari-salary-cut",
-      "title": "ハミルトン、来季の年俸が25%減との報道　フェラーリの契約条項を仏記者が指摘",
-      "summary": "フォーミュラ1イットは、フランスの記者が仏メディアの情報として、ハミルトンの来季の年俸が25%下がると伝えたと報じた。同サイトは金銭条件に公式の裏付けはないと断っている。報道によれば2024年の契約は固定給が年8000万ユーロで、コンストラクターズ優勝ボーナスが2000万ユーロ。フェラーリが最初の2シーズンで同タイトルを取れなければ減額となり、2027年は6000万ユーロになるという。ハミルトンには2028年の延長オプションがあり、残るかどうかは本人が決めるとされる。",
-      "orig": "Ferrari, il mancato titolo Costruttori potrebbe costare 20 milioni a Hamilton",
-      "url": "https://www.formula1.it/news/34354/1/ferrari-il-mancato-titolo-costruttori-potrebbe-costare-20-milioni-a-hamilton",
-      "published": "2026-11-30T22:15:00+01:00"
-    },
-    {
-      "id": "it-formula1it-mclaren-redbull-third-abudhabi-wolff",
-      "kind": "news",
-      "lang": "it",
-      "region": "イタリア",
-      "source": "Formula1.it",
-      "cat": "チーム",
-      "teams": [
-        "mclaren",
-        "redbull",
-        "mercedes"
-      ],
-      "topic": "mclaren-redbull-constructors-abudhabi",
-      "circuit": "yasmarina",
-      "title": "マクラーレンとレッドブル、アブダビで3位決戦　賞金差は約1100万ドル",
-      "summary": "コンストラクターズ3位はマクラーレンとレッドブルが456点で並び、最終戦アブダビで決まる。両者の賞金の差は約1100万ドルとされる。レッドブルは直近10戦でフェルスタッペンが表彰台9回、うち4勝と盛り返し、マクラーレンも改良型のブラジルでのノリス優勝など上向きだと記事は伝える。首位メルセデスは709点で、2位フェラーリの531点を大きく上回る。記事は、この接戦がウォルフ代表にとって来季に向けた追い風になり得ると見ている。",
-      "orig": "La McLaren ci crede, Verstappen non cede. Il finale atteso da Wolff",
-      "url": "https://www.formula1.it/news/34351/1/la-mclaren-ci-crede-verstappen-non-cede-il-finale-atteso-da-wolff",
-      "published": "2026-11-30T20:15:00+01:00",
-      "new": "両チームの賞金差が約1100万ドルに及ぶことが示された",
-      "before": "カタール後に両者が同点で並んだことが報じられていた"
-    },
-    {
-      "id": "de-motorsporttotal-audi-monaco-in-fast-qatar",
-      "kind": "news",
-      "lang": "de",
-      "region": "ドイツ",
-      "source": "Motorsport-Total.com",
-      "cat": "決勝",
-      "teams": [
-        "audi"
-      ],
-      "topic": "audi-qatar-bortoleto-point",
-      "circuit": "lusail",
-      "title": "ボルトレートが10位入賞も「モナコの高速版」　アウディ、渋滞で悩んだカタール",
-      "summary": "アウディはカタールGPでボルトレートが13番手から10位に入り、1点を獲得した。ヒュルケンベルグは15番手から12位で、「ここはモナコの高速版」「ダーティエアでは追い抜きは不可能」と振り返った。チームはボルトレートを10周目に早めにピットへ入れる積極策を取ったが、31周目に右後輪が詰まって2〜3秒を失い、9位と入賞圏を落とした。両者ともタイヤ摩耗は「悲惨」だったと話している。アブダビを前にアウディはハースに2点差で、7位争いに挑む。",
-      "orig": "Frust wie in Monaco? Audi zwischen Top-10-Jubel und Verzweiflung im Verkehr",
-      "url": "https://www.motorsport-total.com/formel-1/news/frust-wie-in-monaco-audi-zwischen-top-10-jubel-und-verzweiflung-im-verkehr-26113015",
-      "published": "2026-11-30T20:11:00+01:00"
-    },
-    {
-      "id": "it-formula1it-mercedes-front-wing-flex-qatar",
-      "kind": "tech",
-      "lang": "it",
-      "region": "イタリア",
-      "source": "Formula1.it",
-      "cat": "テクニカル",
-      "teams": [
-        "mercedes"
-      ],
-      "topic": "mercedes-qatar-dominance",
-      "circuit": "lusail",
-      "title": "メルセデスのカタール圧勝の裏に新フロントウイング？　しなりを使う「いつもの手」",
-      "summary": "フォーミュラ1イットは、バクーで投入したメルセデスの大型アップデートがカタールで頂点に達したと伝えた。ネット上の映像から、新しいフロントウイングのフラップが閉じた状態でわずかにしなり、コーナーごとの速度に合わせて動くように見えるという見立てを紹介している。カーボンの積層で荷重の向きごとに剛性を変える構造なら、荷重試験を通るため規則上は問題ないと分析する。狙いは直線の抵抗減ではなく、各コーナーで最適なダウンフォースを得ることだとし、来季への優位にもなり得ると記す。",
-      "orig": "Mecerdes incollata all'asfalto in Qatar grazie al «solito» trucco",
-      "url": "https://www.formula1.it/news/34349/1/mecerdes-incollata-all-asfalto-in-qatar-grazie-al-solito-trucco",
-      "published": "2026-11-30T20:00:00+01:00"
-    },
-    {
-      "id": "en-planetf1-norris-mclaren-apology-qatar",
-      "kind": "news",
-      "lang": "en",
-      "region": "イギリス",
-      "source": "PlanetF1",
-      "cat": "決勝",
-      "teams": [
-        "mclaren"
-      ],
-      "topic": "mclaren-norris-qatar-car-issue",
-      "circuit": "lusail",
-      "title": "マクラーレンがノリスに謝罪　カタール5位の裏にあった車の問題",
-      "summary": "マクラーレンのステラ代表は、カタールGPで5位だったノリスに謝罪した。ノリスは3番手スタートだったが、1コーナーまでにピアストリとレッドブル勢の後ろの6番手に落ち、ピットでのアンダーカットでハジャーを抜いて1つ戻した。終盤はフェルスタッペンに迫ったが抜けなかった。ステラ代表は問題は「完全に車に関するもの」で以前にも見られた可能性があると述べ、ノリスも硬めタイヤを残さなかった判断のミスを認めた。ピアストリの3位でチームはレッドブルに9点差を詰め、コンストラクターズ3位は並んだ。",
-      "orig": "Lando Norris receives McLaren apology as Qatar GP issue revealed",
-      "url": "https://www.planetf1.com/news/lando-norris-mclaren-apology-qatar-gp-issue",
-      "published": "2026-11-30T18:11:00+00:00"
-    },
-    {
-      "id": "de-motorsporttotal-hamilton-mercedes-destroyed-everyone-qatar",
-      "kind": "news",
-      "lang": "de",
-      "region": "ドイツ",
-      "source": "Motorsport-Total.com",
-      "cat": "分析",
-      "teams": [
-        "mercedes",
-        "ferrari"
-      ],
-      "topic": "mercedes-qatar-dominance",
-      "circuit": "lusail",
-      "title": "ハミルトン「メルセデスは全員を壊滅させた」　カタールの圧勝に古巣へ賛辞",
-      "summary": "ハミルトンはカタールGPのメルセデス1-2について、古巣は今年みんなを打ち負かし、それに値すると語った。アントネッリは今季10勝目で、2位ピアストリより1周平均0.58秒速かった。ラッセルは速いコーナーが多いこと、電力配分への敏感さ、滑らかな路面、低温の4条件が重なったと説明し、ウォルフは車が1秒以上速い場面もあったと述べた。アブダビは低速コーナーが増えるため、ラッセルは「今回ほどは良くない」と見ており、真価が問われる。",
-      "orig": "Sogar Lewis Hamilton sagt nach Katar: \"Mercedes hat alle zerstört\"",
-      "url": "https://www.motorsport-total.com/formel-1/news/sogar-lewis-hamilton-sagt-nach-katar-mercedes-hat-alle-zerstoert-26113013",
-      "published": "2026-11-30T17:09:00+01:00",
-      "new": "ラッセルが好調の4条件を挙げ、アブダビでは苦戦すると見通した",
-      "before": "メルセデスの圧勝の理由は、まだ整理されていなかった"
-    },
-    {
-      "id": "de-f1insider-wolff-cadillac-investor-sale",
-      "kind": "rumor",
-      "lang": "de",
-      "region": "ドイツ",
-      "source": "F1-Insider.com",
-      "cat": "うわさ",
-      "teams": [
-        "cadillac",
-        "mercedes"
-      ],
-      "topic": "cadillac-stake-sale-wolff",
-      "title": "キャデラックの株式売却観測にウォルフが苦言　「見せかけだけ」",
-      "summary": "F1インサイダーは、米メディアのスポーティコがキャデラックF1の大株主マーク・ウォルターのTWGグローバルによる追加の株式売却を検討と報じたと伝えた。チームの評価額は約30億ドルとされ、リバプールの親会社フェンウェイ・スポーツ・グループが買い手候補に挙がっているという。メルセデスのウォルフ代表は、参戦から約1年半でポイントがないまま売却を考える株主を「見せかけだけで中身がない」と批判した。キャデラックは22戦で無得点で、独自エンジンが遅れる可能性にも理解を示した。",
-      "orig": "Wolff attackiert Cadillac-Investor scharf",
-      "url": "https://f1-insider.com/formel-1-wolff-attackiert-cadillac-investor-84465/",
-      "published": "2026-11-30T16:29:00+01:00"
     }
   ]
 }
