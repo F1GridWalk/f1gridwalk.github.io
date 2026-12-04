@@ -18,6 +18,8 @@ PCSS = '''
 .pses{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:8px 0 0}.pses div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:12.5px;line-height:1.6}
 .pses b{font-size:14px}
 '''
+# FP1 reserve and rookie drivers (not in drivers_2026.json)
+RESERVE = {'IWA': '岩佐歩夢', 'VES': 'ヴェスティ', 'VAN': 'バンドーン', 'CRA': 'クロフォード', 'BRO': 'ブラウニング', 'DUN': 'ダン', 'ARO': 'アロン', 'HIR': '平川亮', 'FOR': 'フォルナローリ', 'BEG': 'ベガノビッチ', 'ZHO': '周冠宇', 'DOO': 'ドゥーハン', 'SHW': 'シュワルツマン', 'MAI': 'マイニ'}
 TT = lambda s: dt.datetime.fromisoformat(s.replace('Z', '+00:00')) if s else None
 
 
@@ -39,20 +41,22 @@ def session(path, tz):
             red.append([on, x['at']]); on = None
     if on:
         red.append([on, '9999'])
-    # deleted lap times (track limits and so on): "CAR 44 (HAM) TIME 1:23.456 DELETED ... LAP 5 ..."
+    # deleted lap times: "CAR 44 (HAM) TIME 1:23.456 DELETED ... LAP 5 ...". Matched by the time itself,
+    # because the lap number in the message is often one more than OpenF1's lap_number.
+    dtimes = {}
+    for x in sorted(d.get('rc') or [], key=lambda x: x['at']):
+        m = x.get('msg') or ''
+        g = re.search(r'\((\w{3})\) TIME (\d+):(\d+\.\d+) (DELETED|REINSTATED)', m)
+        if g:
+            key = (g.group(1), round(int(g.group(2)) * 60 + float(g.group(3)), 3))
+            if g.group(4) == 'DELETED':
+                dtimes[key] = 1
+            else:
+                dtimes.pop(key, None)
     deleted = set()
-    for x in d.get('rc') or []:
-        m = x.get('msg') or ''
-        if 'DELETED' in m and 'REINSTATED' not in m:
-            g = re.search(r'\((\w{3})\).*?LAP (\d+)', m)
-            if g:
-                deleted.add((g.group(1), int(g.group(2))))
-    for x in d.get('rc') or []:
-        m = x.get('msg') or ''
-        if 'REINSTATED' in m:
-            g = re.search(r'\((\w{3})\).*?LAP (\d+)', m)
-            if g:
-                deleted.discard((g.group(1), int(g.group(2))))
+    for l in d['laps']:
+        if l.get('t') and (l.get('d'), round(l['t'], 3)) in dtimes:
+            deleted.add((l['d'], l['n']))
     stint = {}
     for s in d.get('stints') or []:
         for n in range((s.get('a') or 0), (s.get('b') or -1) + 1):
@@ -109,7 +113,7 @@ def long_runs(rows):
         if len(keep) < 5:
             continue
         m = st.median(r['t'] for r in keep)
-        keep = [r for r in keep if r['t'] <= m * 1.02]  # second pass, around the run's own pace
+        keep = [r for r in keep if m * 0.98 <= r['t'] <= m * 1.02]  # second pass, around the run's own pace (a push lap is not race pace either)
         if len(keep) < 5:
             continue
         b, r2 = fit([r['age'] for r in keep], [r['t'] for r in keep])
@@ -140,9 +144,12 @@ def main(race_path, out_path, *paths):
     abbrs = sorted({a for s in S for a in s['laps']}, key=lambda a: (last['res'].get(a, {}).get('p') or 99, a))
     drivers, best, runs, cnt, top, sec = [], {}, {}, {}, {}, {}
     for a in abbrs:
-        nm = names.get(a) or {'n': (info.get(a, {}).get('name') or a).split()[-1].title(), 't': info.get(a, {}).get('team') or '', 'c': info.get(a, {}).get('color') or '#888888'}
-        if a not in names:
-            print('WARNING: no Japanese name for', a, '(a reserve driver?)')
+        nm = names.get(a)
+        if not nm:  # a reserve or rookie in FP1: Japanese name from RESERVE, team and colour from a regular of the same OpenF1 team
+            reg = next((names[x['abbr']] for s in S for x in s['drivers'] if x['abbr'] in names and x.get('team') == info.get(a, {}).get('team')), None)
+            nm = {'n': RESERVE.get(a) or (info.get(a, {}).get('name') or a).split()[-1].title(), 't': reg['t'] if reg else info.get(a, {}).get('team') or '', 'c': reg['c'] if reg else info.get(a, {}).get('color') or '#888888'}
+            if a not in RESERVE:
+                print('WARNING: no Japanese name for', a, '- add it to RESERVE')
         drivers.append({'a': a, 'n': nm['n'], 't': nm['t'], 'c': nm['c'], 'p': last['res'].get(a, {}).get('p')})
         best[a], cnt[a], runs[a] = {}, {}, []
         sp, sb = [], [[], [], []]

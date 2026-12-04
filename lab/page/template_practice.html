@@ -47,7 +47,7 @@
 <details class="how"><summary>データと計算方法</summary><ul>
 <li>データ：<a href="https://openf1.org/">OpenF1</a>（F1 のタイミングをもとにした非公式の公開データ）のフリー走行（__SESSION__）。取得日は上の DATA UPDATE。</li>
 <li>1周の速さ：そのセッションのいちばん速い1周。レースコントロールで「消された」周と、赤旗で止まっている間に始まった周は外しています。</li>
-<li>ロングラン：同じタイヤで続けて走った区間から、ピットを出る周・入る周を外し、その区間の中央値より3％以上遅い周（クールダウンの周など）を外し、さらに中央値より2％以上遅い周を外して、5周以上残ったもの。ペースは残った周の中央値です。</li>
+<li>ロングラン：同じタイヤで続けて走った区間から、ピットを出る周・入る周を外し、その区間の中央値より3％以上遅い周（クールダウンの周など）を外し、さらに中央値から2％より離れた周（遅い周と、一発だけ攻めた周）を外して、5周以上残ったもの。ペースは残った周の中央値です。</li>
 <li>ロングランの傾き：残った周のタイムを、タイヤを使った周の数で直線に当てはめた傾き（1周あたり何秒遅くなるか）。燃料が減る分もふくみます。</li>
 <li>路面温度：OpenF1 の天気のデータの、セッション中のいちばん低い値と高い値。</li>
 <li>各図の上の1文：図の数字から自動で書いた事実だけです。理由は書きません。</li>
@@ -113,13 +113,13 @@ function drawDet(){const box=document.getElementById('drvBox');if(!detA){box.hid
   box.innerHTML=h;box.querySelectorAll('.acts button').forEach(b=>b.onclick=()=>{if(b.dataset.x){detA=null;cmpB=null;draw();return;}if(b.dataset.m){cmpB=m.a;draw();document.getElementById('gRun').scrollIntoView({behavior:'smooth',block:'center'});return;}document.getElementById(b.dataset.g).scrollIntoView({behavior:'smooth',block:'center'});});}
 // horizontal bars: rows [a, value, label, extra], gap to the first
 function bars(id,rows,cap,lab){const svg=document.getElementById(id);svg.innerHTML='';if(!rows.length){svg.setAttribute('viewBox','0 0 300 30');const t=el('text',{x:4,y:20,'font-size':12,fill:css('--muted')},svg);t.textContent='データがありません';return;}
-  const w=W(id),L=128,R=lab?96:70,T=4,rh=22,h=T+rh*rows.length+4;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);const ref=rows[0][1],mx=Math.min(cap,Math.max(.3,...rows.map(r=>r[1]-ref))),bx=v=>L+(w-L-R-6)*Math.min(v,mx)/mx;
+  const w=W(id),L=128,R=lab?128:70,T=4,rh=22,h=T+rh*rows.length+4;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);const ref=rows[0][1],mx=Math.min(cap,Math.max(.3,...rows.map(r=>r[1]-ref))),bx=v=>L+(w-L-R-6)*Math.min(v,mx)/mx;
   el('line',{x1:L,x2:L,y1:0,y2:h,stroke:css('--muted')},svg);
   rows.forEach(([a,v,txt,ex],i)=>{const d=by[a],y=T+i*rh,g=el('g',{class:'hit',opacity:dim(a)?.3:1},svg);el('rect',{x:0,y,width:w,height:rh,fill:'transparent'},g);
     const t=el('text',{x:L-6,y:y+15,'text-anchor':'end','font-size':11.5,'font-weight':detA===a||cmpB===a?700:500,fill:css('--ink')},g);t.textContent=(i+1)+' '+d.n;
     const dv=v-ref;if(dv>0)el('rect',{x:L,y:y+5,width:Math.max(2,bx(dv)-L),height:12,rx:3,fill:d.c},g);else el('circle',{cx:L,cy:y+11,r:4,fill:d.c},g);
     if(dv>mx){const z=el('text',{x:bx(dv)-2,y:y+15,'text-anchor':'end','font-size':11,'font-weight':700,fill:'#fff'},g);z.textContent='≫';}
-    const lb=el('text',{x:w-(lab?40:6),y:y+15,'text-anchor':'end','font-size':11.5,'font-weight':i?400:700,fill:i?css('--muted'):css('--ink')},g);lb.textContent=i?'+'+dv.toFixed(3):txt;
+    const lb=el('text',{x:w-(lab?60:6),y:y+15,'text-anchor':'end','font-size':11.5,'font-weight':i?400:700,fill:i?css('--muted'):css('--ink')},g);lb.textContent=i?'+'+dv.toFixed(3):txt;
     if(ex){const e=el('text',{x:w-4,y:y+15,'text-anchor':'end','font-size':10.5,fill:css('--muted')},g);e.textContent=ex;}
     hit(g,a,`${d.n}　${i?'+'+dv.toFixed(3)+'秒':txt}${ex?'　'+ex:''}。くわしい数字を開く`);});}
 function tabs(id,list,cur,set){const tb=document.getElementById(id);tb.innerHTML=list.map((t,i)=>`<button type="button" class="tab" data-i="${i}" aria-pressed="${cur===i}">${t}</button>`).join('');tb.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{set(+b.dataset.i);document.querySelector(`#${id} [data-i="${b.dataset.i}"]`).focus();});}
