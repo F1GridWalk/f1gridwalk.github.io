@@ -80,12 +80,13 @@ def session(path, tz):
                          'pin': bool(pin), 'red': r, 'del': (a, n) in deleted, 'stint': s, 'c': c, 'age': age, 'ds': l.get('ds')})
         out[a] = rows
     w = d.get('weather') or []
-    tr = [x['track'] for x in w if x.get('track') is not None]
+    tr = [x['track'] for x in w if x.get('track')]  # 0 is a missing reading, not a cold track
     start = TT(d.get('date') or min(l['ds'] for l in d['laps'] if l.get('ds')))
     res = {r['d']: r for r in d.get('result') or []}
+    # rain needs 3 readings or more: one reading alone is often a sensor blip
     return {'k': k, 'laps': out, 'red': red, 'deleted': len(deleted), 'res': res, 'start': start, 'track': [min(tr), max(tr)] if tr else None,
             'air': [min(x['air'] for x in w if x.get('air') is not None), max(x['air'] for x in w if x.get('air') is not None)] if w else None,
-            'rain': any(x.get('rain') for x in w), 'drivers': d.get('drivers') or [], 'sk': d.get('session_key'), 'fetched': d.get('fetched')}
+            'rain': sum(1 for x in w if x.get('rain')) >= 3, 'drivers': d.get('drivers') or [], 'sk': d.get('session_key'), 'fetched': d.get('fetched')}
 
 
 def fit(xs, ys):
