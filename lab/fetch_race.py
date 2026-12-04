@@ -7,6 +7,18 @@ import json, os, sys, urllib.request
 year, gp, kind = int(sys.argv[1]), sys.argv[2], sys.argv[3]
 os.makedirs('lab/data', exist_ok=True)
 out = {'year': year, 'gp': gp, 'session': kind}
+fn = f'lab/data/{year}-{gp.lower().replace(" ", "")}-{kind}.json'
+def complete(d):  # a finished fetch: never fetch it again (saves OpenF1's rate limit, and a bad retry cannot spoil it)
+    if not all(d.get(k) for k in ('laps', 'rc', 'result')):
+        return False
+    if kind in ('R', 'Q'):
+        o = d.get('official') or {}
+        return bool(o.get('results') if kind == 'R' else [q for q in o.get('qualifying') or [] if q.get('q1')])
+    return True
+old = json.load(open(fn)) if os.path.exists(fn) else {}
+if complete(old):
+    print('already complete, skipped:', fn)
+    sys.exit(0)
 try:
     if kind.startswith('FP'):  # practice: OpenF1 only, so sectors and speed traps are always there
         raise RuntimeError('practice: use OpenF1')
@@ -40,9 +52,10 @@ def get(u, tries=3):
     import time
     for i in range(tries):
         try:
-            return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'f1gridwalk-lab'}), timeout=60))
+            time.sleep(1.2)  # OpenF1 allows only a few requests a second
+            return json.load(urllib.request.urlopen(urllib.request.Request(u.replace(' ', '%20'), headers={'User-Agent': 'f1gridwalk-lab'}), timeout=60))
         except Exception as ex:
-            print('  retry', i + 1, u, repr(ex)[:120]); time.sleep(5)
+            print('  retry', i + 1, u, repr(ex)[:120]); time.sleep(20 if '429' in repr(ex) else 5)
     raise RuntimeError('could not read ' + u)
 if 'laps' not in out:
   try:  # OpenF1 (historical data is free)
@@ -75,7 +88,7 @@ if 'laps' not in out:
         print('session_result failed:', repr(ex)[:200])
   except Exception as ex:
     print('OpenF1 failed:', repr(ex)[:300])
-if 'laps' not in out:
+if 'laps' not in out and kind == 'R':  # Jolpica has race laps only
     rnd = int(sys.argv[4]) if len(sys.argv) > 4 else None
     if not rnd:
         raise
@@ -95,7 +108,6 @@ if 'laps' not in out:
             break
     out['source'] = 'Jolpica'
     out['laps'] = laps
-fn = f'lab/data/{year}-{gp.lower().replace(" ", "")}-{kind}.json'
 # Second source for checking (DATA VALIDATOR): the official classification and qualifying from Jolpica (Ergast format).
 # grid 0 means a pit-lane start; positionText R/D/W/N/E/F = retired/disqualified/withdrawn/not classified/excluded/failed to qualify.
 if kind in ('R', 'Q') and len(sys.argv) > 4:
@@ -118,5 +130,10 @@ if kind in ('R', 'Q') and len(sys.argv) > 4:
         print('official (Jolpica) failed:', repr(ex)[:200])
 import datetime as _dt
 out['fetched'] = _dt.datetime.now(_dt.timezone.utc).isoformat(timespec='seconds')
+if 'laps' not in out:
+    print('no data yet:', fn); sys.exit(1)
+lost = [k for k in old if k not in out]
+if lost and old.get('laps'):
+    print('kept the older file, the new fetch is missing', lost); sys.exit(1)
 json.dump(out, open(fn, 'w'), ensure_ascii=False, separators=(',', ':'))
 print('wrote', fn, len(out['laps']), 'laps', out['source'])
