@@ -1,0 +1,167 @@
+<div class="wrap">
+<span class="lab">LAB · 非公開の試作</span>
+<h1>__H1__</h1>
+<p class="sub">__SUB__</p>
+<p class="sub">DATA UPDATE：__UPDATE__（日本時間）</p>
+<div class="bar" id="bar"></div>
+
+<div class="lvl"><b>フリー走行を知る</b><span>まずここから</span></div>
+<section><span class="kick">QUICK STATS</span><h2>ここまでの数字</h2>
+<div class="qsum" id="qsum"></div>
+<div class="pses" id="pses"></div>
+<p class="tip" style="margin:8px 0 0">フリー走行は、チームごとに積んでいる燃料や、エンジンの使い方が分かりません。タイムの順位は、本当の速さの順とはかぎりません。</p>
+<p class="q" style="margin:12px 0 6px">ドライバーを選んで、くわしく見る（いちばん新しいセッションの順）</p><select id="dsel" class="dsel" aria-label="ドライバーを選ぶ"></select><div class="dlist" id="dlist" style="margin-top:8px"></div>
+<div class="det" id="drvBox" hidden tabindex="-1"></div></section>
+
+<section><h2>1周の速さ</h2><p class="q">そのセッションで、いちばん速い1周と、トップとの差（秒）。丸の文字は、その周のタイヤ（S ソフト、M ミディアム、H ハード）。</p>
+<div class="tabs" id="bTabs" role="group" aria-label="どのセッションで見るか"></div>
+<p class="one" id="oneBest"></p>
+<div class="box"><svg id="gBest" role="img" aria-label="1周の速さ"></svg></div>
+<details class="howto"><summary>この図の見方</summary><p class="tip">ソフトとハードでは、同じ車でも1周で1秒近く違うことがあります。違うタイヤの人どうしは、そのまま比べないでください。消されたタイム（コース外など）と、赤旗で止まっている間の周は使っていません。2秒より離れた人は、棒を2秒で止めて「≫」を付けています。</p></details></section>
+
+<section><h2>ロングラン（決勝を想定した連続周回）</h2><p class="q">同じタイヤで5周以上、同じくらいのペースで続けて走った区間の、1周の中央値。決勝のペースの手がかりになります。</p>
+<div class="tabs" id="cTabs" role="group" aria-label="どのタイヤで見るか"></div>
+<p class="one" id="oneLong"></p>
+<div class="box"><svg id="gLong" role="img" aria-label="ロングランのペース"></svg></div>
+<p class="tip" id="longOut" hidden></p>
+<details class="howto"><summary>この図の見方</summary><p class="tip">一人につき、そのタイヤでいちばん長く走った区間を1つ使います。右の「8周 FP2」は、使った周の数とセッション。積んでいる燃料が分からないので、0.3秒くらいまでの差は入れ替わってもおかしくありません。路面の温度がちがうセッションどうしも、そのまま比べないでください。</p></details></section>
+
+<section><h2>ロングランの1周ごとのタイム</h2><p class="q">横はタイヤを使った周の数、縦は1周のタイム（上ほど速い）。上のタイヤの切り替えと同じタイヤで描きます。</p>
+<p class="one" id="oneRun"></p>
+<div class="box"><svg id="gRun" role="img" aria-label="ロングランの1周ごとのタイム"></svg></div>
+<details class="howto"><summary>この図の見方</summary><p class="tip">色の付いた線は、ドライバーを選んでいればその人、選んでいなければ上の図のペースが速い3人。灰色の線はほかの人です。線が右下がり（だんだん遅くなる）ならタイヤが落ちていくように見えますが、燃料が減ると車は軽くなって速くなるので、傾きはタイヤだけの話ではありません。</p></details></section>
+
+<div class="lvl"><b>もっと分析する</b><span>周回数・速度</span></div>
+<section><h2>走った周回数</h2><p class="q">セッションごとに走った周の数（ピットへの出入りの周もふくむ）。</p>
+<p class="one" id="oneCnt"></p>
+<div class="box"><svg id="gCnt" role="img" aria-label="走った周回数"></svg></div></section>
+
+<section><h2>最大計測速度</h2><p class="q">フリー走行の全部の周で、スピードトラップで計った速度のいちばん高い値。</p>
+<p class="one" id="oneSpd"></p>
+<div class="box"><svg id="gSpd" role="img" aria-label="最大計測速度"></svg></div>
+<details class="howto"><summary>この図の見方</summary><p class="tip">前の車のすぐ後ろを走ったか（スリップストリーム）や、車の設定でも大きく変わります。車やエンジンの強さを、これだけで比べることはできません。</p></details></section>
+
+<div class="lvl"><b>調べる</b><span>データの点検</span></div>
+<section class="qa" id="qaSec" hidden><span class="kick">DATA QUALITY</span><h2 style="font-size:16px">データの点検</h2><p class="q">周ごとのデータと、セッションの結果を自動で照らし合わせた結果です。</p><ul id="qaList"></ul></section>
+
+<details class="how"><summary>データと計算方法</summary><ul>
+<li>データ：<a href="https://openf1.org/">OpenF1</a>（F1 のタイミングをもとにした非公式の公開データ）のフリー走行（__SESSION__）。取得日は上の DATA UPDATE。</li>
+<li>1周の速さ：そのセッションのいちばん速い1周。レースコントロールで「消された」周と、赤旗で止まっている間に始まった周は外しています。</li>
+<li>ロングラン：同じタイヤで続けて走った区間から、ピットを出る周・入る周を外し、その区間の中央値より3％以上遅い周（クールダウンの周など）を外し、さらに中央値より2％以上遅い周を外して、5周以上残ったもの。ペースは残った周の中央値です。</li>
+<li>ロングランの傾き：残った周のタイムを、タイヤを使った周の数で直線に当てはめた傾き（1周あたり何秒遅くなるか）。燃料が減る分もふくみます。</li>
+<li>路面温度：OpenF1 の天気のデータの、セッション中のいちばん低い値と高い値。</li>
+<li>各図の上の1文：図の数字から自動で書いた事実だけです。理由は書きません。</li>
+</ul></details>
+<p class="foot">データ：OpenF1。ファンによる非営利の分析です。この試作は本サイトには載っていません。</p>
+</div>
+<script>
+const D=__DATA__;
+const SITE='https://f1gridwalk.github.io',RACE=__RACE__;
+const NS='http://www.w3.org/2000/svg';
+const css=k=>getComputedStyle(document.documentElement).getPropertyValue(k).trim();
+const by={};D.drivers.forEach(d=>by[d.a]=d);
+const fmt=s=>{if(s==null||!isFinite(s))return'—';const m=Math.floor(s/60),r=(s-m*60).toFixed(3);return m?`${m}:${r.padStart(6,'0')}`:r;};
+function el(t,at,parent){const e=document.createElementNS(NS,t);for(const k in at)e.setAttribute(k,at[k]);if(parent)parent.appendChild(e);return e;}
+function W(id){return Math.max(300,document.getElementById(id).parentNode.clientWidth-16);}
+const JP={SOFT:'ソフト',MEDIUM:'ミディアム',HARD:'ハード',INTERMEDIATE:'インター',WET:'ウェット'},AB={SOFT:'S',MEDIUM:'M',HARD:'H',INTERMEDIATE:'I',WET:'W'},CV={SOFT:'--soft',MEDIUM:'--medium',HARD:'--hard',INTERMEDIATE:'--inter',WET:'--wet'};
+const tcol=c=>CV[c]?css(CV[c]):css('--muted');
+const tyre=c=>c?`<span class="ty" style="border-color:${tcol(c)}" title="${JP[c]||c}">${AB[c]||'?'}</span>`:'';
+const SES=D.ses.map(s=>s.k),LAST=SES[SES.length-1];
+const one=(id,t)=>{document.getElementById(id).textContent=t||'';};
+const mate=a=>D.drivers.find(o=>o.t===by[a].t&&o.a!==a);
+// one long run per driver for a tyre: the longest, then the latest session, then the fastest
+function runOf(a,c){const rs=(D.runs[a]||[]).filter(r=>!c||r.c===c);if(!rs.length)return null;return rs.slice().sort((p,q)=>q.n-p.n||SES.indexOf(q.ses)-SES.indexOf(p.ses)||p.med-q.med)[0];}
+const comps=[...new Set(D.drivers.flatMap(d=>(D.runs[d.a]||[]).map(r=>r.c)).filter(x=>x))].sort((p,q)=>['SOFT','MEDIUM','HARD','INTERMEDIATE','WET'].indexOf(p)-['SOFT','MEDIUM','HARD','INTERMEDIATE','WET'].indexOf(q));
+const cntRuns=c=>D.drivers.filter(d=>runOf(d.a,c)).length;
+let detA=null,cmpB=null,bs=SES.length-1,cm=comps.slice().sort((p,q)=>cntRuns(q)-cntRuns(p))[0]||null;
+const dim=a=>(detA||cmpB)&&a!==detA&&a!==cmpB;
+function hit(g,a,label){g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',label||by[a].n+'のくわしい数字を開く');g.addEventListener('click',()=>openDet(a));g.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openDet(a);}});}
+const bestIn=(a,k)=>(D.best[a]||{})[k]||null;
+function drawBar(){const sel=[detA,cmpB].filter(x=>x);document.getElementById('bar').innerHTML=(sel.length?sel.map(a=>`<button type="button" class="chip" data-a="${a}" style="border-color:${by[a].c}" aria-label="${by[a].n}のくわしい数字へ">${by[a].n}</button>`).join('')+'<button type="button" class="clear" id="selClr">全員に戻す</button>':'')+[['1周','gBest'],['ロング','gLong'],['推移','gRun'],['周回','gCnt'],['速度','gSpd']].map(([t,g])=>`<button type="button" class="nav" data-g="${g}">${t}</button>`).join('');
+  document.querySelectorAll('#bar .chip').forEach(c=>c.onclick=()=>document.getElementById('drvBox').scrollIntoView({behavior:'smooth',block:'start'}));
+  const cl=document.getElementById('selClr');if(cl)cl.onclick=()=>{detA=null;cmpB=null;draw();};
+  document.querySelectorAll('#bar .nav').forEach(n=>n.onclick=()=>document.getElementById(n.dataset.g).scrollIntoView({behavior:'smooth',block:'center'}));}
+function openDet(a){detA=detA===a?null:a;if(!detA||cmpB===detA)cmpB=null;draw();if(detA)requestAnimationFrame(()=>{const bx=document.getElementById('drvBox'),bar=document.getElementById('bar');bx.style.scrollMarginTop=(bar?bar.getBoundingClientRect().height:0)+12+'px';bx.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});bx.focus({preventScroll:true});});}
+// best lap of a session, ranked
+const rankBest=k=>D.drivers.filter(d=>bestIn(d.a,k)).sort((p,q)=>bestIn(p.a,k)[0]-bestIn(q.a,k)[0]).map(d=>d.a);
+const rankLong=c=>D.drivers.filter(d=>runOf(d.a,c)).sort((p,q)=>runOf(p.a,c).med-runOf(q.a,c).med).map(d=>d.a);
+function drawHi(){const r=rankBest(LAST),a0=r[0],f=[];
+  for(const k of SES.slice(0,-1).reverse()){const x=rankBest(k)[0];if(x)f.push([`${k}の最速（${by[x].n}）`,x,fmt(bestIn(x,k)[0])+' '+tyre(bestIn(x,k)[1])]);}
+  if(cm){const l=rankLong(cm)[0];if(l)f.push([`ロングラン（${JP[cm]||cm}）の最速：${by[l].n}`,l,fmt(runOf(l,cm).med)]);}
+  const mx=D.drivers.slice().sort((p,q)=>tot(q.a)-tot(p.a))[0];f.push([`いちばん多く走った（${mx.n}）`,mx.a,tot(mx.a)+'周']);
+  const sp=D.drivers.filter(d=>D.top[d.a]).sort((p,q)=>D.top[q.a]-D.top[p.a])[0];if(sp)f.push([`最大計測速度（${sp.n}）`,sp.a,D.top[sp.a]+' km/h']);
+  document.getElementById('qsum').innerHTML=a0?`<button type="button" class="qpole" data-a="${a0}"><small>${LAST}の最速</small><b><i style="background:${by[a0].c}"></i>${by[a0].n}<span>${by[a0].t}</span></b><em>${fmt(bestIn(a0,LAST)[0])} ${tyre(bestIn(a0,LAST)[1])}</em></button>`:''+'';
+  document.getElementById('qsum').innerHTML+=`<dl>${f.map(([k,a,v])=>`<div${a?` data-a="${a}" role="button" tabindex="0"`:''}><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`;
+  document.querySelectorAll('#qsum [data-a]').forEach(e=>{e.onclick=()=>openDet(e.dataset.a);e.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();openDet(e.dataset.a);}};});
+  document.getElementById('pses').innerHTML=D.ses.map(s=>`<div><b>${s.k}</b>　現地 ${s.loc}（日本 ${s.jst}）<br>路面 ${s.track?Math.round(s.track[0])+'〜'+Math.round(s.track[1])+'℃':'—'}${s.red?`　赤旗 ${s.red}回`:''}${s.rain?'　雨あり':''}</div>`).join('');
+  const dl=document.getElementById('dlist');dl.innerHTML=D.drivers.map(d=>`<button type="button" data-a="${d.a}" aria-controls="drvBox" aria-expanded="${detA===d.a}" style="border-left-color:${d.c}"><small>${d.p??'—'}</small>${d.n}</button>`).join('');
+  dl.querySelectorAll('button').forEach(b=>b.onclick=()=>openDet(b.dataset.a));
+  const se=document.getElementById('dsel');se.innerHTML='<option value="">名前から選ぶ</option>'+D.drivers.map(d=>`<option value="${d.a}"${detA===d.a?' selected':''}>${d.p??'—'}　${d.n}（${d.t}）</option>`).join('');se.onchange=()=>{if(se.value&&se.value!==detA)openDet(se.value);else if(!se.value&&detA)openDet(detA);};}
+const tot=a=>SES.reduce((s,k)=>s+((D.cnt[a]||{})[k]||0),0);
+function drawDet(){const box=document.getElementById('drvBox');if(!detA){box.hidden=true;box.innerHTML='';return;}box.hidden=false;const a=detA,d=by[a],m=mate(a);
+  const row=(k,v)=>`<dt>${k}</dt><dd>${v}</dd>`;let h=`<h3><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${d.c};margin-right:6px"></i>${d.n}<small>${d.t}</small></h3><dl>`;
+  for(const k of SES){const b=bestIn(a,k),r=rankBest(k);h+=row(k,b?`${fmt(b[0])} ${tyre(b[1])}（${r.indexOf(a)+1}番目、${(D.cnt[a]||{})[k]||0}周）`:`タイムなし（${(D.cnt[a]||{})[k]||0}周）`);}
+  const rs=(D.runs[a]||[]);h+=row('ロングラン',rs.length?rs.map(r=>`${r.ses} ${tyre(r.c)} ${r.n}周　${fmt(r.med)}${r.r2>=.25?`（1周 ${r.slope>=0?'+':'−'}${Math.abs(r.slope).toFixed(2)}秒）`:''}`).join('<br>'):'なし（同じタイヤで5周以上続けた区間がない）');
+  h+=row('最大計測速度',D.top[a]?D.top[a]+' km/h':'—');
+  const sc=D.sec[a]||[];h+=row('区間の自己ベスト',sc.some(x=>x)?sc.map((x,i)=>`区間${i+1} ${fmt(x)}`).join('<br>'):'—');h+='</dl>';
+  if(m){const rows=SES.map(k=>[k+' の1周',bestIn(a,k)&&bestIn(a,k)[0],bestIn(m.a,k)&&bestIn(m.a,k)[0],1]);
+    for(const c of comps){const x=runOf(a,c),y=runOf(m.a,c);if(x||y)rows.push([`ロング（${JP[c]||c}）`,x&&x.med,y&&y.med,1]);}
+    rows.push(['最大計測速度',D.top[a],D.top[m.a],0]);
+    const v=(x,lo)=>x==null?'—':lo?fmt(x):x+'';
+    h+=`<h4>チームメイトとの比較</h4><p class="tip" style="margin:4px 0 0">太字が速いほう（タイムは短い、速度は高い）。その下の小さい数字が差です。燃料やタイヤがちがうことがあります。</p><div class="tw"><table class="cmp"><caption class="sr">${d.n}と${m.n}の比較</caption><thead><tr><th scope="col">項目</th><th scope="col"><i style="background:${d.c}"></i>${d.n}</th><th scope="col"><i style="background:${m.c}"></i>${m.n}</th></tr></thead><tbody>${rows.map(([k,x,y,lo])=>{let wa=0,df='';if(x!=null&&y!=null&&x!==y){wa=(lo?x<y:x>y)?1:-1;df=lo?Math.abs(x-y).toFixed(3)+'秒 速い':Math.abs(x-y)+' km/h 高い';}const c=(t,b)=>b?`<b>${t}</b><small>${df}</small>`:t;return `<tr><th scope="row">${k}</th><td>${c(v(x,lo),wa>0)}</td><td>${c(v(y,lo),wa<0)}</td></tr>`;}).join('')}</tbody></table></div>`;}
+  h+=`<div class="acts">${m?`<button type="button" data-m="1">${m.n}も線で見る</button>`:''}<button type="button" data-g="gLong">ロングランの図へ</button><button type="button" data-x="1">閉じる</button></div>`;
+  box.innerHTML=h;box.querySelectorAll('.acts button').forEach(b=>b.onclick=()=>{if(b.dataset.x){detA=null;cmpB=null;draw();return;}if(b.dataset.m){cmpB=m.a;draw();document.getElementById('gRun').scrollIntoView({behavior:'smooth',block:'center'});return;}document.getElementById(b.dataset.g).scrollIntoView({behavior:'smooth',block:'center'});});}
+// horizontal bars: rows [a, value, label, extra], gap to the first
+function bars(id,rows,cap,lab){const svg=document.getElementById(id);svg.innerHTML='';if(!rows.length){svg.setAttribute('viewBox','0 0 300 30');const t=el('text',{x:4,y:20,'font-size':12,fill:css('--muted')},svg);t.textContent='データがありません';return;}
+  const w=W(id),L=128,R=lab?96:70,T=4,rh=22,h=T+rh*rows.length+4;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);const ref=rows[0][1],mx=Math.min(cap,Math.max(.3,...rows.map(r=>r[1]-ref))),bx=v=>L+(w-L-R-6)*Math.min(v,mx)/mx;
+  el('line',{x1:L,x2:L,y1:0,y2:h,stroke:css('--muted')},svg);
+  rows.forEach(([a,v,txt,ex],i)=>{const d=by[a],y=T+i*rh,g=el('g',{class:'hit',opacity:dim(a)?.3:1},svg);el('rect',{x:0,y,width:w,height:rh,fill:'transparent'},g);
+    const t=el('text',{x:L-6,y:y+15,'text-anchor':'end','font-size':11.5,'font-weight':detA===a||cmpB===a?700:500,fill:css('--ink')},g);t.textContent=(i+1)+' '+d.n;
+    const dv=v-ref;if(dv>0)el('rect',{x:L,y:y+5,width:Math.max(2,bx(dv)-L),height:12,rx:3,fill:d.c},g);else el('circle',{cx:L,cy:y+11,r:4,fill:d.c},g);
+    if(dv>mx){const z=el('text',{x:bx(dv)-2,y:y+15,'text-anchor':'end','font-size':11,'font-weight':700,fill:'#fff'},g);z.textContent='≫';}
+    const lb=el('text',{x:w-(lab?40:6),y:y+15,'text-anchor':'end','font-size':11.5,'font-weight':i?400:700,fill:i?css('--muted'):css('--ink')},g);lb.textContent=i?'+'+dv.toFixed(3):txt;
+    if(ex){const e=el('text',{x:w-4,y:y+15,'text-anchor':'end','font-size':10.5,fill:css('--muted')},g);e.textContent=ex;}
+    hit(g,a,`${d.n}　${i?'+'+dv.toFixed(3)+'秒':txt}${ex?'　'+ex:''}。くわしい数字を開く`);});}
+function tabs(id,list,cur,set){const tb=document.getElementById(id);tb.innerHTML=list.map((t,i)=>`<button type="button" class="tab" data-i="${i}" aria-pressed="${cur===i}">${t}</button>`).join('');tb.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{set(+b.dataset.i);document.querySelector(`#${id} [data-i="${b.dataset.i}"]`).focus();});}
+function drawBest(){const k=SES[bs];tabs('bTabs',SES,bs,i=>{bs=i;drawBest();});const r=rankBest(k);
+  bars('gBest',r.map(a=>[a,bestIn(a,k)[0],fmt(bestIn(a,k)[0]),AB[bestIn(a,k)[1]]||'']),2,true);
+  // tyre letter in a coloured ring instead of plain text
+  document.querySelectorAll('#gBest g.hit').forEach((g,i)=>{const t=g.lastChild,c=bestIn(r[i],k)[1];if(!c)return;const x=+t.getAttribute('x')-6,y=+t.getAttribute('y')-4;t.remove();el('circle',{cx:x,cy:y,r:8,fill:'none',stroke:tcol(c),'stroke-width':2},g);const e=el('text',{x,y:y+4,'text-anchor':'middle','font-size':10,'font-weight':800,fill:css('--ink')},g);e.textContent=AB[c]||'?';});
+  if(!r.length){one('oneBest','');return;}const n5=r.filter(a=>bestIn(a,k)[0]-bestIn(r[0],k)[0]<=.5).length-1,cs={};r.forEach(a=>{const c=bestIn(a,k)[1];cs[c]=(cs[c]||0)+1;});
+  one('oneBest',`${k}の最速は${by[r[0]].n}（${fmt(bestIn(r[0],k)[0])}、${JP[bestIn(r[0],k)[1]]||'タイヤ不明'}）。0.5秒以内は${n5}人。ベストの周のタイヤは${Object.entries(cs).sort((p,q)=>q[1]-p[1]).map(([c,n])=>(JP[c]||'不明')+' '+n+'人').join('、')}。`);}
+function drawLong(){const ci=comps.indexOf(cm);tabs('cTabs',comps.map(c=>`${JP[c]||c}（${cntRuns(c)}人）`),ci,i=>{cm=comps[i];drawLong();drawRun();});
+  const r=rankLong(cm);bars('gLong',r.map(a=>{const x=runOf(a,cm);return [a,x.med,fmt(x.med),`${x.n}周 ${x.ses}`];}),1.5,true);
+  const out=document.getElementById('longOut'),no=D.drivers.filter(d=>!runOf(d.a,cm));out.textContent=no.length&&cm?`${JP[cm]||cm}でロングランがない人：${no.map(d=>d.n).join('、')}`:'';out.hidden=!out.textContent;
+  if(!r.length){one('oneLong','同じタイヤで5周以上続けて走った区間は、まだありません。');return;}
+  const t3=r.slice(0,3),sp=runOf(t3[t3.length-1],cm).med-runOf(t3[0],cm).med;
+  one('oneLong',`${JP[cm]||cm}のロングランは${by[r[0]].n}が最速（${fmt(runOf(r[0],cm).med)}、${runOf(r[0],cm).n}周）。上位${t3.length}人は${sp.toFixed(3)}秒の中。${r.length}人が走りました。`);}
+function drawRun(){const svg=document.getElementById('gRun');svg.innerHTML='';const all=D.drivers.map(d=>[d.a,runOf(d.a,cm)]).filter(x=>x[1]);const w=W('gRun'),L=58,R=12,T=10,B=28,h=Math.round(Math.min(340,Math.max(240,w*.62)));svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  if(!all.length){one('oneRun','');return;}
+  const on=(detA||cmpB)?[detA,cmpB].filter(a=>a&&runOf(a,cm)):rankLong(cm).slice(0,3);
+  const xs=all.flatMap(([a,r])=>r.laps.map(l=>l[0])),ys=all.flatMap(([a,r])=>r.laps.map(l=>l[1])),x1=Math.min(...xs),x2=Math.max(...xs,x1+1),ysrt=ys.slice().sort((p,q)=>p-q),y1=ysrt[0]-.2,y2=ysrt[Math.floor(ysrt.length*.97)]+.3;
+  const px=v=>L+(w-L-R)*(v-x1)/(x2-x1),py=v=>T+(h-T-B)*(Math.min(v,y2)-y1)/(y2-y1);
+  const st=(y2-y1)>3?1:.5;for(let v=Math.ceil(y1/st)*st;v<=y2;v+=st){el('line',{x1:L,x2:w-R,y1:py(v),y2:py(v),stroke:css('--line')},svg);const e=el('text',{x:L-5,y:py(v)+4,'text-anchor':'end','font-size':10.5,fill:css('--muted')},svg);e.textContent=fmt(v).slice(0,-2);}
+  const xst=x2-x1>20?5:x2-x1>8?2:1;for(let v=Math.ceil(x1/xst)*xst;v<=x2;v+=xst){const e=el('text',{x:px(v),y:h-B+14,'text-anchor':'middle','font-size':10.5,fill:css('--muted')},svg);e.textContent=v;}
+  const ax=el('text',{x:w-R,y:h-3,'text-anchor':'end','font-size':10.5,fill:css('--muted')},svg);ax.textContent='タイヤを使った周の数 →';
+  all.sort((p,q)=>on.includes(p[0])-on.includes(q[0])).forEach(([a,r])=>{const hl=on.includes(a),g=el('g',{class:'hit'},svg),d='M'+r.laps.map(l=>px(l[0]).toFixed(1)+' '+py(l[1]).toFixed(1)).join(' L');
+    el('path',{d,fill:'none',stroke:'transparent','stroke-width':12},g);el('path',{d,fill:'none',stroke:hl?by[a].c:css('--muted'),'stroke-width':hl?2.6:1,opacity:hl?1:.35,'stroke-linejoin':'round'},g);
+    if(hl){r.laps.forEach(l=>el('circle',{cx:px(l[0]),cy:py(l[1]),r:2.6,fill:by[a].c},g));const e=r.laps[r.laps.length-1],t=el('text',{x:px(e[0]),y:py(e[1])-7,'text-anchor':'end','font-size':11,'font-weight':700,fill:css('--ink')},g);t.textContent=by[a].n;}
+    hit(g,a,`${by[a].n}のロングラン、${r.n}周、中央値 ${fmt(r.med)}。くわしい数字を開く`);});
+  one('oneRun',on.map(a=>{const r=runOf(a,cm);return `${by[a].n}は${r.ses}で${r.n}周（${fmt(r.laps[0][1])}→${fmt(r.laps[r.laps.length-1][1])}）`;}).join('、')+'。');}
+function drawCnt(){const svg=document.getElementById('gCnt');svg.innerHTML='';const r=D.drivers.slice().sort((p,q)=>tot(q.a)-tot(p.a)),w=W('gCnt'),L=128,R=40,T=24,rh=20,h=T+rh*r.length+4,mx=Math.max(1,tot(r[0].a));svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  const shade=['--muted','--clay','--ink'],op=[.45,.85,.9];SES.forEach((k,i)=>{el('rect',{x:L+i*64,y:4,width:10,height:10,rx:2,fill:css(shade[i%3]),opacity:op[i%3]},svg);const t=el('text',{x:L+i*64+14,y:13,'font-size':11,fill:css('--muted')},svg);t.textContent=k;});
+  r.forEach((d,i)=>{const y=T+i*rh,g=el('g',{class:'hit',opacity:dim(d.a)?.3:1},svg);el('rect',{x:0,y,width:w,height:rh,fill:'transparent'},g);const t=el('text',{x:L-6,y:y+14,'text-anchor':'end','font-size':12,'font-weight':detA===d.a?700:500,fill:css('--ink')},g);t.textContent=d.n;
+    let x=L;SES.forEach((k,j)=>{const n=(D.cnt[d.a]||{})[k]||0,ww=(w-L-R)*n/mx;if(n)el('rect',{x,y:y+4,width:Math.max(1,ww-1),height:12,fill:css(shade[j%3]),opacity:op[j%3]},g);x+=ww;});
+    const v=el('text',{x:x+5,y:y+14,'font-size':11.5,fill:css('--muted')},g);v.textContent=tot(d.a);hit(g,d.a,`${d.n}　${SES.map(k=>k+' '+((D.cnt[d.a]||{})[k]||0)+'周').join('、')}。くわしい数字を開く`);});
+  const lo=r[r.length-1];one('oneCnt',`いちばん多く走ったのは${r[0].n}の${tot(r[0].a)}周、いちばん少ないのは${lo.n}の${tot(lo.a)}周。`);}
+function drawSpd(){const r=D.drivers.filter(d=>D.top[d.a]).sort((p,q)=>D.top[q.a]-D.top[p.a]);const svg=document.getElementById('gSpd');svg.innerHTML='';if(!r.length)return;
+  const w=W('gSpd'),L=128,R=70,T=4,rh=20,h=T+rh*r.length+4,lo=Math.floor((D.top[r[r.length-1].a]-5)/5)*5,hi=D.top[r[0].a];svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
+  r.forEach((d,i)=>{const y=T+i*rh,g=el('g',{class:'hit',opacity:dim(d.a)?.3:1},svg);el('rect',{x:0,y,width:w,height:rh,fill:'transparent'},g);const t=el('text',{x:L-6,y:y+14,'text-anchor':'end','font-size':12,'font-weight':detA===d.a?700:500,fill:css('--ink')},g);t.textContent=d.n;
+    el('rect',{x:L,y:y+4,width:Math.max(2,(w-L-R)*(D.top[d.a]-lo)/(hi-lo)),height:12,rx:3,fill:d.c},g);const v=el('text',{x:w-6,y:y+14,'text-anchor':'end','font-size':11.5,fill:css('--muted')},g);v.textContent=D.top[d.a]+' km/h';hit(g,d.a);});
+  one('oneSpd',`いちばん高いのは${r[0].n}の ${D.top[r[0].a]} km/h、いちばん低い${r[r.length-1].n}との差は ${D.top[r[0].a]-D.top[r[r.length-1].a]} km/h（棒は ${lo} km/h から）。`);}
+function drawQA(){const sec=document.getElementById('qaSec');if(!D.qa||!D.qa.length)return;sec.hidden=false;const ic={ok:'✓',warn:'⚠',err:'✕',info:'i'};
+  document.getElementById('qaList').innerHTML=D.qa.map(([k,st,m])=>`<li class="${st}"><span class="i">${ic[st]}</span><div><b>${k}</b>　<span>${m}</span></div></li>`).join('');}
+function draw(){drawBar();drawHi();drawDet();drawBest();drawLong();drawRun();drawCnt();drawSpd();drawQA();}
+let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(draw,150);});
+draw();
+</script>
