@@ -289,7 +289,7 @@ try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);}
 draw();
 </script>
 <script>
-(function(){var r=document.querySelector('.gd');if(!r)return;var s=(location.pathname.split('/')[2]||'')+(/\/quali\//.test(location.pathname)?'-quali':''),done={};
+(function(){var r=document.querySelector('.gd');if(!r)return;var s=(location.pathname.split('/')[2]||'')+(/\/quali\//.test(location.pathname)?'-quali':/\/practice\//.test(location.pathname)?'-practice':''),done={};
 function c(k,t){if(done[k])return;done[k]=1;var n=0;(function go(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'gpdata/'+s+'/'+k,title:'データページ '+t,event:true})}catch(e){}return}if(++n<20)setTimeout(go,500)})()}
 if(/[?&]drivers=/.test(location.search))c('open-drivers','選んだ人のリンクで来た');
 if(/[?&]lap=/.test(location.search))c('open-lap','周を選んだリンクで来た');
