@@ -1,7 +1,11 @@
-# One race per line: year, GP name as OpenF1 knows it, session (R / Q / S / SQ), round.
+# One race per line: year, GP name as OpenF1 knows it, session (R / Q / S / SQ / FP1 / FP2 / FP3), round.
 # A push to the lab branch fetches every line, then builds lab/pages/<year>-<slug>.html
 # for each race file in lab/page/races/ whose data is there.
 2026 "Las Vegas" R 21
 2026 "Las Vegas" Q 21
 2026 "Qatar" R 22
 2026 "Qatar" Q 22
+2026 "Qatar" FP1 22
+2026 "Qatar" FP2 22
+2026 "Yas Marina" FP1 23
+2026 "Yas Marina" FP2 23

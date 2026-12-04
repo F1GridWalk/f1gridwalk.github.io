@@ -8,6 +8,8 @@ year, gp, kind = int(sys.argv[1]), sys.argv[2], sys.argv[3]
 os.makedirs('lab/data', exist_ok=True)
 out = {'year': year, 'gp': gp, 'session': kind}
 try:
+    if kind.startswith('FP'):  # practice: OpenF1 only, so sectors and speed traps are always there
+        raise RuntimeError('practice: use OpenF1')
     import fastf1
     os.makedirs('cache', exist_ok=True)
     fastf1.Cache.enable_cache('cache')
@@ -44,7 +46,7 @@ def get(u, tries=3):
     raise RuntimeError('could not read ' + u)
 if 'laps' not in out:
   try:  # OpenF1 (historical data is free)
-    ses = [x for x in get(f'https://api.openf1.org/v1/sessions?year={year}&session_name=' + {'R': 'Race', 'Q': 'Qualifying', 'S': 'Sprint', 'SQ': 'Sprint Qualifying'}.get(kind, 'Race')) if gp.lower().replace(' ', '') in (x.get('location', '') + x.get('circuit_short_name', '') + x.get('country_name', '')).lower().replace(' ', '')]
+    ses = [x for x in get(f'https://api.openf1.org/v1/sessions?year={year}&session_name=' + {'R': 'Race', 'Q': 'Qualifying', 'S': 'Sprint', 'SQ': 'Sprint Qualifying', 'FP1': 'Practice 1', 'FP2': 'Practice 2', 'FP3': 'Practice 3'}.get(kind, 'Race')) if gp.lower().replace(' ', '') in (x.get('location', '') + x.get('circuit_short_name', '') + x.get('country_name', '')).lower().replace(' ', '')]
     print('OpenF1 sessions:', [(x.get('session_key'), x.get('location')) for x in ses])
     sk = ses[-1]['session_key']
     out['session_key'] = sk
@@ -60,6 +62,12 @@ if 'laps' not in out:
     out['laps'] = [{'d': ab.get(x['driver_number']), 'n': x.get('lap_number'), 't': x.get('lap_duration'), 'pout': bool(x.get('is_pit_out_lap')), 's1': x.get('duration_sector_1'), 's2': x.get('duration_sector_2'), 's3': x.get('duration_sector_3'), 'st': x.get('st_speed'), 'ds': x.get('date_start')} for x in lp]
     rc = get(f'https://api.openf1.org/v1/race_control?session_key={sk}')
     out['rc'] = [{'at': x.get('date'), 'n': x.get('lap_number'), 'cat': x.get('category'), 'flag': x.get('flag'), 'msg': x.get('message')} for x in rc]
+    if kind.startswith('FP'):  # track temperature through the session (long runs depend on it)
+        try:
+            out['weather'] = [{'at': x.get('date'), 'track': x.get('track_temperature'), 'air': x.get('air_temperature'), 'rain': x.get('rainfall')} for x in get(f'https://api.openf1.org/v1/weather?session_key={sk}')]
+        except Exception as ex:
+            print('weather failed:', repr(ex)[:200])
+    out['date'] = ses[-1].get('date_start')
     out['positions'] = [{'d': ab.get(x['driver_number']), 'at': x.get('date'), 'p': x.get('position')} for x in pos]
     try:  # final classification; for qualifying, 'duration' holds the Q1/Q2/Q3 best times
         out['result'] = [{'d': ab.get(x['driver_number']), 'p': x.get('position'), 'q': x.get('duration'), 'gap': x.get('gap_to_leader'), 'dnf': x.get('dnf'), 'dns': x.get('dns'), 'dsq': x.get('dsq')} for x in get(f'https://api.openf1.org/v1/session_result?session_key={sk}')]
