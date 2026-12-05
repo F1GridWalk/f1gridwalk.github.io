@@ -99,16 +99,16 @@ document.querySelectorAll('.sr-hint a').forEach(function(a){a.addEventListener('
 (function(){try{var k='gw_last',t=new Date(),z=function(x){return(x<10?'0':'')+x},d=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate()),p=localStorage.getItem(k);
 if(p===d)return;localStorage.setItem(k,d);if(!p||!/^\d{4}-\d\d-\d\d$/.test(p))return;
 var g=Math.round((Date.parse(d)-Date.parse(p))/864e5);if(!(g>0))return;var b=g<=1?'1d':g<=7?'7d':'older',n=0;
-(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'return/'+b,title:'また来た人（前回から'+(b==='1d'?'1日':b==='7d'?'2〜7日':'8日以上')+'）',event:true})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();
+(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'return/'+b,title:'また来た人（前回から'+(b==='1d'?'1日':b==='7d'?'2〜7日':'8日以上')+'）',event:true,referrer:String()})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();
 </script><script>
 /* 1回の訪問で何本読んだか — dictionary pages count too from 29 Nov 2026 (outside review, owner's OK pending, 27 Nov 2026): this tab keeps only the list of reading pages opened in it (sessionStorage); the 1st, 2nd and 3rd count once each */
 (function(){try{var P=location.pathname;if(!/^\/news\/(?!daily\/)[^/]+|^\/(lens|topics|reaction|storyline|offgrid)\/[^/]+|^\/deep\/rules\/[^/]+|^\/deep\/(?!rules\/)[^/]+|^\/gp\/[^/]+\/data\//.test(P))return;var k='gw_reads',L=JSON.parse(sessionStorage.getItem(k)||'[]');if(L.indexOf(P)>=0)return;L.push(P);sessionStorage.setItem(k,JSON.stringify(L.slice(-30)));var m=L.length;if(m>3)return;var n=0;
-(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'read/'+m,title:'1回の訪問で'+m+'本目を読んだ',event:true})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();
+(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'read/'+m,title:'1回の訪問で'+m+'本目を読んだ',event:true,referrer:String()})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();
 </script>
 <script>
 document.addEventListener('click',function(ev){
   var a=ev.target.closest&&ev.target.closest('[data-track]'); if(!a) return;
-  try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:a.getAttribute('data-track'),title:a.getAttribute('data-title')||'',event:true}); }catch(e){}
+  try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:a.getAttribute('data-track'),title:a.getAttribute('data-title')||'',event:true,referrer:String()}); }catch(e){}
 });
 var cp=document.getElementById('copy'),cu=(document.querySelector('link[rel=canonical]')||{}).href||location.href;
 if(cp) cp.addEventListener('click',function(){
