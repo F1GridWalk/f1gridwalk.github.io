@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T06:20:00+09:00",
+ "updatedAt": "2026-12-05T12:40:00+09:00",
  "topics": {
   "qatar-middle-east-safety": {
    "title": "中東情勢の中でカタールGP開催　避難計画も共有、ウォルフは「フランスと同じ危険評価」",
@@ -76,28 +76,17 @@
   "cadillac-wolff-sale-criticism": {
    "title": "ウォルフ代表のキャデラック批判　売却のうわさを巡り応酬、代表は一部撤回",
    "summary": "メルセデスのウォルフ代表は、キャデラックの親会社TWGが株式の一部を売却するとのうわさを受け、カタールGP後に同チームを「すべて見せかけ」と批判した。キャデラックのブドコフスキ代表は不要な発言だと反論し、チームへの影響はないと述べた。ウォルフ代表はアブダビの会見で「少し厳しかったかもしれない」と一部を認めたが、チームの安定性は価値に重要だとの立場は維持した。売却自体は確認されていない。"
+  },
+  "abudhabi-fp2-ferrari-pace": {
+   "title": "アブダビ初日、フェラーリとメルセデスは苦戦　マクラーレンとレッドブルが先行",
+   "summary": "アブダビGP金曜の走行では、マクラーレンとレッドブルが速さを見せ、フェラーリとメルセデスは苦戦した。フェラーリは長距離走で最速のフェルスタッペンに平均1.07秒差とされ、ハミルトンは不安定なバランスを訴えた。メルセデスは0.5〜0.75秒の差を認め、マカレナ型リアウイングを試した。両チームは2027年に向けたデータ収集も優先していた。"
+  },
+  "stroll-piastri-fp2-incident": {
+   "title": "ストロールとピアストリがFP2で接触寸前　ストロールは戒告",
+   "summary": "アブダビGPのFP2で、低速で走っていたアストンマーティンのストロールをマクラーレンのピアストリが避け、芝生に出る場面があった。FIAの文書によると、ストロールはアクセルペダルの不具合でコースを外れ、ピットレーンのスピードリミッターを誤って作動させていた。スチュワードはグリッド降格を科さず、戒告とした。"
   }
  },
  "articles": [
-  {
-   "id": "it-formula1it-ferrari-ftm-off-abudhabi-power",
-   "kind": "tech",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "テクニカル",
-   "circuit": "yasmarina",
-   "teams": [
-    "ferrari",
-    "mercedes"
-   ],
-   "topic": "ferrari-ftm-no-power-gain",
-   "title": "フェラーリ、FTMなしで走るも出力30馬力増えず　伊誌「問題はPU」",
-   "summary": "伊Formula1.itは、フェラーリが金曜のFP1とFP2で両車ともFTM（排気を上向きに導くシステム）なしで走ったが、30馬力の上積みは見られなかったと伝えた。FTMが20〜30馬力を失わせるという一部報道に対し、筆者は排圧がわずかに増える程度で測定も難しく、30馬力は内燃機関出力の約5.5%に当たるため非論理的だと反論する。FTMの狙いはリアウイング下側の流れを速め、剥離なしでウイング角を増やすことだという。メルセデスが同じ『マカレナ』型リアウイングを試した点にも触れ、PUの不足こそ本質的な課題だと結論づけている。",
-   "orig": "Ferrari ad Abu Dhabi senza FTM e, stranamente, non guadagna 30 cavalli",
-   "url": "https://www.formula1.it/news/34433/1/ferrari-ad-abu-dhabi-senza-ftm-e-stranamente-non-guadagna-30-cavalli",
-   "published": "2026-12-04T21:45:00+01:00"
-  },
   {
    "id": "it-formula1it-mclaren-redbull-close-fight-abudhabi",
    "kind": "news",
@@ -118,6 +107,84 @@
    "published": "2026-12-04T22:10:00+01:00",
    "new": "ノリスとピアストリが初日後に、レッドブルとの差は僅かと語った。",
    "before": "両チーム456点で並び、3位は最終戦で決まる状況だった。"
+  },
+  {
+   "id": "it-formula1it-ferrari-ftm-off-abudhabi-power",
+   "kind": "tech",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "テクニカル",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari",
+    "mercedes"
+   ],
+   "topic": "ferrari-ftm-no-power-gain",
+   "title": "フェラーリ、FTMなしで走るも出力30馬力増えず　伊誌「問題はPU」",
+   "summary": "伊Formula1.itは、フェラーリが金曜のFP1とFP2で両車ともFTM（排気を上向きに導くシステム）なしで走ったが、30馬力の上積みは見られなかったと伝えた。FTMが20〜30馬力を失わせるという一部報道に対し、筆者は排圧がわずかに増える程度で測定も難しく、30馬力は内燃機関出力の約5.5%に当たるため非論理的だと反論する。FTMの狙いはリアウイング下側の流れを速め、剥離なしでウイング角を増やすことだという。メルセデスが同じ『マカレナ』型リアウイングを試した点にも触れ、PUの不足こそ本質的な課題だと結論づけている。",
+   "orig": "Ferrari ad Abu Dhabi senza FTM e, stranamente, non guadagna 30 cavalli",
+   "url": "https://www.formula1.it/news/34433/1/ferrari-ad-abu-dhabi-senza-ftm-e-stranamente-non-guadagna-30-cavalli",
+   "published": "2026-12-04T21:45:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-ferrari-abudhabi-hamilton-no-answers",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "チーム",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "abudhabi-fp2-ferrari-pace",
+   "title": "フェラーリ、アブダビ初日も伸びず　ハミルトン「答えがない」",
+   "summary": "独Motorsport-Total.comは、アブダビGP金曜のフェラーリが、苦戦したカタールから大きく改善できなかったと伝えた。FP2でルクレールはノリスの最速から約0.7秒、ハミルトンは約0.9秒遅れで、ハミルトンは「急でオーバーステア気味のバランス」に苦しんだと語った。タイヤ条件を補正した長距離走では、最速のフェルスタッペンに平均1.07秒差とされ、カタールと同程度だという。スポーティングディレクターのイオヴェルノ氏は、走行プログラムが各車で異なるためラップタイムを読み過ぎないよう求め、マクラーレンが一歩先にいるとの見方を示した。",
+   "orig": "Ferrari in Abu Dhabi abgeschlagen: Hamilton fehlen die Antworten",
+   "url": "https://www.motorsport-total.com/formel-1/news/ferrari-in-abu-dhabi-abgeschlagen-hamilton-fehlen-die-antworten-26120423",
+   "published": "2026-12-04T19:38:00+01:00",
+   "new": "長距離走でフェルスタッペンに平均1.07秒差という数字が示された。",
+   "before": "FP2でフェラーリが苦戦したと伝えられていた。"
+  },
+  {
+   "id": "nl-f1maximaal-leclerc-winning-ferrari-priority",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "F1Maximaal",
+   "cat": "ドライバー",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "leclerc-ferrari-priority-over-titles",
+   "title": "ルクレール「大事なのは勝つこと」　無冠でもフェラーリで全力と語る",
+   "summary": "蘭F1Maximaalは、ルクレールが英スカイスポーツのインタビューで、フェラーリでの勝利を何より重視すると語ったと伝えた。ルクレールはフェラーリが幼少期からの夢で、最大の目標はチームで世界王者になることだと述べた。たとえタイトルなしでキャリアを終えても、フェラーリのために全力を尽くしたと言えることが大事だとし、「全員がこの答えを好むわけではない」と認めた。ハミルトンについては、F1を目指すきっかけになった存在で、チームメイトとして学ぶ機会だと話した。直近のレースは厳しかったが、マシンが競争力を持てばタイトルを争うと自信を示している。",
+   "orig": "Leclerc vindt één ding belangrijker dan winnen: \"Niet iedereen zal dit leuk vinden\"",
+   "url": "https://www.f1maximaal.nl/formule-1/leclerc-stelt-prioriteiten-zelfs-als-dat-betekent-dat-ik-zonder-titels-eindig",
+   "published": "2026-12-04T19:12:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-stroll-piastri-near-miss-pedal",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "ドライバー",
+   "circuit": "yasmarina",
+   "teams": [
+    "astonmartin",
+    "mclaren"
+   ],
+   "topic": "stroll-piastri-fp2-incident",
+   "title": "ストロールとピアストリが接触寸前　FIA文書で減速の理由が判明",
+   "summary": "独Motorsport-Total.comは、アブダビGPのFP2でアストンマーティンのストロールがマクラーレンのピアストリと接触寸前になったと伝えた。ピアストリは右から低速のストロールを抜こうとしたが、ストロールも右へ動いたため、芝生へ避けることになったという。FIAの文書によると、ストロールは1コーナー後にアクセルペダルの不具合でコースを外れ、ハンドルを叩いてピットレーンのスピードリミッターを誤って作動させていた。スチュワードはグリッド降格を科さず、通常の警告を重い戒告に引き上げた。同じセッションではガスリーも、ヒュルケンベルグを妨害したとして戒告を受けている。",
+   "orig": "Blackout bei Stroll? Kollision mit Oscar Piastri im Training nur knapp verhindert",
+   "url": "https://www.motorsport-total.com/formel-1/news/blackout-bei-stroll-kollision-mit-oscar-piastri-im-training-nur-knapp-verhindert-26120420",
+   "published": "2026-12-04T18:30:00+01:00",
+   "new": "FIAの文書で、ストロールの減速はペダルの不具合とリミッターの誤作動によると分かった。",
+   "before": "ストロールが遅く走り、スチュワードが調査すると伝えられていた。"
   },
   {
    "id": "ja-voice-iwasa-fp1-fifth-dec5",
@@ -211,6 +278,100 @@
    ]
   },
   {
+   "id": "en-planetf1-stroll-piastri-fia-investigation-fp2",
+   "kind": "news",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "PlanetF1",
+   "cat": "分析",
+   "circuit": "yasmarina",
+   "teams": [
+    "astonmartin",
+    "mclaren"
+   ],
+   "topic": "stroll-piastri-fp2-incident",
+   "title": "ストロール、FP2でピアストリの走行を妨害か　FIAが調査",
+   "summary": "英PlanetF1は、アストンマーティンのストロールがアブダビGPのFP2終盤、マクラーレンのピアストリを妨害した疑いでスチュワードの調査を受けると伝えた。ストロールはTurn1で膨らんでラップを失い、スロー走行中にレコードライン上でピアストリと鉢合わせ、ピアストリは回避のため芝生を横切ってコースに戻った。ストロールは無線でスロットルペダルの異常を訴え、ピットに戻ってフロント周りの作業を受けた。ピアストリは7番手、ストロールは22番手で、審議は現地18時55分に設定された。ストロールはカタール後に背中の不調を訴えていたが、出走できると語っていた。",
+   "orig": "Lance Stroll under FIA investigation after Oscar Piastri incident at Abu Dhabi GP",
+   "url": "https://www.planetf1.com/news/lance-stroll-oscar-piastri-fia-abu-dhabi-grand-prix-2026-investigation",
+   "published": "2026-12-04T14:43:00+00:00"
+  },
+  {
+   "id": "it-formula1it-vasseur-hamilton-not-chief-designer",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "チーム",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "vasseur-hamilton-technical-input",
+   "title": "ヴァスール代表、ハミルトンの技術提案に「彼はチーフデザイナーではない」",
+   "summary": "伊Formula1.itは、フェラーリのヴァスール代表がアブダビで、ハミルトンの技術面への提案について問われ、「彼はチーフデザイナーではない」と答えたと伝えた。ハミルトンはフロントサスペンションやブレーキなどについて意見を出しており、ドライバーというよりチーム代表のように語っているとの受け止めが出ていた。ヴァスール代表は戦略責任者でもないと述べ、そうなら予算上限の下で大きな節約になると冗談も交えた。ドライバーの仕事は走ることに加え、技術・運営・戦略面でチームの改善を助けることだとし、加入からの2年間、ハミルトンの意見も聞いてきたと説明した。",
+   "orig": "Vasseur ridimensiona Hamilton: «Non è lui il capo progettista»",
+   "url": "https://www.formula1.it/news/34426/1/vasseur-ridimensiona-hamilton-non-e-lui-il-capo-progettista",
+   "published": "2026-12-04T15:30:00+01:00"
+  },
+  {
+   "id": "nl-f1maximaal-vasseur-villeneuve-pironi-comparison",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "F1Maximaal",
+   "cat": "チーム",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-leclerc-hamilton-rivalry-risk",
+   "title": "ヴァスール代表、ルクレールとハミルトンを82年のヴィルヌーブ対ピローニに重ねる問いに反発",
+   "summary": "蘭F1Maximaalは、アブダビのFIA会見でフェラーリのヴァスール代表が、ルクレールとハミルトンの対立が1982年のヴィルヌーブとピローニの確執のように悪化しかねないかと問われたと伝えた。ヴィルヌーブはその年、サンマリノGPの約2週間後にゾルダーで亡くなっている。代表はこの比較は適切でないとし、ドライバーへの敬意が大きいと述べた。ハミルトンとルクレールの争いに、フェルスタッペンやノリスとの争い以上の危険は見ていないとも語った。ルクレールとフェルスタッペンの比較には、車やエンジンが違うため意味は薄いとして、直接比べられるのはチームメイトだけだと答えた。",
+   "orig": "Vasseur reageert nors: 'Als je Leclerc met Verstappen wilt vergelijken, prima'",
+   "url": "https://www.f1maximaal.nl/formule-1/vasseur-reageert-nors-als-je-leclerc-met-verstappen-wil-vergelijken-prima",
+   "published": "2026-12-04T15:21:00+01:00"
+  },
+  {
+   "id": "it-formula1it-abudhabi-fp2-ferrari-struggle",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "分析",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari",
+    "mclaren"
+   ],
+   "topic": "abudhabi-fp2-ferrari-pace",
+   "title": "アブダビFP2、ノリスが最速　フェラーリはロングランで1秒超の遅れ",
+   "summary": "伊Formula1.itは、アブダビGPのFP2でマクラーレンのノリスがソフトタイヤで1分25秒178を出して最速になったと伝えた。レッドブルのフェルスタッペンは0.141秒差の1分25秒319だった。フェラーリは苦戦し、ルクレールはミディアムでの走り出しで基準タイムより1秒以上遅れ、ハミルトンはリア周りの作業を挟んで序盤は14番手だった。サインツのソフトでの1分27秒054はトラックリミット違反で抹消された。決勝想定のロングランでもルクレールは1分30秒7前後で、マクラーレンとレッドブルの基準より1秒以上遅いと記事は指摘している。",
+   "orig": "GP Abu Dhabi - FP2: Norris davanti a tutti, Ferrari in difficoltà",
+   "url": "https://www.formula1.it/news/34422/1/gp-abu-dhabi-fp2-norris-davanti-a-tutti-ferrari-in-difficolta-",
+   "published": "2026-12-04T15:10:00+01:00"
+  },
+  {
+   "id": "de-f1insider-hamilton-solution-plan-ferrari",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "F1-Insider.com",
+   "cat": "ドライバー",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-qatar-team-orders",
+   "title": "ハミルトン、イタリアGP後にフェラーリへ「解決案」を示したと明かす",
+   "summary": "独F1-Insider.comは、ハミルトンがアブダビGPを前に、イタリアGP直後にフェラーリへ解決案を示したと明かしたと伝えた。内容は公表しておらず、シーズン終了時に取り組む時間があればと期待している。今季はルクレールとの同士討ちがモンツァ、メキシコ、ラスベガスであり、カタールではヴァスール代表がルクレールにハミルトンへの攻撃を禁じた。ハミルトンはカタールのような恒久的なチームオーダーには反対で、2027年は両者が戦えるべきだとし、ロズベルグ時代のメルセデスの明確なルールを例に挙げた。ルクレールは「チームに話すことは内部にとどめる」と述べている。",
+   "orig": "Hamilton enthüllt seinen geheimen Plan für den Ferrari-Zoff",
+   "url": "https://f1-insider.com/formel-1-hamilton-geheimen-plan-ferrari-zoff-84567/",
+   "published": "2026-12-04T14:42:00+01:00",
+   "new": "ハミルトンが、イタリアGP後にフェラーリへ解決案を示していたと語った。",
+   "before": "カタールでヴァスール代表がルクレールに攻撃を禁じていた。"
+  },
+  {
    "id": "nl-f1maximaal-wolff-cadillac-too-harsh",
    "kind": "news",
    "lang": "nl",
@@ -232,41 +393,26 @@
    "before": "ウォルフ代表の批判に、ブドコフスキ代表が反論していた。"
   },
   {
-   "id": "it-formula1it-vasseur-hamilton-not-chief-designer",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "チーム",
+   "id": "en-therace-mercedes-ferrari-adrift-abudhabi-friday",
+   "kind": "tech",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "The Race",
+   "cat": "テクニカル",
    "circuit": "yasmarina",
    "teams": [
-    "ferrari"
-   ],
-   "topic": "vasseur-hamilton-technical-input",
-   "title": "ヴァスール代表、ハミルトンの技術提案に「彼はチーフデザイナーではない」",
-   "summary": "伊Formula1.itは、フェラーリのヴァスール代表がアブダビで、ハミルトンの技術面への提案について問われ、「彼はチーフデザイナーではない」と答えたと伝えた。ハミルトンはフロントサスペンションやブレーキなどについて意見を出しており、ドライバーというよりチーム代表のように語っているとの受け止めが出ていた。ヴァスール代表は戦略責任者でもないと述べ、そうなら予算上限の下で大きな節約になると冗談も交えた。ドライバーの仕事は走ることに加え、技術・運営・戦略面でチームの改善を助けることだとし、加入からの2年間、ハミルトンの意見も聞いてきたと説明した。",
-   "orig": "Vasseur ridimensiona Hamilton: «Non è lui il capo progettista»",
-   "url": "https://www.formula1.it/news/34426/1/vasseur-ridimensiona-hamilton-non-e-lui-il-capo-progettista",
-   "published": "2026-12-04T15:30:00+01:00"
-  },
-  {
-   "id": "it-formula1it-abudhabi-fp2-ferrari-struggle",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "分析",
-   "circuit": "yasmarina",
-   "teams": [
+    "mercedes",
     "ferrari",
     "mclaren"
    ],
    "topic": "abudhabi-fp2-ferrari-pace",
-   "title": "アブダビFP2、ノリスが最速　フェラーリはロングランで1秒超の遅れ",
-   "summary": "伊Formula1.itは、アブダビGPのFP2でマクラーレンのノリスがソフトタイヤで1分25秒178を出して最速になったと伝えた。レッドブルのフェルスタッペンは0.141秒差の1分25秒319だった。フェラーリは苦戦し、ルクレールはミディアムでの走り出しで基準タイムより1秒以上遅れ、ハミルトンはリア周りの作業を挟んで序盤は14番手だった。サインツのソフトでの1分27秒054はトラックリミット違反で抹消された。決勝想定のロングランでもルクレールは1分30秒7前後で、マクラーレンとレッドブルの基準より1秒以上遅いと記事は指摘している。",
-   "orig": "GP Abu Dhabi - FP2: Norris davanti a tutti, Ferrari in difficoltà",
-   "url": "https://www.formula1.it/news/34422/1/gp-abu-dhabi-fp2-norris-davanti-a-tutti-ferrari-in-difficolta-",
-   "published": "2026-12-04T15:10:00+01:00"
+   "title": "メルセデスとフェラーリはなぜ遅れたか　アブダビ初日、マクラーレンとレッドブルが先行",
+   "summary": "英The Raceは、アブダビGP金曜の走行から、メルセデスとフェラーリが2027年に向けたデータ集めを優先しつつ苦戦し、マクラーレンとレッドブルが優位に立ったと分析した。メルセデスはマカレナ型リアウイングを試し、アンダーステアとリアタイヤの過熱に悩まされた。ロード副代表は単発・長距離とも0.5〜0.75秒の差があり、仕様の違い以外の要因もあると述べた。フェラーリは2027年に禁止される排気ウイングなしで走り、性能を落とした。長距離の平均はフェルスタッペンが1分29秒510、ノリスが1分29秒690で、ルクレールは1分30秒566だった。",
+   "orig": "What's left Mercedes and Ferrari adrift of McLaren and Red Bull",
+   "url": "https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/",
+   "published": "2026-12-04T12:00:00+00:00",
+   "new": "長距離の平均タイムとメルセデスの0.5〜0.75秒差という具体的な数字が出た。",
+   "before": "フェラーリが苦戦したとの分析が出ていた。"
   },
   {
    "id": "de-motorsporttotal-abudhabi-fp1-verstappen-katastrophe",
@@ -289,6 +435,24 @@
    "published": "2026-12-04T12:15:00+01:00"
   },
   {
+   "id": "it-motorionline-wolff-antonelli-not-generational",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "ドライバー",
+   "circuit": "yasmarina",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "wolff-antonelli-generational",
+   "title": "ウォルフ代表「アントネッリはまだ世代を代表する才能とは言えない」",
+   "summary": "伊Motorionlineは、アブダビGP金曜の会見でメルセデスのウォルフ代表がアントネッリについて語った内容を伝えた。ウォルフ代表は、最年少王者となったアントネッリが皆を驚かせたとしつつ、世代を代表する才能と呼ぶには長い期間の勝利が必要だと述べた。一方で「大変な努力家で、とても謙虚」と評し、本人が舞い上がっているとは思わないと話した。ドライバーのエゴは「正しく導かれれば好き」とも語り、チームの結果に照らしたリスク判断が求められると指摘した。メルセデスは今季のドライバーズとコンストラクターズの両タイトルをすでに獲得している。",
+   "orig": "F1 GP Abu Dhabi | Mercedes, Wolff: \"Antonelli non è ancora un talento generazionale\"",
+   "url": "https://f1grandprix.motorionline.com/mercedes-campione-2026-wolff-abu-dhabi-antonelli-cadillac/",
+   "published": "2026-12-04T12:00:00+01:00"
+  },
+  {
    "id": "de-motorsporttotal-wolff-drivers-traumatized-children",
    "kind": "news",
    "lang": "de",
@@ -308,43 +472,6 @@
    "published": "2026-12-04T12:00:00+01:00"
   },
   {
-   "id": "nl-f1maximaal-vasseur-villeneuve-pironi-comparison",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "F1Maximaal",
-   "cat": "チーム",
-   "circuit": "yasmarina",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-leclerc-hamilton-rivalry-risk",
-   "title": "ヴァスール代表、ルクレールとハミルトンを82年のヴィルヌーブ対ピローニに重ねる問いに反発",
-   "summary": "蘭F1Maximaalは、アブダビのFIA会見でフェラーリのヴァスール代表が、ルクレールとハミルトンの対立が1982年のヴィルヌーブとピローニの確執のように悪化しかねないかと問われたと伝えた。ヴィルヌーブはその年、サンマリノGPの約2週間後にゾルダーで亡くなっている。代表はこの比較は適切でないとし、ドライバーへの敬意が大きいと述べた。ハミルトンとルクレールの争いに、フェルスタッペンやノリスとの争い以上の危険は見ていないとも語った。ルクレールとフェルスタッペンの比較には、車やエンジンが違うため意味は薄いとして、直接比べられるのはチームメイトだけだと答えた。",
-   "orig": "Vasseur reageert nors: 'Als je Leclerc met Verstappen wilt vergelijken, prima'",
-   "url": "https://www.f1maximaal.nl/formule-1/vasseur-reageert-nors-als-je-leclerc-met-verstappen-wil-vergelijken-prima",
-   "published": "2026-12-04T15:21:00+01:00"
-  },
-  {
-   "id": "en-planetf1-stroll-piastri-fia-investigation-fp2",
-   "kind": "news",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "PlanetF1",
-   "cat": "分析",
-   "circuit": "yasmarina",
-   "teams": [
-    "astonmartin",
-    "mclaren"
-   ],
-   "topic": "stroll-piastri-fp2-incident",
-   "title": "ストロール、FP2でピアストリの走行を妨害か　FIAが調査",
-   "summary": "英PlanetF1は、アストンマーティンのストロールがアブダビGPのFP2終盤、マクラーレンのピアストリを妨害した疑いでスチュワードの調査を受けると伝えた。ストロールはTurn1で膨らんでラップを失い、スロー走行中にレコードライン上でピアストリと鉢合わせ、ピアストリは回避のため芝生を横切ってコースに戻った。ストロールは無線でスロットルペダルの異常を訴え、ピットに戻ってフロント周りの作業を受けた。ピアストリは7番手、ストロールは22番手で、審議は現地18時55分に設定された。ストロールはカタール後に背中の不調を訴えていたが、出走できると語っていた。",
-   "orig": "Lance Stroll under FIA investigation after Oscar Piastri incident at Abu Dhabi GP",
-   "url": "https://www.planetf1.com/news/lance-stroll-oscar-piastri-fia-abu-dhabi-grand-prix-2026-investigation",
-   "published": "2026-12-04T14:43:00+00:00"
-  },
-  {
    "id": "it-formula1it-krack-aston-martin-exit-rumor",
    "kind": "rumor",
    "lang": "it",
@@ -361,42 +488,6 @@
    "orig": "Aston Martin potrebbe perdere un altro uomo chiave: Krack verso l'addio",
    "url": "https://www.formula1.it/news/34419/1/aston-martin-potrebbe-perdere-un-altro-uomo-chiave-krack-verso-l-addio",
    "published": "2026-12-04T09:12:00+01:00"
-  },
-  {
-   "id": "it-formula1it-vasseur-replacement-turrini",
-   "kind": "rumor",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "うわさ",
-   "circuit": "yasmarina",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "vasseur-replacement-rumor",
-   "title": "フェラーリのバスール代表に交代論　伊記者が後任3候補を挙げる",
-   "summary": "伊Formula1.itは、ジャーナリストのレオ・トゥリーニ氏が自身のブログで、フェラーリのバスール代表の後任候補として3人を挙げたと伝えた。アプリリア・レーシングのリヴォラCEO、社内のコレッタ氏、復帰案としてホーナー氏の名前が出ており、ホーナー氏は全権を求めるためエルカン会長が受け入れにくいとの見方だ。バスールの契約は2027年末までだが、今季限りで退くとの報道もある。エルカン会長らが成績不振とドライバー間の対立に不満を強めているとの話も紹介されているが、いずれも未確認の情報だ。",
-   "orig": "Ferrari, Vasseur al capolinea? Turrini indica i tre ipotetici sostituti",
-   "url": "https://www.formula1.it/news/34415/1/ferrari-vasseur-al-capolinea-turrini-indica-i-tre-ipotetici-sostituti",
-   "published": "2026-12-03T20:00:00+01:00"
-  },
-  {
-   "id": "nl-racingnews365-ferrari-2027-tests-abudhabi",
-   "kind": "tech",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "RacingNews365",
-   "cat": "テクニカル",
-   "circuit": "yasmarina",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-2027-car-testing",
-   "title": "フェラーリ、アブダビは新パーツなし　2027年型に向け計測に集中",
-   "summary": "蘭RacingNews365は、フェラーリがアブダビに新パーツを持ち込まず、2027年型に向けた計測を拡大すると伝えた。車高と各所の空気圧を調べ、吸気口などのセンサーのデータをマラネロでのシミュレーションに生かす狙いだ。2027年車はフロアでより多くのダウンフォースを得るため空力コンセプトが大きく変わるとされ、コックピット上の吸気口は三角形から楕円形になる可能性がある。サイドポッドも形状を見直し、今季のSF-26の弱点だった抗力の低減を目指すという。ブレーキ素材ではブレンボの新ディスクを試す兆しはないとも記している。",
-   "orig": "Ferrari voert cruciale tests uit met oog op 2027",
-   "url": "https://racingnews365.nl/ferrari-voert-cruciale-tests-uit-met-oog-op-2027",
-   "published": "2026-12-04T08:30:00+01:00"
   },
   {
    "id": "it-formula1it-abudhabi-fia-updates-list",
@@ -419,6 +510,24 @@
    "published": "2026-12-04T08:57:00+01:00"
   },
   {
+   "id": "nl-racingnews365-ferrari-2027-tests-abudhabi",
+   "kind": "tech",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "RacingNews365",
+   "cat": "テクニカル",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-2027-car-testing",
+   "title": "フェラーリ、アブダビは新パーツなし　2027年型に向け計測に集中",
+   "summary": "蘭RacingNews365は、フェラーリがアブダビに新パーツを持ち込まず、2027年型に向けた計測を拡大すると伝えた。車高と各所の空気圧を調べ、吸気口などのセンサーのデータをマラネロでのシミュレーションに生かす狙いだ。2027年車はフロアでより多くのダウンフォースを得るため空力コンセプトが大きく変わるとされ、コックピット上の吸気口は三角形から楕円形になる可能性がある。サイドポッドも形状を見直し、今季のSF-26の弱点だった抗力の低減を目指すという。ブレーキ素材ではブレンボの新ディスクを試す兆しはないとも記している。",
+   "orig": "Ferrari voert cruciale tests uit met oog op 2027",
+   "url": "https://racingnews365.nl/ferrari-voert-cruciale-tests-uit-met-oog-op-2027",
+   "published": "2026-12-04T08:30:00+01:00"
+  },
+  {
    "id": "de-motorsporttotal-rosberg-wolff-shouted-2016-crash-bill",
    "kind": "news",
    "lang": "de",
@@ -436,185 +545,39 @@
    "published": "2026-12-04T06:23:00+01:00"
   },
   {
-   "id": "de-motorsporttotal-antonelli-radio-messages-future",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "分析",
-   "circuit": "yasmarina",
+   "id": "ja-f1are-mercedes-w17-chassis-strength",
+   "kind": "fan",
+   "lang": "ja",
+   "region": "日本",
+   "source": "F1のアレ",
+   "cat": "まとめ",
    "teams": [
     "mercedes"
    ],
-   "topic": "antonelli-mercedes-hierarchy",
-   "title": "アントネッリの無線2通が示すもの　メルセデス内で強める発言力",
-   "summary": "独Motorsport-Total.comは、カタールGPでのアントネッリの無線2通から、メルセデス内での立場の変化を読み解いた。予選では最後にコースへ出たいと要望し、終了後に話そうとチームへ伝えた。決勝ではラッセルのマシン損傷で独走となり、「ラッセルに勝たせるべきか」と自ら問い掛けたが、チームは事前にどちらにも譲らせない方針だった。記事は、世界王者として発言力を強める一方で、まだ明確なナンバー1ではないと分析する。経験で勝るラッセルが2027年に序列を取り戻そうとするとの見方も示している。",
-   "orig": "Antonelli & Mercedes: Was die Funk-Botschaften über seine Zukunft verraten",
-   "url": "https://www.motorsport-total.com/formel-1/news/antonelli-mercedes-was-die-funk-botschaften-ueber-seine-zukunft-verraten-26120303",
-   "published": "2026-12-03T12:00:00+01:00"
+   "topic": "mercedes-w17-chassis-strength",
+   "title": "メルセデスW17はPUだけでなく車体も優秀？　マクラーレン代表の見方にファンが議論",
+   "summary": "F1のアレが、モータースポーツ・コムの記事を基に、マクラーレンのステラ代表がカタールGPでのメルセデスの速さについて語った内容を取り上げた。ステラ代表は、メルセデスの今季の速さが現行規則でどこまでダウンフォースを生み出せるかを示す例だと見ている。投稿は、強みはエンジンだけでなく空力と車体にもあるという見方を紹介した。掲示板では、後半戦の改良がW14に似ているとの指摘や、PUだけでは速くならないとの意見が出ていた。最終戦のアブダビも、メルセデスが再び速いと予想する書き込みがあった。",
+   "orig": "メルセデスW17はエンジン（PU）だけじゃなく車体側もかなり優れているみたいだな",
+   "url": "https://f1are.com/blog-entry-4134.html",
+   "published": "2026-12-04T12:00:00+09:00"
   },
   {
-   "id": "de-motorsporttotal-verstappen-daytona-24h-official",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ドライバー",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "verstappen-daytona-2027",
-   "title": "フェルスタッペン、2027年のデイトナ24時間に正式参戦　GT3でGTD Pro",
-   "summary": "独Motorsport-Total.comは、フェルスタッペンが2027年1月30〜31日のデイトナ24時間に出場すると正式発表されたと伝えた。ローンスター・レーシングのメルセデスAMG GT3で、IMSAのGTD Proクラスに参戦する。共演はメルセデスのワークスドライバーであるジュール・グノンとダニエル・フンカデリャだ。ニュルブルクリンク24時間、ポルティマオでの代役出場に続くGT3での大きな挑戦となる。12月10〜11日のテストはFIA表彰式のため欠席し、1月22〜24日の公式テストには参加する見通しだ。",
-   "orig": "Daytona-Einsatz offiziell! Max Verstappen wagt nächsten Langstrecken-Coup",
-   "url": "https://www.motorsport-total.com/formel-1/news/daytona-einsatz-offiziell-max-verstappen-wagt-naechsten-langstrecken-coup-26120206",
-   "published": "2026-12-02T12:00:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-norris-hate-batteries-2027",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "分析",
-   "circuit": "yasmarina",
-   "teams": [
-    "mclaren"
-   ],
-   "topic": "norris-2027-regulations-batteries",
-   "title": "ノリス「バッテリーは大嫌い」　2027年規則に期待、本命は2030年のV8",
-   "summary": "ノリスはアブダビGP木曜の会見で、現行規則への不満と今後の展望を語った。来季はMGU-Kの出力が350kWから300kWに下がり、燃料流量は5%増えて内燃機関と電気の比率は58対42になる。ノリスは「バッテリーが減る。そして僕はバッテリーが大嫌いだ」と述べ、遅いブレーキングやスロットルの抜き差しが次の直線で不利になる点を問題視した。最も期待するのは2030年の規則で、V8への回帰が本当の解決策だとの考えを示した。記事は、FIAが2030年向けにオーバーテイク用の仕組みを検討していると伝えている。",
-   "orig": "\"Ich hasse Batterien\": Lando Norris nimmt kein Blatt vor den Mund",
-   "url": "https://www.motorsport-total.com/formel-1/news/ich-hasse-batterien-lando-norris-nimmt-kein-blatt-vor-den-mund-26120323",
-   "published": "2026-12-03T18:33:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-vasseur-stop-development-earlier",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "チーム",
-   "circuit": "yasmarina",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-vasseur-development-stop",
-   "title": "フェラーリ代表「開発はもっと早く止めるべきだった」　来季へ備え",
-   "summary": "フェラーリのヴァスール代表は最終戦前、2026年型の開発をもっと早く止め、2027年に備えるべきだったと認めた。ただ「事前には分からない」とも述べ、7月に止めていれば首位争いか4位かも見通せなかったと説明した。最後のアップデートは不要だったかもしれないが、新パーツは毎回想定通りに働き、相関の面で将来に役立つと評価している。今季はメルセデスが開幕から6〜8テンス差を保ち、フェラーリ、マクラーレン、レッドブルが順に上位へ来たと振り返った。2027年は規則2年目で伸びは小さくなるとみて、空力とエンジンの両方が必要だと語った。",
-   "orig": "Ferrari-Teamchef räumt ein: Wir hätten die Entwicklung früher stoppen sollen",
-   "url": "https://www.motorsport-total.com/formel-1/news/ferrari-teamchef-raeumt-ein-wir-haetten-die-entwicklung-frueher-stoppen-sollen-26120314",
-   "published": "2026-12-03T15:01:00+01:00"
-  },
-  {
-   "id": "it-motorionline-rosberg-hamilton-always-right",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "分析",
-   "circuit": "yasmarina",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "rosberg-ferrari-driver-rivalry",
-   "title": "ロズベルグ「ハミルトンはほぼいつも正しい」　フェラーリに交戦規定を提案",
-   "summary": "元王者のロズベルグは、フェラーリのハミルトンとルクレールの争いについて、外から見れば「とても面白い、ほとんど笑える」と語った。一方でフェラーリはドライバーに自由と責任を与えすぎで、準備が足りないと指摘している。メルセデスが作ったように、あらゆる場面を想定した詳細な行動規範を書面で決めるべきで、ヴァスール代表は踏み込む必要があるという主張だ。ハミルトンは並走が巧みで、モンツァやメキシコではルクレールに非がある場面が多かったと述べた。最終戦前の時点で、ハミルトンはルクレールに19点差をつけている。",
-   "orig": "Formula 1 | Rosberg: “Caos Ferrari? Hamilton ha quasi sempre ragione”",
-   "url": "https://f1grandprix.motorionline.com/rosberg-ferrari-hamilton-leclerc-vasseur-regole-duello/",
-   "published": "2026-12-03T12:00:00+01:00"
-  },
-  {
-   "id": "it-motorionline-verstappen-season-review-lambiase",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "ドライバー",
-   "circuit": "yasmarina",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "verstappen-abudhabi-presser-2026",
-   "title": "フェルスタッペン「来季は開幕から競争力を」　ランビアーゼとの最終戦に言及",
-   "summary": "フェルスタッペンはアブダビGP前の会見で、2025年と2026年の後半戦の好調は理由が異なり、単純に比べられないと述べた。来季は「開幕から競争力を高めたい」と話している。ランビアーゼとは最終戦が最後の組み合わせになりうるとして、単なるエンジニアではなく友人であり、関係は続くと語った。アブダビでの好成績は何も保証せず、カタールではバランスに不満があり、マクラーレンとの3位争いは接戦になるとみる。来年1月のデイトナ24時間に出場し、勝つことが目標だとも述べた。",
-   "orig": "F1 GP Abu Dhabi | Verstappen: “Non possiamo più permetterci di inseguire”",
-   "url": "https://f1grandprix.motorionline.com/f1-verstappen-bilancio-stagione-2026-red-bull/",
-   "published": "2026-12-03T12:00:00+01:00"
-  },
-  {
-   "id": "en-planetf1-ocon-aston-martin-2027-pressed",
+   "id": "it-formula1it-vasseur-replacement-turrini",
    "kind": "rumor",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "PlanetF1",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
    "cat": "うわさ",
    "circuit": "yasmarina",
    "teams": [
-    "astonmartin"
-   ],
-   "topic": "ocon-aston-reserve",
-   "title": "アストンマーティン、オコンの去就を問われる　「今は発表することはない」",
-   "summary": "PlanetF1は、フリーエージェントのオコンがアストンマーティン復帰と結びつけて語られていると伝えた。ストロールとアロンソがアブダビFP1を欠場し、クロフォードとバンドーンが代役になったことで、オコンのデビュー説も出たという。同誌は、オコンがアストンのシートに合わせて採寸されたとの未確認の話があるとしつつ、身長の問題でマシンに収まらない可能性にも触れている。クラック技師長は車への適合には答えず、「現時点で発表することはない」と述べた。同誌は、リザーブドライバーの発表は通常遅いため、未発表でも異例ではないとみている。",
-   "orig": "Aston Martin pressed on Esteban Ocon 2027 potential",
-   "url": "https://www.planetf1.com/news/esteban-ocon-aston-martin-2027",
-   "published": "2026-12-03T13:49:00+00:00",
-   "new": "クラック技師長は「現時点で発表することはない」と述べた"
-  },
-  {
-   "id": "it-autoracer-leclerc-hamilton-qatar-start-abudhabi",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "AutoRacer.it",
-   "cat": "ドライバー",
-   "circuit": "yasmarina",
-   "teams": [
     "ferrari"
    ],
-   "topic": "ferrari-qatar-team-orders",
-   "title": "ルクレール、カタールの先行は「ある意味で普通」　チームへの要望は明かさず",
-   "summary": "ルクレールはアブダビGP前の会見で、カタールGPのスタートでハミルトンに前へ出られたことについて、状況を考えれば「ある意味で普通のことだった」と振り返った。両者の交戦規定は明確だが、あらゆる場面を想定したルールは作れないとの認識も示した。ハミルトンがモンツァ後に出した書面の「計画」に自分も同様の要望を出したかと問われたが、チーム内のやり取りは明かさなかった。技術ブリーフィングには2人とも毎回出席し、意見は聞いてもらえていると感じているという。今季の目標には届かなかったと認め、パワーユニットには大幅な改善が必要だと語った。",
-   "orig": "Leclerc su Hamilton: \"Normale che mi passasse al via in Qatar, ma ciò che dico al team resta tra noi\"",
-   "url": "https://autoracer.it/gp-abu-dhabi-2026-leclerc-hamilton-bilancio-ferrari-stagione-2027/",
-   "published": "2026-12-03T12:00:00+01:00"
-  },
-  {
-   "id": "fr-eurosport-hamilton-do-better-2027-leclerc",
-   "kind": "news",
-   "lang": "fr",
-   "region": "フランス",
-   "source": "Eurosport",
-   "provider": "AFP",
-   "cat": "ドライバー",
-   "circuit": "yasmarina",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-team-orders",
-   "title": "ハミルトン「2027年はもっと良くやる」　ルクレールとは戦うがチームの不利益にはしない",
-   "summary": "ハミルトンはアブダビGP前のメディアデーで、2027年は「もっと良くやる」と述べ、フェラーリを2008年以来のタイトルに近づけたいと語った。ルクレールとは来季も互いに戦い続けたいが、決してチームの不利益にはならない形でやると強調している。接触を避けるための「計画」は、主にルクレールとの関係に関わるものだと説明した。背景には9月のモンツァ、11月のメキシコ、ラスベガスでの接触があり、ヴァスール代表はラスベガスの件を「完全に受け入れがたい」と評していた。勝てると信じていなければここにいないとも話した。",
-   "orig": "GP Abu Dhabi I Lewis Hamilton fera \"mieux\" en 2027 avec Charles Leclerc pour que Ferrari soit sacré",
-   "url": "https://www.eurosport.fr/formule-1/grand-prix-d-abu-dhabi/2026/gp-abu-dhabi-i-lewis-hamilton-fera-mieux-en-2027-avec-charles-leclerc-pour-que-ferrari-soit-sacre_sto23361296/story.shtml",
-   "published": "2026-12-03T18:07:00+01:00"
-  },
-  {
-   "id": "nl-gpblog-wolff-abudhabi-different-mercedes",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "GPblog",
-   "cat": "チーム",
-   "circuit": "yasmarina",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "mercedes-abudhabi-wolff-expectations",
-   "title": "ウォルフ代表「アブダビはカタールとは別物」　メルセデスの独走再現に慎重",
-   "summary": "ウォルフ代表は、カタールGPで圧勝したメルセデスが最終戦アブダビでも同じ強さを見せるとは期待していないと語った。ヤス・マリーナは低速コーナーが多く、今季のW17が得意としてこなかったタイプのコースだと説明している。一方で、マシンがどこまで進歩したかを確かめる「興味深いテスト」になるとも述べた。両タイトルはすでに決まっているが、良い結果で冬休みに入りたい考えだ。FP1ではフレデリク・ヴェスティが走り、ポストシーズンテストにもラッセル、アントネッリとともに参加する。",
-   "orig": "Wolff rekent in Abu Dhabi op een heel ander Mercedes",
-   "url": "https://gpblog.com/nl/nieuws/wolff-tempert-verwachtingen-mercedes-voor-seizoensfinale-in-abu-dhabi",
-   "published": "2026-12-02T21:30:00+01:00"
+   "topic": "vasseur-replacement-rumor",
+   "title": "フェラーリのバスール代表に交代論　伊記者が後任3候補を挙げる",
+   "summary": "伊Formula1.itは、ジャーナリストのレオ・トゥリーニ氏が自身のブログで、フェラーリのバスール代表の後任候補として3人を挙げたと伝えた。アプリリア・レーシングのリヴォラCEO、社内のコレッタ氏、復帰案としてホーナー氏の名前が出ており、ホーナー氏は全権を求めるためエルカン会長が受け入れにくいとの見方だ。バスールの契約は2027年末までだが、今季限りで退くとの報道もある。エルカン会長らが成績不振とドライバー間の対立に不満を強めているとの話も紹介されているが、いずれも未確認の情報だ。",
+   "orig": "Ferrari, Vasseur al capolinea? Turrini indica i tre ipotetici sostituti",
+   "url": "https://www.formula1.it/news/34415/1/ferrari-vasseur-al-capolinea-turrini-indica-i-tre-ipotetici-sostituti",
+   "published": "2026-12-03T20:00:00+01:00"
   },
   {
    "id": "de-motorsportmagazin-antonelli-24h-nordschleife-2028",
@@ -638,41 +601,41 @@
    "before": "ウォルフ代表の容認を受け、2027年5月の出場が有力とされていた。"
   },
   {
-   "id": "de-formel1de-cadillac-budkowski-wolff-sale",
+   "id": "de-motorsporttotal-norris-hate-batteries-2027",
    "kind": "news",
    "lang": "de",
    "region": "ドイツ",
-   "source": "Formel1.de",
-   "cat": "ビジネス",
+   "source": "Motorsport-Total.com",
+   "cat": "分析",
    "circuit": "yasmarina",
    "teams": [
-    "cadillac",
-    "mercedes"
+    "mclaren"
    ],
-   "topic": "cadillac-wolff-sale-criticism",
-   "title": "キャデラック代表、ウォルフ代表の売却批判に反論　「チームに影響はない」",
-   "summary": "キャデラックのブドコフスキ代表が、同チームの株式売却の可能性を批判したメルセデスのウォルフ代表に反論した。親会社TWGグローバルが持ち分の一部売却を検討していると伝えられ、ウォルフ代表はカタールGP後に「あまり理解できない」「すべて見せかけで中身がない」と述べていた。ブドコフスキ代表は発言を不要なものとし、メディアの憶測を煽るべきではないと応じ、チームへの影響もないと強調した。2027年に向けた人員確保や開発に予算上の制約はなく、次のマシンの製造が始まって最初のシャシーも最終工程にあるという。",
-   "orig": "\"Alles Show, keine Substanz\": Cadillac wehrt sich gegen Wolff-Kritik",
-   "url": "https://www.formel1.de/news/news/2026-12-03/alles-show-keine-substanz-cadillac-wehrt-sich-gegen-wolff-kritik",
-   "published": "2026-12-03T14:28:00+01:00"
+   "topic": "norris-2027-regulations-batteries",
+   "title": "ノリス「バッテリーは大嫌い」　2027年規則に期待、本命は2030年のV8",
+   "summary": "ノリスはアブダビGP木曜の会見で、現行規則への不満と今後の展望を語った。来季はMGU-Kの出力が350kWから300kWに下がり、燃料流量は5%増えて内燃機関と電気の比率は58対42になる。ノリスは「バッテリーが減る。そして僕はバッテリーが大嫌いだ」と述べ、遅いブレーキングやスロットルの抜き差しが次の直線で不利になる点を問題視した。最も期待するのは2030年の規則で、V8への回帰が本当の解決策だとの考えを示した。記事は、FIAが2030年向けにオーバーテイク用の仕組みを検討していると伝えている。",
+   "orig": "\"Ich hasse Batterien\": Lando Norris nimmt kein Blatt vor den Mund",
+   "url": "https://www.motorsport-total.com/formel-1/news/ich-hasse-batterien-lando-norris-nimmt-kein-blatt-vor-den-mund-26120323",
+   "published": "2026-12-03T18:33:00+01:00"
   },
   {
-   "id": "en-racingnews365-mercedes-macarena-abudhabi-fp1",
-   "kind": "tech",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "RacingNews365",
-   "cat": "テクニカル",
+   "id": "fr-eurosport-hamilton-do-better-2027-leclerc",
+   "kind": "news",
+   "lang": "fr",
+   "region": "フランス",
+   "source": "Eurosport",
+   "provider": "AFP",
+   "cat": "ドライバー",
    "circuit": "yasmarina",
    "teams": [
-    "mercedes"
+    "ferrari"
    ],
-   "topic": "mercedes-macarena-wing-abudhabi",
-   "title": "メルセデス、アブダビFP1でマカレナ式リアウイングを初テスト　決勝では使わず",
-   "summary": "メルセデスはアブダビGPの金曜フリー走行で、フェラーリが先駆けとなった「マカレナ」式リアウイングを初めて走らせる。ストレートモード作動時にフラップが180度回転する方式で、ラッセルの車両にだけ装着し、決勝には使わない。ラッセルはFP1をヴェスティに譲り、この車両にはカタールの最新仕様を組む。アントネッリ車はセパンで投入したフロアに旧型のボディワークを合わせ、2027年に向けた比較データを集める。ハースもカタールで自社版を初めて走らせたが、2027年向けの計画と位置づけている。",
-   "orig": "Mercedes to finally debut Macarena rear wing at F1 Abu Dhabi GP",
-   "url": "https://racingnews365.com/mercedes-to-finally-debut-macarena-rear-wing-at-f1s-abu-dhabi-gp",
-   "published": "2026-12-03T14:00:00+00:00"
+   "topic": "ferrari-qatar-team-orders",
+   "title": "ハミルトン「2027年はもっと良くやる」　ルクレールとは戦うがチームの不利益にはしない",
+   "summary": "ハミルトンはアブダビGP前のメディアデーで、2027年は「もっと良くやる」と述べ、フェラーリを2008年以来のタイトルに近づけたいと語った。ルクレールとは来季も互いに戦い続けたいが、決してチームの不利益にはならない形でやると強調している。接触を避けるための「計画」は、主にルクレールとの関係に関わるものだと説明した。背景には9月のモンツァ、11月のメキシコ、ラスベガスでの接触があり、ヴァスール代表はラスベガスの件を「完全に受け入れがたい」と評していた。勝てると信じていなければここにいないとも話した。",
+   "orig": "GP Abu Dhabi I Lewis Hamilton fera \"mieux\" en 2027 avec Charles Leclerc pour que Ferrari soit sacré",
+   "url": "https://www.eurosport.fr/formule-1/grand-prix-d-abu-dhabi/2026/gp-abu-dhabi-i-lewis-hamilton-fera-mieux-en-2027-avec-charles-leclerc-pour-que-ferrari-soit-sacre_sto23361296/story.shtml",
+   "published": "2026-12-03T18:07:00+01:00"
   },
   {
    "id": "ja-voice-leclerc-after-flag-pass-dec4",
@@ -762,6 +725,170 @@
    ]
   },
   {
+   "id": "pt-grandepremio-cadillac-herta-no-reserve-2027",
+   "kind": "news",
+   "lang": "pt",
+   "region": "ブラジル",
+   "source": "Grande Prêmio",
+   "cat": "チーム",
+   "circuit": "yasmarina",
+   "teams": [
+    "cadillac"
+   ],
+   "topic": "cadillac-herta-reserve-exit",
+   "title": "キャデラック、ハータの来季リザーブ起用なしを確認　テストはドゥルゴビッチ",
+   "summary": "ブラジルのGrande Prêmioは、キャデラックが26歳のコルトン・ハータを2027年のリザーブドライバーとして起用しないと確認したと伝えた。ハータは残留の提示を断り、今後の進路を考えているという。12月8日にヤス・マリーナで行われるシーズン後テストにはハータを外し、ブラジル人のフェリペ・ドゥルゴビッチが周冠宇と走る。ブドコフスキ代表は「テストで乗せる意味がない」と説明し、来季のドライバーは確定していると述べた。ハータとの関係は「硬くないが、切れてもいない」とし、来年のインディ500でアンドレッティから出走する可能性にも触れた。",
+   "orig": "Cadillac confirma saída de Herta em 2027 e explica Drugovich em teste pós-temporada",
+   "url": "https://grandepremio.com/br/f1/cadillac-confirma-saida-de-herta-em-2027-e-explica-drugovich-em-teste-pos-temporada/",
+   "published": "2026-12-03T11:30:00-03:00"
+  },
+  {
+   "id": "de-motorsporttotal-vasseur-stop-development-earlier",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "チーム",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-vasseur-development-stop",
+   "title": "フェラーリ代表「開発はもっと早く止めるべきだった」　来季へ備え",
+   "summary": "フェラーリのヴァスール代表は最終戦前、2026年型の開発をもっと早く止め、2027年に備えるべきだったと認めた。ただ「事前には分からない」とも述べ、7月に止めていれば首位争いか4位かも見通せなかったと説明した。最後のアップデートは不要だったかもしれないが、新パーツは毎回想定通りに働き、相関の面で将来に役立つと評価している。今季はメルセデスが開幕から6〜8テンス差を保ち、フェラーリ、マクラーレン、レッドブルが順に上位へ来たと振り返った。2027年は規則2年目で伸びは小さくなるとみて、空力とエンジンの両方が必要だと語った。",
+   "orig": "Ferrari-Teamchef räumt ein: Wir hätten die Entwicklung früher stoppen sollen",
+   "url": "https://www.motorsport-total.com/formel-1/news/ferrari-teamchef-raeumt-ein-wir-haetten-die-entwicklung-frueher-stoppen-sollen-26120314",
+   "published": "2026-12-03T15:01:00+01:00"
+  },
+  {
+   "id": "en-racingnews365-mercedes-macarena-abudhabi-fp1",
+   "kind": "tech",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "RacingNews365",
+   "cat": "テクニカル",
+   "circuit": "yasmarina",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "mercedes-macarena-wing-abudhabi",
+   "title": "メルセデス、アブダビFP1でマカレナ式リアウイングを初テスト　決勝では使わず",
+   "summary": "メルセデスはアブダビGPの金曜フリー走行で、フェラーリが先駆けとなった「マカレナ」式リアウイングを初めて走らせる。ストレートモード作動時にフラップが180度回転する方式で、ラッセルの車両にだけ装着し、決勝には使わない。ラッセルはFP1をヴェスティに譲り、この車両にはカタールの最新仕様を組む。アントネッリ車はセパンで投入したフロアに旧型のボディワークを合わせ、2027年に向けた比較データを集める。ハースもカタールで自社版を初めて走らせたが、2027年向けの計画と位置づけている。",
+   "orig": "Mercedes to finally debut Macarena rear wing at F1 Abu Dhabi GP",
+   "url": "https://racingnews365.com/mercedes-to-finally-debut-macarena-rear-wing-at-f1s-abu-dhabi-gp",
+   "published": "2026-12-03T14:00:00+00:00"
+  },
+  {
+   "id": "en-planetf1-ocon-aston-martin-2027-pressed",
+   "kind": "rumor",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "PlanetF1",
+   "cat": "うわさ",
+   "circuit": "yasmarina",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "ocon-aston-reserve",
+   "title": "アストンマーティン、オコンの去就を問われる　「今は発表することはない」",
+   "summary": "PlanetF1は、フリーエージェントのオコンがアストンマーティン復帰と結びつけて語られていると伝えた。ストロールとアロンソがアブダビFP1を欠場し、クロフォードとバンドーンが代役になったことで、オコンのデビュー説も出たという。同誌は、オコンがアストンのシートに合わせて採寸されたとの未確認の話があるとしつつ、身長の問題でマシンに収まらない可能性にも触れている。クラック技師長は車への適合には答えず、「現時点で発表することはない」と述べた。同誌は、リザーブドライバーの発表は通常遅いため、未発表でも異例ではないとみている。",
+   "orig": "Aston Martin pressed on Esteban Ocon 2027 potential",
+   "url": "https://www.planetf1.com/news/esteban-ocon-aston-martin-2027",
+   "published": "2026-12-03T13:49:00+00:00",
+   "new": "クラック技師長は「現時点で発表することはない」と述べた"
+  },
+  {
+   "id": "de-formel1de-cadillac-budkowski-wolff-sale",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Formel1.de",
+   "cat": "ビジネス",
+   "circuit": "yasmarina",
+   "teams": [
+    "cadillac",
+    "mercedes"
+   ],
+   "topic": "cadillac-wolff-sale-criticism",
+   "title": "キャデラック代表、ウォルフ代表の売却批判に反論　「チームに影響はない」",
+   "summary": "キャデラックのブドコフスキ代表が、同チームの株式売却の可能性を批判したメルセデスのウォルフ代表に反論した。親会社TWGグローバルが持ち分の一部売却を検討していると伝えられ、ウォルフ代表はカタールGP後に「あまり理解できない」「すべて見せかけで中身がない」と述べていた。ブドコフスキ代表は発言を不要なものとし、メディアの憶測を煽るべきではないと応じ、チームへの影響もないと強調した。2027年に向けた人員確保や開発に予算上の制約はなく、次のマシンの製造が始まって最初のシャシーも最終工程にあるという。",
+   "orig": "\"Alles Show, keine Substanz\": Cadillac wehrt sich gegen Wolff-Kritik",
+   "url": "https://www.formel1.de/news/news/2026-12-03/alles-show-keine-substanz-cadillac-wehrt-sich-gegen-wolff-kritik",
+   "published": "2026-12-03T14:28:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-antonelli-radio-messages-future",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "分析",
+   "circuit": "yasmarina",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "antonelli-mercedes-hierarchy",
+   "title": "アントネッリの無線2通が示すもの　メルセデス内で強める発言力",
+   "summary": "独Motorsport-Total.comは、カタールGPでのアントネッリの無線2通から、メルセデス内での立場の変化を読み解いた。予選では最後にコースへ出たいと要望し、終了後に話そうとチームへ伝えた。決勝ではラッセルのマシン損傷で独走となり、「ラッセルに勝たせるべきか」と自ら問い掛けたが、チームは事前にどちらにも譲らせない方針だった。記事は、世界王者として発言力を強める一方で、まだ明確なナンバー1ではないと分析する。経験で勝るラッセルが2027年に序列を取り戻そうとするとの見方も示している。",
+   "orig": "Antonelli & Mercedes: Was die Funk-Botschaften über seine Zukunft verraten",
+   "url": "https://www.motorsport-total.com/formel-1/news/antonelli-mercedes-was-die-funk-botschaften-ueber-seine-zukunft-verraten-26120303",
+   "published": "2026-12-03T12:00:00+01:00"
+  },
+  {
+   "id": "it-motorionline-rosberg-hamilton-always-right",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "分析",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "rosberg-ferrari-driver-rivalry",
+   "title": "ロズベルグ「ハミルトンはほぼいつも正しい」　フェラーリに交戦規定を提案",
+   "summary": "元王者のロズベルグは、フェラーリのハミルトンとルクレールの争いについて、外から見れば「とても面白い、ほとんど笑える」と語った。一方でフェラーリはドライバーに自由と責任を与えすぎで、準備が足りないと指摘している。メルセデスが作ったように、あらゆる場面を想定した詳細な行動規範を書面で決めるべきで、ヴァスール代表は踏み込む必要があるという主張だ。ハミルトンは並走が巧みで、モンツァやメキシコではルクレールに非がある場面が多かったと述べた。最終戦前の時点で、ハミルトンはルクレールに19点差をつけている。",
+   "orig": "Formula 1 | Rosberg: “Caos Ferrari? Hamilton ha quasi sempre ragione”",
+   "url": "https://f1grandprix.motorionline.com/rosberg-ferrari-hamilton-leclerc-vasseur-regole-duello/",
+   "published": "2026-12-03T12:00:00+01:00"
+  },
+  {
+   "id": "it-motorionline-verstappen-season-review-lambiase",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "ドライバー",
+   "circuit": "yasmarina",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "verstappen-abudhabi-presser-2026",
+   "title": "フェルスタッペン「来季は開幕から競争力を」　ランビアーゼとの最終戦に言及",
+   "summary": "フェルスタッペンはアブダビGP前の会見で、2025年と2026年の後半戦の好調は理由が異なり、単純に比べられないと述べた。来季は「開幕から競争力を高めたい」と話している。ランビアーゼとは最終戦が最後の組み合わせになりうるとして、単なるエンジニアではなく友人であり、関係は続くと語った。アブダビでの好成績は何も保証せず、カタールではバランスに不満があり、マクラーレンとの3位争いは接戦になるとみる。来年1月のデイトナ24時間に出場し、勝つことが目標だとも述べた。",
+   "orig": "F1 GP Abu Dhabi | Verstappen: “Non possiamo più permetterci di inseguire”",
+   "url": "https://f1grandprix.motorionline.com/f1-verstappen-bilancio-stagione-2026-red-bull/",
+   "published": "2026-12-03T12:00:00+01:00"
+  },
+  {
+   "id": "it-autoracer-leclerc-hamilton-qatar-start-abudhabi",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "AutoRacer.it",
+   "cat": "ドライバー",
+   "circuit": "yasmarina",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-qatar-team-orders",
+   "title": "ルクレール、カタールの先行は「ある意味で普通」　チームへの要望は明かさず",
+   "summary": "ルクレールはアブダビGP前の会見で、カタールGPのスタートでハミルトンに前へ出られたことについて、状況を考えれば「ある意味で普通のことだった」と振り返った。両者の交戦規定は明確だが、あらゆる場面を想定したルールは作れないとの認識も示した。ハミルトンがモンツァ後に出した書面の「計画」に自分も同様の要望を出したかと問われたが、チーム内のやり取りは明かさなかった。技術ブリーフィングには2人とも毎回出席し、意見は聞いてもらえていると感じているという。今季の目標には届かなかったと認め、パワーユニットには大幅な改善が必要だと語った。",
+   "orig": "Leclerc su Hamilton: \"Normale che mi passasse al via in Qatar, ma ciò che dico al team resta tra noi\"",
+   "url": "https://autoracer.it/gp-abu-dhabi-2026-leclerc-hamilton-bilancio-ferrari-stagione-2027/",
+   "published": "2026-12-03T12:00:00+01:00"
+  },
+  {
    "id": "it-automoto-leclerc-season-review-abudhabi",
    "kind": "news",
    "lang": "it",
@@ -800,24 +927,6 @@
    "before": "カタールではチームオーダーで6位ハミルトン、7位ルクレールに固定された"
   },
   {
-   "id": "es-autonocion-alonso-dakar-sainz-williams",
-   "kind": "news",
-   "lang": "es",
-   "region": "スペイン",
-   "source": "Autonocion",
-   "cat": "ドライバー",
-   "teams": [
-    "astonmartin",
-    "williams"
-   ],
-   "topic": "alonso-sainz-season-end-2026",
-   "title": "アロンソはダカール、サインツはより良いウィリアムズへ　最終戦前の本音",
-   "summary": "アロンソはカタールでバッテリーのトラブルによりリタイアし、パワーユニットの故障はメキシコ、ブラジルに続く3度目となった。カタールのパドックでは、ホンダのパワーが最強勢より約50馬力低いとの見立てが出ており、アストンマーティンは温度問題への対処でボディワークの変更を迫られる可能性があるという。アロンソは今季よりラリー復帰への思いが強く、次のクルマは「もっと頑丈」であってほしいと語った。サインツは、車が戦えた3戦でしか得点できなかったと振り返り、ウィリアムズは2027年への期待に届いていないと同紙は伝える。ランキングはサインツ16位、アロンソ18位で、最終戦を残している。",
-   "orig": "El final de temporada más deseado: Alonso ya piensa en el Dakar y Sainz en un Williams mejor",
-   "url": "https://www.autonocion.com/motornocion/alonso-sainz-final-temporada-2026-dakar-williams/",
-   "published": "2026-12-02T15:00:00+01:00"
-  },
-  {
    "id": "en-thenational-antonelli-abudhabi-wide-open",
    "kind": "news",
    "lang": "en",
@@ -837,66 +946,6 @@
    "url": "https://www.thenationalnews.com/sport/f1/2026/12/03/abu-dhabi-f1-antonelli-predicts-wide-open-race-hamilton-seeks-to-end-ferrari-feud-with-leclerc/",
    "published": "2026-12-03T14:45:00+04:00",
    "featured": true
-  },
-  {
-   "id": "it-formula1it-leclerc-alesi-ferrari-tension",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "ドライバー",
-   "circuit": "lusail",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-team-orders",
-   "title": "ルクレール「もう我慢ならない状態」とアレジが懸念　カタール後のフェラーリ",
-   "summary": "フェラーリはカタールGPでハミルトン6位、ルクレール7位に終わり、コンストラクターズ2位が確定した。同サイトによると、ルクレールはスタートでハミルトンがラスベガスの件を受けた取り決めを守らなかったと主張し、ハミルトンは相手がワイドに膨らんだだけだと反論したという。終盤はピットウォールから攻めないよう指示されたが、ルクレールは直線で左右に蛇行して見せた。元フェラーリのアレジはコリエーレ・デッラ・セーラ紙で、この動きに驚いたと述べ、ルクレールが「もう何も我慢できない」様子でドライバーとチームの両方が心配だと語った。",
-   "orig": "Ferrari, Leclerc «non sopporta più nulla» in squadra. Alesì lancia l'allarme",
-   "url": "https://www.formula1.it/news/34388/1/ferrari-leclerc-non-sopporta-piu-nulla-in-squadra-alesi-lancia-l-allarme-",
-   "published": "2026-12-02T21:00:00+01:00",
-   "new": "アレジが終盤のルクレールの蛇行に驚き、チームの先行きを懸念した",
-   "before": "ヴァスール代表が順位固定を「完璧な実行」と評していた"
-  },
-  {
-   "id": "it-formula1it-aston-martin-abudhabi-fp1-crawford-vandoorne",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "チーム",
-   "circuit": "yasmarina",
-   "teams": [
-    "astonmartin"
-   ],
-   "topic": "aston-stroll-abudhabi-doubt",
-   "title": "アロンソとストロールがアブダビFP1を欠場　アストンマーティンがクロフォードらを起用",
-   "summary": "アストンマーティンはアブダビGPの金曜フリー走行1回目で、アロンソとストロールの代わりに控えドライバーを走らせると発表した。サード・ドライバーのクロフォードがアロンソ車に、シミュレーター担当のバンドーンがストロール車に乗る。チームがXの投稿で明らかにしたという。規則ではシーズン中に最低2回、レギュラー勢が新人に席を譲る必要があり、今回の交代はその1回分にも当たると同サイトは説明している。セッションは来季マシンの開発に向けた相関作業の好機とされ、FP1は12月4日の現地時間午前10時半から行われる。",
-   "orig": "Alonso e Stroll out, Aston Martin rivoluziona la line-up ad Abu Dhabi",
-   "url": "https://www.formula1.it/news/34390/1/alonso-e-stroll-out-aston-martin-rivoluziona-la-line-up-ad-abu-dhabi",
-   "published": "2026-12-03T08:55:00+01:00",
-   "new": "アロンソとストロールのFP1欠場は控え2人の起用として正式発表された",
-   "before": "ストロールの出走が危ぶまれていると伝えられていた"
-  },
-  {
-   "id": "it-motorionline-aston-honda-battery-2027-risk",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "分析",
-   "circuit": "lusail",
-   "teams": [
-    "astonmartin"
-   ],
-   "topic": "honda-aston-2027-outlook",
-   "title": "アストンマーティン・ホンダ、バッテリー不具合で2027年も危うい　アロンソはカタールで止まる",
-   "summary": "同サイトはアロンソがカタールGPでリタイアしたのを、ホンダ製パワーユニットの電池トラブルとして伝えた。メキシコシティ、インテルラゴスに続く故障で、ラスベガスで入れた応急策は効かなかったという。不具合は2月のバーレーン・テストから出ていたが、根本原因はまだ特定されていない。ホンダのトラックサイド責任者、折原伸太郎氏は原因が分からなければ来季も同じ限界を引きずるおそれがあると述べた。ホンダは電池の構造を作り直しており、最終戦アブダビでも走行試験で異常を切り分ける計画だ。",
-   "orig": "Formula 1 | Disastro Aston Martin – Honda: anche il 2027 è a forte rischio",
-   "url": "https://f1grandprix.motorionline.com/aston-martin-honda-allarme-batteria-2027-alonso-qatar/",
-   "published": "2026-12-01T12:00:00+01:00",
-   "new": "電池の構造を作り直し、最終戦で異常の切り分け試験を行う方針が伝えられた",
-   "before": "元代表が目標設定の低さと人材流出を指摘していた"
   },
   {
    "id": "nl-f1maximaal-steiner-russell-bad-luck",
@@ -919,6 +968,26 @@
    "before": "デブリがラッセルの空力を乱したことが焦点だった"
   },
   {
+   "id": "it-formula1it-aston-martin-abudhabi-fp1-crawford-vandoorne",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "チーム",
+   "circuit": "yasmarina",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "aston-stroll-abudhabi-doubt",
+   "title": "アロンソとストロールがアブダビFP1を欠場　アストンマーティンがクロフォードらを起用",
+   "summary": "アストンマーティンはアブダビGPの金曜フリー走行1回目で、アロンソとストロールの代わりに控えドライバーを走らせると発表した。サード・ドライバーのクロフォードがアロンソ車に、シミュレーター担当のバンドーンがストロール車に乗る。チームがXの投稿で明らかにしたという。規則ではシーズン中に最低2回、レギュラー勢が新人に席を譲る必要があり、今回の交代はその1回分にも当たると同サイトは説明している。セッションは来季マシンの開発に向けた相関作業の好機とされ、FP1は12月4日の現地時間午前10時半から行われる。",
+   "orig": "Alonso e Stroll out, Aston Martin rivoluziona la line-up ad Abu Dhabi",
+   "url": "https://www.formula1.it/news/34390/1/alonso-e-stroll-out-aston-martin-rivoluziona-la-line-up-ad-abu-dhabi",
+   "published": "2026-12-03T08:55:00+01:00",
+   "new": "アロンソとストロールのFP1欠場は控え2人の起用として正式発表された",
+   "before": "ストロールの出走が危ぶまれていると伝えられていた"
+  },
+  {
    "id": "en-planetf1-fia-abudhabi-straight-mode-zones",
    "kind": "tech",
    "lang": "en",
@@ -932,40 +1001,6 @@
    "orig": "FIA makes key decision ahead of Abu Dhabi Grand Prix",
    "url": "https://www.planetf1.com/news/fia-abu-dhabi-grand-prix-2026-active-aero",
    "published": "2026-12-03T07:21:00+00:00"
-  },
-  {
-   "id": "en-therace-ferrari-final-upgrade-regret",
-   "kind": "news",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "The Race",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-pace-review",
-   "title": "フェラーリ、最後の大型アップデートを悔やむ可能性　2027年へ開発打ち切りの時期",
-   "summary": "カタールGPでフェラーリは6位と7位に終わったが、コンストラクターズ2位は確定させた。最後の大型アップデートは10月下旬の米国GPで、当時マクラーレンに105点差をつけていたが、その差は75点に縮んでいる。ヴァスール代表は、更新は全て計画通りの時期に入れたとしつつ、やり直せるならもう少し早く打ち切るかもしれないと語った。2027年は空力面の小さな変更が車に大きく影響すると見ている。アウディは9月のアゼルバイジャンGPに最大の更新を入れ、開発を続ける必要があったと説明した。",
-   "orig": "Why Ferrari might regret last 2026 F1 upgrade",
-   "url": "https://www.the-race.com/formula-1/ferrari-might-regret-final-2026-f1-upgrade/",
-   "published": "2026-12-02T12:00:00+00:00"
-  },
-  {
-   "id": "de-f1insider-hamilton-leclerc-vsc-near-miss",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "F1-Insider.com",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-vsc-near-miss-qatar",
-   "title": "VSC明けにハミルトンが急減速、ルクレールが接触寸前　フェラーリがFIAに調査依頼",
-   "summary": "カタールGPでルクレールが、チームメイトのハミルトンに接触しかける場面があったと独メディアが伝えた。バーチャルセーフティカーの終了時、ハミルトンがメインストレートで急に速度を落とし、ルクレールは約115km/hの速度差で迫って土壇場で避けたという。オートスポーツの分析では、ハミルトンのステアリングの表示がVSC終了前に通常モードへ戻り、警告も出なかったとされる。ハミルトンはVSC中にハジャーに約5秒離され、ギアを4速に落として減速した。フェラーリはFIAと運営側のFOMに原因の調査を依頼している。",
-   "orig": "Ferrari-Telemetriedaten enthüllen brisante Details",
-   "url": "https://f1-insider.com/formel-1-ferrari-schock-telemetriedaten-84500/",
-   "published": "2026-12-02T18:39:00+01:00"
   },
   {
    "id": "en-planetf1-leclerc-ferrari-review-qatar",
@@ -983,6 +1018,44 @@
    "orig": "Charles Leclerc confirms Ferrari investigation after Qatar Grand Prix",
    "url": "https://www.planetf1.com/news/charles-leclerc-ferrari-investigation-qatar-grand-prix-pace",
    "published": "2026-12-03T02:02:00+00:00"
+  },
+  {
+   "id": "nl-gpblog-wolff-abudhabi-different-mercedes",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "GPblog",
+   "cat": "チーム",
+   "circuit": "yasmarina",
+   "teams": [
+    "mercedes"
+   ],
+   "topic": "mercedes-abudhabi-wolff-expectations",
+   "title": "ウォルフ代表「アブダビはカタールとは別物」　メルセデスの独走再現に慎重",
+   "summary": "ウォルフ代表は、カタールGPで圧勝したメルセデスが最終戦アブダビでも同じ強さを見せるとは期待していないと語った。ヤス・マリーナは低速コーナーが多く、今季のW17が得意としてこなかったタイプのコースだと説明している。一方で、マシンがどこまで進歩したかを確かめる「興味深いテスト」になるとも述べた。両タイトルはすでに決まっているが、良い結果で冬休みに入りたい考えだ。FP1ではフレデリク・ヴェスティが走り、ポストシーズンテストにもラッセル、アントネッリとともに参加する。",
+   "orig": "Wolff rekent in Abu Dhabi op een heel ander Mercedes",
+   "url": "https://gpblog.com/nl/nieuws/wolff-tempert-verwachtingen-mercedes-voor-seizoensfinale-in-abu-dhabi",
+   "published": "2026-12-02T21:30:00+01:00"
+  },
+  {
+   "id": "it-formula1it-leclerc-alesi-ferrari-tension",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "ドライバー",
+   "circuit": "lusail",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-qatar-team-orders",
+   "title": "ルクレール「もう我慢ならない状態」とアレジが懸念　カタール後のフェラーリ",
+   "summary": "フェラーリはカタールGPでハミルトン6位、ルクレール7位に終わり、コンストラクターズ2位が確定した。同サイトによると、ルクレールはスタートでハミルトンがラスベガスの件を受けた取り決めを守らなかったと主張し、ハミルトンは相手がワイドに膨らんだだけだと反論したという。終盤はピットウォールから攻めないよう指示されたが、ルクレールは直線で左右に蛇行して見せた。元フェラーリのアレジはコリエーレ・デッラ・セーラ紙で、この動きに驚いたと述べ、ルクレールが「もう何も我慢できない」様子でドライバーとチームの両方が心配だと語った。",
+   "orig": "Ferrari, Leclerc «non sopporta più nulla» in squadra. Alesì lancia l'allarme",
+   "url": "https://www.formula1.it/news/34388/1/ferrari-leclerc-non-sopporta-piu-nulla-in-squadra-alesi-lancia-l-allarme-",
+   "published": "2026-12-02T21:00:00+01:00",
+   "new": "アレジが終盤のルクレールの蛇行に驚き、チームの先行きを懸念した",
+   "before": "ヴァスール代表が順位固定を「完璧な実行」と評していた"
   },
   {
    "id": "en-planetf1-lawson-lindblad-etiquette",
@@ -1004,25 +1077,6 @@
    "before": "リンドブラッドがローソンの動きを無礼と批判していた"
   },
   {
-   "id": "nl-gpblog-lambiase-verstappen-abudhabi-uncertain",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "GPblog",
-   "cat": "ドライバー",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "lambiase-qatar-absence",
-   "title": "ランビアーゼとの別れにフェルスタッペン「友人のような絆」　最終戦の帯同は未確認",
-   "summary": "フェルスタッペンは、10年以上続いたレースエンジニアのランビアーゼとの関係が終わるのを前に、互いによく理解し合えたと語った。セッティング面でも意思疎通が良く、二人の間には友好的な絆があるという。ランビアーゼはマクラーレンへ移る予定で、ラスベガスとカタールは個人的な事情で欠席した。レッドブルは最終戦で最後の帯同を望んでいたが、GPblogは確認が取れていない。無線での率直なやり取りは外からは苛立ちに見えることもあるが、二人らしい関係の表れだと同記事は伝えている。",
-   "orig": "Onzekerheid over laatste race Lambiase, Verstappen roemt samenwerking",
-   "url": "https://www.gpblog.com/nl/nieuws/onzekerheid-over-laatste-race-lambiase-verstappen-roemt-samenwerking",
-   "published": "2026-12-02T17:00:00+01:00",
-   "new": "最終戦アブダビでのランビアーゼの帯同は未確認",
-   "before": "ランビアーゼはカタールGPを欠席していた"
-  },
-  {
    "id": "it-formula1it-wolff-mercedes-strong-not-invincible-yasmarina",
    "kind": "news",
    "lang": "it",
@@ -1041,6 +1095,23 @@
    "published": "2026-12-02T19:45:00+01:00"
   },
   {
+   "id": "de-f1insider-hamilton-leclerc-vsc-near-miss",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "F1-Insider.com",
+   "cat": "チーム",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-vsc-near-miss-qatar",
+   "title": "VSC明けにハミルトンが急減速、ルクレールが接触寸前　フェラーリがFIAに調査依頼",
+   "summary": "カタールGPでルクレールが、チームメイトのハミルトンに接触しかける場面があったと独メディアが伝えた。バーチャルセーフティカーの終了時、ハミルトンがメインストレートで急に速度を落とし、ルクレールは約115km/hの速度差で迫って土壇場で避けたという。オートスポーツの分析では、ハミルトンのステアリングの表示がVSC終了前に通常モードへ戻り、警告も出なかったとされる。ハミルトンはVSC中にハジャーに約5秒離され、ギアを4速に落として減速した。フェラーリはFIAと運営側のFOMに原因の調査を依頼している。",
+   "orig": "Ferrari-Telemetriedaten enthüllen brisante Details",
+   "url": "https://f1-insider.com/formel-1-ferrari-schock-telemetriedaten-84500/",
+   "published": "2026-12-02T18:39:00+01:00"
+  },
+  {
    "id": "de-motorsporttotal-schumacher-russell-problems-before-first-race",
    "kind": "news",
    "lang": "de",
@@ -1056,6 +1127,25 @@
    "orig": "F1-Experte: Probleme von Russell bereits vor dem ersten Rennen erkennbar",
    "url": "https://www.motorsport-total.com/formel-1/news/f1-experte-probleme-von-russell-bereits-vor-dem-ersten-rennen-erkennbar-26120210",
    "published": "2026-12-02T18:17:00+01:00"
+  },
+  {
+   "id": "nl-gpblog-lambiase-verstappen-abudhabi-uncertain",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "GPblog",
+   "cat": "ドライバー",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "lambiase-qatar-absence",
+   "title": "ランビアーゼとの別れにフェルスタッペン「友人のような絆」　最終戦の帯同は未確認",
+   "summary": "フェルスタッペンは、10年以上続いたレースエンジニアのランビアーゼとの関係が終わるのを前に、互いによく理解し合えたと語った。セッティング面でも意思疎通が良く、二人の間には友好的な絆があるという。ランビアーゼはマクラーレンへ移る予定で、ラスベガスとカタールは個人的な事情で欠席した。レッドブルは最終戦で最後の帯同を望んでいたが、GPblogは確認が取れていない。無線での率直なやり取りは外からは苛立ちに見えることもあるが、二人らしい関係の表れだと同記事は伝えている。",
+   "orig": "Onzekerheid over laatste race Lambiase, Verstappen roemt samenwerking",
+   "url": "https://www.gpblog.com/nl/nieuws/onzekerheid-over-laatste-race-lambiase-verstappen-roemt-samenwerking",
+   "published": "2026-12-02T17:00:00+01:00",
+   "new": "最終戦アブダビでのランビアーゼの帯同は未確認",
+   "before": "ランビアーゼはカタールGPを欠席していた"
   },
   {
    "id": "ja-voice-qatar-circuit-hamilton-dec3",
@@ -1162,6 +1252,24 @@
    "published": "2026-12-02T15:13:00+01:00"
   },
   {
+   "id": "es-autonocion-alonso-dakar-sainz-williams",
+   "kind": "news",
+   "lang": "es",
+   "region": "スペイン",
+   "source": "Autonocion",
+   "cat": "ドライバー",
+   "teams": [
+    "astonmartin",
+    "williams"
+   ],
+   "topic": "alonso-sainz-season-end-2026",
+   "title": "アロンソはダカール、サインツはより良いウィリアムズへ　最終戦前の本音",
+   "summary": "アロンソはカタールでバッテリーのトラブルによりリタイアし、パワーユニットの故障はメキシコ、ブラジルに続く3度目となった。カタールのパドックでは、ホンダのパワーが最強勢より約50馬力低いとの見立てが出ており、アストンマーティンは温度問題への対処でボディワークの変更を迫られる可能性があるという。アロンソは今季よりラリー復帰への思いが強く、次のクルマは「もっと頑丈」であってほしいと語った。サインツは、車が戦えた3戦でしか得点できなかったと振り返り、ウィリアムズは2027年への期待に届いていないと同紙は伝える。ランキングはサインツ16位、アロンソ18位で、最終戦を残している。",
+   "orig": "El final de temporada más deseado: Alonso ya piensa en el Dakar y Sainz en un Williams mejor",
+   "url": "https://www.autonocion.com/motornocion/alonso-sainz-final-temporada-2026-dakar-williams/",
+   "published": "2026-12-02T15:00:00+01:00"
+  },
+  {
    "id": "de-motorsporttotal-stella-mclaren-concern-mercedes-benchmark",
    "kind": "news",
    "lang": "de",
@@ -1179,6 +1287,74 @@
    "orig": "Warum das Katar-Wochenende McLaren \"Anlass zur Sorge\" gibt",
    "url": "https://www.motorsport-total.com/formel-1/news/warum-das-katar-wochenende-mclaren-anlass-zur-sorge-gibt-26120207",
    "published": "2026-12-02T13:41:00+01:00"
+  },
+  {
+   "id": "en-therace-ferrari-final-upgrade-regret",
+   "kind": "news",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "The Race",
+   "cat": "チーム",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-qatar-pace-review",
+   "title": "フェラーリ、最後の大型アップデートを悔やむ可能性　2027年へ開発打ち切りの時期",
+   "summary": "カタールGPでフェラーリは6位と7位に終わったが、コンストラクターズ2位は確定させた。最後の大型アップデートは10月下旬の米国GPで、当時マクラーレンに105点差をつけていたが、その差は75点に縮んでいる。ヴァスール代表は、更新は全て計画通りの時期に入れたとしつつ、やり直せるならもう少し早く打ち切るかもしれないと語った。2027年は空力面の小さな変更が車に大きく影響すると見ている。アウディは9月のアゼルバイジャンGPに最大の更新を入れ、開発を続ける必要があったと説明した。",
+   "orig": "Why Ferrari might regret last 2026 F1 upgrade",
+   "url": "https://www.the-race.com/formula-1/ferrari-might-regret-final-2026-f1-upgrade/",
+   "published": "2026-12-02T12:00:00+00:00"
+  },
+  {
+   "id": "en-planetf1-honda-early-2027-updates-abudhabi",
+   "kind": "news",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "PlanetF1",
+   "cat": "チーム",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "honda-aston-2027-outlook",
+   "title": "ホンダ、2027年向けソフト更新を最終戦に前倒し　バッテリー対策も試験へ",
+   "summary": "ホンダのパワーユニット責任者の折原伸太郎氏が、2027年向けソフトウェア更新の一部を前倒しし、最終戦アブダビGPに投入すると明らかにした。アブダビで効果を確かめ、その結果を来季に生かす考えだ。アストンマーティンは今季ダブルリタイアが7回あり、アロンソとストロールの合計リタイアは23回に上る。ホンダはバッテリーを後半戦の最大の弱点とみて、アブダビで根本原因を探る試験を行う。チームは7ポイントでコンストラクターズ10位にとどまる。",
+   "orig": "Honda fast tracks F1 2027 updates in new announcement",
+   "url": "https://www.planetf1.com/news/honda-f1-2027-update-2026-abu-dhabi-grand-prix",
+   "published": "2026-12-02T12:00:00+00:00"
+  },
+  {
+   "id": "en-therace-cadillac-v8-head-start",
+   "kind": "tech",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "The Race",
+   "cat": "テクニカル",
+   "teams": [
+    "cadillac"
+   ],
+   "topic": "cadillac-v8-head-start",
+   "title": "キャデラック、2030年V8開発で先行の利　現行エンジンの凍結が追い風",
+   "summary": "新規参入のキャデラックは、2030年に導入されるV8エンジンの開発で有利な立場にあると、ザ・レースが伝えた。現行のターボハイブリッドは2028年半ばから性能開発が凍結され、既存メーカーは2つの計画を同時に進められない。新規参入には制限がなく、CEOのタウリス氏は「しばらくは両方を進めていた」と述べ、土台はできていると語る。新エンジンのダイノ試験は2027年10月1日まで禁止で、フルV8の試験は2028年7月1日から可能になる。シャーロットの施設は12月18日に開所する。",
+   "orig": "Why Cadillac has key head start for its first F1 engine",
+   "url": "https://www.the-race.com/formula-1/why-cadillac-has-key-head-start-for-its-first-f1-engine/",
+   "published": "2026-12-02T12:00:00+00:00"
+  },
+  {
+   "id": "de-motorsporttotal-verstappen-daytona-24h-official",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "ドライバー",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "verstappen-daytona-2027",
+   "title": "フェルスタッペン、2027年のデイトナ24時間に正式参戦　GT3でGTD Pro",
+   "summary": "独Motorsport-Total.comは、フェルスタッペンが2027年1月30〜31日のデイトナ24時間に出場すると正式発表されたと伝えた。ローンスター・レーシングのメルセデスAMG GT3で、IMSAのGTD Proクラスに参戦する。共演はメルセデスのワークスドライバーであるジュール・グノンとダニエル・フンカデリャだ。ニュルブルクリンク24時間、ポルティマオでの代役出場に続くGT3での大きな挑戦となる。12月10〜11日のテストはFIA表彰式のため欠席し、1月22〜24日の公式テストには参加する見通しだ。",
+   "orig": "Daytona-Einsatz offiziell! Max Verstappen wagt nächsten Langstrecken-Coup",
+   "url": "https://www.motorsport-total.com/formel-1/news/daytona-einsatz-offiziell-max-verstappen-wagt-naechsten-langstrecken-coup-26120206",
+   "published": "2026-12-02T12:00:00+01:00"
   },
   {
    "id": "de-motorsporttotal-szafnauer-honda-targets-too-low",
@@ -1220,38 +1396,22 @@
    "before": "順位固定の指示と無線での両者の食い違いが報じられていた"
   },
   {
-   "id": "en-planetf1-honda-early-2027-updates-abudhabi",
+   "id": "de-motorsportmagazin-hamilton-proud-ferrari-progress",
    "kind": "news",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "PlanetF1",
-   "cat": "チーム",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Magazin",
+   "cat": "ドライバー",
    "teams": [
-    "astonmartin"
+    "ferrari"
    ],
-   "topic": "honda-aston-2027-outlook",
-   "title": "ホンダ、2027年向けソフト更新を最終戦に前倒し　バッテリー対策も試験へ",
-   "summary": "ホンダのパワーユニット責任者の折原伸太郎氏が、2027年向けソフトウェア更新の一部を前倒しし、最終戦アブダビGPに投入すると明らかにした。アブダビで効果を確かめ、その結果を来季に生かす考えだ。アストンマーティンは今季ダブルリタイアが7回あり、アロンソとストロールの合計リタイアは23回に上る。ホンダはバッテリーを後半戦の最大の弱点とみて、アブダビで根本原因を探る試験を行う。チームは7ポイントでコンストラクターズ10位にとどまる。",
-   "orig": "Honda fast tracks F1 2027 updates in new announcement",
-   "url": "https://www.planetf1.com/news/honda-f1-2027-update-2026-abu-dhabi-grand-prix",
-   "published": "2026-12-02T12:00:00+00:00"
-  },
-  {
-   "id": "en-therace-honda-battery-problem-returns",
-   "kind": "tech",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "The Race",
-   "cat": "テクニカル",
-   "teams": [
-    "astonmartin"
-   ],
-   "topic": "honda-aston-2027-outlook",
-   "title": "ホンダのバッテリー不具合がカタールで再発　原因は温度ではないと説明",
-   "summary": "ホンダのバッテリー不具合がカタールGPで再発し、アロンソのリタイアにつながった。折原氏はデータからブラジルやメキシコと同じ不具合とみており、ラスベガスで入れた対策では解決しなかったと認めた。原因は温度とは無関係で、夏休み明けの更新とも「全く別」だと説明し、走行距離の影響は可能性の一つとした。ホンダは2027年に向けてバッテリーの構造変更を計画する。壊れた電池は日本へ送る必要があるが、航空輸送に制限があり、アストンマーティンのクラック氏は「誰も運びたがらない」と話した。",
-   "orig": "Honda's most confusing F1 reliability problem is back",
-   "url": "https://www.the-race.com/formula-1/hondas-most-confusing-f1-reliability-problem-is-back/",
-   "published": "2026-12-01T12:00:00+00:00"
+   "topic": "ferrari-qatar-team-orders",
+   "title": "ハミルトン、フェラーリの2位は「慰めの賞」　自身の提案が採用されたと説明",
+   "summary": "ハミルトンはカタールGPでフェラーリがコンストラクターズ2位を確保したことを「慰めの賞であり、部分的な成功」と語り、この体制で2位は初めてだと述べた。2025年から技術面や運営面の改善案を文書にまとめ、前輪まわりの変更と、メルセデス時代に使ったカーボン・インダストリー製ブレーキディスクへの切り替えが採用されたと説明した。日本GPで自身が替え、ルクレールもバルセロナで続いたという。進歩はチームと工場のスタッフの成果で、改善の余地はまだ大きいと強調した。",
+   "orig": "Lewis Hamilton stolz auf Ferraris Formel-1-Fortschritt: Leclerc übernimmt meine Vorschläge",
+   "url": "https://www.motorsport-magazin.com/formel1/news-301501-lewis-hamilton-stolz-auf-ferraris-formel-1-fortschritt-leclerc-uebernimmt-meine-vorschlaege/",
+   "published": "2026-12-02T07:53:00+01:00",
+   "new": "ハミルトンが求めた前軸とブレーキの変更が採用されたと本人が語った"
   },
   {
    "id": "it-formula1it-alonso-aston-honda-patience",
@@ -1271,41 +1431,6 @@
    "published": "2026-12-02T07:40:00+01:00"
   },
   {
-   "id": "en-therace-cadillac-v8-head-start",
-   "kind": "tech",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "The Race",
-   "cat": "テクニカル",
-   "teams": [
-    "cadillac"
-   ],
-   "topic": "cadillac-v8-head-start",
-   "title": "キャデラック、2030年V8開発で先行の利　現行エンジンの凍結が追い風",
-   "summary": "新規参入のキャデラックは、2030年に導入されるV8エンジンの開発で有利な立場にあると、ザ・レースが伝えた。現行のターボハイブリッドは2028年半ばから性能開発が凍結され、既存メーカーは2つの計画を同時に進められない。新規参入には制限がなく、CEOのタウリス氏は「しばらくは両方を進めていた」と述べ、土台はできていると語る。新エンジンのダイノ試験は2027年10月1日まで禁止で、フルV8の試験は2028年7月1日から可能になる。シャーロットの施設は12月18日に開所する。",
-   "orig": "Why Cadillac has key head start for its first F1 engine",
-   "url": "https://www.the-race.com/formula-1/why-cadillac-has-key-head-start-for-its-first-f1-engine/",
-   "published": "2026-12-02T12:00:00+00:00"
-  },
-  {
-   "id": "de-motorsportmagazin-hamilton-proud-ferrari-progress",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Magazin",
-   "cat": "ドライバー",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-team-orders",
-   "title": "ハミルトン、フェラーリの2位は「慰めの賞」　自身の提案が採用されたと説明",
-   "summary": "ハミルトンはカタールGPでフェラーリがコンストラクターズ2位を確保したことを「慰めの賞であり、部分的な成功」と語り、この体制で2位は初めてだと述べた。2025年から技術面や運営面の改善案を文書にまとめ、前輪まわりの変更と、メルセデス時代に使ったカーボン・インダストリー製ブレーキディスクへの切り替えが採用されたと説明した。日本GPで自身が替え、ルクレールもバルセロナで続いたという。進歩はチームと工場のスタッフの成果で、改善の余地はまだ大きいと強調した。",
-   "orig": "Lewis Hamilton stolz auf Ferraris Formel-1-Fortschritt: Leclerc übernimmt meine Vorschläge",
-   "url": "https://www.motorsport-magazin.com/formel1/news-301501-lewis-hamilton-stolz-auf-ferraris-formel-1-fortschritt-leclerc-uebernimmt-meine-vorschlaege/",
-   "published": "2026-12-02T07:53:00+01:00",
-   "new": "ハミルトンが求めた前軸とブレーキの変更が採用されたと本人が語った"
-  },
-  {
    "id": "it-formula1it-albon-wedding",
    "kind": "news",
    "lang": "it",
@@ -1321,97 +1446,6 @@
    "orig": "Alex Albon e Lily sposi: gli auguri di tutta la Formula 1",
    "url": "https://www.formula1.it/news/34374/1/alex-albon-e-lily-sposi-gli-auguri-di-tutta-la-formula-1",
    "published": "2026-12-01T23:00:00+01:00"
-  },
-  {
-   "id": "it-formula1it-coulthard-verstappen-free-racer",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "チーム",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "verstappen-free-racer-coulthard",
-   "title": "クルサード「フェルスタッペンだけが自由に走れる」　レッドブルの指示を疑問視",
-   "summary": "フォーミュラ1イットは、元F1ドライバーのクルサードがポッドキャスト「Up To Speed」でレッドブルのチーム運営に触れたと伝えた。カタールGPの後はチームオーダーが話題で、メルセデスではアントネッリが勝利をラッセルに譲る意向を示したとされる。フェラーリは終盤に順位を保つよう指示し、レッドブルはフロントウイングを傷めたハジャーにフェルスタッペンを通すよう求めた。クルサードは「マックスが唯一、自由に走れるドライバーになるかもしれない」と述べ、チームは彼に頼み事をするのを恐れているとみる。5月にも、自由度の高さが他チームへ移らない理由だと語っていた。",
-   "orig": "Coulthard punge la Red Bull: chi ha il coraggio di dare ordini a Max?",
-   "url": "https://www.formula1.it/news/34363/1/coulthard-punge-la-red-bull-chi-ha-il-coraggio-di-dare-ordini-a-max-",
-   "published": "2026-12-01T22:32:00+01:00"
-  },
-  {
-   "id": "nl-f1maximaal-buxton-ferrari-vsc-strategy",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "F1Maximaal",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-vsc-strategy",
-   "title": "バクストン、フェラーリの戦略に懸念　「VSCでピットに入らなかった」",
-   "summary": "F1Maximaalは、カタールGP中のバーチャル・セーフティカー（VSC）で、フェラーリがタイヤ交換をせずコースに残ったと伝えた。元ドライバーのクルサードは、VSC中のピットは通常より失う時間が少なく、「無料のピットストップ」を使わない手はないと驚いた。解説者のバクストンは、フェラーリが当初の計画に固執して機会を逃す傾向があるとみて、来季のタイトル争いに必要な姿勢があるのか疑問を呈した。「1つのポジションは1つのポジション、1ポイントは1ポイント」とも述べ、車の速さが足りないことで中団での順位に満足していないかと懸念した。フェラーリはこのレースで1つ順位を上げた。",
-   "orig": "Buxton waarschuwt Ferrari na nieuwe strategische blunder: \"Zo word je geen wereldkampioen\"",
-   "url": "https://www.f1maximaal.nl/formule-1/buxton-vreest-opnieuw-gemiste-kansen-bij-ferrari-die-mentaliteit-baart-me-zorgen",
-   "published": "2026-12-01T16:40:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-wolff-qatar-risk-france",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ビジネス",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "qatar-middle-east-safety",
-   "title": "ウォルフ「カタールの危険評価はフランスと同じ」　開催への判断を説明",
-   "summary": "モータースポーツ・トータルは、カタールGPが無事に終わった後、ウォルフが開催判断について語ったと伝えた。地政学的な状況は複雑で、信頼できる人々を信じるしかないとし、カタール渡航のリスク評価はフランスへの渡航と同じだったと述べた。渡航警告は出ておらず、保険も適用され、航空会社も運航していたという。FIA会長のベン・スレイエムとF1のドメニカリCEOの判断が明確だったと評価した。ミケス（レーシングブルズ）は到着時の雰囲気が穏やかだったと述べ、来季はバーレーンにF1が戻る見通しだ。",
-   "orig": "Toto Wolff: Risikobewertung für Katar war genauso hoch wie für Frankreich",
-   "url": "https://www.motorsport-total.com/formel-1/news/toto-wolff-risikobewertung-fuer-katar-war-genauso-hoch-wie-fuer-frankreich-26120108",
-   "published": "2026-12-01T14:00:00+01:00",
-   "new": "ウォルフが「カタールのリスク評価はフランスと同じ」と説明した",
-   "before": "開催は予定通りと伝えられ、各チームの受け止めが報じられていた"
-  },
-  {
-   "id": "de-f1insider-hamilton-salary-cut-2027",
-   "kind": "rumor",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "F1-Insider.com",
-   "cat": "うわさ",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "hamilton-ferrari-salary-cut",
-   "title": "ハミルトン、来季は年俸が2000万ユーロ減との報道　独サイトが仏記者の情報を紹介",
-   "summary": "F1インサイダーは、フランスの経済記者マルク・リマシェが専門サイトSportuneで伝えた内容として、ハミルトンの来季の年俸が減ると報じた。報道によれば2025年と2026年の固定給は年約8000万ユーロで、2027年は25%減の約6000万ユーロになる。フェラーリが最初の2シーズンでコンストラクターズ王者になれなかった場合の条項が理由とされる。優勝時は2000万ユーロ、3位以内は500万ユーロのボーナスがあると伝えられた。同サイトも、フェラーリとハミルトン側の説明はなく未確認の情報だと断っている。",
-   "orig": "Hamilton kassiert wohl heftigen Millionen-Verlust bei Ferrari",
-   "url": "https://f1-insider.com/formel-1-hamilton-millionen-verlust-ferrari-84476/",
-   "published": "2026-12-01T12:06:00+01:00",
-   "new": "3位以内なら500万ユーロのボーナスもあると伝えた",
-   "before": "年俸が8000万ユーロから6000万ユーロに下がるとされていた"
-  },
-  {
-   "id": "br-grandepremio-ocon-stroll-seat-fit",
-   "kind": "rumor",
-   "lang": "pt",
-   "region": "ブラジル",
-   "source": "Grande Prêmio",
-   "cat": "うわさ",
-   "teams": [
-    "astonmartin"
-   ],
-   "topic": "aston-stroll-abudhabi-doubt",
-   "title": "オコンはアストンの車に収まらず　ストロール代役はクロフォードが有力と伯サイト",
-   "summary": "グランデ・プレミオは、ストロールが背中のけがでアブダビGPを欠場した場合の代役について、オコンの可能性は低いと伝えた。数日前のシート合わせで、オコンはAMR26に収まらないと分かったという。身長はオコンが1.86メートル、ストロールが1.84メートルで、英国の記者アダム・クーパーは脚の長さが主な問題だとしている。来季のリザーブ役もAMR27に収まらなければ難しいとみられる。有力なのはクロフォードで、今季は6回のフリー走行に出ており、ストロール本人は出場が「難しいかもしれない」と話した。",
-   "orig": "Por que Ocon tem poucas chances de substituir Stroll na Aston Martin em Abu Dhabi?",
-   "url": "https://grandepremio.com/br/f1/por-que-ocon-tem-poucas-chances-de-substituir-stroll-na-aston-martin-em-abu-dhabi/",
-   "published": "2026-12-01T17:06:00-03:00",
-   "new": "オコンはシート合わせでAMR26に収まらなかったと伝えた",
-   "before": "代役はクロフォードかオコンか、はっきりしていなかった"
   },
   {
    "id": "br-grandepremio-vesti-russell-fp1-abudhabi",
@@ -1431,43 +1465,21 @@
    "published": "2026-12-01T18:45:00-03:00"
   },
   {
-   "id": "br-grandepremio-hamilton-leclerc-2027-influence",
+   "id": "it-formula1it-coulthard-verstappen-free-racer",
    "kind": "news",
-   "lang": "pt",
-   "region": "ブラジル",
-   "source": "Grande Prêmio",
-   "cat": "分析",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "チーム",
    "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-qatar-team-orders",
-   "title": "ハミルトンがフェラーリの開発を主導　ルクレールとの力関係は2027年に変わるか",
-   "summary": "グランデ・プレミオは、フェラーリが2026年をコンストラクターズ2位で終え、チームオーダーがその順位を支えたと分析した。カタールGPではハミルトンが6位、ルクレールが7位で、終盤にルクレールが前の車に付いたまま走ったことが話題になった。ハミルトンはレース前の取り決めを否定し、「ここで足を緩めるとは思わないでほしい」と述べ、要望したフロントサスペンションやブレーキの変更が採用されたと語った。筆者は、開発での影響力が高まれば緊張が和らぐ可能性があるが、鍵はバスールの手腕だとみる。",
-   "orig": "Hamilton enfim guia evolução na Ferrari, mas basta para ter a vez sobre Leclerc em 2027?",
-   "url": "https://grandepremio.com/br/f1/hamilton-enfim-guia-evolucao-na-ferrari-mas-basta-para-ter-a-vez-sobre-leclerc-em-2027/",
-   "published": "2026-12-01T09:30:00-03:00",
-   "new": "ハミルトンが開発を主導し、要望した変更が採用されたと語った",
-   "before": "終盤の順位キープ指示をめぐる対立が報じられていた"
-  },
-  {
-   "id": "de-motorsportmagazin-stella-verstappen-two-hards",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Magazin",
-   "cat": "決勝",
-   "teams": [
-    "mclaren",
     "redbull"
    ],
-   "topic": "mclaren-stella-qatar-tyres",
-   "title": "フェルスタッペンがマクラーレンの戦略に皮肉　ステラ「時間を戻せばハード2セット」",
-   "summary": "モータースポーツ・マガジンは、カタールGPのマクラーレンの戦略をめぐるフェルスタッペンとステラの発言を伝えた。マクラーレンはハードタイヤを各ドライバー1セットしか残さず、レッドブルなど多くのチームは新品2セットを確保していた。フェルスタッペンはハードを履いた2台のマクラーレンは見えなかっただろうと語り、ステラは「マックスは表現が派手だが一理ある」と認めた。時間を戻せば2セットにしただろうと述べ、前の車の乱気流の影響が大きいとも説明した。最終戦ではコンストラクターズ3位を懸けてマクラーレンとレッドブルが争う。",
-   "orig": "Verstappen stichelt gegen McLaren-Strategie: Andrea Stella gibt ihm nur bedingt recht",
-   "url": "https://www.motorsport-magazin.com/formel1/news-301499-verstappen-legt-finger-in-mclaren-wunde-andrea-stella-gibt-ihm-nur-bedingt-recht/",
-   "published": "2026-12-01T10:55:00+01:00",
-   "new": "ステラが「時間を戻せばハード2セットにした」と認めた",
-   "before": "ステラは前の車の乱気流でオーバーテイクの賭けに負けたと語っていた"
+   "topic": "verstappen-free-racer-coulthard",
+   "title": "クルサード「フェルスタッペンだけが自由に走れる」　レッドブルの指示を疑問視",
+   "summary": "フォーミュラ1イットは、元F1ドライバーのクルサードがポッドキャスト「Up To Speed」でレッドブルのチーム運営に触れたと伝えた。カタールGPの後はチームオーダーが話題で、メルセデスではアントネッリが勝利をラッセルに譲る意向を示したとされる。フェラーリは終盤に順位を保つよう指示し、レッドブルはフロントウイングを傷めたハジャーにフェルスタッペンを通すよう求めた。クルサードは「マックスが唯一、自由に走れるドライバーになるかもしれない」と述べ、チームは彼に頼み事をするのを恐れているとみる。5月にも、自由度の高さが他チームへ移らない理由だと語っていた。",
+   "orig": "Coulthard punge la Red Bull: chi ha il coraggio di dare ordini a Max?",
+   "url": "https://www.formula1.it/news/34363/1/coulthard-punge-la-red-bull-chi-ha-il-coraggio-di-dare-ordini-a-max-",
+   "published": "2026-12-01T22:32:00+01:00"
   },
   {
    "id": "ja-voice-hamilton-pu-gap-tired-dec2",
@@ -1560,6 +1572,44 @@
    ]
   },
   {
+   "id": "nl-f1maximaal-montoya-russell-mclaren",
+   "kind": "rumor",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "F1Maximaal",
+   "cat": "うわさ",
+   "teams": [
+    "mercedes",
+    "mclaren"
+   ],
+   "topic": "russell-mclaren-montoya",
+   "circuit": "lusail",
+   "title": "モントーヤ氏、ラッセルのマクラーレン移籍に言及「良い環境」　アントネッリ10勝目を受け",
+   "summary": "F1マキシマールは、元F1ドライバーのモントーヤ氏がBetVictorの取材に、ラッセルがメルセデスを離れるならマクラーレンは良い環境だと話したと伝えた。移籍が決まったわけではなく、同氏の見立てにとどまる。ラッセルは勝てる上位4チームにとどまる必要があるとし、記事はマクラーレンではノリスとの社内競争が厳しくなると指摘する。アントネッリはカタールで今季10勝目を挙げ、1シーズン10勝以上はシューマッハ、ベッテル、ハミルトン、フェルスタッペンに続き史上5人目になった。モントーヤ氏は来季のメルセデスの優位は縮むとみている。",
+   "orig": "Montoya houdt rekening met toptransfer: \"McLaren is een goede omgeving voor hem\"",
+   "url": "https://www.f1maximaal.nl/opinie/montoya-houdt-rekening-met-toptransfer-mclaren-is-een-goede-omgeving-voor-hem",
+   "published": "2026-12-01T21:38:00+01:00"
+  },
+  {
+   "id": "br-grandepremio-ocon-stroll-seat-fit",
+   "kind": "rumor",
+   "lang": "pt",
+   "region": "ブラジル",
+   "source": "Grande Prêmio",
+   "cat": "うわさ",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "aston-stroll-abudhabi-doubt",
+   "title": "オコンはアストンの車に収まらず　ストロール代役はクロフォードが有力と伯サイト",
+   "summary": "グランデ・プレミオは、ストロールが背中のけがでアブダビGPを欠場した場合の代役について、オコンの可能性は低いと伝えた。数日前のシート合わせで、オコンはAMR26に収まらないと分かったという。身長はオコンが1.86メートル、ストロールが1.84メートルで、英国の記者アダム・クーパーは脚の長さが主な問題だとしている。来季のリザーブ役もAMR27に収まらなければ難しいとみられる。有力なのはクロフォードで、今季は6回のフリー走行に出ており、ストロール本人は出場が「難しいかもしれない」と話した。",
+   "orig": "Por que Ocon tem poucas chances de substituir Stroll na Aston Martin em Abu Dhabi?",
+   "url": "https://grandepremio.com/br/f1/por-que-ocon-tem-poucas-chances-de-substituir-stroll-na-aston-martin-em-abu-dhabi/",
+   "published": "2026-12-01T17:06:00-03:00",
+   "new": "オコンはシート合わせでAMR26に収まらなかったと伝えた",
+   "before": "代役はクロフォードかオコンか、はっきりしていなかった"
+  },
+  {
    "id": "it-formula1it-verstappen-daytona-nyt-report",
    "kind": "rumor",
    "lang": "it",
@@ -1588,40 +1638,6 @@
    "published": "2026-12-01T18:55:00+01:00"
   },
   {
-   "id": "nl-f1maximaal-verstappen-daytona-announcement",
-   "kind": "rumor",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "F1Maximaal",
-   "cat": "うわさ",
-   "topic": "verstappen-daytona-2027",
-   "title": "フェルスタッペン、今週中に発表か　デイトナ24時間はGTDプロ参戦と報道",
-   "summary": "F1マキシマールは、フェルスタッペンがデイトナ24時間に出ると米The Athleticが複数の情報源をもとに報じたと伝え、公式発表は今週中とみている。フロリダでの日程は1月28〜31日、決勝は30〜31日で、メルセデスAMG GT3のGTDプロクラスとされる。確定すれば2027年の24時間レースは3戦目で、5月のニュルブルクリンクとその4週間後のスパは本人が認めている。体制は自身のフェルスタッペン・レーシングで、2シーズ・モータースポーツと組む見通しという。本人は予算について「いつも予算から始まる」と話し、「勝つために行く」とも語っていた。",
-   "orig": "'Verstappen komt deze week met bekendmaking'",
-   "url": "https://www.f1maximaal.nl/max-verstappen/verstappen-komt-deze-week-met-bekendmaking",
-   "published": "2026-12-01T18:34:00+01:00"
-  },
-  {
-   "id": "de-f1insider-hamilton-pain-after-qatar",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "F1-Insider.com",
-   "cat": "ドライバー",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "hamilton-season-end-fatigue",
-   "circuit": "lusail",
-   "title": "ハミルトン「体中が痛い」　シーズン終盤の疲労を告白、「早くクリスマスを」",
-   "summary": "F1インサイダーは、ハミルトンがカタールGPを6位で終えた後、シーズン終盤の体の負担についてSky Sportsに語ったと伝えた。来年1月に42歳になる同選手は、元トレーナーのカレンに「どうして続けられているか分からない」と漏らしたという。最後の9戦は3戦ずつ3ブロックに分かれ、ブロックの間は1週間しかない。筋肉も体重も落ち、疲れ果てて体中が痛いと話し、家族に会えないことも辛いと明かした。ドライバーズ3位争いではラッセルに7点差で、最終戦アブダビに臨む。",
-   "orig": "Hamilton mit besorgniserregendem Geständnis nach Katar",
-   "url": "https://f1-insider.com/formel-1-hamilton-packt-schmerzen-aus-84469/",
-   "published": "2026-12-01T15:28:00+01:00",
-   "new": "元トレーナーのカレンに「どうして続けられるか分からない」と漏らした",
-   "before": "ハミルトンはシーズン終盤の疲労を打ち明けていた"
-  },
-  {
    "id": "de-f1insider-hadjar-quali-record-verstappen",
    "kind": "news",
    "lang": "de",
@@ -1640,59 +1656,35 @@
    "published": "2026-12-01T18:44:00+01:00"
   },
   {
-   "id": "de-motorsporttotal-hamilton-ferrari-engine-deficit",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-engine-deficit-hamilton",
-   "circuit": "lusail",
-   "title": "ハミルトン「フェラーリPUは30〜40馬力不足」　ヴァスール代表は数字に触れず",
-   "summary": "モータースポーツ・トータルは、ハミルトンがフェラーリのパワーユニットは今季ずっと競合より30〜40馬力足りなかったと語ったと伝えた。ブラジル、ラスベガス、カタールの3戦でハミルトンとルクレールが稼いだのは合計27点で、出力不足を「大きな障害」と呼んだ。10戦中7戦でタイヤを適温に入れるのに苦労するとも話している。ヴァスール代表は具体的な数字は挙げないとし、出力・空力・重量の折り合いの問題だと説明した。カタールのレースペースはメルセデスより1周約0.8秒遅く、出力だけが理由ではないと述べた。",
-   "orig": "Lewis Hamilton nennt konkrete Zahl: So viel PS sollen dem Ferrari-Motor fehlen",
-   "url": "https://www.motorsport-total.com/formel-1/news/lewis-hamilton-nennt-konkrete-zahl-so-viel-ps-sollen-dem-ferrari-motor-fehlen-26120111",
-   "published": "2026-12-01T12:00:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-stella-pizza-bet-qatar",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "チーム",
-   "teams": [
-    "mclaren"
-   ],
-   "topic": "mclaren-stella-qatar-tyres",
-   "circuit": "lusail",
-   "title": "マクラーレンのステラ代表、追い抜きの賭けに負けピザ代負担へ　カタールはダーティエアが大きく影響",
-   "summary": "モータースポーツ・トータルは、マクラーレンのステラ代表がカタールGPで「追い抜ける」とエンジニアとピザ1枚を賭けて負けたと伝えた。ルサイルはダーティエアの影響が非常に大きく、「ピザをたくさん払うことになりそうだ」と笑った。ハミルトンは3〜4秒後方でも影響を感じたと話し、ラスベガスの市街地コースは前走車に近づきやすかったという。タイヤでは、土曜の夜にミディアムとハードの差は小さいと見ていたが、結果的にハードが良いレース用タイヤだったと認めた。やり直せるならハード2セットを選ぶとしつつ、順位が上がったかは分からないと述べた。",
-   "orig": "McLaren-Teamchef Stella verliert Wette: \"Jetzt muss ich viele Pizzen bezahlen!\"",
-   "url": "https://www.motorsport-total.com/formel-1/news/mclaren-teamchef-stella-verliert-wette-jetzt-muss-ich-viele-pizzen-bezahlen-26120112",
-   "published": "2026-12-01T12:00:00+01:00"
-  },
-  {
-   "id": "nl-f1maximaal-montoya-russell-mclaren",
+   "id": "nl-f1maximaal-verstappen-daytona-announcement",
    "kind": "rumor",
    "lang": "nl",
    "region": "オランダ",
    "source": "F1Maximaal",
    "cat": "うわさ",
+   "topic": "verstappen-daytona-2027",
+   "title": "フェルスタッペン、今週中に発表か　デイトナ24時間はGTDプロ参戦と報道",
+   "summary": "F1マキシマールは、フェルスタッペンがデイトナ24時間に出ると米The Athleticが複数の情報源をもとに報じたと伝え、公式発表は今週中とみている。フロリダでの日程は1月28〜31日、決勝は30〜31日で、メルセデスAMG GT3のGTDプロクラスとされる。確定すれば2027年の24時間レースは3戦目で、5月のニュルブルクリンクとその4週間後のスパは本人が認めている。体制は自身のフェルスタッペン・レーシングで、2シーズ・モータースポーツと組む見通しという。本人は予算について「いつも予算から始まる」と話し、「勝つために行く」とも語っていた。",
+   "orig": "'Verstappen komt deze week met bekendmaking'",
+   "url": "https://www.f1maximaal.nl/max-verstappen/verstappen-komt-deze-week-met-bekendmaking",
+   "published": "2026-12-01T18:34:00+01:00"
+  },
+  {
+   "id": "nl-f1maximaal-buxton-ferrari-vsc-strategy",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "F1Maximaal",
+   "cat": "チーム",
    "teams": [
-    "mercedes",
-    "mclaren"
+    "ferrari"
    ],
-   "topic": "russell-mclaren-montoya",
-   "circuit": "lusail",
-   "title": "モントーヤ氏、ラッセルのマクラーレン移籍に言及「良い環境」　アントネッリ10勝目を受け",
-   "summary": "F1マキシマールは、元F1ドライバーのモントーヤ氏がBetVictorの取材に、ラッセルがメルセデスを離れるならマクラーレンは良い環境だと話したと伝えた。移籍が決まったわけではなく、同氏の見立てにとどまる。ラッセルは勝てる上位4チームにとどまる必要があるとし、記事はマクラーレンではノリスとの社内競争が厳しくなると指摘する。アントネッリはカタールで今季10勝目を挙げ、1シーズン10勝以上はシューマッハ、ベッテル、ハミルトン、フェルスタッペンに続き史上5人目になった。モントーヤ氏は来季のメルセデスの優位は縮むとみている。",
-   "orig": "Montoya houdt rekening met toptransfer: \"McLaren is een goede omgeving voor hem\"",
-   "url": "https://www.f1maximaal.nl/opinie/montoya-houdt-rekening-met-toptransfer-mclaren-is-een-goede-omgeving-voor-hem",
-   "published": "2026-12-01T21:38:00+01:00"
+   "topic": "ferrari-qatar-vsc-strategy",
+   "title": "バクストン、フェラーリの戦略に懸念　「VSCでピットに入らなかった」",
+   "summary": "F1Maximaalは、カタールGP中のバーチャル・セーフティカー（VSC）で、フェラーリがタイヤ交換をせずコースに残ったと伝えた。元ドライバーのクルサードは、VSC中のピットは通常より失う時間が少なく、「無料のピットストップ」を使わない手はないと驚いた。解説者のバクストンは、フェラーリが当初の計画に固執して機会を逃す傾向があるとみて、来季のタイトル争いに必要な姿勢があるのか疑問を呈した。「1つのポジションは1つのポジション、1ポイントは1ポイント」とも述べ、車の速さが足りないことで中団での順位に満足していないかと懸念した。フェラーリはこのレースで1つ順位を上げた。",
+   "orig": "Buxton waarschuwt Ferrari na nieuwe strategische blunder: \"Zo word je geen wereldkampioen\"",
+   "url": "https://www.f1maximaal.nl/formule-1/buxton-vreest-opnieuw-gemiste-kansen-bij-ferrari-die-mentaliteit-baart-me-zorgen",
+   "published": "2026-12-01T16:40:00+01:00"
   },
   {
    "id": "nl-f1maximaal-bleekemolen-antonelli-offer-russell",
@@ -1728,6 +1720,26 @@
    "published": "2026-12-01T15:35:00+01:00"
   },
   {
+   "id": "de-f1insider-hamilton-pain-after-qatar",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "F1-Insider.com",
+   "cat": "ドライバー",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "hamilton-season-end-fatigue",
+   "circuit": "lusail",
+   "title": "ハミルトン「体中が痛い」　シーズン終盤の疲労を告白、「早くクリスマスを」",
+   "summary": "F1インサイダーは、ハミルトンがカタールGPを6位で終えた後、シーズン終盤の体の負担についてSky Sportsに語ったと伝えた。来年1月に42歳になる同選手は、元トレーナーのカレンに「どうして続けられているか分からない」と漏らしたという。最後の9戦は3戦ずつ3ブロックに分かれ、ブロックの間は1週間しかない。筋肉も体重も落ち、疲れ果てて体中が痛いと話し、家族に会えないことも辛いと明かした。ドライバーズ3位争いではラッセルに7点差で、最終戦アブダビに臨む。",
+   "orig": "Hamilton mit besorgniserregendem Geständnis nach Katar",
+   "url": "https://f1-insider.com/formel-1-hamilton-packt-schmerzen-aus-84469/",
+   "published": "2026-12-01T15:28:00+01:00",
+   "new": "元トレーナーのカレンに「どうして続けられるか分からない」と漏らした",
+   "before": "ハミルトンはシーズン終盤の疲労を打ち明けていた"
+  },
+  {
    "id": "nl-f1maximaal-mekies-fia-qatar-calendar",
    "kind": "news",
    "lang": "nl",
@@ -1746,73 +1758,78 @@
    "published": "2026-12-01T14:56:00+01:00"
   },
   {
-   "id": "it-formula1it-yamakoshi-f2-dams-2027",
+   "id": "de-motorsporttotal-wolff-qatar-risk-france",
    "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "ドライバー",
-   "topic": "yamakoshi-f2-dams-2027",
-   "title": "山越陽悠、2027年はF2のDAMSから参戦へ　F3から昇格",
-   "summary": "フォーミュラ1イットは、山越陽悠が2027年にF2でDAMS・ルーカスオイルから参戦すると伝えた。山越は今季F3でランキング9位に入り、ポール1回と表彰台3回を記録している。今季はファン・アムステルフェーン・レーシングからF2に初出場し、バクーのフィーチャーレース1で9位だった。山越は「大きな挑戦になると分かっている」と意気込みを語り、チームオーナーのシャルル・ピックは才能とF31年目の力強い走りを称えて歓迎した。来季のF2フル参戦に向けた一歩となる。",
-   "orig": "F2, salto per Yamakoshi: nel 2027 correrà con DAMS",
-   "url": "https://www.formula1.it/news/34361/1/f2-salto-per-yamakoshi-nel-2027-correra-con-dams",
-   "published": "2026-12-01T11:50:00+01:00"
-  },
-  {
-   "id": "it-formula1it-hadjar-gravel-verstappen-damage-qatar",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "決勝",
-   "circuit": "lusail",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "redbull-qatar-race-damage",
-   "title": "ハジャーのコースオフが原因　フェルスタッペン、1周目の飛び石で損傷",
-   "summary": "フォーミュラ1イットは、カタールGPの1周目にハジャーがグラベルへ出た際の石でフェルスタッペンのマシンが傷んだと伝えた。フェルスタッペンはサイドポッドの穴とフロントウイングの半分はく離を訴え、最初の2スティントでグレイニングとアンダーステアに苦しんだと話した。メキーズ代表はフロントウイング、サイドポッド、リアウイングと「あらゆる場所」に損傷があったと説明した。フェルスタッペンは4位、ハジャーは8位で、チームは最終スティント前にバランスを修正した。",
-   "orig": "Hadjar ha «danneggiato» Verstappen: il retroscena della partenza in Qatar",
-   "url": "https://www.formula1.it/news/34359/1/hadjar-ha-danneggiato-verstappen-il-retroscena-della-partenza-in-qatar",
-   "published": "2026-12-01T11:30:00+01:00"
-  },
-  {
-   "id": "it-formula1it-mekies-redbull-2027-risk",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "チーム",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "redbull-2027-risk-mekies",
-   "title": "レッドブル、2027年は大幅刷新へ　メキーズ「最大限のリスクを取る」",
-   "summary": "フォーミュラ1イットは、レッドブルが2027年に向けて大きな刷新を準備していると伝えた。ローラン・メキーズ代表は、リスクを取らなければ「遅すぎる」ことになると述べ、ミルトン・キーンズでは大きく異なるマシンの開発がすでに進んでいるという。今季は進むべき方向を見つけるまでに数カ月かかり、フェルスタッペンのタイトル争いにも響いたため、同じ失敗は避けたい考えだ。メキーズは今季は「遅れて着いた」と認め、冬の間に課題を直し、少なくとも同等の位置で来季を始めると語った。",
-   "orig": "Red Bull, rivoluzione 2027: Mekies svela i piani del team",
-   "url": "https://www.formula1.it/news/34360/1/red-bull-rivoluzione-2027-mekies-svela-i-piani-del-team",
-   "published": "2026-12-01T11:12:00+01:00"
-  },
-  {
-   "id": "en-planetf1-antonelli-wolff-trust-qatar",
-   "kind": "news",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "PlanetF1",
-   "cat": "決勝",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "ビジネス",
    "teams": [
     "mercedes"
    ],
-   "topic": "qatar-race-mercedes-duel",
-   "circuit": "lusail",
-   "title": "アントネッリ、ウォルフに「僕らを信頼して」　カタールGPのチームオーダーを受け",
-   "summary": "アントネッリはカタールGPで今季10勝目を挙げた後、ウォルフ代表に信頼を求めたとPlanetF1が伝えた。4周目にアントネッリがラッセルを狙った際、ウォルフは無線で争いを止めさせた。ウォルフは2016年スペインGPの同士討ちが頭にあったと説明している。ラッセルは2周目に踏んだ破片でダウンフォースを失い、長いピット作業の間にアントネッリが首位に立った。アントネッリは「チームも僕らを信頼しないと」と述べ、車内では「すべて制御できていた」と語った。",
-   "orig": "Kimi Antonelli issues Toto Wolff plea after Mercedes Qatar GP team orders",
-   "url": "https://www.planetf1.com/news/kimi-antonelli-toto-wolff-plea-mercedes-qatar-gp-team-orders",
-   "published": "2026-12-01T08:17:00+00:00",
-   "new": "アントネッリがウォルフに「チームも僕らを信頼して」と求めた",
-   "before": "ウォルフは無線で争いを止めた理由を説明していた"
+   "topic": "qatar-middle-east-safety",
+   "title": "ウォルフ「カタールの危険評価はフランスと同じ」　開催への判断を説明",
+   "summary": "モータースポーツ・トータルは、カタールGPが無事に終わった後、ウォルフが開催判断について語ったと伝えた。地政学的な状況は複雑で、信頼できる人々を信じるしかないとし、カタール渡航のリスク評価はフランスへの渡航と同じだったと述べた。渡航警告は出ておらず、保険も適用され、航空会社も運航していたという。FIA会長のベン・スレイエムとF1のドメニカリCEOの判断が明確だったと評価した。ミケス（レーシングブルズ）は到着時の雰囲気が穏やかだったと述べ、来季はバーレーンにF1が戻る見通しだ。",
+   "orig": "Toto Wolff: Risikobewertung für Katar war genauso hoch wie für Frankreich",
+   "url": "https://www.motorsport-total.com/formel-1/news/toto-wolff-risikobewertung-fuer-katar-war-genauso-hoch-wie-fuer-frankreich-26120108",
+   "published": "2026-12-01T14:00:00+01:00",
+   "new": "ウォルフが「カタールのリスク評価はフランスと同じ」と説明した",
+   "before": "開催は予定通りと伝えられ、各チームの受け止めが報じられていた"
+  },
+  {
+   "id": "br-grandepremio-hamilton-leclerc-2027-influence",
+   "kind": "news",
+   "lang": "pt",
+   "region": "ブラジル",
+   "source": "Grande Prêmio",
+   "cat": "分析",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-qatar-team-orders",
+   "title": "ハミルトンがフェラーリの開発を主導　ルクレールとの力関係は2027年に変わるか",
+   "summary": "グランデ・プレミオは、フェラーリが2026年をコンストラクターズ2位で終え、チームオーダーがその順位を支えたと分析した。カタールGPではハミルトンが6位、ルクレールが7位で、終盤にルクレールが前の車に付いたまま走ったことが話題になった。ハミルトンはレース前の取り決めを否定し、「ここで足を緩めるとは思わないでほしい」と述べ、要望したフロントサスペンションやブレーキの変更が採用されたと語った。筆者は、開発での影響力が高まれば緊張が和らぐ可能性があるが、鍵はバスールの手腕だとみる。",
+   "orig": "Hamilton enfim guia evolução na Ferrari, mas basta para ter a vez sobre Leclerc em 2027?",
+   "url": "https://grandepremio.com/br/f1/hamilton-enfim-guia-evolucao-na-ferrari-mas-basta-para-ter-a-vez-sobre-leclerc-em-2027/",
+   "published": "2026-12-01T09:30:00-03:00",
+   "new": "ハミルトンが開発を主導し、要望した変更が採用されたと語った",
+   "before": "終盤の順位キープ指示をめぐる対立が報じられていた"
+  },
+  {
+   "id": "en-therace-honda-battery-problem-returns",
+   "kind": "tech",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "The Race",
+   "cat": "テクニカル",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "honda-aston-2027-outlook",
+   "title": "ホンダのバッテリー不具合がカタールで再発　原因は温度ではないと説明",
+   "summary": "ホンダのバッテリー不具合がカタールGPで再発し、アロンソのリタイアにつながった。折原氏はデータからブラジルやメキシコと同じ不具合とみており、ラスベガスで入れた対策では解決しなかったと認めた。原因は温度とは無関係で、夏休み明けの更新とも「全く別」だと説明し、走行距離の影響は可能性の一つとした。ホンダは2027年に向けてバッテリーの構造変更を計画する。壊れた電池は日本へ送る必要があるが、航空輸送に制限があり、アストンマーティンのクラック氏は「誰も運びたがらない」と話した。",
+   "orig": "Honda's most confusing F1 reliability problem is back",
+   "url": "https://www.the-race.com/formula-1/hondas-most-confusing-f1-reliability-problem-is-back/",
+   "published": "2026-12-01T12:00:00+00:00"
+  },
+  {
+   "id": "de-f1insider-hamilton-salary-cut-2027",
+   "kind": "rumor",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "F1-Insider.com",
+   "cat": "うわさ",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "hamilton-ferrari-salary-cut",
+   "title": "ハミルトン、来季は年俸が2000万ユーロ減との報道　独サイトが仏記者の情報を紹介",
+   "summary": "F1インサイダーは、フランスの経済記者マルク・リマシェが専門サイトSportuneで伝えた内容として、ハミルトンの来季の年俸が減ると報じた。報道によれば2025年と2026年の固定給は年約8000万ユーロで、2027年は25%減の約6000万ユーロになる。フェラーリが最初の2シーズンでコンストラクターズ王者になれなかった場合の条項が理由とされる。優勝時は2000万ユーロ、3位以内は500万ユーロのボーナスがあると伝えられた。同サイトも、フェラーリとハミルトン側の説明はなく未確認の情報だと断っている。",
+   "orig": "Hamilton kassiert wohl heftigen Millionen-Verlust bei Ferrari",
+   "url": "https://f1-insider.com/formel-1-hamilton-millionen-verlust-ferrari-84476/",
+   "published": "2026-12-01T12:06:00+01:00",
+   "new": "3位以内なら500万ユーロのボーナスもあると伝えた",
+   "before": "年俸が8000万ユーロから6000万ユーロに下がるとされていた"
   }
  ]
 }
