@@ -2056,6 +2056,18 @@ def build_rules():
         if p.get('body'):  # longer text, e.g. 「## 経歴」 (column desk request, owner's OK, 24 Oct 2026)
             b += ('<div class="rb-h">プロフィール・経歴</div>' if is_drv else '') + '<div class="rbp-body" style="margin-top:22px">' + ''.join(
                 (f'<h2 class="rbp-sh">{e(x[3:].strip())}</h2>' if x.startswith('## ') else f'<p>{body_links(x, pu)}</p>') for x in p['body']) + '</div>'
+        # 次に読む: search visitors read one page and leave (sessions, 4-5 Dec 2026). At the end of the profile, offer
+        # this person's STORY / newest pieces, else their team, driver or teammates (filled by add_term_reads)
+        nx = []
+        if tk and os.path.exists(os.path.join(ROOT, 'teams', tk, 'index.html')):
+            nx.append(('チーム', f'/teams/{tk}/', f'{TEAMS_ALL[tk]["name"]}の記事を、まとめて読む'))
+        if 'エンジニア' in p.get('role', '') and p.get('role') != 'ドライバー':
+            nx += [('担当ドライバー', f'/deep/rules/person-{d["id"]}/', f'{d["name"]}のページ（近況・うわさ）') for d in PEOPLE
+                   if d.get('role') == 'ドライバー' and p in engineers_of(d)][:2]
+        if tk and p.get('role') == 'ドライバー':
+            nx += [('チームメイト', f'/deep/rules/person-{x["id"]}/', f'{x["name"]}のページ') for x in team_people(tk)[0] if x['id'] != p['id']][:1]
+        NEXT_EXTRA[tid] = nx
+        b += f'<!--next:{tid}-->'
         if not is_drv:
             b += f'<!--reads:{tid}-->'
         app = [u for u in p.get('appears', []) if u in titles]
@@ -3232,11 +3244,12 @@ def add_term_reads(n=5):
         with open(f, encoding='utf-8') as fh:
             h = fh.read()
         mk = f'<!--reads:{d}-->'
-        if mk not in h:
+        nk = f'<!--next:{d}-->'
+        if mk not in h and nk not in h:
             continue
         allr = by_term.get(d, [])
         tier = lambda r: 2 if d in READ_TITLE.get(r[1], ()) else (1 if d in READ_CENTRAL.get(r[1], ()) else 0)
-        got = sorted(allr, key=lambda r: -tier(r))[:n]  # stable: newest first within each tier
+        got = sorted(allr, key=lambda r: -tier(r))[:n] if mk in h else []  # drivers have no reads box: their 次に読む always shows
         sk = f'<!--story1:{d}-->'
         if sk in h:  # search visitors read one page and leave: offer the STORY (read to the end on X) before the long profile
             st1 = next((r for r in sorted(allr, key=lambda r: -tier(r)) if r[0] == 'STORY' and tier(r) >= 1), None)
@@ -3249,6 +3262,17 @@ def add_term_reads(n=5):
         box = ('<div class="rb-h">' + ('この人が出てくる読み物' if d.startswith('person-') else 'この言葉が出てくる読み物') + '</div><ul class="rb-ex rb-reads">' + ''.join(
             f'<li><a href="{e(u)}" data-track="click/rb-reads/{e(d)}"><small>{e(lb)}</small>{e(t)}</a></li>' for lb, u, t in got) + '</ul>') if got else ''
         h = h.replace(mk, box)
+        if nk in h:  # only where nothing else follows the profile (no 「この人が出てくる読み物」 box)
+            nxt = []
+            if not got:
+                pid = d[len('person-'):]
+                mine = lambda r: any(x in r[1] for x in (pid, pid.split('-')[-1] + '-'))  # the STORY slug names them (kato-..., yamakoshi-...)
+                own = sorted([r for r in allr if tier(r) >= 1], key=lambda r: (-mine(r), -tier(r)))
+                below = h.split(nk, 1)[1]
+                own = [r for r in own if f'href="{r[1]}"' not in below]  # not what 「登場する記事」 lists just below
+                nxt = ([r for r in own if r[0] == 'STORY'][:1] + [r for r in own if r[0] != 'STORY'][:2] + NEXT_EXTRA.get(d, []))[:4]
+            h = h.replace(nk, ('<div class="rb-h">次に読む</div><ul class="rb-ex rb-reads">' + ''.join(
+                f'<li><a href="{e(u)}" data-track="click/person-next/{e(d)}"><small>{e(lb)}</small>{e(t)}</a></li>' for lb, u, t in nxt) + '</ul>') if nxt else '')
         pk = f'<!--peers:{d}-->'
         if pk in h:
             co = {}
@@ -3956,6 +3980,7 @@ def top_people_slot():
 
 GD_PAGES = []  # (race date, gp slug, GP name) of the race-analysis pages, for the top page
 GQ_PAGES = []  # the same for the qualifying-analysis pages (29 Nov 2026)
+NEXT_EXTRA = {}  # person id -> fallback 「次に読む」 links (team, driver, teammate), 5 Dec 2026
 GP_PRACTICE = []  # gp slugs that have a practice-comparison page (4 Dec 2026)
 PRACTICE_CARD = ('<a class="gd-go" href="/gp/{slug}/practice/" data-track="{track}"><small>DATA · フリー走行を図で見る</small>'
                  '<b>1周の速さ、ロングランのペース、タイヤ</b><span>予選と決勝に向けて、金曜の数字をドライバーごとに →</span></a>')
