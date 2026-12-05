@@ -1,0 +1,301 @@
+{
+ "slug": "herta-i-want-to-take-that-chance",
+ "gp": "アブダビGP",
+ "title": "「やりたい。そのチャンスに賭けたい」",
+ "sub": "F1 Grid Walk の読み解き",
+ "dek": "アブダビのテストの顔ぶれに、キャデラックのテストドライバー、コルトン・ハータの名前はなかった。代表は「来年はうちのリザーブにはならない」。イギリスのメディアはチームを離れたと伝えたが、本人もチームも発表していない。インディカーでの9勝を手放し、F2を走りながらスーパーライセンスの40点を取り切った1年。「これが最後のチャンスだと思った。やりたい。そのチャンスに賭けたい」と言った人は、F1のレースを一度も走っていない。",
+ "checked": "2026-12-06",
+ "checkedNote": "PlanetF1、GPblog、Speedcafe、The Race、RACER、RacingNews365、F1公式サイトの原文を12月6日に確認しました。英語の言葉は編集部が訳しました。「ただちにチームを離れた」は、PlanetF1 が関係者の話として伝えたもので、ハータ本人やキャデラックの発表はありません。本文では「イギリスのメディアは、関係者の話として」としました。候補の段階では「離れると決めた」と言い切っていましたが、確認できるのは、リザーブにならないという代表の言葉と、テストの顔ぶれに名前がないことまでです。リザーブの申し出を断ったことは、トーリスCEOの言葉と複数の報道によります。題名の言葉は2025年9月のポッドキャストでの発言です。F2を離れたことを「双方の合意」とする記事と、そう書かない記事があります。F2の点数（26点）は1つの媒体によります。ペレスのコメントは出どころを確かめられず、使っていません。",
+ "common": [
+  "12/2 キャデラックのアブダビテストはドルゴビッチと周冠宇。ブドコフスキ代表「来年はリザーブにならない」「テストで乗せる意味はあまりない」「話し合いは続いている。つながりは切れていない」「家族の一員」。12/5 PlanetF1 が関係者の話として「すでにチームを離れた、怒りと失望」。本人・チームの発表なし。",
+  "2025年9月にインディカー（9勝、ポール16回、2019年に18歳で最年少優勝、2024年2位）を離れ、キャデラックのテストドライバー＋F2へ。「最後のチャンスだと思った。やりたい。そのチャンスに賭けたい」。",
+  "F2（ハイテック）19位26点、表彰台なし。FP1は6回、モンツァは油圧で点なし、メキシコで39点止まり（インディカーの順位の数え違い）、11/6 サンパウロで40点。その後に2027年の席がないと伝えられた（RACER）。11/18 ボッタス残留。",
+  "トーリスCEO「リザーブを提示。2028年の席は空いている」「その方向には行かないと思う。残念だが尊重する」「パドックは早く先へ進む」「絶対にないとは言えない」「とても勇敢だった」。11/23 F2を離れる。アンドレッティに空席なし、インディ500の4台目の提示（RACER）。2026年セブリング12時間優勝。26歳。"
+ ],
+ "outlets": [
+  {
+   "id": "en-planetf1-herta-leaves-cadillac",
+   "angle": "ハータ",
+   "adds": [
+    "「ただちに離脱」は関係者の話。本人の発表はない。"
+   ]
+  }
+ ],
+ "sourceItems": [
+  {
+   "t": "ブドコフスキ代表、トーリスCEOの言葉",
+   "w": "GPblog、Speedcafe、The Race、RACER（英語）を編集部が訳した。"
+  },
+  {
+   "t": "ハータの言葉",
+   "w": "The Race（2025年9月）、PlanetF1（2026年10月）の英語を編集部が訳した。"
+  }
+ ],
+ "diffs": [
+  {
+   "k": "離脱",
+   "t": "「ただちに離れた」は1つの媒体の関係者情報。発表はない。"
+  },
+  {
+   "k": "F2を離れた経緯",
+   "t": "「双方の合意」とする記事と、書かない記事がある。"
+  }
+ ],
+ "unknownsFillable": [
+  "ハータ本人の言葉と、2027年の行き先。"
+ ],
+ "unknownsLimits": [
+  "2027年の席を決めたチームの中の議論。"
+ ],
+ "decision": {
+  "label": "編集部の整理（仮説です）",
+  "q": "ハータの賭けは、どこまで届いたのか？",
+  "rows": [
+   {
+    "k": "届いたもの",
+    "t": "スーパーライセンスの40点。F1の練習走行6回。"
+   },
+   {
+    "k": "届かなかったもの",
+    "t": "2027年のレースの席。"
+   },
+   {
+    "k": "残っているもの",
+    "t": "代表「つながりは切れていない」、CEO「2028年の席は空いている」。本人の言葉はまだない。"
+   }
+  ]
+ },
+ "next": [
+  {
+   "q": "11月の「これが最後のチャンスだと思った」とは？",
+   "rules": [
+    "super-licence"
+   ],
+   "links": [
+    "/topics/herta-this-is-my-last-shot/"
+   ]
+  },
+  {
+   "q": "残ったボッタスの「関係各位へ。僕は、残ります」とは？",
+   "rules": [
+    "driver-market"
+   ],
+   "links": [
+    "/topics/bottas-to-whom-it-may-concern-im-staying/"
+   ]
+  }
+ ],
+ "todo": [
+  "本人の言葉と2027年の行き先を追記"
+ ],
+ "updates": [
+  {
+   "at": "2026-12-05T08:38:00+00:00",
+   "t": "ハータ、キャデラックを離れるとの報道"
+  },
+  {
+   "at": "2026-12-06T05:27:00+09:00",
+   "t": "原文を確認し、STORYを公開"
+  }
+ ],
+ "answer": "キャデラックのテストドライバー、コルトン・ハータ（26）は、アブダビのテストの顔ぶれに入らず、ブドコフスキ代表は「来年はうちのリザーブにはならない」と話した。12月5日には、関係者の話として、すでにチームを離れたと伝えられたが、本人とチームの発表はない。ハータは2025年9月に「これが最後のチャンスだと思った。やりたい。そのチャンスに賭けたい」とインディカーを離れ、F2を走りながら11月にスーパーライセンスの40点に届いたが、2027年の席はボッタスに決まり、リザーブの申し出は受けなかった。代表は「つながりは切れていない」としている。",
+ "story": {
+  "title": "F1 Grid Walk の読み解き",
+  "by": "F1 Grid Walk 編集部",
+  "hook": "アブダビのテストの顔ぶれに、キャデラックのテストドライバー、コルトン・ハータの名前はなかった。代表は「来年はうちのリザーブにはならない」。イギリスのメディアはチームを離れたと伝えたが、本人もチームも発表していない。インディカーでの9勝を手放し、F2を走りながらスーパーライセンスの40点を取り切った1年。「これが最後のチャンスだと思った。やりたい。そのチャンスに賭けたい」と言った人は、F1のレースを一度も走っていない。",
+  "body": [
+   [
+    "h",
+    "アブダビのテストに、名前がない"
+   ],
+   [
+    "p",
+    "最終戦アブダビGPのあと、12月8日の火曜日に、若手のテストと来年のタイヤのテストを兼ねた走行がある。キャデラックが12月2日に発表した顔ぶれは、リザーブのフェリペ・ドルゴビッチと、元F1ドライバーの周冠宇。この1年、チームのテストドライバーだったコルトン・ハータの名前は、なかった。"
+   ],
+   [
+    "p",
+    "マルチン・ブドコフスキ代表は、アブダビでこう話した。「コルトンは、来年はうちのリザーブドライバーにはならない」。「テストで彼を乗せるのは、あまり意味がない」。"
+   ],
+   [
+    "p",
+    "12月5日、イギリスのメディアは、関係者の話として、ハータがすでにチームを離れたと伝えた。来年の席をボッタスに与えたチームの決定に、怒り、がっかりしているという。ハータ本人も、キャデラックも、まだ何も発表していない。"
+   ],
+   [
+    "h",
+    "「やりたい。そのチャンスに賭けたい」"
+   ],
+   [
+    "p",
+    "1年3か月前の2025年9月。ハータは、7年走ったアメリカのインディカーを離れると決めた。9勝、ポール16回。2019年には18歳で勝ち、いまもシリーズ史上いちばん若い優勝者だ。2024年はランキング2位だった。"
+   ],
+   [
+    "p",
+    "それでも、F1に出るためのスーパーライセンスには、点が足りなかった。必要なのは40点。インディカーの成績で持っていたのは35点だった。キャデラックのテストドライバーになり、ヨーロッパのF2を走って点を取る。25歳で、10代の若手と同じカテゴリーに入り直す道だった。"
+   ],
+   [
+    "p",
+    "そのとき、ハータはこう話している。「これが、F1に行く最後のチャンスだと思った。やりたい。そのチャンスに賭けたい」。"
+   ],
+   [
+    "h",
+    "40点目"
+   ],
+   [
+    "p",
+    "F2は、苦しかった。イギリスのハイテックから出て、点を取れたのは5レース。表彰台はなく、ランキング19位、26点。F2の成績では、スーパーライセンスの点を足せなかった。"
+   ],
+   [
+    "p",
+    "残りの5点は、F1の金曜日の練習走行で1点ずつ積んだ。決められた距離を走ると、1回につき1点もらえる。9月のモンツァでは、5周で油圧が壊れて、その距離に届かなかった。10月のメキシコで40点に届くはずが、去年のインディカーの順位が6位ではなく7位だったと分かって、39点で止まった。「この週末にこれをやれば、スーパーライセンスが取れると思い込んでいた」。"
+   ],
+   [
+    "p",
+    "11月6日、サンパウロの練習走行で、40点に届いた。"
+   ],
+   [
+    "p",
+    "アメリカの専門メディアによれば、その練習走行のあとに、ハータは2027年の席がないことを伝えられた。11月18日、キャデラックはボッタスの残留を発表した。"
+   ],
+   [
+    "h",
+    "リザーブの提示"
+   ],
+   [
+    "p",
+    "キャデラックのF1チームを運営する会社のCEO、ダン・トーリスは、ラスベガスでこう説明した。「リザーブの立場を提示した。2028年の席は空いている。コルトンには、選択肢がある」。"
+   ],
+   [
+    "p",
+    "そして、こうも言った。「結局、彼はその方向には行かないと思う。残念だが、彼の決断は尊重する」「現場にいなければ、F1の世界はすぐに先へ進んでしまう」「でも、絶対にないとは、決して言えない」。"
+   ],
+   [
+    "p",
+    "11月23日、ハータがF2の残り2戦に出ないことが発表された。そして12月、アブダビのテストの顔ぶれに、名前はなかった。"
+   ],
+   [
+    "p",
+    "ブドコフスキ代表は、関係が終わったとは言っていない。「まだ話し合いは続いている。つながりは、切れてはいない」「彼は家族の一員だ」。"
+   ],
+   [
+    "h",
+    "26歳"
+   ],
+   [
+    "p",
+    "ハータはいま26歳。アメリカのメディアによると、古巣のアンドレッティには、来年の空いた席がない。提示されているのは、インディ500だけに出る4台目のマシンだという。F2と並行して出たアメリカの耐久レース、セブリング12時間では、今年3月に優勝している。"
+   ],
+   [
+    "p",
+    "トーリスCEOは、ハータの1年を「とても勇敢だった」と言った。「F2に行くというリスクを取り、学ぶことを全部詰め込もうとした」。"
+   ],
+   [
+    "p",
+    "最終戦の決勝を、キャデラックはペレスとボッタスで走る。40点を取り切ったハータに、決勝の席はない。チームを離れたという話は報道の段階で、本人もチームも発表していない。「最後のチャンス」と言って海を渡った26歳が、次にどこで走るのかを、ハータはまだ語っていない。"
+   ]
+  ],
+  "terms": [
+   [
+    "スーパーライセンス",
+    "super-licence"
+   ],
+   [
+    "リザーブドライバー",
+    "reserve-driver"
+   ],
+   [
+    "ルーキーのFP1",
+    "rookie-fp1"
+   ],
+   [
+    "ドライバー市場",
+    "driver-market"
+   ]
+  ],
+  "sources": [
+   {
+    "name": "PlanetF1",
+    "title": "Colton Herta walks away from Cadillac F1 after missing out on 2027 seat",
+    "url": "https://www.planetf1.com/news/colton-herta-rejects-cadillac-f1-reserve-role-2027",
+    "note": "2026年12月5日。関係者の話として。"
+   },
+   {
+    "name": "GPblog",
+    "title": "Herta 'not going to be Cadillac reserve' either after not being picked for seat",
+    "url": "https://www.gpblog.com/en/news/herta-misses-out-on-another-cadillac-role-after-not-being-picked-for-seat",
+    "note": "2026年12月3日。"
+   },
+   {
+    "name": "Speedcafe",
+    "title": "Herta's F1 future uncertain as Cadillac reserve role ends",
+    "url": "https://speedcafe.com/f1-news-2026-abu-dhabi-grand-prix-colton-herta-latest-update-cadillac-future-test-reserve-driver/",
+    "note": "2026年12月4日。"
+   },
+   {
+    "name": "The Race",
+    "title": "Cadillac to run Drugovich and Zhou - not Herta - in F1 test",
+    "url": "https://www.the-race.com/formula-1/abu-dhabi-f1-test-line-up/",
+    "note": "2026年12月2日。"
+   },
+   {
+    "name": "The Race",
+    "title": "What we've learned about Herta's huge F2-F1 gamble",
+    "url": "https://www.the-race.com/formula-1/seven-things-herta-and-cadillac-revealed-about-his-f2-f1-gamble",
+    "note": "2025年9月4日。"
+   },
+   {
+    "name": "The Race",
+    "title": "What next for Herta after 'disappointing' Bottas 2027 decision",
+    "url": "https://the-race.com/formula-1/what-next-for-herta-after-disappointing-bottas-2027-decision/",
+    "note": "2026年11月20日。"
+   },
+   {
+    "name": "RACER",
+    "title": "Towriss 'disappointed' by Herta's disinterest in Cadillac F1 reserve role",
+    "url": "https://racer.com/2026/11/20/towriss-disappointed-by-herta-s-disinterest-in-cadillac-f1-reserve-role",
+    "note": "2026年11月20日。"
+   },
+   {
+    "name": "RACER",
+    "title": "What's next for Colton Herta?",
+    "url": "https://racer.com/2026/11/24/what-s-next-for-colton-herta-",
+    "note": "2026年11月24日。"
+   },
+   {
+    "name": "RACER",
+    "title": "Herta misses out on extra super license point due to Cadillac hydraulic issue",
+    "url": "https://racer.com/2026/09/04/herta-misses-out-on-extra-super-license-point-due-to-cadillac-hydraulic-issue",
+    "note": "2026年9月4日。"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "Colton Herta admits FIA Super Licence confusion",
+    "url": "https://www.planetf1.com/news/colton-herta-admits-fia-super-licence-confusion-amid-valtteri-bottas-replacement-rumours",
+    "note": "2026年10月31日。"
+   },
+   {
+    "name": "The Race",
+    "title": "Herta finally clears his last F1 superlicence hurdle",
+    "url": "https://www.the-race.com/formula-1/herta-finally-clears-his-last-f1-superlicence-hurdle/",
+    "note": "2026年11月7日。"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "How Colton Herta's bold push to reach F1 dramatically fell apart",
+    "url": "https://racingnews365.com/how-colton-hertas-bold-push-to-reach-f1-dramatically-fell-apart",
+    "note": "2026年11月24日。F2の成績。"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "Colton Herta has decided on a direction after Cadillac F1 seat snub",
+    "url": "https://racingnews365.com/colton-herta-has-decided-on-a-direction-after-cadillac-f1-seat-snub",
+    "note": "2026年11月20日。"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "Cadillac confirm Valtteri Bottas will remain with the team in 2027",
+    "url": "https://www.formula1.com/en/latest/article/cadillac-confirm-bottas-will-remain-with-the-team-in-2027.2FzTQfliXlMixOPFUMpPB4.2FzTQfliXlMixOPFUMpPB4",
+    "note": "2026年11月18日。"
+   }
+  ]
+ }
+}
