@@ -77,7 +77,7 @@
     if (!link || !window.goatcounter || !window.goatcounter.count) return;
     var art = (state.byUrl || {})[link.href] || (state.noteByUrl || {})[link.href];
     if (!art) return;
-    try { window.goatcounter.count({ path:'click/' + art.id, title:art.source + ' | ' + art.title, event:true,referrer:String() }); } catch(err){}
+    try { window.goatcounter.count({ path:'click/' + art.id, title:art.source + ' | ' + art.title, event:true,referrer:`サイト内の合図` }); } catch(err){}
   }, true);
   /* article titles open our own summary page first; the original is one tap away from there */
   function artLink(a, text, cls){
@@ -333,7 +333,7 @@
   /* 「同じ話題をほかの媒体で読む」: other outlets' articles on the same topic, opened inside the card.
      Counted only on real actions: compare/open/<from> when opened, compare/go/<from>/<to> when a link is followed. */
   var cmpSeq = 0;
-  function cmpEv(path){ try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path:path, title:'', event:true,referrer:String() }); } catch(e){} }
+  function cmpEv(path){ try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path:path, title:'', event:true,referrer:`サイト内の合図` }); } catch(e){} }
   function compareBox(a){
     if (a.isNote || a.kind === 'fan' || a.kind === 'voice' || !a.topic || !state.byTopic) return null;
     var seen = {}; seen[a.source] = 1;
@@ -413,7 +413,7 @@
       var on = state.src === a.source;
       sb.title = on ? 'すべての媒体に戻す' : a.source + 'のニュースだけを表示';
       sb.setAttribute('aria-pressed', String(on));
-      sb.addEventListener('click', function(){ state.src = state.src === a.source ? 'all' : a.source; try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'click/card/src', title: '', event:true,referrer:String() }); } catch(e){} renderAll(); goNews(); });
+      sb.addEventListener('click', function(){ state.src = state.src === a.source ? 'all' : a.source; try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: 'click/card/src', title: '', event:true,referrer:`サイト内の合図` }); } catch(e){} renderAll(); goNews(); });
       meta.appendChild(sb);
       meta.appendChild(mk('span', 'rg', a.region));
     }
@@ -790,7 +790,7 @@
       }[k];
     }
     function open(on){ menu.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); }
-    function track(k){ try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path:'share/' + k, title:'共有: ' + k, event:true,referrer:String() }); } catch(e){} }
+    function track(k){ try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path:'share/' + k, title:'共有: ' + k, event:true,referrer:`サイト内の合図` }); } catch(e){} }
     if (navigator.share) el('share-native').hidden = false;
     btn.addEventListener('click', function(e){ e.stopPropagation(); open(menu.hidden); });
     [].forEach.call(menu.querySelectorAll('a[data-share]'), function(a){
@@ -1213,5 +1213,5 @@
   a.className='gw-new';a.href='#news';a.setAttribute('data-track','click/top/new-since');
   a.innerHTML='前回（'+(d.getMonth()+1)+'/'+d.getDate()+'）から、新しい記事が <b>'+n+(more?'本以上':'本')+'</b> 入りました ↓';
   news.parentNode.insertBefore(a,news);
-  var c=0;(function g(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'return/new-since',title:'トップ：前回から新しい記事を表示',event:true,referrer:String()})}catch(e){}return}if(++c<20)setTimeout(g,500)})();
+  var c=0;(function g(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'return/new-since',title:'トップ：前回から新しい記事を表示',event:true,referrer:`サイト内の合図`})}catch(e){}return}if(++c<20)setTimeout(g,500)})();
 }catch(e){}})();
