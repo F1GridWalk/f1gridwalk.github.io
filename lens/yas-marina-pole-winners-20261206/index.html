@@ -278,7 +278,7 @@ document.documentElement.classList.add('js');
   function pick(id, count){
     [].forEach.call(bs,function(b){ b.disabled=true; b.setAttribute('aria-pressed', String(b.getAttribute('data-c')===id)); });
     ans.classList.add('open'); var h=document.getElementById('vote-hint'); if(h) h.textContent='あなたの判定：'+id+'　↓ 証拠が示すこと';
-    if(count){ try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:'lens/'+slug+'/vote/'+id,title:'LENS投票 '+slug+' '+id,event:true,referrer:`サイト内の合図`}); }catch(e){}
+    if(count){ try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:'lens/'+slug+'/vote/'+id,title:'LENS投票 '+slug+' '+id,event:true,referrer:`site-event`}); }catch(e){}
       try{ localStorage.setItem('lens-vote-'+slug,id); }catch(e){} }
   }
   [].forEach.call(bs,function(b){ b.addEventListener('click',function(){ pick(b.getAttribute('data-c'), true); ans.scrollIntoView({behavior:'smooth',block:'start'}); }); });
@@ -297,16 +297,16 @@ document.documentElement.classList.add('js');
 (function(){try{var k='gw_last',t=new Date(),z=function(x){return(x<10?'0':'')+x},d=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate()),p=localStorage.getItem(k);
 if(p===d)return;localStorage.setItem(k,d);if(!p||!/^\d{4}-\d\d-\d\d$/.test(p))return;
 var g=Math.round((Date.parse(d)-Date.parse(p))/864e5);if(!(g>0))return;var b=g<=1?'1d':g<=7?'7d':'older',n=0;
-(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'return/'+b,title:'また来た人（前回から'+(b==='1d'?'1日':b==='7d'?'2〜7日':'8日以上')+'）',event:true,referrer:`サイト内の合図`})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();
+(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'return/'+b,title:'また来た人（前回から'+(b==='1d'?'1日':b==='7d'?'2〜7日':'8日以上')+'）',event:true,referrer:`site-event`})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();
 </script><script>
 /* 1回の訪問で何本読んだか — dictionary pages count too from 29 Nov 2026 (outside review, owner's OK pending, 27 Nov 2026): this tab keeps only the list of reading pages opened in it (sessionStorage); the 1st, 2nd and 3rd count once each */
 (function(){try{var P=location.pathname;if(!/^\/news\/(?!daily\/)[^/]+|^\/(lens|topics|reaction|storyline|offgrid)\/[^/]+|^\/deep\/rules\/[^/]+|^\/deep\/(?!rules\/)[^/]+|^\/gp\/[^/]+\/data\//.test(P))return;var k='gw_reads',L=JSON.parse(sessionStorage.getItem(k)||'[]');if(L.indexOf(P)>=0)return;L.push(P);sessionStorage.setItem(k,JSON.stringify(L.slice(-30)));var m=L.length;if(m>3)return;var n=0;
-(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'read/'+m,title:'1回の訪問で'+m+'本目を読んだ',event:true,referrer:`サイト内の合図`})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();
+(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'read/'+m,title:'1回の訪問で'+m+'本目を読んだ',event:true,referrer:`site-event`})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();
 </script>
 <script>
 document.addEventListener('click',function(ev){
   var a=ev.target.closest&&ev.target.closest('[data-track]'); if(!a) return;
-  try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:a.getAttribute('data-track'),title:a.getAttribute('data-title')||'',event:true,referrer:`サイト内の合図`}); }catch(e){}
+  try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:a.getAttribute('data-track'),title:a.getAttribute('data-title')||'',event:true,referrer:`site-event`}); }catch(e){}
 });
 var cp=document.getElementById('copy'),cu=(document.querySelector('link[rel=canonical]')||{}).href||location.href;
 if(cp) cp.addEventListener('click',function(){

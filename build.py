@@ -284,7 +284,7 @@ PS_HTML = ('<aside class="ps"><p class="ps-k">GOOGLE</p>'
            '.ps-l a{color:var(--muted)}</style></aside>')
 
 
-RETURN_JS = "<script>\n/* また来た人 (owner's OK, 23 Nov 2026): this browser keeps only the date of its last visit; a later day counts once, by the gap */\n(function(){try{var k='gw_last',t=new Date(),z=function(x){return(x<10?'0':'')+x},d=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate()),p=localStorage.getItem(k);\nif(p===d)return;localStorage.setItem(k,d);if(!p||!/^\\d{4}-\\d\\d-\\d\\d$/.test(p))return;\nvar g=Math.round((Date.parse(d)-Date.parse(p))/864e5);if(!(g>0))return;var b=g<=1?'1d':g<=7?'7d':'older',n=0;\n(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'return/'+b,title:'また来た人（前回から'+(b==='1d'?'1日':b==='7d'?'2〜7日':'8日以上')+'）',event:true,referrer:`サイト内の合図`})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();\n</script><script>\n/* 1回の訪問で何本読んだか — dictionary pages count too from 29 Nov 2026 (outside review, owner's OK pending, 27 Nov 2026): this tab keeps only the list of reading pages opened in it (sessionStorage); the 1st, 2nd and 3rd count once each */\n(function(){try{var P=location.pathname;if(!/^\\/news\\/(?!daily\\/)[^/]+|^\\/(lens|topics|reaction|storyline|offgrid)\\/[^/]+|^\\/deep\\/rules\\/[^/]+|^\\/deep\\/(?!rules\\/)[^/]+|^\\/gp\\/[^/]+\\/data\\//.test(P))return;var k='gw_reads',L=JSON.parse(sessionStorage.getItem(k)||'[]');if(L.indexOf(P)>=0)return;L.push(P);sessionStorage.setItem(k,JSON.stringify(L.slice(-30)));var m=L.length;if(m>3)return;var n=0;\n(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'read/'+m,title:'1回の訪問で'+m+'本目を読んだ',event:true,referrer:`サイト内の合図`})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();\n</script>"
+RETURN_JS = "<script>\n/* また来た人 (owner's OK, 23 Nov 2026): this browser keeps only the date of its last visit; a later day counts once, by the gap */\n(function(){try{var k='gw_last',t=new Date(),z=function(x){return(x<10?'0':'')+x},d=t.getFullYear()+'-'+z(t.getMonth()+1)+'-'+z(t.getDate()),p=localStorage.getItem(k);\nif(p===d)return;localStorage.setItem(k,d);if(!p||!/^\\d{4}-\\d\\d-\\d\\d$/.test(p))return;\nvar g=Math.round((Date.parse(d)-Date.parse(p))/864e5);if(!(g>0))return;var b=g<=1?'1d':g<=7?'7d':'older',n=0;\n(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'return/'+b,title:'また来た人（前回から'+(b==='1d'?'1日':b==='7d'?'2〜7日':'8日以上')+'）',event:true,referrer:`site-event`})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();\n</script><script>\n/* 1回の訪問で何本読んだか — dictionary pages count too from 29 Nov 2026 (outside review, owner's OK pending, 27 Nov 2026): this tab keeps only the list of reading pages opened in it (sessionStorage); the 1st, 2nd and 3rd count once each */\n(function(){try{var P=location.pathname;if(!/^\\/news\\/(?!daily\\/)[^/]+|^\\/(lens|topics|reaction|storyline|offgrid)\\/[^/]+|^\\/deep\\/rules\\/[^/]+|^\\/deep\\/(?!rules\\/)[^/]+|^\\/gp\\/[^/]+\\/data\\//.test(P))return;var k='gw_reads',L=JSON.parse(sessionStorage.getItem(k)||'[]');if(L.indexOf(P)>=0)return;L.push(P);sessionStorage.setItem(k,JSON.stringify(L.slice(-30)));var m=L.length;if(m>3)return;var n=0;\n(function c(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'read/'+m,title:'1回の訪問で'+m+'本目を読んだ',event:true,referrer:`site-event`})}catch(e){}return}if(++n<20)setTimeout(c,500)})();}catch(e){}})();\n</script>"
 
 
 def page(title, desc, canonical, body, extra_head='', og_type='article', og_image=None, og_size=(1200, 630)):
@@ -340,7 +340,7 @@ def page(title, desc, canonical, body, extra_head='', og_type='article', og_imag
 <script>
 document.addEventListener('click',function(ev){{
   var a=ev.target.closest&&ev.target.closest('[data-track]'); if(!a) return;
-  try{{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({{path:a.getAttribute('data-track'),title:a.getAttribute('data-title')||'',event:true,referrer:`サイト内の合図`}}); }}catch(e){{}}
+  try{{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({{path:a.getAttribute('data-track'),title:a.getAttribute('data-title')||'',event:true,referrer:`site-event`}}); }}catch(e){{}}
 }});
 var cp=document.getElementById('copy'),cu=(document.querySelector('link[rel=canonical]')||{{}}).href||location.href;
 if(cp) cp.addEventListener('click',function(){{
@@ -642,7 +642,7 @@ document.documentElement.classList.add('js');
   function pick(id, count){
     [].forEach.call(bs,function(b){ b.disabled=true; b.setAttribute('aria-pressed', String(b.getAttribute('data-c')===id)); });
     ans.classList.add('open'); var h=document.getElementById('vote-hint'); if(h) h.textContent='あなたの判定：'+id+'　↓ 証拠が示すこと';
-    if(count){ try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:'lens/'+slug+'/vote/'+id,title:'LENS投票 '+slug+' '+id,event:true,referrer:`サイト内の合図`}); }catch(e){}
+    if(count){ try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:'lens/'+slug+'/vote/'+id,title:'LENS投票 '+slug+' '+id,event:true,referrer:`site-event`}); }catch(e){}
       try{ localStorage.setItem('lens-vote-'+slug,id); }catch(e){} }
   }
   [].forEach.call(bs,function(b){ b.addEventListener('click',function(){ pick(b.getAttribute('data-c'), true); ans.scrollIntoView({behavior:'smooth',block:'start'}); }); });
@@ -2674,7 +2674,7 @@ STORY_FILTER_CSS = (".st-f{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 4px
 STORY_FILTER_JS = """<script>(function(){var b=document.querySelectorAll('.st-f button'),li=document.querySelectorAll('#st-list li');
 b.forEach(function(x){x.addEventListener('click',function(){var on=!x.classList.contains('on');b.forEach(function(y){y.classList.remove('on')});
 if(on)x.classList.add('on');var k=on?x.dataset.k:'',v=on?x.dataset.v:'';li.forEach(function(l){var ok=!k||(k==='jp'?l.dataset.jp:((' '+(l.dataset[k]||'')+' ').indexOf(' '+v+' ')>=0));l.style.display=ok?'':'none'});
-try{if(on&&window.goatcounter)goatcounter.count({path:'click/topics/filter/'+(v||k),event:true,referrer:`サイト内の合図`})}catch(e){}})})})();</script>"""
+try{if(on&&window.goatcounter)goatcounter.count({path:'click/topics/filter/'+(v||k),event:true,referrer:`site-event`})}catch(e){}})})})();</script>"""
 
 
 def _dot(t):
@@ -2786,7 +2786,7 @@ STORY_SCROLL_JS = """<script>
   function gc(path, title){
     var n = 0;
     (function t(){
-      if (window.goatcounter && window.goatcounter.count){ try { window.goatcounter.count({ path:path, title:title, event:true,referrer:`サイト内の合図` }); } catch(e){} return; }
+      if (window.goatcounter && window.goatcounter.count){ try { window.goatcounter.count({ path:path, title:title, event:true,referrer:`site-event` }); } catch(e){} return; }
       if (++n < 20) setTimeout(t, 500);
     })();
   }
@@ -4130,7 +4130,7 @@ def res_tables(slug, gp, kinds=('race', 'quali')):
 # 操作の計測 (owner's instruction list item 16): which parts of the analysis page get used. Each kind counts once a page view.
 GD_TRACK_JS = """<script>
 (function(){var r=document.querySelector('.gd');if(!r)return;var s=(location.pathname.split('/')[2]||'')+(/\/quali\//.test(location.pathname)?'-quali':/\/practice\//.test(location.pathname)?'-practice':''),done={};
-function c(k,t){if(done[k])return;done[k]=1;var n=0;(function go(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'gpdata/'+s+'/'+k,title:'データページ '+t,event:true,referrer:`サイト内の合図`})}catch(e){}return}if(++n<20)setTimeout(go,500)})()}
+function c(k,t){if(done[k])return;done[k]=1;var n=0;(function go(){if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:'gpdata/'+s+'/'+k,title:'データページ '+t,event:true,referrer:`site-event`})}catch(e){}return}if(++n<20)setTimeout(go,500)})()}
 if(/[?&]drivers=/.test(location.search))c('open-drivers','選んだ人のリンクで来た');
 if(/[?&]lap=/.test(location.search))c('open-lap','周を選んだリンクで来た');
 r.addEventListener('click',function(ev){var t=ev.target;if(!t.closest)return;
