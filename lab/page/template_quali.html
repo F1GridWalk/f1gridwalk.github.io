@@ -159,7 +159,7 @@ function drawSec(){const svg=document.getElementById('gSec');svg.innerHTML='';co
     const lv=S[a].best-S[a].ideal,e=el('text',{x:L+cw*3+cw/2,y:yy+15,'text-anchor':'middle','font-size':10.5,fill:lv>lmax*.6?'#B3402A':css('--muted')},g);e.textContent=lv.toFixed(3);
     hit(g,a);});}
 function oneSec(){const w=[0,1,2].map(k=>ranked(a=>S[a].bs[k])[0]);if(!w[0])return;const il=ranked(a=>S[a].ideal==null?null:S[a].best-S[a].ideal)[0];
-  one('oneSec',(w[0]===w[1]&&w[1]===w[2]?`3つの区間すべての最速は${by[w[0]].n}。`:`区間の最速は、区間1が${by[w[0]].n}、区間2が${by[w[1]].n}、区間3が${by[w[2]].n}。`)+(il?`理想との差がいちばん小さいのは${by[il].n}（${(S[il].best-S[il].ideal).toFixed(3)}秒）。`:''));}
+  one('oneSec',(w[0]===w[1]&&w[1]===w[2]?`3つの区間すべての最速は${by[w[0]].n}。`:`区間の最速は、区間1が${by[w[0]].n}、区間2が${by[w[1]].n}、区間3が${by[w[2]].n}。`)+(il?`理想との差がいちばん小さいのは${by[il].n}（${Math.max(0,S[il].best-S[il].ideal).toFixed(3)}秒）。`:''));}
 function drawSpd(){const svg=document.getElementById('gSpd');svg.innerHTML='';const ds=D.drivers.filter(d=>S[d.a].top).sort((p,q)=>S[q.a].top-S[p.a].top),w=W('gSpd'),L=104,R=74,T=6,rowH=20,h=T+rowH*ds.length+4;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
   const hi=S[ds[0].a].top,lo=S[ds[ds.length-1].a].top-5,bx=v=>L+(w-L-R)*(v-lo)/Math.max(5,hi-lo);
   ds.forEach((d,i)=>{const a=d.a,yy=T+i*rowH,g=el('g',{class:'hit',opacity:dim(a)?.3:1},svg);el('rect',{x:0,y:yy,width:w,height:rowH,fill:'transparent'},g);
@@ -192,7 +192,7 @@ function drawDet(){const box=document.getElementById('drvBox');if(!detA){box.hid
   h+=row('ポールとの差',s.best!=null?(s.best===pole?'ポール':'+'+(s.best-pole).toFixed(3)+'秒'):'—');
   if(mg)h+=row('チームメイトとの差',`${by[mg.m].n}より${Math.abs(mg.v).toFixed(3)}秒${mg.v>0?'速い':'遅い'}（Q${mg.k+1}）`);
   h+=row('区間の自己ベスト',[0,1,2].map(k=>`区間${k+1} ${fmt(s.bs[k])}（${rk(x=>S[x].bs[k])}番目）`).join('<br>'));
-  if(s.ideal)h+=row('理想の1周',`${fmt(s.ideal)}（実際のベストとの差 ${(s.best-s.ideal).toFixed(3)}秒）`);
+  if(s.ideal)h+=row('理想の1周',`${fmt(s.ideal)}（実際のベストとの差 ${Math.max(0,s.best-s.ideal).toFixed(3)}秒）`);
   h+=row('最大計測速度',s.top?`${s.top} km/h（${rk(x=>S[x].top,true)}番目）`:'—')+row('走った周',`${s.n}周（アウトラップなども含む）`)+row('タイヤ',s.tyres.map(c=>JP[c]||c).join('、')||'—');
   h+='</dl>';
   // compare with one more driver: the same numbers side by side
