@@ -1,341 +1,341 @@
 {
- "updatedAt": "2026-12-07T00:17:47+09:00",
- "season": 2026,
- "standingsAfter": {
-  "round": 22,
-  "gp": "カタールGP"
- },
- "drivers": [
-  {
-   "pos": 1,
-   "name": "アントネッリ",
-   "team": "mercedes",
-   "pts": 427
+  "updatedAt": "2026-12-07T06:30:00+09:00",
+  "season": 2026,
+  "standingsAfter": {
+    "round": 23,
+    "gp": "アブダビGP"
   },
-  {
-   "pos": 2,
-   "name": "フェルスタッペン",
-   "team": "redbull",
-   "pts": 316
+  "drivers": [
+    {
+      "pos": 1,
+      "name": "アントネッリ",
+      "team": "mercedes",
+      "pts": 442
+    },
+    {
+      "pos": 2,
+      "name": "フェルスタッペン",
+      "team": "redbull",
+      "pts": 341
+    },
+    {
+      "pos": 3,
+      "name": "ラッセル",
+      "team": "mercedes",
+      "pts": 294
+    },
+    {
+      "pos": 4,
+      "name": "ノリス",
+      "team": "mclaren",
+      "pts": 284
+    },
+    {
+      "pos": 5,
+      "name": "ハミルトン",
+      "team": "ferrari",
+      "pts": 283
+    },
+    {
+      "pos": 6,
+      "name": "ルクレール",
+      "team": "ferrari",
+      "pts": 262
+    },
+    {
+      "pos": 7,
+      "name": "ピアストリ",
+      "team": "mclaren",
+      "pts": 200
+    },
+    {
+      "pos": 8,
+      "name": "ハジャー",
+      "team": "redbull",
+      "pts": 130
+    },
+    {
+      "pos": 9,
+      "name": "ローソン",
+      "team": "racingbulls",
+      "pts": 91
+    },
+    {
+      "pos": 10,
+      "name": "ガスリー",
+      "team": "alpine",
+      "pts": 54
+    }
+  ],
+  "constructors": [
+    {
+      "pos": 1,
+      "team": "mercedes",
+      "pts": 736
+    },
+    {
+      "pos": 2,
+      "team": "ferrari",
+      "pts": 545
+    },
+    {
+      "pos": 3,
+      "team": "redbull",
+      "pts": 485
+    },
+    {
+      "pos": 4,
+      "team": "mclaren",
+      "pts": 484
+    },
+    {
+      "pos": 5,
+      "team": "racingbulls",
+      "pts": 116
+    },
+    {
+      "pos": 6,
+      "team": "alpine",
+      "pts": 89
+    },
+    {
+      "pos": 7,
+      "team": "haas",
+      "pts": 32
+    },
+    {
+      "pos": 8,
+      "team": "audi",
+      "pts": 29
+    },
+    {
+      "pos": 9,
+      "team": "williams",
+      "pts": 16
+    },
+    {
+      "pos": 10,
+      "team": "astonmartin",
+      "pts": 7
+    },
+    {
+      "pos": 11,
+      "team": "cadillac",
+      "pts": 0
+    }
+  ],
+  "weekend": {
+    "round": 23,
+    "gp": "アブダビGP",
+    "circuit": "yasmarina",
+    "laps": 58,
+    "lengthKm": 5.281,
+    "sessions": [
+      {
+        "name": "フリー走行1",
+        "start": "2026-12-04T09:30:00Z",
+        "end": "2026-12-04T10:30:00Z"
+      },
+      {
+        "name": "フリー走行2",
+        "start": "2026-12-04T13:00:00Z",
+        "end": "2026-12-04T14:00:00Z"
+      },
+      {
+        "name": "フリー走行3",
+        "start": "2026-12-05T10:30:00Z",
+        "end": "2026-12-05T11:30:00Z"
+      },
+      {
+        "name": "予選",
+        "start": "2026-12-05T14:00:00Z",
+        "end": "2026-12-05T15:00:00Z",
+        "result": "ポール: ハジャー"
+      },
+      {
+        "name": "決勝",
+        "start": "2026-12-06T13:00:00Z",
+        "end": "2026-12-06T15:00:00Z",
+        "result": "優勝: フェルスタッペン"
+      }
+    ]
   },
-  {
-   "pos": 3,
-   "name": "ラッセル",
-   "team": "mercedes",
-   "pts": 282
-  },
-  {
-   "pos": 4,
-   "name": "ハミルトン",
-   "team": "ferrari",
-   "pts": 275
-  },
-  {
-   "pos": 5,
-   "name": "ノリス",
-   "team": "mclaren",
-   "pts": 274
-  },
-  {
-   "pos": 6,
-   "name": "ルクレール",
-   "team": "ferrari",
-   "pts": 256
-  },
-  {
-   "pos": 7,
-   "name": "ピアストリ",
-   "team": "mclaren",
-   "pts": 182
-  },
-  {
-   "pos": 8,
-   "name": "ハジャー",
-   "team": "redbull",
-   "pts": 126
-  },
-  {
-   "pos": 9,
-   "name": "ローソン",
-   "team": "racingbulls",
-   "pts": 91
-  },
-  {
-   "pos": 10,
-   "name": "ガスリー",
-   "team": "alpine",
-   "pts": 52
-  }
- ],
- "constructors": [
-  {
-   "pos": 1,
-   "team": "mercedes",
-   "pts": 709
-  },
-  {
-   "pos": 2,
-   "team": "ferrari",
-   "pts": 531
-  },
-  {
-   "pos": 3,
-   "team": "redbull",
-   "pts": 456
-  },
-  {
-   "pos": 4,
-   "team": "mclaren",
-   "pts": 456
-  },
-  {
-   "pos": 5,
-   "team": "racingbulls",
-   "pts": 116
-  },
-  {
-   "pos": 6,
-   "team": "alpine",
-   "pts": 87
-  },
-  {
-   "pos": 7,
-   "team": "haas",
-   "pts": 31
-  },
-  {
-   "pos": 8,
-   "team": "audi",
-   "pts": 29
-  },
-  {
-   "pos": 9,
-   "team": "williams",
-   "pts": 16
-  },
-  {
-   "pos": 10,
-   "team": "astonmartin",
-   "pts": 7
-  },
-  {
-   "pos": 11,
-   "team": "cadillac",
-   "pts": 0
-  }
- ],
- "weekend": {
-  "round": 23,
-  "gp": "アブダビGP",
-  "circuit": "yasmarina",
-  "laps": 58,
-  "lengthKm": 5.281,
-  "sessions": [
-   {
-    "name": "フリー走行1",
-    "start": "2026-12-04T09:30:00Z",
-    "end": "2026-12-04T10:30:00Z"
-   },
-   {
-    "name": "フリー走行2",
-    "start": "2026-12-04T13:00:00Z",
-    "end": "2026-12-04T14:00:00Z"
-   },
-   {
-    "name": "フリー走行3",
-    "start": "2026-12-05T10:30:00Z",
-    "end": "2026-12-05T11:30:00Z"
-   },
-   {
-    "name": "予選",
-    "start": "2026-12-05T14:00:00Z",
-    "end": "2026-12-05T15:00:00Z",
-    "result": "ポール: ハジャー"
-   },
-   {
-    "name": "決勝",
-    "start": "2026-12-06T13:00:00Z",
-    "end": "2026-12-06T15:00:00Z",
-    "result": "優勝: フェルスタッペン"
-   }
+  "calendar": [
+    {
+      "round": 1,
+      "gp": "オーストラリアGP",
+      "circuit": "melbourne",
+      "date": "2026-03-08",
+      "winner": "ラッセル"
+    },
+    {
+      "round": 2,
+      "gp": "中国GP",
+      "circuit": "shanghai",
+      "date": "2026-03-15",
+      "winner": "アントネッリ"
+    },
+    {
+      "round": 3,
+      "gp": "日本GP",
+      "circuit": "suzuka",
+      "date": "2026-03-29",
+      "winner": "アントネッリ"
+    },
+    {
+      "round": null,
+      "gp": "バーレーンGP",
+      "circuit": "bahrain",
+      "date": null,
+      "cancelled": true
+    },
+    {
+      "round": null,
+      "gp": "サウジアラビアGP",
+      "circuit": "jeddah",
+      "date": null,
+      "cancelled": true
+    },
+    {
+      "round": 4,
+      "gp": "マイアミGP",
+      "circuit": "miami",
+      "date": "2026-05-03",
+      "winner": "アントネッリ"
+    },
+    {
+      "round": 5,
+      "gp": "カナダGP",
+      "circuit": "montreal",
+      "date": "2026-05-24",
+      "winner": "アントネッリ"
+    },
+    {
+      "round": 6,
+      "gp": "モナコGP",
+      "circuit": "monaco",
+      "date": "2026-06-07",
+      "winner": "アントネッリ"
+    },
+    {
+      "round": 7,
+      "gp": "バルセロナGP",
+      "circuit": "barcelona",
+      "date": "2026-06-14",
+      "winner": "ハミルトン"
+    },
+    {
+      "round": 8,
+      "gp": "オーストリアGP",
+      "circuit": "redbullring",
+      "date": "2026-06-28",
+      "winner": "ラッセル"
+    },
+    {
+      "round": 9,
+      "gp": "イギリスGP",
+      "circuit": "silverstone",
+      "date": "2026-07-05",
+      "winner": "ルクレール"
+    },
+    {
+      "round": 10,
+      "gp": "ベルギーGP",
+      "circuit": "spa",
+      "date": "2026-07-19",
+      "winner": "アントネッリ"
+    },
+    {
+      "round": 11,
+      "gp": "ハンガリーGP",
+      "circuit": "hungaroring",
+      "date": "2026-07-26",
+      "winner": "ノリス"
+    },
+    {
+      "round": 12,
+      "gp": "オランダGP",
+      "circuit": "zandvoort",
+      "date": "2026-08-23",
+      "winner": "ノリス"
+    },
+    {
+      "round": 13,
+      "gp": "イタリアGP",
+      "circuit": "monza",
+      "date": "2026-09-06",
+      "winner": "アントネッリ"
+    },
+    {
+      "round": 14,
+      "gp": "スペインGP",
+      "circuit": "madring",
+      "date": "2026-09-13",
+      "winner": "アントネッリ"
+    },
+    {
+      "round": 15,
+      "gp": "アゼルバイジャンGP",
+      "circuit": "baku",
+      "date": "2026-09-26",
+      "winner": "ラッセル"
+    },
+    {
+      "round": 16,
+      "gp": "バーレーンGP（マレーシア開催）",
+      "circuit": "sepang",
+      "date": "2026-10-04",
+      "winner": "フェルスタッペン"
+    },
+    {
+      "round": 17,
+      "gp": "シンガポールGP",
+      "circuit": "singapore",
+      "date": "2026-10-11",
+      "winner": "フェルスタッペン"
+    },
+    {
+      "round": 18,
+      "gp": "アメリカGP",
+      "circuit": "austin",
+      "date": "2026-10-25",
+      "winner": "アントネッリ"
+    },
+    {
+      "round": 19,
+      "gp": "メキシコシティGP",
+      "circuit": "mexico",
+      "date": "2026-11-01",
+      "winner": "フェルスタッペン"
+    },
+    {
+      "round": 20,
+      "gp": "サンパウロGP",
+      "circuit": "interlagos",
+      "date": "2026-11-08",
+      "winner": "ノリス"
+    },
+    {
+      "round": 21,
+      "gp": "ラスベガスGP",
+      "circuit": "lasvegas",
+      "date": "2026-11-21",
+      "winner": "フェルスタッペン"
+    },
+    {
+      "round": 22,
+      "gp": "カタールGP",
+      "circuit": "lusail",
+      "date": "2026-11-29",
+      "winner": "アントネッリ"
+    },
+    {
+      "round": 23,
+      "gp": "アブダビGP",
+      "circuit": "yasmarina",
+      "date": "2026-12-06",
+      "tbc": "開催判断は10月中旬",
+      "winner": "フェルスタッペン"
+    }
   ]
- },
- "calendar": [
-  {
-   "round": 1,
-   "gp": "オーストラリアGP",
-   "circuit": "melbourne",
-   "date": "2026-03-08",
-   "winner": "ラッセル"
-  },
-  {
-   "round": 2,
-   "gp": "中国GP",
-   "circuit": "shanghai",
-   "date": "2026-03-15",
-   "winner": "アントネッリ"
-  },
-  {
-   "round": 3,
-   "gp": "日本GP",
-   "circuit": "suzuka",
-   "date": "2026-03-29",
-   "winner": "アントネッリ"
-  },
-  {
-   "round": null,
-   "gp": "バーレーンGP",
-   "circuit": "bahrain",
-   "date": null,
-   "cancelled": true
-  },
-  {
-   "round": null,
-   "gp": "サウジアラビアGP",
-   "circuit": "jeddah",
-   "date": null,
-   "cancelled": true
-  },
-  {
-   "round": 4,
-   "gp": "マイアミGP",
-   "circuit": "miami",
-   "date": "2026-05-03",
-   "winner": "アントネッリ"
-  },
-  {
-   "round": 5,
-   "gp": "カナダGP",
-   "circuit": "montreal",
-   "date": "2026-05-24",
-   "winner": "アントネッリ"
-  },
-  {
-   "round": 6,
-   "gp": "モナコGP",
-   "circuit": "monaco",
-   "date": "2026-06-07",
-   "winner": "アントネッリ"
-  },
-  {
-   "round": 7,
-   "gp": "バルセロナGP",
-   "circuit": "barcelona",
-   "date": "2026-06-14",
-   "winner": "ハミルトン"
-  },
-  {
-   "round": 8,
-   "gp": "オーストリアGP",
-   "circuit": "redbullring",
-   "date": "2026-06-28",
-   "winner": "ラッセル"
-  },
-  {
-   "round": 9,
-   "gp": "イギリスGP",
-   "circuit": "silverstone",
-   "date": "2026-07-05",
-   "winner": "ルクレール"
-  },
-  {
-   "round": 10,
-   "gp": "ベルギーGP",
-   "circuit": "spa",
-   "date": "2026-07-19",
-   "winner": "アントネッリ"
-  },
-  {
-   "round": 11,
-   "gp": "ハンガリーGP",
-   "circuit": "hungaroring",
-   "date": "2026-07-26",
-   "winner": "ノリス"
-  },
-  {
-   "round": 12,
-   "gp": "オランダGP",
-   "circuit": "zandvoort",
-   "date": "2026-08-23",
-   "winner": "ノリス"
-  },
-  {
-   "round": 13,
-   "gp": "イタリアGP",
-   "circuit": "monza",
-   "date": "2026-09-06",
-   "winner": "アントネッリ"
-  },
-  {
-   "round": 14,
-   "gp": "スペインGP",
-   "circuit": "madring",
-   "date": "2026-09-13",
-   "winner": "アントネッリ"
-  },
-  {
-   "round": 15,
-   "gp": "アゼルバイジャンGP",
-   "circuit": "baku",
-   "date": "2026-09-26",
-   "winner": "ラッセル"
-  },
-  {
-   "round": 16,
-   "gp": "バーレーンGP（マレーシア開催）",
-   "circuit": "sepang",
-   "date": "2026-10-04",
-   "winner": "フェルスタッペン"
-  },
-  {
-   "round": 17,
-   "gp": "シンガポールGP",
-   "circuit": "singapore",
-   "date": "2026-10-11",
-   "winner": "フェルスタッペン"
-  },
-  {
-   "round": 18,
-   "gp": "アメリカGP",
-   "circuit": "austin",
-   "date": "2026-10-25",
-   "winner": "アントネッリ"
-  },
-  {
-   "round": 19,
-   "gp": "メキシコシティGP",
-   "circuit": "mexico",
-   "date": "2026-11-01",
-   "winner": "フェルスタッペン"
-  },
-  {
-   "round": 20,
-   "gp": "サンパウロGP",
-   "circuit": "interlagos",
-   "date": "2026-11-08",
-   "winner": "ノリス"
-  },
-  {
-   "round": 21,
-   "gp": "ラスベガスGP",
-   "circuit": "lasvegas",
-   "date": "2026-11-21",
-   "winner": "フェルスタッペン"
-  },
-  {
-   "round": 22,
-   "gp": "カタールGP",
-   "circuit": "lusail",
-   "date": "2026-11-29",
-   "winner": "アントネッリ"
-  },
-  {
-   "round": 23,
-   "gp": "アブダビGP",
-   "circuit": "yasmarina",
-   "date": "2026-12-06",
-   "tbc": "開催判断は10月中旬",
-   "winner": "フェルスタッペン"
-  }
- ]
 }
