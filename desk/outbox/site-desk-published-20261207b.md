@@ -26,3 +26,6 @@
 ## 素材
 - 公開コミット 66bc60b6763。
 - 貼り付けページ：claude.ai/artifact/DU6QybwvUDUVmn2Yk9cmKJ（5本）、claude.ai/artifact/8C6KzkrHxX7A4vLEGiCzD7（#66）。
+
+## 追記（16:40）
+- lens/norris-vegas-cold-tyres-20261121 に【12月7日 追記】（ピレリ 12/5 の2027年タイヤの発表、FIA の正式な承認は12月15日予定。本文の「承認をすでに済ませて」は Autosport の伝え方）。オーナー OK 16:37。コミット 4ae89a14c7f。
