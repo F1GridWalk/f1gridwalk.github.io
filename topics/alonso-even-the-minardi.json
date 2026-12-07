@@ -1,0 +1,328 @@
+{
+ "slug": "alonso-even-the-minardi",
+ "gp": "アブダビGP",
+ "title": "「ミナルディでも、ストレートはみんなと同じだった」",
+ "sub": "F1 Grid Walk の読み解き",
+ "dek": "最終戦アブダビGPを16位で終えたアストンマーティンのフェルナンド・アロンソは、2026年を「危険すれすれだった」と振り返った。ほかのマシンとの差は、ときに時速50キロ、60キロ。「最初のころ、僕にはミナルディがあった。でも、ストレートでは、みんなと同じ速さだった」。2度の王者が、7点で終えた1年を語った。",
+ "checked": "2026-12-07",
+ "checkedNote": "The Race、Crash.net、Autonoción、Grande Prêmio、F1公式サイトの決勝結果、PlanetF1、GRANDPRIX247、Diariomotor、Sky Sports の原文を12月7日に確認しました。英語とスペイン語の言葉は編集部が訳しました。決勝の順位は The Race などが15位と書いていますが、F1公式サイトの結果は16位（終盤にカマラに抜かれた）で、本文は16位としています。「危険すれすれ」は英語では borderline unsafe、スペイン語では「危険の限界」という言い方で、どちらが元の言葉かは分かっていません。時速300キロを超えるという説明は編集部が加えた一般的な説明で、アロンソの言葉ではありません。アストンマーティンのクラック氏が安全について話したとする記事がありますが、元の記事で確かめられなかったため、使っていません。予選でQ1を抜けた回数（4回）は最終戦の前の時点の数字です。リタイアの回数は公式の集計を確かめられなかったため、書いていません。",
+ "common": [
+  "アブダビGP：19番グリッド→16位、1周遅れ。「だれにとって？僕は2回王者になり、表彰台は100回以上。ウィリアムズと争うなんて…」。",
+  "「今年は危険すれすれだった」「ときに50〜60km/hの差」「レースで安全だと感じないことがあった」「50〜60km/h遅く走るカテゴリーは見たことがない」。いちばん難しい年か→「そう思う。ミナルディがあったが、ストレートではみんなと同じ速さだったので競えた」。",
+  "2026年：7点・18位（モナコ10位、オランダ9位、セパンでのバーレーンGP8位）。ストロール0点、チームは11チーム中10位。Q1を抜けたのは最終戦前まで4回。金曜「何も。ほかの22戦と同じ」。折原氏「性能は十分ではなく、信頼性もたびたび欠けた」。",
+  "「1年をよく表していた。ストレートは遅く、コーナーは速い」。終盤アルボンを抜き、カマラに抜かれた。「いいのはシャシー。ブダペストの方向」「PUの弱いところが分かった」「今週はシミュレーター」。2027年も残留（24年目）、1月9〜23日ダカール。"
+ ],
+ "outlets": [
+  {
+   "id": "en-therace-alonso-aston-martin-borderline-unsafe",
+   "angle": "安全",
+   "adds": [
+    "順位を15位と書いている（公式は16位）。"
+   ]
+  },
+  {
+   "id": "es-mundiario-alonso-sainz-abudhabi-no-points",
+   "angle": "スペインの見方",
+   "adds": [
+    "アロンソ16位、サインツ14位。ともに1周遅れ。"
+   ]
+  },
+  {
+   "id": "en-planetf1-alonso-expects-nothing-abudhabi",
+   "angle": "金曜日",
+   "adds": [
+    "「ほかの22戦と同じ」。"
+   ]
+  }
+ ],
+ "sourceItems": [
+  {
+   "t": "アロンソの言葉",
+   "w": "The Race、Crash.net、PlanetF1（英語）と Autonoción（スペイン語）を編集部が訳した。"
+  },
+  {
+   "t": "折原氏の言葉",
+   "w": "GRANDPRIX247（英語）を編集部が訳した。"
+  }
+ ],
+ "diffs": [
+  {
+   "k": "決勝の順位",
+   "t": "15位とする記事があるが、公式結果は16位。"
+  },
+  {
+   "k": "「危険すれすれ」",
+   "t": "英語は borderline unsafe、スペイン語は「危険の限界」。"
+  }
+ ],
+ "unknownsFillable": [
+  "アストンマーティンとFIAの返事。"
+ ],
+ "unknownsLimits": [
+  "時速50〜60キロの差が、どの場面の数字か。"
+ ],
+ "decision": {
+  "label": "編集部の整理（仮説です）",
+  "q": "アロンソは、なぜミナルディの話をしたのか？",
+  "rows": [
+   {
+    "k": "2001年",
+    "t": "いちばん後ろのチームでも、ストレートでは同じ速さで、競えた。"
+   },
+   {
+    "k": "2026年",
+    "t": "コーナーは速いが、ストレートで時速50〜60キロの差がつくことがあった。"
+   },
+   {
+    "k": "本人の言葉",
+    "t": "「安全だと感じないことがあった」。"
+   }
+  ]
+ },
+ "next": [
+  {
+   "q": "1週間前、アロンソは来年をどう見ていた？",
+   "rules": [
+    "pu-manufacturer"
+   ],
+   "links": [
+    "/topics/alonso-only-a-matter-of-time/"
+   ]
+  },
+  {
+   "q": "ストロールの「ほとんど危険なくらいだ」とは？",
+   "rules": [
+    "energy-management"
+   ],
+   "links": [
+    "/topics/stroll-sometimes-almost-dangerous/"
+   ]
+  },
+  {
+   "q": "1月のダカールラリーとは？",
+   "rules": [
+    "driver-market"
+   ],
+   "links": [
+    "/topics/alonso-but-i-am-a-racing-driver/"
+   ]
+  }
+ ],
+ "todo": [
+  "アストンマーティン／FIAの返事を追記"
+ ],
+ "updates": [
+  {
+   "at": "2026-12-06T16:12:00+00:00",
+   "t": "アロンソ「今年は危険すれすれだった」"
+  },
+  {
+   "at": "2026-12-07T16:38:00+09:00",
+   "t": "原文を確認し、STORYを公開"
+  }
+ ],
+ "answer": "アストンマーティンのフェルナンド・アロンソは、2026年最終戦アブダビGPを16位（1周遅れ）で終えたあと、今年のレースを「危険すれすれだった」と振り返った。ほかのマシンとの速度差がときに時速50〜60キロあり、「安全だと感じないことがあった」という。2001年にデビューしたミナルディと比べ、「ストレートではみんなと同じ速さだったから競えた」と話した。2026年は入賞3回の7点でランキング18位。一方で「いいのはマシンの土台だ」とも述べ、今週から来年に向けてシミュレーターに乗る。2027年もアストンマーティンで走り、1月にはダカールラリーに出る。",
+ "story": {
+  "title": "F1 Grid Walk の読み解き",
+  "by": "F1 Grid Walk 編集部",
+  "hook": "最終戦アブダビGPを16位で終えたアストンマーティンのフェルナンド・アロンソは、2026年を「危険すれすれだった」と振り返った。ほかのマシンとの差は、ときに時速50キロ、60キロ。「最初のころ、僕にはミナルディがあった。でも、ストレートでは、みんなと同じ速さだった」。2度の王者が、7点で終えた1年を語った。",
+  "body": [
+   [
+    "h",
+    "「だれにとって？」"
+   ],
+   [
+    "p",
+    "2026年12月6日、最終戦アブダビGP。アストンマーティンのフェルナンド・アロンソは、19番グリッドからスタートして、16位でレースを終えた。勝ったレッドブルのフェルスタッペンからは、1周遅れだった。"
+   ],
+   [
+    "p",
+    "レースのあと、「まずまずの終わり方でしたか」と聞かれた。アロンソは聞き返した。"
+   ],
+   [
+    "p",
+    "「だれにとって？　僕にとって？　僕は2回、世界王者になった。グランプリもいくつか勝った。表彰台は100回以上だ。それが、ウィリアムズと争うなんて……」。"
+   ],
+   [
+    "p",
+    "ウィリアムズは、今年のコンストラクターズ選手権で11チームのうち9位。アストンマーティンのひとつ上のチームだ。"
+   ],
+   [
+    "p",
+    "言葉は、そこで途切れた。"
+   ],
+   [
+    "h",
+    "時速50キロ、60キロ"
+   ],
+   [
+    "p",
+    "この日、アロンソは、1年を通して感じていたことを口にした。"
+   ],
+   [
+    "p",
+    "「今年は、危険すれすれだったと思う」「ときには、ほかのマシンと時速50キロ、60キロの差があった」「レースの中で、安全だと感じないことがあった」。"
+   ],
+   [
+    "p",
+    "なぜ、遅いことが危険なのか。ストレートでは、後ろのマシンが時速300キロを超える速さで近づいてくる。前を走るマシンがそれより50キロも60キロも遅ければ、後ろのドライバーが避ける時間は、ほんのわずかしかない。"
+   ],
+   [
+    "p",
+    "スペインのメディアには、こうも話している。「ほかのマシンより50キロ、60キロ遅く走るカテゴリーなんて、僕は見たことがない」。"
+   ],
+   [
+    "h",
+    "ミナルディでも"
+   ],
+   [
+    "p",
+    "これまででいちばん難しい1年だったか、と聞かれて、アロンソは「そう思う」と答えた。そして、25年前の話をした。"
+   ],
+   [
+    "p",
+    "「最初のころ、僕にはミナルディがあった。でも、ストレートでは、ほかのみんなと同じ速さだった。だから、競うことができた」。"
+   ],
+   [
+    "p",
+    "ミナルディは、アロンソが2001年に19歳でF1にデビューしたチームだ。予算が少なく、いつもいちばん後ろを走っていた。そのマシンでも、ストレートでは置いていかれなかった、と言うのだ。"
+   ],
+   [
+    "h",
+    "7点"
+   ],
+   [
+    "p",
+    "2026年は、アストンマーティンがホンダのパワーユニットと組んだ最初の年だった。"
+   ],
+   [
+    "p",
+    "開幕から2戦は、完走できなかった。入賞は3回だけ。モナコの10位、オランダの9位、そしてマレーシアのセパンで開かれたバーレーンGPの8位。合わせて7点、ランキング18位。チームメイトのストロールは0点で、チームの7点は、すべてアロンソが取った。アストンマーティンは11チームのうち10位。下にいるのは、今年から参戦した0点のキャデラックだけだった。"
+   ],
+   [
+    "p",
+    "予選は、最初の区切りのQ1で終わる週末がほとんどだった。最終戦の前までに、Q1を抜けたのは4回。アブダビでも抜けられなかった。その金曜日、週末に何を期待するかと聞かれて、アロンソは答えていた。「何も。24戦目だろうと23戦目だろうと、ほかの22戦と同じだ」。2026年は、全23戦だった。"
+   ],
+   [
+    "p",
+    "ホンダの現場を率いる折原伸太郎氏は、最終戦のあとに言った。「ホンダのパフォーマンスは、十分ではありませんでした。信頼性も、たびたび足りませんでした」。"
+   ],
+   [
+    "h",
+    "ストレートは遅く、コーナーは速い"
+   ],
+   [
+    "p",
+    "アロンソが言い続けてきたことが、ひとつある。マシンの土台は、悪くない。"
+   ],
+   [
+    "p",
+    "「きょうは、この1年をよく表していた。ストレートではとても遅く、コーナーではとても速い」。"
+   ],
+   [
+    "p",
+    "最終戦の終盤も、そうだった。ストレートで2台に抜かれ、ホテルの下をくぐるコーナーの入り口でウィリアムズのアルボンを抜き返した。その争いのあいだに、ハースの新人ラファエル・カマラに前へ出られた。「でも、アルボンを抜くのは楽しかった。ぶつからずに済んだしね」。"
+   ],
+   [
+    "p",
+    "いい面も挙げた。「いいのは、マシンの土台（シャシー）だ。夏のブダペスト（ハンガリーGP）で選んだ開発の方向には、いいところが見えた」「パワーユニットの何が弱くて、何がもろいのかも分かった」。"
+   ],
+   [
+    "h",
+    "今週は、シミュレーター"
+   ],
+   [
+    "p",
+    "アストンマーティンからも、F1を統括するFIA（国際自動車連盟）からも、アロンソの「危険すれすれ」という言葉への返事は、まだ出ていない。"
+   ],
+   [
+    "p",
+    "アロンソは45歳。2027年も、アストンマーティンで走る。F1で24年目のシーズンになる。その前に、1月9日からは、砂漠を走るダカールラリーに出る。乗るのは、アストンマーティンの名前をつけたラリー専用のマシンだ。"
+   ],
+   [
+    "p",
+    "休みは、ほとんどない。「今週は、工場でシミュレーターに乗って、来年のための仕事をしないといけない」。"
+   ],
+   [
+    "p",
+    "ミナルディでも、ストレートはみんなと同じだった。そう言ったドライバーは、ストレートで置いていかれた1年を終えたその週に、もう来年のためのシミュレーターに乗る。"
+   ]
+  ],
+  "terms": [
+   [
+    "パワーユニットのメーカー",
+    "pu-manufacturer"
+   ],
+   [
+    "予選",
+    "qualifying"
+   ],
+   [
+    "エネルギーマネジメント",
+    "energy-management"
+   ]
+  ],
+  "sources": [
+   {
+    "name": "The Race",
+    "title": "Racing in Aston Martin 'borderline unsafe' this year - Alonso",
+    "url": "https://www.the-race.com/formula-1/alonso-says-racing-in-aston-martin-borderline-unsafe-in-2026/",
+    "note": "2026年12月6日。"
+   },
+   {
+    "name": "Crash.net",
+    "title": "Fernando Alonso brands Aston Martin F1 car \"borderline unsafe\" in 2026",
+    "url": "https://www.crash.net/f1/news/1112226/1/fernando-alonso-brands-aston-martin-f1-car-borderline-unsafe-2026",
+    "note": "2026年12月6日。"
+   },
+   {
+    "name": "Autonoción",
+    "title": "Alonso termina su temporada más difícil: «50 o 60 km/h más lento no es seguro en las carreras»",
+    "url": "https://www.autonocion.com/motornocion/alonso-termina-temporada-mas-dificil/",
+    "note": "2026年12月6日、スペイン語。"
+   },
+   {
+    "name": "Grande Prêmio",
+    "title": "Alonso questions safety of Honda's 60km/h speed deficit: 'I've never seen anything like it'",
+    "url": "https://grandepremio.com/en/f1/alonso-questions-safety-of-hondas-60km-h-speed-deficit-ive-never-seen-anything-like-it/",
+    "note": "2026年12月6日。"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "Abu Dhabi Grand Prix 2026 – Race Result",
+    "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result",
+    "note": "決勝の公式結果。"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "Fernando Alonso offers brutal prediction to end bleak Aston Martin campaign",
+    "url": "https://www.planetf1.com/news/fernando-alonso-brutal-prediction-aston-martin",
+    "note": "2026年12月5日。"
+   },
+   {
+    "name": "GRANDPRIX247",
+    "title": "Abu Dhabi Grand Prix: Teams and drivers report from Yas Marina Circuit",
+    "url": "https://www.grandprix247.com/grand-prix-f1-weekend-news/abu-dhabi-grand-prix-teams-and-drivers-report-from-yas-marina-circuit",
+    "note": "2026年12月6日。折原氏の言葉。"
+   },
+   {
+    "name": "Diariomotor",
+    "title": "Carlos Sainz y Fernando Alonso cierran sin puntos en Yas Marina una difícil temporada 2026",
+    "url": "https://www.diariomotor.com/competicion/noticia/carlos-sainz-y-fernando-alonso-cierran-sin-puntos-en-yas-marina-una-dificil-temporada-2026/",
+    "note": "2026年12月6日、スペイン語。"
+   },
+   {
+    "name": "Crash.net",
+    "title": "Formula 1 2026: Final world championship standings",
+    "url": "https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings",
+    "note": "2026年12月6日。"
+   },
+   {
+    "name": "Sky Sports",
+    "title": "Fernando Alonso: Aston Martin driver to race in Dakar Rally ahead of 2027 F1 season",
+    "url": "https://www.skysports.com/f1/news/13612958/fernando-alonso-aston-martin-driver-to-race-in-dakar-rally-ahead-of-2027-f1-season-in-return-to-rally-raid-event",
+    "note": "2026年11月17日。"
+   }
+  ]
+ }
+}
