@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T18:30:00+09:00",
+ "updatedAt": "2026-12-08T00:35:00+09:00",
  "topics": {
   "ferrari-qatar-team-orders": {
    "title": "フェラーリ、終盤の順位固定でコンストラクターズ2位確定",
@@ -16,10 +16,6 @@
   "stroll-piastri-fp2-incident": {
    "title": "ストロールとピアストリがFP2で接触寸前　ストロールは戒告",
    "summary": "アブダビGPのFP2で、低速で走っていたアストンマーティンのストロールをマクラーレンのピアストリが避け、芝生に出る場面があった。FIAの文書によると、ストロールはアクセルペダルの不具合でコースを外れ、ピットレーンのスピードリミッターを誤って作動させていた。スチュワードはグリッド降格を科さず、戒告とした。"
-  },
-  "mercedes-macarena-wing-abudhabi": {
-   "title": "メルセデス、アブダビで「マカレナ」リアウイングを初投入　フェラーリ発想との類似も指摘",
-   "summary": "メルセデスはアブダビGPの金曜走行で、回転方向を逆にした通称「マカレナ」リアウイングをFP1とFP2で試した。FP1はベスティ、FP2はラッセルが走らせた。伊Formula1.itは、年初にフェラーリが示した構想とよく似ていると指摘し、FIAに申告されていないため予選と決勝では使えない一方、開発費は予算上限の対象外にできると伝えた。2027年規則を見据えたデータ収集が目的とみられる。"
   },
   "wolff-antonelli-generational": {
    "title": "ウォルフ「アントネッリはまだ世代的才能とは言えない」　一世代勝ち続けられるかが条件",
@@ -60,9 +56,239 @@
   "ferrari-abudhabi-team-orders": {
    "title": "アブダビでフェラーリがチームオーダー　ルクレールは無線に不満",
    "summary": "アブダビGPでフェラーリは47周目にルクレールとハミルトンの順位を入れ替え、その後再び戻させた。ヴァスール代表はオーバーテイクモードの影響を今季過小評価していたと認めた。ルクレールは無線を切ろうかと漏らし、最終ラップまで説明を求めたと伝えられている。"
+  },
+  "piastri-abudhabi-disappointed": {
+   "title": "ピアストリのピット作戦は妥当だったか　アブダビGPで勝利を逃したマクラーレン",
+   "summary": "アブダビGPでピアストリはフェルスタッペンに1.672秒差の2位に終わり、勝利は終盤の2周で消えた。ステラ代表は後悔はないと述べた。英The Raceは、34周目のピットは判断として妥当で、差は新品ソフトを残したレッドブルと終盤のペースにあったとみる。ピアストリ本人は、実行をもう少し良くできたかもしれないと話している。"
+  },
+  "racingbulls-lawson-abudhabi-compromise": {
+   "title": "ローソン、トラックリミット違反で10位から13位に　アブダビGP",
+   "summary": "レーシングブルズのローソンはアブダビGPで10位でゴールしたが、コース外走行4回で5秒を加算され13位に降格し、1ポイントを失った。ローソンは自分のミスだったと認めつつ、違反通知の遅れを指摘した。ストロールにも同じ5秒加算が科された。"
   }
  },
  "articles": [
+  {
+   "id": "ja-voice-norris-penalty-dec8",
+   "kind": "voice",
+   "lang": "ja",
+   "region": "日本",
+   "source": "F1 Grid Walk",
+   "cat": "ファンの声",
+   "teams": [
+    "mclaren",
+    "redbull"
+   ],
+   "topic": "norris-investigation-mclaren-p3",
+   "title": "「ノリスのおかげでレッドブルは助かった」　5秒加算に揺れるコメント欄",
+   "summary": "アブダビGP決勝後、ノリスへの5秒加算でマクラーレンがコンストラクターズ3位を逃したことが、Yahoo!ニュースのコメント欄で語られた。ノリスは4位から5位に下がり、1点差でレッドブルが3位に入った。ペナルティの是非より、コースオフ後の復帰の仕方やピットの順番を挙げる声が目立った。マクラーレンの1ストップ作戦を評価する声も多く、最後はフェルスタッペンが上回ったという見方が広がった。今回は日本側の声のみで、海外のファン投稿は読める形で確認できなかった。",
+   "note": "判定そのものより、マクラーレンが自ら招いた形に見える点が語られている。ただ1点差の決着だけに、称賛と惜しむ声が同時に出ている。",
+   "url": "https://news.yahoo.co.jp/articles/ea2fbba2571c12cd37416639a850a29ccd063b22/comments",
+   "published": "2026-12-08T00:35:00+09:00",
+   "voices": [
+    {
+     "side": "日本",
+     "text": "ノリスのおかげでレッドブルは助かった",
+     "src": "Yahoo!ニュースのコメント",
+     "url": "https://news.yahoo.co.jp/articles/ea2fbba2571c12cd37416639a850a29ccd063b22/comments",
+     "mood": "驚",
+     "big": true,
+     "quote": true,
+     "comment": "ノリスは終盤にラッセルとの争いで5秒加算を受け、4位から5位に下がった。コンストラクターズ3位はレッドブルが485点、マクラーレンが484点と1点差で決まった。"
+    },
+    {
+     "side": "日本",
+     "text": "問題はその前にノリスがコースオフした後にラッセルの前で復帰したこと",
+     "src": "Yahoo!ニュースのコメント",
+     "url": "https://news.yahoo.co.jp/articles/af786326c95976f7a52c75573fcb22979ded5956/comments",
+     "mood": "否",
+     "big": true,
+     "quote": true,
+     "comment": "スチュワードは、ターン6でコースを外れたノリスがラッセルに対し持続的な有利を得たと判断した。ノリスは時間は返そうとしたが、順位は返さなかった。"
+    },
+    {
+     "side": "日本",
+     "text": "もうここはもらえるお金しか争点のないレースだったんだから",
+     "src": "Yahoo!ニュースのコメント",
+     "url": "https://news.yahoo.co.jp/articles/ea2fbba2571c12cd37416639a850a29ccd063b22/comments",
+     "mood": "心配",
+     "quote": true,
+     "comment": "3位と4位の差は賞金の差になる。この日のマクラーレンとレッドブルは、順位より分配金をめぐって争う形になっていた。"
+    },
+    {
+     "side": "日本",
+     "text": "トップを走ってたピアストリをノリスよりも、何周も後に入れて、ピット後逆転。",
+     "src": "Yahoo!ニュースのコメント",
+     "url": "https://news.yahoo.co.jp/articles/ea2fbba2571c12cd37416639a850a29ccd063b22/comments",
+     "mood": "否",
+     "quote": true,
+     "comment": "ノリスは31周目、ピアストリは34周目にピットインし、ピアストリはノリスの後ろでコースに戻った。終盤に2台は順位を入れ替えている。"
+    },
+    {
+     "side": "日本",
+     "text": "フェラーリもマクラーレンもドライバーの管理が下手だよね。",
+     "src": "Yahoo!ニュースのコメント",
+     "url": "https://news.yahoo.co.jp/articles/ea2fbba2571c12cd37416639a850a29ccd063b22/comments",
+     "mood": "否",
+     "quote": true,
+     "comment": "フェラーリもこの日、ハミルトンとルクレールの順位をチームオーダーで入れ替えた。マクラーレンの2台の入れ替えと並べて語られた。"
+    },
+    {
+     "side": "日本",
+     "text": "ラッセルはその時無線でなんて言ってたんだろう。",
+     "src": "Yahoo!ニュースのコメント",
+     "url": "https://news.yahoo.co.jp/articles/af786326c95976f7a52c75573fcb22979ded5956/comments",
+     "mood": "驚",
+     "quote": true,
+     "comment": "ラッセルはレース後、ノリスに「フェアに抜かれた」と話し、ペナルティに疑問を示した。無線の内容は記事では触れられていない。"
+    },
+    {
+     "side": "日本",
+     "text": "マクラーレンの1ストップ作戦を評価する声が多数",
+     "src": "Yahoo!ニュースのコメント",
+     "url": "https://news.yahoo.co.jp/articles/ea2fbba2571c12cd37416639a850a29ccd063b22/comments",
+     "mood": "賛"
+    },
+    {
+     "side": "日本",
+     "text": "それでも最後はマックスのタイヤ戦略と走りが上回ったとの見方",
+     "src": "Yahoo!ニュースのコメント",
+     "url": "https://news.yahoo.co.jp/articles/ea2fbba2571c12cd37416639a850a29ccd063b22/comments",
+     "mood": "賛"
+    },
+    {
+     "side": "日本",
+     "text": "ピアストリを先にピットへ入れるべきだったという指摘も",
+     "src": "Yahoo!ニュースのコメント",
+     "url": "https://news.yahoo.co.jp/articles/af786326c95976f7a52c75573fcb22979ded5956/comments",
+     "mood": "否"
+    },
+    {
+     "side": "日本",
+     "text": "この裁定は覆らないだろうと見る人も",
+     "src": "Yahoo!ニュースのコメント",
+     "url": "https://news.yahoo.co.jp/articles/af786326c95976f7a52c75573fcb22979ded5956/comments",
+     "mood": "心配"
+    }
+   ],
+   "circuit": "yasmarina"
+  },
+  {
+   "id": "it-motorionline-brown-stella-ferrari-denial",
+   "kind": "rumor",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "うわさ",
+   "teams": [
+    "mclaren",
+    "ferrari",
+    "redbull"
+   ],
+   "topic": "lambiase-redbull-mclaren",
+   "title": "ブラウンCEO、ステラのフェラーリ移籍説を「フェイクニュース」と否定　ランビアーゼはステラの下で",
+   "summary": "伊Motorionlineは、マクラーレンのブラウンCEOがアブダビGPの週末に、ステラ代表がフェラーリへ移ってヴァスール代表の後任になるとの話を「フェイクニュース」と否定したと伝えた。ブラウンは「ここ数日はあらゆる不条理な話を聞いた」と語っている。レッドブルから加わるランビアーゼは「ステラの下で働く」立場で、加入時期は未発表だが、両チームはシーズン終了を待つことで合意していたという。ランビアーゼのレッドブルとの契約は2027年末までで、蘭紙テレグラーフによれば待機期間が置かれる可能性がある。",
+   "orig": "F1 | Brown smentisce voci su Stella in Ferrari: 'Fake news!'",
+   "url": "https://f1grandprix.motorionline.com/mclaren-brown-stella-ferrari-lambiase/",
+   "published": "2026-12-07T12:00:00+01:00",
+   "circuit": "yasmarina"
+  },
+  {
+   "id": "de-motorsporttotal-hadjar-antonelli-undercut",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "分析",
+   "teams": [
+    "mercedes",
+    "redbull"
+   ],
+   "topic": "abudhabi-race-verstappen-win",
+   "title": "アントネッリの勝機を奪ったのはハジャーか　アブダビGPのピット作戦を独誌が検証",
+   "summary": "独Motorsport-Total.comは、アブダビGPでアントネッリが優勝を逃した理由をハジャーの動きから検証した。最初のストップでレッドブルがアンダーカットを仕掛け、メルセデスは1周遅れでの対応もできたが、ハジャーも同じ周にピットインした。レッドブルのガレージはメルセデスの後ろにあり、危険な発進を避けて待ったため、アントネッリの停止は4.1秒かかり、本人は3〜4秒を失ったと話す。最終スティントではターン9の出口で電力が尽きてフェルスタッペンに抜かれた。記事は、誰が勝ったかは「非常に言いにくい」との本人の言葉も引き、結論は出していない。",
+   "orig": "Hat Isack Hadjar Antonelli den Sieg in Abu Dhabi gekostet?",
+   "url": "https://www.motorsport-total.com/formel-1/news/hat-isack-hadjar-antonelli-den-sieg-in-abu-dhabi-gekostet-26120709",
+   "published": "2026-12-07T12:00:00+01:00",
+   "new": "ハジャーの同時ピットでアントネッリの停止が4.1秒かかったと分析した",
+   "before": "ハジャーがピット前を通り、アントネッリの発進が止まったと伝えられていた",
+   "circuit": "yasmarina"
+  },
+  {
+   "id": "de-motorsporttotal-lawson-track-limits-stupid",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "ドライバー",
+   "teams": [
+    "racingbulls"
+   ],
+   "topic": "racingbulls-lawson-abudhabi-compromise",
+   "title": "ローソン「僕が愚かだったから」　トラックリミット違反で10位から13位に降格",
+   "summary": "独Motorsport-Total.comは、レーシングブルズのローソンがアブダビGPで10位から13位に降格し、1ポイントを失った件を伝えた。スチュワードは、正当な理由なくコースを4度外れたとして規則B1.8.6違反で5秒を加算し、3度目の違反の後には白黒旗が出ていた。ローソンは「正直、僕が愚かだったからだ」と認めつつ、違反の通知には遅れがあるとの見方も示した。ストロールにも同じ5秒加算が科されている。ローソンは、1コーナーに物理的な仕掛けを設け、走路外に出た車がその場で不利になる仕組みを望んだ。",
+   "orig": "Liam Lawson: \"Es liegt einfach daran, dass ich dumm bin\"",
+   "url": "https://www.motorsport-total.com/formel-1/news/liam-lawson-es-liegt-einfach-daran-dass-ich-dumm-bin-26120711",
+   "published": "2026-12-07T13:27:00+01:00",
+   "new": "ローソンがトラックリミット違反を「自分が愚かだった」と認めた",
+   "circuit": "yasmarina"
+  },
+  {
+   "id": "en-therace-mclaren-abudhabi-strategy-verdict",
+   "kind": "news",
+   "lang": "en",
+   "region": "イギリス",
+   "source": "The Race",
+   "cat": "分析",
+   "teams": [
+    "mclaren",
+    "redbull"
+   ],
+   "topic": "piastri-abudhabi-disappointed",
+   "title": "マクラーレンは本当に勝機を逃したのか　ピアストリのピット作戦をザ・レースが検証",
+   "summary": "英The Raceは、アブダビGPで最後に勝利を失ったマクラーレンの作戦を検証した。ピアストリはフェルスタッペンに1.672秒差の2位で、ノリスが31周目に入った後、34周目にピットインして24周をミディアムで走った。アントネッリのアンダーカットを避ける狙いで、その時点で9.704秒のリードがあった。一方レッドブルは新品のソフトを唯一残しており、フェルスタッペンは7番手から追い上げた。ステラ代表は「後悔はない」と述べ、記事は判断自体は妥当で、差は新品ソフトと終盤のペースだったとみている。",
+   "orig": "Did McLaren really blow Abu Dhabi victory shot?",
+   "url": "https://www.the-race.com/formula-1/the-real-reasons-mclaren-lost-in-abu-dhabi/",
+   "published": "2026-12-07T12:00:00+00:00",
+   "new": "ステラ代表がピアストリのピット判断に「後悔はない」と述べた",
+   "circuit": "yasmarina"
+  },
+  {
+   "id": "nl-racingnews365-hamilton-verstappen-other-series",
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "RacingNews365",
+   "cat": "ドライバー",
+   "teams": [
+    "ferrari",
+    "redbull"
+   ],
+   "topic": "hamilton-verstappen-other-series",
+   "title": "ハミルトン、フェルスタッペンの耐久レース参戦に「かっこいい」　自身はF1以外に関心なし",
+   "summary": "蘭RacingNews365は、フェルスタッペンのデイトナ24時間参戦などを聞かれたハミルトンの発言を伝えた。フェルスタッペンはニュルブルクリンク24時間やGTワールドチャレンジ最終戦にも出ており、ハミルトンはニュルでのレースを見て「かなりかっこいい」と話した。自身は今のところF1以外で走る計画はなく、「今の願いはF1世界選手権を制すること」と語った。ただ「いつかF1を離れたら別のモータースポーツをやるかもしれない」とも述べ、ラリーやMotoGPは観戦が好きだが走りたいとは思わないという。",
+   "orig": "Hamilton volgt Verstappen zonder verlangen, maar vol bewondering: \"Ziet er gaaf uit!\"",
+   "url": "https://racingnews365.nl/hamilton-volgt-verstappen-zonder-verlangen-maar-vol-bewondering-ziet-er-gaaf-uit",
+   "published": "2026-12-07T15:50:00+01:00",
+   "circuit": "yasmarina"
+  },
+  {
+   "id": "ja-f1jouhou2-ferrari-became-air",
+   "kind": "fan",
+   "lang": "ja",
+   "region": "日本",
+   "source": "F1情報通",
+   "cat": "まとめ",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-abudhabi-team-orders",
+   "title": "フェラーリは「丸くなった瞬間に空気になった」と話題に　F1情報通が紹介",
+   "summary": "F1情報通は、アブダビGPを終えたフェラーリの今季終盤の評価をめぐる掲示板の反応を紹介した。コンストラクターズ2位でも後半戦は存在感が薄れたという見方が目立ち、2位という順位が信じられないという声も出ている。決勝でハミルトンとルクレールが順位を入れ替えたことには、意図がわかりにくいとの指摘があった。パワーユニットが他より劣るという声がある一方、面白がる書き込みもあった。元記事には、公式サイトによるチームのコメントも含まれている。",
+   "orig": "フェラーリは“丸くなった瞬間に空気になった”と話題に...コンスト2位が信じられないとも",
+   "url": "https://f1jouhou2.com/blog-entry-32108.html",
+   "published": "2026-12-07T12:00:00+09:00",
+   "circuit": "yasmarina"
+  },
   {
    "id": "it-formula1it-alonso-minardi",
    "kind": "news",
@@ -1656,133 +1882,6 @@
    "orig": "F1 GP Abu Dhabi | Mercedes, Wolff: \"Antonelli non è ancora un talento generazionale\"",
    "url": "https://f1grandprix.motorionline.com/mercedes-campione-2026-wolff-abu-dhabi-antonelli-cadillac/",
    "published": "2026-12-04T12:00:00+01:00"
-  },
-  {
-   "id": "it-motorionline-wolff-antonelli-not-generational",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "ドライバー",
-   "circuit": "yasmarina",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "wolff-antonelli-generational",
-   "title": "ウォルフ代表「アントネッリはまだ世代を代表する才能とは言えない」",
-   "summary": "伊Motorionlineは、アブダビGP金曜の会見でメルセデスのウォルフ代表がアントネッリについて語った内容を伝えた。ウォルフ代表は、最年少王者となったアントネッリが皆を驚かせたとしつつ、世代を代表する才能と呼ぶには長い期間の勝利が必要だと述べた。一方で「大変な努力家で、とても謙虚」と評し、本人が舞い上がっているとは思わないと話した。ドライバーのエゴは「正しく導かれれば好き」とも語り、チームの結果に照らしたリスク判断が求められると指摘した。メルセデスは今季のドライバーズとコンストラクターズの両タイトルをすでに獲得している。",
-   "orig": "F1 GP Abu Dhabi | Mercedes, Wolff: \"Antonelli non è ancora un talento generazionale\"",
-   "url": "https://f1grandprix.motorionline.com/mercedes-campione-2026-wolff-abu-dhabi-antonelli-cadillac/",
-   "published": "2026-12-04T12:00:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-wolff-drivers-traumatized-children",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ドライバー",
-   "circuit": "yasmarina",
-   "teams": [
-    "mercedes",
-    "ferrari"
-   ],
-   "topic": "wolff-drivers-ego-team",
-   "title": "ウォルフ代表「F1ドライバーは小さな、傷ついた子供」　エゴとチームの両立を語る",
-   "summary": "独Motorsport-Total.comは、メルセデスのウォルフ代表がアブダビで、F1ドライバーがなぜチームのために戦うのが難しいのかを語ったと伝えた。代表は、ドライバーは8歳ごろのカートから自分のために戦うよう育てられ、F1では突然チームプレーヤーになることを求められると指摘し、「小さな、傷ついた子供」と表現した。エゴは「正しく導かれれば好ましい」とし、チームの役割はそれがレース結果を危うくしないよう導くことだと述べた。記事はフェラーリ内の緊張と結び付け、サンパウロの話し合いの約2週間後にラスベガスで再び接触があったと触れ、ウォルフ代表自身はカタールで「レースはもう十分」と無線で伝えたことにも言及している。",
-   "orig": "Toto Wolff: Formel-1-Fahrer sind letztlich kleine, traumatisierte Kinder!",
-   "url": "https://www.motorsport-total.com/formel-1/news/toto-wolff-formel-1-fahrer-sind-letztlich-kleine-traumatisierte-kinder-26120415",
-   "published": "2026-12-04T12:00:00+01:00"
-  },
-  {
-   "id": "it-formula1it-krack-aston-martin-exit-rumor",
-   "kind": "rumor",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "うわさ",
-   "circuit": "yasmarina",
-   "teams": [
-    "astonmartin"
-   ],
-   "topic": "krack-aston-martin-exit",
-   "title": "アストンマーティンのクラック氏、今季限りで退団へ　伊メディアが報道",
-   "summary": "伊Formula1.itは、アストンマーティンのマイク・クラック氏が2026年シーズン限りでチームを去る決断をしたと報じた。同氏は代表を務めた後、現在はチーフ・トラックサイド・オフィサーを担っている。ただし情報源は明示されておらず、チームからの正式発表もまだない。記事はローレンス・ストロールの下で幹部の入れ替わりが続いてきたことに触れ、これまでにもサフナウアー、ファローズ、ウィットマーシュらが同チームを去っており、今後はニューウェイとコーウェルが次の段階を率いると伝えている。",
-   "orig": "Aston Martin potrebbe perdere un altro uomo chiave: Krack verso l'addio",
-   "url": "https://www.formula1.it/news/34419/1/aston-martin-potrebbe-perdere-un-altro-uomo-chiave-krack-verso-l-addio",
-   "published": "2026-12-04T09:12:00+01:00"
-  },
-  {
-   "id": "it-formula1it-abudhabi-fia-updates-list",
-   "kind": "tech",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "テクニカル",
-   "circuit": "yasmarina",
-   "teams": [
-    "mercedes",
-    "redbull",
-    "audi"
-   ],
-   "topic": "abudhabi-fia-declared-updates",
-   "title": "アブダビGPの改良はメルセデス、レッドブル、アウディの3チームだけ",
-   "summary": "伊Formula1.itは、FIAが公表したアブダビGPの改良一覧をまとめた。更新を入れるのはメルセデス、レッドブル、アウディの3チームで、フェラーリやマクラーレンなど残る8チームは変更なしだ。メルセデスはリアウイングのエンドプレートを再設計し、可動フラップ端の小さな付属物を外してストレートモードでフラップを反転させ、コーナーモードとの差を広げる。レッドブルはラスベガスの結果を踏まえ、フロントウイング端板のダイブプレーンを高い位置へ移す。アウディはカタールに続きフロントブレーキダクトの下部ディフレクターを改め、気流を車体後方へ導く。",
-   "orig": "F1, ultime novità tecniche ad Abu Dhabi: Mercedes evolve, Ferrari ferma",
-   "url": "https://www.formula1.it/news/34418/1/f1-ultime-novita-tecniche-ad-abu-dhabi-mercedes-evolve-ferrari-ferma",
-   "published": "2026-12-04T08:57:00+01:00"
-  },
-  {
-   "id": "nl-racingnews365-ferrari-2027-tests-abudhabi",
-   "kind": "tech",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "RacingNews365",
-   "cat": "テクニカル",
-   "circuit": "yasmarina",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-2027-car-testing",
-   "title": "フェラーリ、アブダビは新パーツなし　2027年型に向け計測に集中",
-   "summary": "蘭RacingNews365は、フェラーリがアブダビに新パーツを持ち込まず、2027年型に向けた計測を拡大すると伝えた。車高と各所の空気圧を調べ、吸気口などのセンサーのデータをマラネロでのシミュレーションに生かす狙いだ。2027年車はフロアでより多くのダウンフォースを得るため空力コンセプトが大きく変わるとされ、コックピット上の吸気口は三角形から楕円形になる可能性がある。サイドポッドも形状を見直し、今季のSF-26の弱点だった抗力の低減を目指すという。ブレーキ素材ではブレンボの新ディスクを試す兆しはないとも記している。",
-   "orig": "Ferrari voert cruciale tests uit met oog op 2027",
-   "url": "https://racingnews365.nl/ferrari-voert-cruciale-tests-uit-met-oog-op-2027",
-   "published": "2026-12-04T08:30:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-rosberg-wolff-shouted-2016-crash-bill",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "カルチャー",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "rosberg-hamilton-crash-costs",
-   "title": "ロズベルグが明かすメルセデス内の掟　接触は損害を折半、2016年は請求書も",
-   "summary": "独Motorsport-Total.comは、ニコ・ロズベルグがSky SportsのF1番組で語った、メルセデス時代の接触を巡る内情を伝えた。2014年ベルギーGPの接触後、ウォルフは原因を問わず損害を折半する契約を導入したという。2016年バルセロナでの接触の後、ロズベルグは約36万ドルの請求書をメールで受け取り、次は間隔を空けようと考えたと振り返った。ウォルフが選手を怒鳴ったのはこの時だけで、同じ日にフェルスタッペンがレッドブルで初優勝したことが背景にあった。それでもメルセデスはその年21戦中19勝を挙げ、ロズベルグは385対380でタイトルを獲得した。",
-   "orig": "\"Toto hat uns angeschrien!\": Rosberg verrät Folgen nach Hamilton-Crash 2016",
-   "url": "https://www.motorsport-total.com/formel-1/news/toto-hat-uns-angeschrien-rosberg-verraet-folgen-nach-hamilton-crash-2016-26120401",
-   "published": "2026-12-04T06:23:00+01:00"
-  },
-  {
-   "id": "ja-f1are-mercedes-w17-chassis-strength",
-   "kind": "fan",
-   "lang": "ja",
-   "region": "日本",
-   "source": "F1のアレ",
-   "cat": "まとめ",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "mercedes-w17-chassis-strength",
-   "title": "メルセデスW17はPUだけでなく車体も優秀？　マクラーレン代表の見方にファンが議論",
-   "summary": "F1のアレが、モータースポーツ・コムの記事を基に、マクラーレンのステラ代表がカタールGPでのメルセデスの速さについて語った内容を取り上げた。ステラ代表は、メルセデスの今季の速さが現行規則でどこまでダウンフォースを生み出せるかを示す例だと見ている。投稿は、強みはエンジンだけでなく空力と車体にもあるという見方を紹介した。掲示板では、後半戦の改良がW14に似ているとの指摘や、PUだけでは速くならないとの意見が出ていた。最終戦のアブダビも、メルセデスが再び速いと予想する書き込みがあった。",
-   "orig": "メルセデスW17はエンジン（PU）だけじゃなく車体側もかなり優れているみたいだな",
-   "url": "https://f1are.com/blog-entry-4134.html",
-   "published": "2026-12-04T12:00:00+09:00"
   }
  ]
 }
