@@ -1805,6 +1805,7 @@ RBP_CSS = '''
 .rbp-al{font-size:13.5px;color:var(--muted);margin:0 0 14px}
 .rbp-short{font-size:18px;line-height:1.85;font-weight:700;margin:0 0 18px;padding:14px 16px;border-left:4px solid var(--clay);background:var(--surface);border-radius:0 12px 12px 0}
 .rbp-body p{font-size:16px;line-height:2;margin:0 0 14px}
+.rb-early{margin:4px 0 20px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}.rb-early>small{display:block;font-size:11.5px;font-weight:800;color:var(--clay);margin:0 0 4px}.rb-early-n{display:block;font-size:14.5px;line-height:1.6;font-weight:700;color:var(--ink);text-decoration:none;margin:0 0 8px}.rb-early-n em{display:block;font-style:normal;font-size:11.5px;font-weight:700;color:var(--muted)}.rbp-body .rb-mid{margin:6px 0 18px}
 .rbp .rb-h{font-size:12.5px;margin:22px 0 6px}
 .rbp-body h2.rbp-sh{font-size:17px;font-weight:800;line-height:1.5;margin:26px 0 8px;padding-left:10px;border-left:3px solid var(--clay)}
 .rbp-body h2.rbp-sh:first-child{margin-top:6px}
@@ -1975,7 +1976,26 @@ def build_rules():
         # the entry page
         used = {tid}
         # a body line starting with "## " is a small heading (owner's OK, 21 Oct 2026): lets long entries be scanned
-        b = '<div class="rbp-body">' + ''.join((f'<h2 class="rbp-sh">{e(p[3:].strip())}</h2>' if p.startswith('## ') else f'<p>{link_terms(e(p), used)}</p>') for p in t['body']) + '</div>'
+        bp = [(f'<h2 class="rbp-sh">{e(p[3:].strip())}</h2>' if p.startswith('## ') else f'<p>{link_terms(e(p), used)}</p>') for p in t['body']]
+        # 次の1本: search visitors read the opening and leave (sessions, Dec 2026); right after the first paragraph,
+        # 3 related terms and the newest news, so the next page is in reach before the long text
+        rel_ = [s for s in (t.get('see') or []) if s in name][:3]
+        rel_ += [x['id'] for x in by_cat.get(t['cat'], []) if x['id'] != tid and x['id'] not in rel_][:3 - len(rel_)]
+        nw_ = term_news(t, ALLARTS)[:1]
+        early = ''
+        if rel_ or nw_:
+            early = '<div class="rb-early"><small>次の1本</small>'
+            for a in nw_:
+                d_ = when(a).astimezone(JST)
+                early += (f'<a class="rb-early-n" href="/news/{e(a["id"])}/" data-track="click/term-next/{e(tid)}/news">'
+                          f'<em>最新ニュース · {d_.month}/{d_.day}</em>{e(a["title"])}</a>')
+            if rel_:
+                early += '<div class="rb-see">' + ''.join(f'<a href="{rb_url(s)}" data-track="click/term-next/{e(tid)}/term">{e(name.get(s, s))}</a>' for s in rel_) + '</div>'
+            early += '</div>'
+        i_ = next((i for i, p in enumerate(t['body']) if not p.startswith('## ')), None)
+        if i_ is not None and early:
+            bp.insert(i_ + 1, early)
+        b = '<div class="rbp-body">' + ''.join(bp) + '</div>'
         if t.get('tool') == 'pu':
             opts = '<option value="0">なし・上限内</option><option value="10">初めて超えた（+10）</option><option value="5">2回目以降（+5）</option>'
             rows = ''.join(f'<label>{e(p)}<select aria-label="{e(p)}">{opts}</select></label>' for p in ['エンジン（ICE）', 'ターボ', 'MGU-K', 'バッテリー（ES）', '制御電子機器（CE）'])
@@ -2055,7 +2075,9 @@ def build_rules():
         pu = {tid}  # never link the person's own name on their own page (column desk, 24 Oct 2026)
         if p.get('body'):  # longer text, e.g. 「## 経歴」 (column desk request, owner's OK, 24 Oct 2026)
             b += ('<div class="rb-h">プロフィール・経歴</div>' if is_drv else '') + '<div class="rbp-body" style="margin-top:22px">' + ''.join(
-                (f'<h2 class="rbp-sh">{e(x[3:].strip())}</h2>' if x.startswith('## ') else f'<p>{body_links(x, pu)}</p>') for x in p['body']) + '</div>'
+                (f'<h2 class="rbp-sh">{e(x[3:].strip())}</h2>' if x.startswith('## ') else f'<p>{body_links(x, pu)}</p>')
+                + (f'<!--mid:{tid}-->' if i == next((j for j, y in enumerate(p['body']) if not y.startswith('## ')), -1) else '')
+                for i, x in enumerate(p['body'])) + '</div>'
         # 次に読む: search visitors read one page and leave (sessions, 4-5 Dec 2026). At the end of the profile, offer
         # this person's STORY / newest pieces, else their team, driver or teammates (filled by add_term_reads)
         nx = []
@@ -3273,6 +3295,22 @@ def add_term_reads(n=5):
                 nxt = ([r for r in own if r[0] == 'STORY'][:1] + [r for r in own if r[0] != 'STORY'][:2] + NEXT_EXTRA.get(d, []))[:4]
             h = h.replace(nk, ('<div class="rb-h">次に読む</div><ul class="rb-ex rb-reads">' + ''.join(
                 f'<li><a href="{e(u)}" data-track="click/person-next/{e(d)}"><small>{e(lb)}</small>{e(t)}</a></li>' for lb, u, t in nxt) + '</ul>') if nxt else '')
+        mk2 = f'<!--mid:{d}-->'
+        if mk2 in h:  # one card inside the profile, after its first paragraph (owner's choice, 10 Dec 2026)
+            pid = d[len('person-'):]
+            mine = lambda r: any(x in r[1] for x in (pid, pid.split('-')[-1] + '-'))
+            above = h.split(mk2, 1)[0]
+            own = [r for r in sorted([r for r in allr if tier(r) >= 1], key=lambda r: (-mine(r), r[0] != 'STORY', -tier(r)))
+                   if f'href="{r[1]}"' not in above]
+            if own:
+                lb, u, t = own[0]
+                card = (f'<a class="hubbox rb-mid" href="{e(u)}" data-track="click/person-mid/{e(d)}"><small>{e(lb)} · この人が出てくる話</small>'
+                        f'<b>{e(t)}</b><span>続けて読む →</span></a>')
+            else:
+                ex = [x for x in NEXT_EXTRA.get(d, []) if f'href="{x[1]}"' not in above][:1]
+                card = ''.join(f'<a class="hubbox rb-mid" href="{e(u)}" data-track="click/person-mid/{e(d)}"><small>{e(lb)}</small>'
+                               f'<b>{e(t)}</b><span>続けて読む →</span></a>' for lb, u, t in ex)
+            h = h.replace(mk2, card)
         pk = f'<!--peers:{d}-->'
         if pk in h:
             co = {}
