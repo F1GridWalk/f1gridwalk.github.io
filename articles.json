@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T00:16:09+09:00",
+ "updatedAt": "2026-12-14T06:30:00+09:00",
  "topics": {
   "norris-investigation-mclaren-p3": {
    "title": "ノリスに5秒加算、マクラーレンはコンストラクターズ3位をレッドブルに明け渡す",
@@ -67,6 +67,98 @@
   }
  },
  "articles": [
+  {
+   "id": "en-therace-honda-2027-engine-trouble",
+   "kind": "tech",
+   "lang": "en",
+   "region": "英国",
+   "source": "The Race",
+   "cat": "テクニカル",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "honda-aston-2027-outlook",
+   "title": "ホンダの2027年用PUは早くも黒信号　内燃機関と電池の二重の課題を英The Raceが分析",
+   "orig": "Why Honda's 2027 F1 engine is already in trouble",
+   "summary": "英The Raceは、ホンダの2027年用エンジンが開幕から苦戦しかねないと分析した。アストンマーティンは2026年にコンストラクターズ10位、7点にとどまり、不振の主因は内燃機関側の出力不足だという。さらに終盤に電池の信頼性問題が再発し、ホンダは根本原因をまだ完全には把握していないと折原氏が認めた。折原氏は開幕戦について「現実的であるべきだ」と述べ、第8戦前後に大きな改良を投入する計画だ。出力配分が2027年に58対42へ変わるため、ホンダの遅れがさらに広がる恐れもあると指摘している。",
+   "url": "https://www.the-race.com/formula-1/why-hondas-2027-f1-engine-is-already-in-trouble/",
+   "published": "2026-12-13T10:39:00+00:00",
+   "new": "内燃機関の弱さと電池筐体の構造的な欠陥が課題との分析",
+   "before": "終盤の電池不具合再発と第8戦前後の改良計画が伝えられていた"
+  },
+  {
+   "id": "es-marca-honda-tokyo-engine-display",
+   "kind": "news",
+   "lang": "es",
+   "region": "スペイン",
+   "source": "Marca",
+   "cat": "チーム",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "honda-aston-2027-outlook",
+   "title": "ホンダ、東京で2026年型PUを展示　折原氏「非常に残念な結果」と謝罪　スペイン紙Marca",
+   "orig": "Honda muestra el motor que 'torturó' a Alonso: \"Fue muy decepcionante\"",
+   "summary": "スペイン紙Marcaは、ホンダが東京・六本木ヒルズアリーナで開いた「ホンダ・レーシング・セッション・フィナーレ」を伝えた。会場にはアストンマーティンAMR26と、エンジンの搭載位置が分かる模型が並んだ。折原伸太郎氏は今季の結果を「非常に残念だった」と述べ、期待に応えられなかったことを謝罪した。2027年へ向けては、簡単に頂点には届かないが開発を続け、できるだけ早く頂点に戻ると語った。例年のサンクスデーは今年は開かれず、HRCの渡辺康治社長は数日後に退任する。",
+   "url": "https://www.marca.com/motor/formula1/2026/12/13/honda-muestra-motor-torturo-alonso-decepcionante.html",
+   "published": "2026-12-13T19:09:00+01:00",
+   "new": "折原氏が東京のイベントで今季を「非常に残念」と謝罪した",
+   "before": "2027年に向け電池の信頼性改善に取り組む計画が伝えられていた"
+  },
+  {
+   "id": "es-as-hadjar-retire-quote",
+   "kind": "news",
+   "lang": "es",
+   "region": "スペイン",
+   "source": "AS",
+   "cat": "ドライバー",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "hadjar-abudhabi-slump",
+   "title": "ハジャー「来年勝てなければ引退」　アブダビ後の言葉をスペインASが振り返る",
+   "orig": "“Si no gano el año que viene, me retiro”",
+   "summary": "スペイン紙ASは、アブダビGP後にハジャーが語った「来年勝てなければ引退する」という言葉を取り上げた。初ポールを獲得しながら1周目のターン1でアントネッリとフェルスタッペンに抜かれ、決勝は8位に終わった。ミケス代表は、レース中盤にマシンの性能が落ちたと認めている。ハジャーは今季表彰台3回・130点で、フェルスタッペンとは211点差だった。それでもレッドブルでの20戦中16戦でトップ10に入り、カナダからブラジルまで13戦連続で入賞した点が、チーム内では評価されているという。",
+   "url": "https://as.com/motor/formula_1/si-no-gano-el-ano-que-viene-me-retiro-f202612-n/",
+   "published": "2026-12-08T19:26:00+01:00",
+   "new": "ハジャーが「来年勝てなければ引退」と語っていた",
+   "before": "8位に終わり、不調の理由は説明できないと話していた"
+  },
+  {
+   "id": "es-marca-verstappen-russell-antonelli-jab",
+   "kind": "news",
+   "lang": "es",
+   "region": "スペイン",
+   "source": "Marca",
+   "cat": "ドライバー",
+   "teams": [
+    "redbull",
+    "mercedes"
+   ],
+   "topic": "verstappen-russell-2027",
+   "title": "フェルスタッペン、ラッセルに再び皮肉　「アントネッリの唯一のライバルは僚友だった」",
+   "orig": "El ataque definitivo de Verstappen: \"El único rival de Antonelli era su compañero... y no fue nada de eso\"",
+   "summary": "スペイン紙Marcaは、フェルスタッペンがインタビューでラッセルを再び牽制したと伝えた。アントネッリの成績は「信じられない」と認めつつ、唯一のライバルは僚友だったが、それは違ったという趣旨で、ラッセルを名指しせずに突き放した。2人の確執は2024年から続き、ラスベガスGPではラッセルが「誰かが彼を止めなければ」と語り、優勝したフェルスタッペンが「僕の水準よりずっと下」と返した。一方でアントネッリへの評価は2025年から高いままだ。Marcaは2027年も、両者の対立が続くとみている。",
+   "url": "https://www.marca.com/motor/formula1/2026/12/12/ataque-definitivo-verstappen-unico-rival-antonelli-companero.html",
+   "published": "2026-12-12T07:49:00+01:00"
+  },
+  {
+   "id": "es-marca-alonso-2027-dakar-plan",
+   "kind": "news",
+   "lang": "es",
+   "region": "スペイン",
+   "source": "Marca",
+   "cat": "ドライバー",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "alonso-dakar-2027",
+   "title": "アロンソの2027年計画　年末まで業務をこなし、1月のダカールとF1の両立へ",
+   "orig": "El plan 2027 de Fernando Alonso",
+   "summary": "スペイン紙Marcaは、アロンソが2027年にダカール・ラリーとF1の両立に挑む計画を伝えた。アロンソは2026年を「人生で最も厳しい一年」と振り返り、獲得はわずか7点だった。年内はマーケティング行事やシミュレーター作業があり、クリスマスイブまで休まないと話している。ダカールはテスト走行ができないため、過去の映像を見て砂漠に向けた気持ちを作るという。F1については「一歩ずつ進む」と述べ、変わるべき点は変わるとして2027年に楽観的な見方を示した。",
+   "url": "https://www.marca.com/motor/formula1/2026/12/12/plan-2027-fernando-alonso.html",
+   "published": "2026-12-12T17:44:00+01:00"
+  },
   {
    "id": "ja-voice-antonelli-verstappen-2027-dec14",
    "kind": "voice",
@@ -1743,95 +1835,6 @@
    "orig": "McLaren is advancing its 2030 Mercedes F1 engine talks",
    "url": "https://www.the-race.com/formula-1/mclaren-is-advancing-its-2030-mercedes-f1-engine-talks/",
    "published": "2026-12-10T12:00:00+00:00"
-  },
-  {
-   "id": "it-motorionline-piastri-webber-split",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "ドライバー",
-   "topic": "piastri-webber-split",
-   "teams": [
-    "mclaren"
-   ],
-   "circuit": "yasmarina",
-   "title": "ピアストリ、ウェバーとの別れ後に表情明るく　終盤3戦連続表彰台、アブダビ2位",
-   "summary": "伊Motorionlineは、ピアストリがラスベガス、カタール、アブダビと最終盤に3戦連続で表彰台に立ったと伝えた。記事は、マネージャーだったマーク・ウェバーと関係が冷え、ここ15か月は「家庭内別居」のような状態だったと説明している。ウェバーは2025年のタイトル争いでマクラーレンの扱いを批判していた。アブダビではフェルスタッペンに次ぐ2位で、1ストップを選んだが最初のスティントが長すぎたと本人が振り返った。元ドライバーのハーバートは、代理人の交代が気力を取り戻す助けになり得ると語り、ピアストリは運転中も落ち着いて見えるとした。",
-   "orig": "Formula 1 | Piastri ritrova il sorriso dopo la separazione con Mark Webber",
-   "url": "https://f1grandprix.motorionline.com/piastri-secondo-abu-dhabi-tre-podi-finale-webber-herbert/",
-   "published": "2026-12-10T12:00:00+01:00"
-  },
-  {
-   "id": "it-motorionline-bensulayem-cadillac-gm-majority",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "ビジネス",
-   "topic": "cadillac-ownership-sale",
-   "teams": [
-    "cadillac"
-   ],
-   "title": "FIA会長、キャデラックF1はGMが過半数を握るべきと発言　出資者の転売を批判",
-   "summary": "伊Motorionlineは、FIAのベン・スライエム会長がキャデラックF1の運営をGMが全面的に担うよう、GMと直接協議していると語ったと伝えた。会長は英スカイスポーツF1に対し、買収後すぐ転売する投資家を批判したザク・ブラウンは「まったく正しい」と述べ、GMのルース社長とも直接話したという。報道では現在の出資比率はTWGグローバルが約67%、GMが30%、CEOのタウリスが3%とされる。会長は12チーム目にも触れ、BYDのステラ・リー氏がアブダビに来ていたことを明かした。",
-   "orig": "Formula 1 | Ben Sulayem sul caso Cadillac: \"General Motors intervenga subito!\"",
-   "url": "https://f1grandprix.motorionline.com/f1-cadillac-ben-sulayem-fia-general-motors-maggioranza/",
-   "published": "2026-12-10T12:00:00+01:00",
-   "new": "FIA会長がGMのルース社長と直接話し、GMによる運営を後押ししたことが分かった。"
-  },
-  {
-   "id": "it-motorionline-antonelli-growth-year-two",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "ドライバー",
-   "teams": [
-    "mercedes"
-   ],
-   "topic": "antonelli-growth-2026",
-   "title": "アントネッリ、タイトルの年を語る　「今年は精神面で大きな変化があった」",
-   "summary": "伊Motorionlineは、アブダビGP決勝後の会見でのアントネッリの発言を伝えた。メルセデスの同選手は、F1で1シーズンを経験すると週末の進め方が自然に分かってくると語った。2025年は心構えを誤ることがあり、重要度の低いことに気を取られる場面もあったが、今年はその点で大きく変わったという。来季に向けては自信が増したとし、2026年を分析して改善点を探すと述べた。同選手は2年目で、チームメイトのラッセルを抑えて10勝を挙げ王者となり、イタリア人王者は1953年のアスカリ以来73年ぶりだった。",
-   "orig": "F1 | Mercedes, Antonelli racconta la sua crescita: “Quest'anno c'è stato un grande cambiamento”",
-   "url": "https://f1grandprix.motorionline.com/f1-mercedes-antonelli-racconta-la-sua-crescita-questanno-ce-stato-un-grande-cambiamento/",
-   "published": "2026-12-10T12:00:00+01:00"
-  },
-  {
-   "id": "nl-f1maximaal-coulthard-wolff-verstappen",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "F1Maximaal",
-   "cat": "分析",
-   "teams": [
-    "mercedes",
-    "redbull"
-   ],
-   "topic": "coulthard-wolff-verstappen",
-   "title": "クルサード、ウォルフとフェルスタッペンの「すれ違い」を語る　アントネッリ獲得への道",
-   "summary": "蘭F1Maximaalは、元F1ドライバーのクルサードとナオミ・シフの発言を取り上げた。クルサードは、フェルスタッペンが望んだ時期にメルセデスが専用のシートを用意できず、トロ・ロッソにはそれができたと述べ、「あとは歴史の通り」と語った。ウォルフはその後ハミルトンとの関係を続け、ハミルトンのフェラーリ移籍が結果的にアントネッリ起用への道を開いたという見方だ。シフはアントネッリを「原石」と呼び、トラックリミットの問題を挙げて若き日のフェルスタッペンと同様に粗さを磨く段階だと述べた。なおフェルスタッペンはGT3でメルセデスに乗った経験があるとも触れている。",
-   "orig": "Coulthard ziet bijzondere wending rond Verstappen en Wolff: 'De rest is geschiedenis'",
-   "url": "https://www.f1maximaal.nl/formule-1/coulthard-ziet-bijzondere-wending-rond-verstappen-en-wolff-de-rest-is-geschiedenis",
-   "published": "2026-12-10T09:30:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-mclaren-review-hearing-friday",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "チーム",
-   "teams": [
-    "mclaren"
-   ],
-   "topic": "norris-investigation-mclaren-p3",
-   "title": "マクラーレンの再審査請求、FIAが金曜に審理　ノリスの5秒加算の行方",
-   "summary": "独Motorsport-Total.comは、マクラーレンがアブダビGPでのノリスへの5秒加算について、FIAに「再審査の権利」を行使して請求したと伝えた。審理は11日（金）の中欧時間11時にオンラインで開かれ、まず請求自体が受理されるかを判断し、認められれば裁定そのものを見直す。認められるには、当時チームもスチュワードも入手できなかった新しく重要な証拠が必要で、ハードルは高い。ノリスは降格でラッセルの後ろとなり、マクラーレンはコンストラクターズ3位から4位に落ちた。賞金の差は約1000万ドルと見積もられている。",
-   "orig": "\"Right of Review\": FIA verhandelt bereits am Freitag über McLaren-Antrag",
-   "url": "https://www.motorsport-total.com/formel-1/news/right-of-review-fia-verhandelt-bereits-am-freitag-ueber-mclaren-antrag-26121001",
-   "published": "2026-12-10T09:00:00+01:00",
-   "new": "再審査の審理が11日（金）の中欧時間11時にオンラインで開かれる。"
   }
  ]
 }
