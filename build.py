@@ -1805,7 +1805,7 @@ RBP_CSS = '''
 .rbp-al{font-size:13.5px;color:var(--muted);margin:0 0 14px}
 .rbp-short{font-size:18px;line-height:1.85;font-weight:700;margin:0 0 18px;padding:14px 16px;border-left:4px solid var(--clay);background:var(--surface);border-radius:0 12px 12px 0}
 .rbp-body p{font-size:16px;line-height:2;margin:0 0 14px}
-.rb-early{margin:4px 0 20px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}.rb-early>small{display:block;font-size:11.5px;font-weight:800;color:var(--clay);margin:0 0 4px}.rb-early-n{display:block;font-size:14.5px;line-height:1.6;font-weight:700;color:var(--ink);text-decoration:none;margin:0 0 8px}.rb-early-n em{display:block;font-style:normal;font-size:11.5px;font-weight:700;color:var(--muted)}.rbp-body .rb-mid{margin:6px 0 18px}
+.rb-early{margin:4px 0 20px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}.rb-early>small{display:block;font-size:11.5px;font-weight:800;color:var(--clay);margin:0 0 4px}.rb-early-n{display:block;font-size:14.5px;line-height:1.6;font-weight:700;color:var(--ink);text-decoration:none;margin:0 0 8px}.rb-early-n em{display:block;font-style:normal;font-size:11.5px;font-weight:700;color:var(--muted)}.rbp-body .rb-mid{margin:6px 0 18px}.rb-honda{margin:10px 0 4px}
 .rbp .rb-h{font-size:12.5px;margin:22px 0 6px}
 .rbp-body h2.rbp-sh{font-size:17px;font-weight:800;line-height:1.5;margin:26px 0 8px;padding-left:10px;border-left:3px solid var(--clay)}
 .rbp-body h2.rbp-sh:first-child{margin-top:6px}
@@ -2043,6 +2043,12 @@ def build_rules():
                      f'<span class="rb-s">{e(p["short"])}</span></a>')
         # the person's page as a fan's way in (owner's OK, 22 Oct 2026): reading first, then team, news, people around them
         b = f'<div class="rb-h" style="margin-top:0">肩書き</div><span class="rb-rule">{e(p["role"])}（{e(p["org"])}）</span>'
+        if p['id'] in HONDA_PU_PEOPLE and os.path.exists(os.path.join(ROOT, 'storyline', 'aston-honda-2026', 'index.html')):
+            # Honda people were the top entry pages for days but few went on (GoatCounter, 10-13 Dec 2026); the year
+            # in one place, right under the title (owner's choice, 14 Dec 2026)
+            b += (f'<a class="hubbox rb-honda" href="/storyline/aston-honda-2026/" data-track="click/person-honda/{e(p["id"])}">'
+                  f'<small>ホンダの1年 · STORYLINE</small><b>アストンマーティン・ホンダの苦戦</b>'
+                  f'<span>2026年の報道を、最初から順に読む →</span></a>')
         tk = next((k for k, t in TEAMS_ALL.items() if t.get('name') and t['name'] in p.get('org', '')), None)
         if tk and os.path.exists(os.path.join(ROOT, 'teams', tk, 'index.html')):
             b += f'<p class="rb-team"><a href="/teams/{e(tk)}/" data-track="click/person/{e(p["id"])}/team">{e(TEAMS_ALL[tk]["name"])}の記事を、まとめて読む →</a></p>'
@@ -2726,6 +2732,7 @@ def story_filters(hs):
 
 # Japanese young drivers, top of the ladder first. A STORY about one of them (or about Tsunoda) ends with the
 # others, so a reader who came for one young driver can go on to the next (owner's OK to try, 3 Dec 2026).
+HONDA_PU_PEOPLE = {'koji-watanabe', 'shintaro-orihara', 'tetsushi-kakuda', 'keiichi-yasuda', 'yoichiro-fukao', 'yasuaki-asaki', 'toyoharu-tanabe', 'toshihiro-mibe'}
 JP_YOUNG = [('ritomo-miyata', 'F2'), ('hiyu-yamakoshi', 'F3'), ('taito-kato', 'F3'), ('jin-nakamura', 'F3'),
             ('kanato-le', 'F3'), ('kean-nakamura-berta', 'FRヨーロッパ'), ('yuki-sano', 'FRヨーロッパ'),
             ('kota-tsuchihashi', 'フランスF4'), ('ayumu-iwasa', 'スーパーフォーミュラ'), ('kakunoshin-ohta', 'スーパーフォーミュラ'), ('yuto-nomura', 'スーパーフォーミュラ'),
