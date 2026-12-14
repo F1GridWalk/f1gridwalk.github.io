@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T00:50:00+09:00",
+ "updatedAt": "2026-12-15T06:20:00+09:00",
  "topics": {
   "norris-investigation-mclaren-p3": {
    "title": "ノリスに5秒加算、マクラーレンはコンストラクターズ3位をレッドブルに明け渡す",
@@ -79,6 +79,80 @@
   }
  },
  "articles": [
+  {
+   "id": "de-motorsporttotal-vasseur-successor-motogp",
+   "kind": "rumor",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "うわさ",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-vasseur-successor",
+   "title": "ヴァスール後任はMotoGPから来るか　アプリリアのリヴォラら5人を独誌が検討",
+   "orig": "Ferrari: Kommt der Nachfolger von Frederic Vasseur aus der MotoGP?",
+   "summary": "独モータースポーツ・トータルは、ヴァスール辞任を受けたフェラーリの後任候補を5人挙げた。ホーナーはタイムズ紙に「夢」と語ったが誤解だったとも述べており、実現は難しいとの見方だ。アプリリアでMotoGPのCEOを務めるリヴォラは55歳で、率いるアプリリアは今季MotoGPのコンストラクターズ王者となり、2009年からフェラーリに約10年在籍した。ほかにダンブロジオ、コレッタ、マクラーレンのステラが挙がる。フェラーリは社内外から選ぶと発表しただけで、人選は報道ベースの推測にとどまる。",
+   "url": "https://www.motorsport-total.com/formel-1/news/ferrari-kommt-der-nachfolger-von-frederic-vasseur-aus-der-motogp-26121410",
+   "published": "2026-12-14T18:43:00+01:00"
+  },
+  {
+   "id": "de-motorsporttotal-vasseur-knew-abudhabi",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "cat": "チーム",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "vasseur-resignation",
+   "title": "アブダビでは「当然」続投と語っていたヴァスール　Sky司会者は返答のためらいを指摘",
+   "orig": "Wusste Frederic Vasseur bereits in Abu Dhabi von seinem Ferrari-Abschied?",
+   "summary": "独モータースポーツ・トータルは、ヴァスールが最終戦アブダビの時点で辞任を知っていたのかを取り上げた。Skyのインタビューで来季も代表を務めるかと問われ、ヴァスールは「もちろん」と答えている。ただ司会のハルデナケ氏はポッドキャストで、本人がすぐには答えず広報担当を見たと振り返った。同氏は「止められない何かが動き出しているように見えた」と述べている。記事は今季のハミルトンとルクレールの衝突も背景に挙げるが、フェラーリは辞任の詳しい経緯を明らかにしていない。",
+   "url": "https://www.motorsport-total.com/formel-1/news/wusste-frederic-vasseur-bereits-in-abu-dhabi-von-seinem-ferrari-abschied-26121406",
+   "published": "2026-12-14T12:00:00+01:00",
+   "new": "辞任の1週間前、本人はSkyで来季も続投すると語っていた。",
+   "before": "辞任は「個人的な理由」としか説明されていなかった。"
+  },
+  {
+   "id": "pt-observador-vasseur-internal-war",
+   "kind": "news",
+   "lang": "pt",
+   "region": "ポルトガル",
+   "source": "Observador",
+   "cat": "分析",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "vasseur-resignation",
+   "title": "9月は信任、11月は混乱、12月に退任　ヴァスールはフェラーリ内紛の犠牲者と葡紙",
+   "orig": "Reforçado em setembro, caos em novembro, de saída em dezembro: como Frédéric Vasseur foi a vítima da guerra interna da Ferrari",
+   "summary": "ポルトガルのオブセルヴァドールは、ヴァスールの辞任に至る経緯を時系列で振り返った。9月にはフェラーリ広報が「ヴァスールとチームへの信頼は変わらない」と表明し、契約は2027年末までだった。その後モンツァやメキシコ、ラスベガスでハミルトンとルクレールの接触が続き、カタールでは順位入れ替えを行わなかった。同紙は、ヴァスールが数時間前に社員へ伝えたと報じている。後任にはコレッタ、ステラ、リヴォラらの名が挙がるが、いずれも未確認だ。",
+   "url": "https://observador.pt/2026/12/14/reforcado-em-setembro-caos-em-novembro-de-saida-em-dezembro-como-frederic-vasseur-foi-a-vitima-da-guerra-interna-da-ferrari",
+   "published": "2026-12-14T19:08:00+00:00",
+   "new": "9月の公の信任から辞任までの経緯が時系列で整理された。",
+   "before": "辞任は個人的な理由と発表されていた。"
+  },
+  {
+   "id": "fr-blogmoteur-vasseur-horner-succession",
+   "kind": "rumor",
+   "lang": "fr",
+   "region": "フランス",
+   "source": "Blog-Moteur",
+   "cat": "うわさ",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-vasseur-successor",
+   "title": "ヴァスール後任の最有力はホーナーか　仏誌「出資者としてなら」との条件に言及",
+   "orig": "Vasseur quitte Ferrari : pourquoi il démissionne et Christian Horner peut-il lui succéder ?",
+   "summary": "仏ブログ・モトゥールは、ヴァスールの辞任とホーナーが後任になり得るかを検証した。フェラーリは辞任を受理し、ヴィーニャCEOが暫定で指揮を執り、2027年に向けた準備を統括する。ホーナーは2025年7月にレッドブルを離れ、株主としてなら加わるという趣旨をほのめかしたと同誌は書く。英メディアはフェラーリが接触したと伝えたが、チームは確認していない。同誌はコレッタの名も挙げ、代表とグループ経営で権限を分け合う体制が障害になり得ると指摘している。",
+   "url": "https://www.blog-moteur.com/60971/vasseur-quitte-ferrari-demission-horner.html",
+   "published": "2026-12-14T12:00:00+01:00",
+   "new": "ホーナーが出資者としてなら加わる意向とされ、権限分担が壁になり得るとの指摘。",
+   "before": "後任候補は複数名が挙がる段階だった。"
+  },
   {
    "id": "it-corrieredellosport-vasseur-resigns",
    "kind": "news",
@@ -1829,77 +1903,6 @@
    "orig": "A key under-the-radar F1 2028 change explained",
    "url": "https://www.the-race.com/formula-1/a-key-under-the-radar-f1-2028-change-explained/",
    "published": "2026-12-11T12:00:00+00:00"
-  },
-  {
-   "id": "nl-f1maximaal-hamilton-title-engine",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "F1Maximaal",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "hamilton-ferrari-engine-title",
-   "title": "ハミルトン「エンジンが違えば今年タイトルを取れた」　メルセデスとの差は約40馬力",
-   "summary": "オランダのF1Maximaal.nlは、ハミルトンがMotorsport.comのインタビューで語った内容を伝えた。ハミルトンは、フェラーリのSF-26はシャシーが強くエンジンも信頼性は高いが、ライバルに及ばず、シーズンを通じて直線の速さが足りなかったと述べた。メルセデスのエンジンとは約40馬力の差があるとみており、モンツァ、バクー、ラスベガスのような高速コースで特に響いたという。メルセデスはコンストラクターズでフェラーリに191点差をつけて優勝した。ハミルトンはドライバーズ5位で、2年目は1年目より良かったとし、2027年は自分の力をさらに上げると話した。",
-   "orig": "Hamilton legt vinger op zere plek: 'Dan hadden we dit jaar de titel gewonnen'",
-   "url": "https://www.f1maximaal.nl/formule-1/hamilton-legt-vinger-op-zere-plek-dan-hadden-we-dit-jaar-de-titel-gewonnen",
-   "published": "2026-12-11T12:50:00+01:00",
-   "new": "ハミルトンがメルセデスとの差を約40馬力と見積もった。",
-   "before": "ハミルトンはエンジン差がタイトルを逃した要因だと語っていた。"
-  },
-  {
-   "id": "de-motorsporttotal-verstappen-threat-retire-abudhabi",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "決勝",
-   "circuit": "yasmarina",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "abudhabi-race-verstappen-win",
-   "title": "フェルスタッペン、アブダビで「車が壊れそうだ」と無線で訴え　リタイア示唆も逆転優勝",
-   "summary": "独Motorsport-Total.comは、アブダビGP決勝でのフェルスタッペンの無線を時系列でまとめた。4番手から2位に上がったが、10周目に右前タイヤの摩耗を訴え、29周目には車が壊れそうだと言い、続ければマシンを止めるかもしれないと伝えた。担当のランビアーゼは、口調から苛立ちで差し迫った故障ではなく、安全上のリタイアは不要と判断したという。34周目にピットへ入り新品ソフトで残り24周を走ると、ラッセルやノリス、ピアストリを抜いて1.672秒差で通算76勝目を挙げた。メキース代表はステアリングの不具合は中間タイヤのせいではないとしつつ、追い上げは本人の力と評価した。",
-   "orig": "Max Verstappen drohte in Abu Dhabi mit Aufgabe: \"Auto fällt auseinander\"",
-   "url": "https://www.motorsport-total.com/formel-1/news/max-verstappen-drohte-in-abu-dhabi-mit-aufgabe-auto-faellt-auseinander-26121102",
-   "published": "2026-12-11T12:00:00+01:00"
-  },
-  {
-   "id": "it-motorionline-hamilton-power-unit-title",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Motorionline",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "hamilton-ferrari-engine-title",
-   "title": "ハミルトン「別のパワーユニットなら王者になれた」　フェラーリの2年目を総括",
-   "summary": "伊Motorionlineは、英PlanetF1が伝えたハミルトンの発言を紹介した。ハミルトンはフェラーリの2年目は1年目よりずっと良かったとし、エンジニアとの関係が良好でマシンの基本特性を高い水準に引き上げられたと語った。パワーユニットは信頼性も品質も高いがライバルには及ばず、同じ性能の動力源があれば今年タイトルを取れたと考えている。ピット作業の改善にも触れ、来季はガレージでも変化が見えるはずだと述べた。フェラーリは2026年に2勝にとどまり、ハミルトンは283点でドライバーズ5位、ルクレールを21点上回った。",
-   "orig": "F1 | Ferrari, Hamilton: \"Con una power unit differente avremmo vinto il Mondiale\"",
-   "url": "https://f1grandprix.motorionline.com/f1-ferrari-hamilton-con-una-power-unit-differente-avremmo-vinto-il-mondiale/",
-   "published": "2026-12-11T12:00:00+01:00"
-  },
-  {
-   "id": "de-motorsporttotal-marko-v8-right",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ビジネス",
-   "teams": [
-    "redbull"
-   ],
-   "topic": "marko-v8-support",
-   "title": "マルコ氏「8気筒が正しい」　2030年V8復活を支持、2026年規則の見直しは認めた形",
-   "summary": "独Motorsport-Total.comは、元レッドブル顧問のマルコ氏がORFに語った内容を伝えた。マルコ氏は2030年からのV8復帰を歓迎し「8気筒が正しい」と述べ、電気ブーストが強すぎたり予測しにくかったりしてはならないと注文した。2027年の調整は2026年のエンジン規則が完全には正しくなかった証だとし、アウディやホンダを呼ぶための規則に複雑さの計算違いがあったと指摘した。ファンとドライバーは加速で力が出てブレーキで押されないエンジンを望み、回生には関心が薄いとも述べた。現在は内燃機関が約53%、電気が約47%で、2027年に58対42、2028年に60対40へ移る。",
-   "orig": "Helmut Marko: \"Ich glaube, der Achtzylinder ist das Richtige\"",
-   "url": "https://www.motorsport-total.com/formel-1/news/helmut-marko-ich-glaube-der-achtzylinder-ist-das-richtige-26121107",
-   "published": "2026-12-11T12:00:00+01:00"
   }
  ]
 }
