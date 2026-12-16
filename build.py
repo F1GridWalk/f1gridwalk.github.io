@@ -2043,7 +2043,14 @@ def build_rules():
                      f'<span class="rb-s">{e(p["short"])}</span></a>')
         # the person's page as a fan's way in (owner's OK, 22 Oct 2026): reading first, then team, news, people around them
         b = f'<div class="rb-h" style="margin-top:0">肩書き</div><span class="rb-rule">{e(p["role"])}（{e(p["org"])}）</span>'
-        if p['id'] in HONDA_PU_PEOPLE and os.path.exists(os.path.join(ROOT, 'storyline', 'aston-honda-2026', 'index.html')):
+        if p['id'] in HRC_HANDOVER:
+            # the HRC presidency change sent 140+ readers a day to these two pages (Yahoo/Bing, 16 Dec 2026) and they
+            # asked about the people, not the season: the outgoing president's own words and his successor
+            for lb, u, t, sub in HRC_HANDOVER[p['id']]:
+                if os.path.exists(os.path.join(ROOT, u.strip('/'), 'index.html')):
+                    b += (f'<a class="hubbox rb-honda" href="{u}" data-track="click/person-hrc/{e(p["id"])}/{e(u.strip("/").split("/")[-1])}">'
+                          f'<small>{e(lb)}</small><b>{e(t)}</b><span>{e(sub)}</span></a>')
+        elif p['id'] in HONDA_PU_PEOPLE and os.path.exists(os.path.join(ROOT, 'storyline', 'aston-honda-2026', 'index.html')):
             # Honda people were the top entry pages for days but few went on (GoatCounter, 10-13 Dec 2026); the year
             # in one place, right under the title (owner's choice, 14 Dec 2026)
             b += (f'<a class="hubbox rb-honda" href="/storyline/aston-honda-2026/" data-track="click/person-honda/{e(p["id"])}">'
@@ -2732,6 +2739,12 @@ def story_filters(hs):
 
 # Japanese young drivers, top of the ladder first. A STORY about one of them (or about Tsunoda) ends with the
 # others, so a reader who came for one young driver can go on to the next (owner's OK to try, 3 Dec 2026).
+HRC_HANDOVER = {
+    'koji-watanabe': [('STORY · 渡辺社長の言葉', '/topics/watanabe-it-weighed-heavily-on-my-heart/', '「この時に退くのは、心に重くのしかかった」', '退任を決めたときの思いを読む →'),
+                      ('次の HRC 社長', '/deep/rules/person-keiichi-yasuda/', '安田啓一', '2027年1月1日付で社長に。どんな人か →')],
+    'keiichi-yasuda': [('前の HRC 社長', '/deep/rules/person-koji-watanabe/', '渡辺康治', '2027年1月1日付で退任。どんな人だったか →'),
+                       ('STORY · 渡辺社長の言葉', '/topics/watanabe-it-weighed-heavily-on-my-heart/', '「この時に退くのは、心に重くのしかかった」', '退任を決めたときの思いを読む →')],
+}
 HONDA_PU_PEOPLE = {'koji-watanabe', 'shintaro-orihara', 'tetsushi-kakuda', 'keiichi-yasuda', 'yoichiro-fukao', 'yasuaki-asaki', 'toyoharu-tanabe', 'toshihiro-mibe'}
 JP_YOUNG = [('ritomo-miyata', 'F2'), ('hiyu-yamakoshi', 'F3'), ('taito-kato', 'F3'), ('jin-nakamura', 'F3'),
             ('kanato-le', 'F3'), ('kean-nakamura-berta', 'FRヨーロッパ'), ('yuki-sano', 'FRヨーロッパ'),
