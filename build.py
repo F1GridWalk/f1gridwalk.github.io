@@ -3513,11 +3513,25 @@ def page_entities(text, teams):
             ents.add('team:' + k)
         if t.get('pu') and t['pu'] in text:
             ents.add('pu:' + t['pu'])
+    found = {}
     for pp in PEOPLE:
         short = [a for a in [pp['name']] + (pp.get('aliases') or []) if len(a) >= 3 and not re.fullmatch(r'[A-Za-z ]+', a)]
-        if any(a in text for a in short):
-            ents.add('person:' + pp['id'])
+        hit = [a for a in short if a in text]
+        if hit:
+            found[pp['id']] = hit
+    # a name that only appears inside another person's longer name is not that person (サッシャ in サッシャ・フェネストラズ,
+    # reported by the column desk, 16 Dec 2026)
+    longer = [a for v in found.values() for a in v]
+    for pid, hit in found.items():
+        if any(a in _strip_longer(text, [b for b in longer if a in b and b != a and b not in hit]) for a in hit):
+            ents.add('person:' + pid)
     return ents
+
+
+def _strip_longer(text, longs):
+    for b in sorted(longs, key=len, reverse=True):
+        text = text.replace(b, '\0')
+    return text
 
 
 def add_related(n=3):
