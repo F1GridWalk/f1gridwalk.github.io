@@ -2082,7 +2082,7 @@ def build_rules():
         if is_drv:
             b += driver_fan_block(p)  # fan page for drivers: news first, then the profile (owner, 27 Oct 2026)
         pn_ = [] if is_drv else [a for a in person_news(p, ALLARTS, n=20) if a.get('kind', 'news') in ('news', 'tech')][:5]
-        b += rb_news_box(f'{p["name"]}の最新ニュース', pn_, f'person/{p["id"]}/news')  # moved up from the bottom (owner's OK, 17 Nov 2026)
+        b += rb_news_box(f'{p["name"]}の最新ニュース', pn_, f'person/{p["id"]}/news', cards=3)  # moved up from the bottom (owner's OK, 17 Nov 2026)
         if not is_drv:
             b += f'<!--story1:{tid}-->'  # this person's newest STORY right under the news (filled by add_term_reads, 29 Nov 2026)
         pu = {tid}  # never link the person's own name on their own page (column desk, 24 Oct 2026)
@@ -5165,24 +5165,53 @@ def rb_follow_box(names, ppl_id=None, track=''):
                   '.rb-fl b{display:block;font-size:15px;line-height:1.5;margin-top:2px}</style>')
 
 
-def rb_news_box(title, arts, track):
+NPC_CSS = ('.npcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px;margin:4px 0 18px}'
+           '.npc{display:block;padding:10px 12px;border:1px solid var(--line);border-left:4px solid var(--clay);border-radius:12px;background:var(--surface);color:var(--ink);text-decoration:none;min-width:0}'
+           '.npc small{display:block;font-size:11px;font-weight:800;color:var(--clay)}.npc b{display:block;font-size:16px;line-height:1.45}'
+           '.npc span{display:block;font-size:12.5px;line-height:1.55;color:var(--muted);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}'
+           '.npc em{display:block;font-style:normal;font-weight:800;font-size:13px;margin-top:4px}')
+
+
+def news_person_cards(kp, n=2):
+    """Readers come for people (8 in 10 enter on a person page, Dec 2026): on a news page, a card for the people
+    it is about, so the way to their page is right under the summary (owner's choice, 18 Dec 2026)."""
+    byid = {p['id']: p for p in PEOPLE}
+    out = []
+    for x in kp:
+        p = byid.get(x['id'][len('person-'):])
+        if not p:
+            continue
+        org_ = re.sub(r'（.*?）', '', p.get('org', '')).strip()
+        out.append(f'<a class="npc" href="{rb_url(x["id"])}" data-track="click/news/person-top/{e(p["id"])}"><small>この記事の人</small>'
+                   f'<b>{e(p["name"])}</b><span>{e(org_) + " · " if org_ else ""}{e(p.get("role", ""))}</span><em>どんな人？ →</em></a>')
+        if len(out) >= n:
+            break
+    return f'<style>{NPC_CSS}</style><div class="npcs">' + ''.join(out) + '</div>' if out else ''
+
+
+def rb_news_box(title, arts, track, cards=1):
     """「〜の最新ニュース」 near the top of term and non-driver person pages (owner's OK, 17 Nov 2026):
     the rulebook gets most of the readers, so the way from there to the news is made wide."""
     if not arts:
         return ''
-    def li(a, lead=False):
+    def li(a, lead=False, card=False):
         d = when(a).astimezone(JST)
         if lead:  # the newest one as a card with its first line, so a reader from search sees a reason to go on (owner's OK, 29 Nov 2026)
             sm = re.sub(r'\s+', ' ', a.get('summary', ''))
             sm = sm if len(sm) <= 70 else sm[:68] + '…'
             return (f'<li class="fan-lead"><a href="/news/{e(a["id"])}/" data-track="click/{track}/lead"><small>最新 · {e(a["source"])} · {d.month}/{d.day}</small>'
                     f'<b>{e(a["title"])}</b>' + (f'<span>{e(sm)}</span>' if sm else '') + '<em>記事を読む →</em></a></li>')
+        if card:  # the next ones as smaller cards on person pages, where readers do press the news (owner's choice, 18 Dec 2026)
+            return (f'<li class="fan-card"><a href="/news/{e(a["id"])}/" data-track="click/{track}/card"><small>{e(a["source"])} · {d.month}/{d.day}</small>'
+                    f'<b>{e(a["title"])}</b></a></li>')
         return (f'<li><a href="/news/{e(a["id"])}/" data-track="click/{track}">{e(a["title"])}</a>'
                 f'<small>{e(a["source"])} · {d.month}/{d.day}</small></li>')
     lead_css = ('.fan-list li.fan-lead{border:0;padding:0;margin:0 0 6px}.fan-lead a{display:block;padding:12px 14px;border:2px solid var(--ink);border-radius:14px;color:var(--ink);text-decoration:none}'
                 '.fan-lead small{display:block;font-size:11.5px;font-weight:800;color:var(--clay);margin:0 0 2px}.fan-lead b{display:block;font-size:16px;line-height:1.55}'
-                '.fan-lead span{display:block;font-size:13.5px;line-height:1.7;color:var(--muted);margin-top:4px}.fan-lead em{display:block;font-style:normal;font-weight:800;font-size:13.5px;margin-top:6px}')
-    return (f'<style>{FAN_CSS}{lead_css}</style><div class="rb-h">{e(title)}</div><ul class="fan-list">' + ''.join(li(a, i == 0) for i, a in enumerate(arts)) + '</ul>'
+                '.fan-lead span{display:block;font-size:13.5px;line-height:1.7;color:var(--muted);margin-top:4px}.fan-lead em{display:block;font-style:normal;font-weight:800;font-size:13.5px;margin-top:6px}'
+                '.fan-list li.fan-card{border:0;padding:0;margin:0 0 6px}.fan-card a{display:block;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);text-decoration:none}'
+                '.fan-card small{display:block;font-size:11.5px;color:var(--muted)}.fan-card b{display:block;font-size:15px;line-height:1.55}')
+    return (f'<style>{FAN_CSS}{lead_css}</style><div class="rb-h">{e(title)}</div><ul class="fan-list">' + ''.join(li(a, i == 0, 0 < i < cards) for i, a in enumerate(arts)) + '</ul>'
             f'<p class="fan-note"><a href="/#news" data-track="click/{track}/all">ニュースをもっと見る →</a></p>')
 
 
@@ -5353,6 +5382,8 @@ def main():
                         + '</aside>')
         nused = set()
         body.append(f'<p class="summary">{link_terms(e(a.get("summary", "")), nused)}</p>')
+        kt, kp = related_entries(a, allarts)
+        body.append(news_person_cards(kp))  # who this is about, right under the summary (owner's choice, 18 Dec 2026)
         if a.get('topic') in REACT and a['id'] not in DUP_OF:
             n_, r_ = react_line(a['topic'])
             body.append(f'<p class="ent-more"><a href="/reaction/{a["topic"]}/" data-track="click/news/reaction">この話題を各国はどう報じたか（{n_}媒体・{r_}つの国と地域）→</a></p>')
@@ -5389,7 +5420,6 @@ def main():
                         f'data-title="{e(a["source"] + " | " + a["title"])}">{e(a["source"])}で元の記事を読む\u00a0↗'
                         + (f' <small>（{e(lang)}）</small>' if a.get('lang') != 'ja' else '') + '</a>')
             body.append(f'<p class="credit">要約は F1 Grid Walk が独自にまとめたものです。記事の著作権は {e(a["source"])} に帰属します。</p>')
-        kt, kp = related_entries(a, allarts)
         if kt or kp:
             kw = '<aside class="kw" aria-label="この記事のキーワード"><p class="kw-h">この記事のキーワード<small>F1 Grid Walk ルールブックより</small></p>'
             kw += ''.join(f'<a class="kw-t" href="{rb_url(x["id"])}" data-track="click/kw/{e(x["id"])}"><b>{e(x["name"])}</b><small>{e(x["cat"])}</small><span>{e(x["short"])}</span></a>' for x in kt)
