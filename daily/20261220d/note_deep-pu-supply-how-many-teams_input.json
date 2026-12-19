@@ -1,0 +1,81 @@
+{
+ "slug": "deep-pu-supply-how-many-teams",
+ "type": "deep",
+ "title": "1つのPUメーカーは、何チームにパワーユニットを出せるのか　供給の義務の計算式と、2030年の上限案【DEEP GRID #80】",
+ "siteUrl": "https://f1gridwalk.github.io/deep/pu-supply-how-many-teams/",
+ "utmCampaign": "pu-supply-how-many-teams",
+ "noteTags": "#F1 #F1jp #F1のルール #パワーユニット #DEEPGRID",
+ "topLead": "表2つと、出典6件はサイトで",
+ "body": [
+  [
+   "p",
+   "2030年のV8に向けて、1つのメーカーが供給できるチームを2つまでに絞る案が報じられ、いま4チームにPUを出すメルセデスと、その客のマクラーレンの動きが注目されている。では、いまの規則は供給の数をどう決めているのか。FIAの総則の付則に置かれた「供給の義務」の計算式、2016年にこの義務が生まれたときの決定、2027年の供給の顔ぶれ、そして客から自前のPUへ移ろうとするキャデラックの工場から読む。"
+  ],
+  [
+   "h2",
+   "先に結論"
+  ],
+  [
+   "p",
+   "① いまの規則に「1社3チームまで」のような決まった数はない。FIAの総則（セクションA、第2版で確認）の付則A7は、供給先の数を式で決める。FIAが求めれば、メーカーは少なくともT（T＝(NTOT−A)/(B−C)、切り上げ）のチームに供給しなければならず、FIAが別に認めない限り、上限は「T+1」チームだ（1.2.2、1.2.3）。"
+  ],
+  [
+   "p",
+   "② 式のNTOTは11とされ（参加チームが12を超えたら見直すことがある）、Bは公認を受けたPUのメーカーの数、Cはそのうち新しいメーカーの数、Aは新しいメーカーと契約したチームの数だ。新しいメーカーは、この供給の義務を負わない。"
+  ],
+  [
+   "p",
+   "③ 供給が決まらないチームは、いちばん少ないチームにしか供給していないメーカーに割り当てられ、同じ数ならくじで決める。割り当ては前の年の8月1日までに正式にする。新しく客になるチームの条件は、ほかの客と「実質的に同じ」で、期間は1〜3シーズンだ（1.3.1、1.3.2）。"
+  ],
+  [
+   "p",
+   "④ 供給の義務は、2016年4月29日にFIAが発表した2017〜2020年のPUの合意で生まれた。チームが供給を受けられなくなったときに働く仕組みで、あわせて客が払う代金も2017年に1シーズン100万ユーロ、2018年からさらに300万ユーロ下げることになった（F1公式）。"
+  ],
+  [
+   "p",
+   "⑤ 2030年は、1社2チームまでとする案が報じられている。ただ、自分のチームを含めて2つなのか、客が2つなのかは報道で書き方が分かれる。12月10日に承認されたのは2030年のPUの枠組みで、詳しいPUの規則は2027年6月に世界モータースポーツ評議会に出される予定だ。"
+  ],
+  [
+   "h2",
+   "続きは F1 Grid Walk で"
+  ],
+  [
+   "p",
+   "ここから先の「2026年、5社が11チームに」「条文で読む「供給の義務」と、上限の式」「2016年、義務はなぜ生まれたのか」「2030年の「2チーム」案は、何が違うのか」「キャデラックは、客からワークスへ」は、サイトで読めます。データと記録には、条文や数字を表にまとめています。"
+  ],
+  [
+   "bold",
+   "DEEP GRID #80「1つのPUメーカーは、何チームにパワーユニットを出せるのか　供給の義務の計算式と、2030年の上限案」"
+  ],
+  [
+   "url",
+   "https://f1gridwalk.github.io/deep/pu-supply-how-many-teams/"
+  ]
+ ],
+ "extraSources": [
+  {
+   "source": "FIA",
+   "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_a_general_provisions_-_iss_02_-_2026-02-27.pdf"
+  },
+  {
+   "source": "Formula1.com",
+   "url": "https://www.formula1.com/content/fom-website/en/latest/headlines/2016/4/fia-confirms-revised-engine-regulations-for-2017.html"
+  },
+  {
+   "source": "The Race",
+   "url": "https://the-race.com/formula-1/fia-names-six-f1-engine-manufacturers-registered-for-2026-30/"
+  },
+  {
+   "source": "GPblog",
+   "url": "https://www.gpblog.com/nl/nieuws/v8-akkoord-zet-cadillac-aan-tot-grote-wijziging-in-f1-plannen"
+  },
+  {
+   "source": "GPblog",
+   "url": "https://www.gpblog.com/en/news/cadillacs-f1-engine-takes-shape-gm-celebrates-milestone-in-concord"
+  },
+  {
+   "source": "Autosport",
+   "url": "https://www.autosport.com/f1/news/when-cadillac-will-open-f1-engine-factory/10867020/"
+  }
+ ]
+}
