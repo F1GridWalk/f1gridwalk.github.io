@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T06:30:00+09:00",
+ "updatedAt": "2026-12-21T12:40:00+09:00",
  "topics": {
   "vasseur-resignation": {
    "title": "ヴァスールがフェラーリ代表を即時辞任　ヴィーニャCEOが暫定指揮",
@@ -44,9 +44,174 @@
   "mercedes-drivers-freedom": {
    "title": "ウォルフ代表「ドライバーは戦わせる」　チームオーダー最小限の方針",
    "summary": "メルセデスのウォルフ代表は、ドライバーに自由に戦わせる方針の理由を語った。カタールGPでは4周目に無線で自ら争いを止め、1-2体制を守ったと明かしている。絶え間ないチームオーダーで得たタイトルは評価に影が差すという考えで、どう勝ったかも重要だと主張した。一方で争いが行き過ぎる場面では介入が必要なことも認めている。"
+  },
+  "byd-f1-entry": {
+   "title": "BYD、F1参入へ　レーシングブルズ買収やウィリアムズ提携を検討か",
+   "summary": "中国の自動車大手BYDが、2030年前後のF1参入に向け、レーシングブルズの買収やウィリアムズとの提携を検討していると、ブラジルのエスタード紙の報道を引用して伊独日の媒体が伝えた。計画は王伝福CEOが統括し、リー副社長がFIAと協議していると報じられた。レッドブルは売却に前向きだが価値の上昇を待ちたい意向という。いずれも未確認の報道で、BYDやレッドブル、ウィリアムズからの公式発表はない。"
+  },
+  "verstappen-hart-engineer": {
+   "title": "ランビアーゼ後のレッドブル　ハートがフェルスタッペンの担当に",
+   "summary": "ランビアーゼがマクラーレンへ移り、レッドブルでは今季後半から起用されたトム・ハートがフェルスタッペンのレースエンジニアを務める。ハートは4戦で代役を経験し、ラスベガスで初勝利を担当した。フェルスタッペンは前任者の再現ではなく自分らしいやり方を求め、信頼を示している。ランビアーゼの業務は、ハートともう1人のトム・マカロー新レーシング責任者に分担される。"
+  },
+  "mclaren-mercedes-2030-supply": {
+   "title": "マクラーレン、2030年以降もメルセデス製エンジン　独自開発説をブラウンが否定",
+   "summary": "2030年のV8復活を前に、マクラーレンが独自エンジンを造るとの噂が出ていたが、ザク・ブラウンCEOは未来はメルセデスに全面的に賭けると述べて否定した。メルセデスが供給先を絞るとの見方もあるが、ブラウンは強い2チームが互いに競うことは双方の利益になると主張している。"
   }
  },
  "articles": [
+  {
+   "id": "de-motorsportmagazin-brown-mclaren-mercedes-engine",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Magazin",
+   "cat": "ビジネス",
+   "teams": [
+    "mclaren",
+    "mercedes"
+   ],
+   "topic": "mclaren-mercedes-2030-supply",
+   "title": "ブラウン「未来はメルセデスに全賭け」　マクラーレン独自エンジン説を否定",
+   "summary": "マクラーレンのザク・ブラウンCEOは、同チームが独自エンジンを造るとの噂を否定し、「未来についてはメルセデス・ベンツに全面的に賭ける」と語った。マクラーレンは通算206勝、コンストラクターズ10冠を誇るが、自前のエンジンを走らせたことはない。パドックではメルセデスが供給先を絞るとの見方もあり、2024〜25年にワークスより上位に入った唯一のカスタマーがマクラーレンだった点が挙げられている。ブラウンは強い2チームはメルセデスにも利益になると述べ、「もちろんお互いに倒したい」と話した。2030年のV8復活後も提携は続く見通しだ。",
+   "orig": "Eigener McLaren-Motor? Zak Brown räumt mit den Formel-1-Gerüchten um McLaren auf",
+   "url": "https://www.motorsport-magazin.com/formel1/news-301700-eigener-mclaren-motor-zak-brown-raeumt-mit-den-formel-1-geruechten-um-mclaren-auf/",
+   "published": "2026-12-20T12:00:00+01:00"
+  },
+  {
+   "id": "de-f1insider-ferrari-teamchef-rivola-favorit",
+   "kind": "rumor",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "F1-Insider.com",
+   "cat": "うわさ",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "ferrari-vasseur-successor",
+   "title": "ヴァスール後任、本命はリヴォラか　ピエロ・フェラーリが推すと伊メディア",
+   "summary": "F1-Insider.comは、ヴァスール辞任後のフェラーリ新代表人事で、アプリリア・レーシングを率いる55歳のマッシモ・リヴォラが最有力だと伝えた。伊モータースポーツ・ドットコムの報道として、創業者の息子ピエロ・フェラーリがエルカン会長に推したとされる。リヴォラは元フェラーリのスポーティングディレクターで、育成部門を率いてルクレールの台頭を支え、今年アプリリアはMotoGPで初の二冠を獲得した。ホーナーは求める権限の大きさが障害で可能性が薄れつつあるといい、ヴィーニャCEOは「大きな名前は要らない、必要なのはリーダーシップ」と述べた。いずれも未確認の報道で、決定は2027年開幕前の見通しだ。",
+   "orig": "Neuer Ferrari-Teamchef! Piero Ferrari soll einen Favoriten haben",
+   "url": "https://f1-insider.com/formel-1-ferrari-neuer-teamchef-favorit-84848/",
+   "published": "2026-12-17T15:51:00+01:00"
+  },
+  {
+   "id": "de-f1insider-stroll-two-negative-records-2026",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "F1-Insider.com",
+   "cat": "ドライバー",
+   "teams": [
+    "astonmartin"
+   ],
+   "topic": "stroll-2026-records",
+   "title": "ストロール、2026年に不名誉記録　完走扱い外れは1シーズン最多の15回",
+   "summary": "F1-Insider.comによると、アストンマーティンのランス・ストロールが2026年に二つの不名誉な記録を作った。一つは予選Q1敗退が通算109回に達し、100回を超えた初のドライバーになったこと、もう一つは規定周回の90%に届かず完走扱いにならなかったレースが15回と、1シーズンの歴代最多になったことだ。従来の記録は14回で、デ・チェザリスやバリチェロらが持っていた。15回のうち13回はマシントラブルで、モナコでは自らクラッシュし、カタールは背中の不調でリタイアしている。2026年は23戦で、1980年代の15〜16戦より多かった点にも記事は触れている。",
+   "orig": "Formel-1-Fahrer bricht 40 Jahre alten Peinlichkeits-Rekord",
+   "url": "https://f1-insider.com/formel-1-stroll-bricht-40-jahre-alten-rekord-84868/",
+   "published": "2026-12-19T13:13:00+01:00"
+  },
+  {
+   "id": "de-motorsportmagazin-cadillac-simulator-delay",
+   "kind": "news",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Magazin",
+   "cat": "チーム",
+   "teams": [
+    "cadillac"
+   ],
+   "topic": "cadillac-simulator-delay",
+   "title": "キャデラックの自社シミュレーター、納入遅れ　2027年半ばの見通し",
+   "summary": "キャデラックが英ダイニズマに発注した自社F1シミュレーターの納入が遅れていると、Motorsport-Magazinが伝えた。年末に届く予定だったが、ボッタスは注文が滞留しているためと説明し、「来年の半ばごろになる」と述べた。現在はGMのノースカロライナの技術センターにあるNASCARチーム、ヘンドリック・モータースポーツの設備を使っているが、ボッタスは最新ではないと話す。記事は実際の切り替えは2028年になるとみており、インディアナの工場や2030年からのエンジン計画用の施設もまだ建設中だ。ハースが今季ようやく自社シミュレーターを得たことも比較として挙げている。",
+   "orig": "Rückschlag für jüngstes Formel-1-Team: Neuer Cadillac-Simulator hat Verspätung",
+   "url": "https://www.motorsport-magazin.com/formel1/news-301692-rueckschlag-fuer-juengstes-formel-1-team-neuer-cadillac-simulator-hat-verspaetung/",
+   "published": "2026-12-19T07:55:00+01:00"
+  },
+  {
+   "id": "it-formula1it-byd-red-bull-racing-bulls-williams",
+   "kind": "rumor",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "うわさ",
+   "teams": [
+    "racingbulls",
+    "williams"
+   ],
+   "topic": "byd-f1-entry",
+   "title": "BYDのF1参入、レーシングブル買収やウィリアムズ提携を検討か　伊サイトが報道",
+   "summary": "フォーミュラ1・イットは、中国の自動車メーカーBYDがF1参入を検討していると伝えた。ブラジルのエスタード紙の報道を引用し、道筋は二つあるという。一つはレッドブル系のレーシングブルズを買収する案で、レッドブルを弱める効果もあるが、レッドブル側が反対する可能性もあると記事は指摘する。もう一つは苦戦中のウィリアムズと組む案で、チーム名変更は惜しいため、パワーユニット供給者としての参入もあり得るとしている。いずれもBYDやレッドブル、ウィリアムズの公式発表はなく、金額などの具体的な数字も出ておらず、記事は「何か月も前から話題になっている」と書いている。",
+   "orig": "BYD vuole indebolire Red Bull per agevolare il suo accesso in F1",
+   "url": "https://www.formula1.it/news/34761/1/byd-vuole-indebolire-red-bull-per-agevolare-il-suo-accesso-in-f1",
+   "published": "2026-12-20T17:30:00+01:00"
+  },
+  {
+   "id": "ja-f1jouhou2-byd-f1-entry-options",
+   "kind": "fan",
+   "lang": "ja",
+   "region": "日本",
+   "source": "F1情報通",
+   "cat": "まとめ",
+   "teams": [
+    "racingbulls",
+    "williams"
+   ],
+   "topic": "byd-f1-entry",
+   "title": "中国BYD、12番目のF1チーム以外にVCARB買収やウィリアムズ提携も検討か　まとめブログ",
+   "summary": "F1情報通は、中国のBYDが12番目のチームとしての参戦以外に、VCARBの買収やウィリアムズとの提携も検討しているらしいという話題をまとめた。元になったのはブラジルのエスタード紙が12月18日に報じた内容で、参戦時期は2030年前後とされる。計画はBYDの王伝福CEOが統括し、ステラ・リー副社長がFIAと協議していると伝えられた。レッドブルはVCARBの売却に前向きだが、価値が上がるのを待ちたい意向とされる。レッドブルやウィリアムズのオーナーとの正式な交渉は確認されておらず、いずれも未確認の報道だ。",
+   "orig": "中国BYD、12番目のチームとしてのF1参戦以外にVCARB買収やウィリアムズとの提携も検討している模様",
+   "url": "https://f1jouhou2.com/blog-entry-32198.html",
+   "published": "2026-12-20T12:00:00+09:00"
+  },
+  {
+   "id": "it-formula1it-leclerc-calendar-limit",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "ドライバー",
+   "teams": [
+    "ferrari"
+   ],
+   "topic": "leclerc-calendar-limit",
+   "title": "ルクレール「カレンダーは限界」　23戦のシーズンに疲れを口にする",
+   "summary": "フォーミュラ1・イットによると、ルクレールは今のF1カレンダーが限界に達しているとの考えを示した。ドライバーは走るのが好きなので語る資格が最も低いとしつつ、負担は家族との時間に影響するチーム全体にかかると述べた。レースや国が増えることを懸念し、全員が全戦に帯同しない体制にして、スタッフが自宅で過ごす時間を増やすべきだとも話している。仕事は大好きだが疲れているという。記事は2026年が中東の紛争の影響でサウジアラビアとバーレーンが中止になり、予定の24戦に対し23戦で終わったことにも触れ、バーレーン戦はマレーシアのセパンで行われたと書く。",
+   "orig": "Ferrari, situazione al «limite assoluto» per Leclerc: la sua preoccupazione",
+   "url": "https://www.formula1.it/news/34764/1/ferrari-situazione-al-limite-assoluto-per-leclerc-la-sua-preoccupazione",
+   "published": "2026-12-20T20:45:00+01:00"
+  },
+  {
+   "id": "it-formula1it-verstappen-hart-message",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Formula1.it",
+   "cat": "チーム",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "verstappen-hart-engineer",
+   "title": "フェルスタッペン、後任エンジニアのハートに「ランビアーゼの再現は要らない」",
+   "summary": "フォーミュラ1・イットは、ランビアーゼの後を継いでレッドブルの無線担当になるトム・ハートへ、フェルスタッペンが送ったメッセージを伝えた。フェルスタッペンは新しい関係が以前の再現である必要はないと述べ、自分らしくやることが大事で、他人から学べても自分のやり方で進めるべきだと語った。ハートはレッドブルに14年以上在籍し、2021年にパフォーマンスエンジニアになった。今季は4戦でランビアーゼの代役を務め、ブラジルの追い上げや、ラスベガスでの初勝利を担当している。ウィリアムズがアルボンの担当に目をつけていたが、フェルスタッペンの推薦もありレッドブルが残留させたと伝えられる。",
+   "orig": "Verstappen, il messaggio a Hart: «Non deve essere GP»",
+   "url": "https://www.formula1.it/news/34760/1/verstappen-il-messaggio-a-hart-non-deve-essere-gp",
+   "published": "2026-12-20T15:49:00+01:00"
+  },
+  {
+   "id": "it-motorionline-ralf-schumacher-team-12",
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "cat": "ビジネス",
+   "topic": "ralf-schumacher-team-12",
+   "title": "ラルフ・シューマッハー、若手育成の「12番目のチーム」を提案　女性起用も",
+   "summary": "モトリオンラインによると、元F1ドライバーのラルフ・シューマッハーが独紙スポーツ・ビルトで、若手の登竜門となる12番目のチームを提案した。新規コンストラクターではなく、全チームが収益に応じて費用を出し、各チームが旧型車を1台ずつ供給する共同の育成チームだ。F2の2人を走らせ、良い方は最長2年残れるが、負けた方は去る仕組みだという。整備士やエンジニアの育成の場にもでき、女性ドライバーを乗せる道にもなると述べた。カート時代から1000万〜1500万ユーロをかけても席に届かない現状を挙げ、F3とF2で勝った者には席が必要だと主張している。",
+   "orig": "F1 | Schumacher la spara grossa: dodicesimo team e una donna in griglia",
+   "url": "https://f1grandprix.motorionline.com/f1-schumacher-la-spara-grossa-dodicesimo-team-e-una-donna-in-griglia/",
+   "published": "2026-12-18T12:00:00+01:00"
+  },
   {
    "id": "es-thebestf1-alonso-age-reply",
    "kind": "news",
@@ -1658,169 +1823,6 @@
    "published": "2026-12-17T09:27:00-05:00",
    "new": "伊AutoRacerを引き、ヴァスールがハミルトンの発言に失望していたと伝えた",
    "before": "トニナッリの退団見通しが伊蘭のサイトで報じられていた"
-  },
-  {
-   "id": "nl-f1maximaal-vasseur-linkedin-farewell",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "F1Maximaal",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "vasseur-resignation",
-   "title": "ヴァスールが退任後に初のメッセージ　「かけがえのない特権だった」とLinkedInに投稿",
-   "summary": "オランダのF1Maximaalは、ヴァスールがフェラーリ退任後初めてLinkedInにメッセージを投稿したと伝えた。ヴァスールはマラネロとサーキットで働いた全員に感謝し、「才能と献身にあふれた人々と働けたのは特権だった」と書いた。ティフォシとパートナーにも「尽きない情熱と支え」への謝意を述べ、チームの成功を祈った。退任の理由には触れていない。ヴァスールは2023年にビノットの後を継ぎ、4年間チームを率いた。在任中、チームは2024年と2026年にコンストラクターズ2位となったが、タイトルには届かなかった。",
-   "orig": "Vasseur verbreekt stilte na vertrek bij Ferrari: 'Het was een voorrecht'",
-   "url": "https://www.f1maximaal.nl/formule-1/vasseur-verbreekt-stilte-na-vertrek-bij-ferrari-het-was-een-voorrecht",
-   "published": "2026-12-17T15:10:00+01:00",
-   "new": "ヴァスールが退任後初めて、LinkedInで感謝のメッセージを出した",
-   "before": "退任の発表はフェラーリの声明のみだった"
-  },
-  {
-   "id": "de-motorsporttotal-ferrari-sf27-crashtest",
-   "kind": "tech",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "テクニカル",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-sf27-crashtest",
-   "title": "フェラーリ「SF-27」がクラッシュテストに一発合格　シャシーは公認済みと伊メディア",
-   "summary": "独Motorsport-Total.comは、フェラーリの2027年型「SF-27」がボラーテの試験施設でFIAのクラッシュテストに初回で合格し、シャシーが公認を得たと伝えた。これは伊版Motorsport.comが関係者の話として報じたもので、公式発表ではない。車名は、暫定代表を務めるヴィーニャCEOがマラネロでのクリスマスの夕食会で明かし、これまでの開発番号「679」に代わる。発表会は2月17日で、ハミルトンとルクレールがフィオラノでシェイクダウンを行う予定だ。車はパワーユニットを軸に設計され、メルセデスとの差を縮められるかが焦点になる。",
-   "orig": "Ferrari SF-27: Crashtests bestanden, Chassis bereits homologiert",
-   "url": "https://www.motorsport-total.com/formel-1/news/ferrari-sf-27-crashtests-bestanden-chassis-bereits-homologiert-26121706",
-   "published": "2026-12-17T14:54:00+01:00"
-  },
-  {
-   "id": "nl-f1maximaal-togninalli-exit",
-   "kind": "rumor",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "F1Maximaal",
-   "cat": "うわさ",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-togninalli-exit",
-   "title": "フェラーリのレース技術責任者トニナッリが退任へ　ハミルトンと意見衝突と伊サイト",
-   "summary": "オランダのF1Maximaalは、伊サイトAutoracer.itの報道として、フェラーリのレース技術責任者マッテオ・トニナッリがその役割を離れる見通しだと伝えた。同サイトによると、トニナッリは近年ハミルトンと何度か意見が食い違い、ヴァスールが退任まで立場を守っていたという。ヴァスールの退任でその後ろ盾がなくなった形だ。フェラーリは公式に確認しておらず、後任も発表していないため、あくまで未確認の報道として扱う必要がある。",
-   "orig": "Ferrari-onrust lijkt compleet: volgende prominent lijkt te vertrekken",
-   "url": "https://www.f1maximaal.nl/geruchtencircuit/ferrari-onrust-lijkt-compleet-volgende-prominent-lijkt-te-vertrekken",
-   "published": "2026-12-17T13:25:00+01:00"
-  },
-  {
-   "id": "it-formula1it-togninalli-exit",
-   "kind": "rumor",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "うわさ",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-togninalli-exit",
-   "title": "フェラーリのピットウォールにも激震　トニナッリ退任の可能性と伊サイト",
-   "summary": "伊Formula1.itは、約10年にわたり週末のレースエンジニアリングを担ってきたマッテオ・トニナッリがフェラーリを離れる可能性があると、Autoracerの報道として伝えた。近年はドライバー、特にハミルトンと衝突する場面があり、ヴァスールが支えてきたとされる。暫定代表のヴィーニャ体制では2027年の続投を示す信頼のサインが少ないという。同サイトは「再編はピットウォールにも及ぶ可能性がある」とする一方、現時点で公式な発表はないと断っている。",
-   "orig": "Ferrari, terremoto al muretto: anche Togninalli verso l'addio",
-   "url": "https://www.formula1.it/news/34699/1/ferrari-terremoto-al-muretto-anche-togninalli-verso-l-addio",
-   "published": "2026-12-17T13:00:00+01:00",
-   "new": "Formula1.itもAutoracerを引き、続投への信頼のサインが少ないと伝えた",
-   "before": "F1Maximaalが同じ報道を紹介していた"
-  },
-  {
-   "id": "nl-f1maximaal-herbert-vasseur-pushed",
-   "kind": "news",
-   "lang": "nl",
-   "region": "オランダ",
-   "source": "F1Maximaal",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "vasseur-resignation",
-   "title": "ヴァスールは「辞任に追い込まれた」　元F1ドライバーのハーバートが主張",
-   "summary": "オランダのF1Maximaalは、元F1ドライバーのジョニー・ハーバートがCasinolyzeに語った内容を伝えた。ハーバートは、フェラーリが「個人的な理由」としたヴァスールの退任について、実際には解任の方向に押され、辞任が唯一の選択肢だったと見る。チーム内に「非常に醜い亀裂」があり、ヴァスールはドライバーを制御できなくなっていたとも述べた。メキシコでのルクレールの行動が勝てた戦略を損ねたとし、ハミルトンよりルクレールの方が問題を多く起こしたと語った。いずれも本人の見立てで、フェラーリは確認していない。",
-   "orig": "Herbert beschuldigt Ferrari na vertrek Vasseur: 'Hij werd eigenlijk naar de uitgang geduwd'",
-   "url": "https://www.f1maximaal.nl/formule-1/herbert-beschuldigt-ferrari-na-vertrek-vasseur-hij-werd-eigenlijk-naar-de-uitgang-geduwd",
-   "published": "2026-12-17T12:50:00+01:00",
-   "new": "元ドライバーのハーバートが「辞任に追い込まれた」との見立てを示した",
-   "before": "フェラーリは「個人的な理由」による辞任としていた"
-  },
-  {
-   "id": "de-motorsporttotal-vigna-dinner-five-things",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-vasseur-successor",
-   "title": "ヴィーニャ暫定代表、後任選びは「大物より指導力」　ヴァスール退任後初の公の場",
-   "summary": "独Motorsport-Total.comは、マラネロの恒例クリスマス夕食会でのヴィーニャCEOの発言を5点にまとめた。ヴィーニャ氏はヴァスールの退任を「個人的な理由」とし、翻意を促さなかったと述べた。後任には「大物」より、向上心と「自信に満ちた謙虚さ」を併せ持つ指導者が必要だとし、ホーナーの名を出した質問には名前への言及を避けた。同誌はリヴォラが本命と伝え、コレッタは少なくとも2度断ったとされる。2027年型の仕様はすでに固まり、発表は2月17日だという。",
-   "orig": "5 Dinge, die wir beim ersten Termin nach dem Vasseur-Abschied gelernt haben",
-   "url": "https://www.motorsport-total.com/formel-1/news/5-dinge-die-wir-beim-ersten-termin-nach-dem-vasseur-abschied-gelernt-haben-26121704",
-   "published": "2026-12-17T11:35:00+01:00",
-   "new": "ヴィーニャ氏が後任には「大物」より指導力が必要と語った",
-   "before": "後任候補としてリヴォラやホーナーの名が報じられていた"
-  },
-  {
-   "id": "it-formula1it-norris-mclaren-2027",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "ドライバー",
-   "teams": [
-    "mclaren",
-    "mercedes"
-   ],
-   "topic": "norris-mclaren-challenge-2027",
-   "title": "ノリス「マクラーレンは2027年にメルセデスに挑める」　2026年は自己最高のシーズンと自賛",
-   "summary": "伊Formula1.itは、ノリスが2027年もメルセデスが基準であり続けると見る一方、マクラーレンが挑戦できると語ったと伝えた。2026年は序盤が苦しかったが、数勝を挙げたことを前向きに捉えている。カタールでの大きな差は「顔を平手打ちされたようなもの」で、チームの目を覚まさせたという。マクラーレンは2026年のコンストラクターズ4位で、メルセデス、フェラーリ、レッドブルに次いだ。ノリスは総合4位で終えたが、2026年を自身最高のシーズンと呼び、車が十分に速くなかったのが残念だと述べた。",
-   "orig": "Norris ci crede: la McLaren è pronta a sfidare Mercedes nel 2027",
-   "url": "https://www.formula1.it/news/34695/1/norris-ci-crede-la-mclaren-e-pronta-a-sfidare-mercedes-nel-2027",
-   "published": "2026-12-17T11:27:00+01:00"
-  },
-  {
-   "id": "en-planetf1-ferrari-sf27-launch-date",
-   "kind": "news",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "PlanetF1",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-sf27-launch",
-   "title": "フェラーリ、2027年型「SF-27」を2月17日にマラネロで発表へ",
-   "summary": "フェラーリは2027年型マシンの名称を「SF-27」とし、2027年2月17日にマラネロで発表すると明らかにした。日付はフィオラーノ・サーキットの映像とともにSNSで告知された。同日にはF1公式のシーズン前イベントがミラノで開かれ、全11チームが参加する。ベネデット・ビーニャCEOは、ミラノにもフェラーリは他チームと並んで出席すると述べた。バーレーンでのプレシーズンテストは2月24〜27日、開幕戦は3月12〜14日の予定で、ヴァッスール退任後の新体制に注目が集まる。",
-   "orig": "Ferrari makes first F1 2027 announcement after Fred Vasseur resignation",
-   "url": "https://www.planetf1.com/news/ferrari-f1-2027-car-name-launch-date",
-   "published": "2026-12-17T09:58:00+00:00",
-   "new": "発表日が2月17日、名称がSF-27と、PlanetF1の記事で整理された。"
-  },
-  {
-   "id": "de-motorsporttotal-cadillac-twg-cleared",
-   "kind": "news",
-   "lang": "de",
-   "region": "ドイツ",
-   "source": "Motorsport-Total.com",
-   "cat": "ビジネス",
-   "topic": "cadillac-owner-doj-probe",
-   "teams": [
-    "cadillac"
-   ],
-   "title": "キャデラック親会社TWGのウォルター氏、米捜査の対象外に　WSJ報道を独サイトが紹介",
-   "summary": "独モータースポーツ・トータルは、ウォール・ストリート・ジャーナルの報道として、米司法当局がマーク・ウォルター氏を捜査対象から外したと伝えた。ウォルター氏はキャデラックF1やアンドレッティのインディカー勢を持つTWGグローバルのオーナーで、グッゲンハイム・パートナーズと傘下の保険会社も連邦の詐欺捜査の対象ではないと通知された。直前にはTWG系の金融会社に、捜査が続くとする書簡が届いていた。同サイトは、捜査の終結で資金面の制約が外れ、キャデラックなどへの資金供給が安定すると見る。ブドコフスキー代表は12月初めに2027年車の予算への影響を「ゼロ」と述べていた。",
-   "orig": "Cadillac atmet auf: TWG von strafrechtlichen Ermittlungen entlastet",
-   "url": "https://www.motorsport-total.com/formel-1/news/cadillac-atmet-auf-twg-von-strafrechtlichen-ermittlungen-entlastet-26121703",
-   "published": "2026-12-17T10:09:00+01:00"
   }
  ]
 }
