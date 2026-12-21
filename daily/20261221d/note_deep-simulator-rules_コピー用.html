@@ -1,0 +1,46 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>note用原稿：F1のシミュレーターは、規則でどう扱われるのか　空力テストの制限とは別、予算上限の内【DEEP GRID #89】</title>
+<style>
+:root{color-scheme:light}
+body{margin:0;background:#F3EFE6;color:#1F2420;font-family:-apple-system,'Hiragino Sans','Noto Sans JP',sans-serif;line-height:1.8}
+.bar{position:sticky;top:0;z-index:5;background:#1F2420;color:#F3EFE6;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar b{flex-basis:100%;font-size:13px;font-weight:600;opacity:.85}
+.bar button{font:inherit;font-size:14px;font-weight:700;border:0;border-radius:999px;padding:8px 16px;background:#E8946C;color:#1F2420;cursor:pointer}
+.bar button.done{background:#7FC48C}
+.wrap{max-width:720px;margin:0 auto;padding:18px 16px 60px}
+.box{background:#FBF9F4;border:1px solid #DDD5C5;border-radius:14px;padding:14px 16px;margin-bottom:16px}
+.lbl{font-size:12px;font-weight:700;color:#9E4E2B;letter-spacing:.1em}
+#title{font-size:20px;font-weight:800;margin:4px 0 0}
+#tags{margin:4px 0 0}
+#body h2{font-size:20px;margin:30px 0 8px;border-left:4px solid #9E4E2B;padding-left:10px}
+#body p{margin:0 0 14px}
+#body blockquote{margin:0 0 14px;padding:4px 14px;border-left:3px solid #DDD5C5;color:#3A3E37}
+#body a{color:#1F5E8A;word-break:break-all}
+.how{font-size:13.5px}
+.how li{margin-bottom:4px}
+</style></head><body>
+<div class="bar"><b>ボタンを押してコピー → noteに貼り付け</b>
+<button data-copy="title">タイトル</button><button data-copy="body">本文</button><button data-copy="tags">ハッシュタグ</button></div>
+<div class="wrap">
+<div class="box how"><div class="lbl">使い方</div><ol>
+<li>noteで「投稿」→「テキスト」を開く</li>
+<li>見出し画像に「note_deep-simulator-rules_見出し画像.png」を設定</li>
+<li>上の「タイトル」を押して、noteのタイトル欄に貼り付け</li>
+<li>「本文」を押して、noteの本文に貼り付け（大見出し・太字・引用・リンクもそのまま入ります）</li>
+<li>公開設定でハッシュタグを貼り付けて公開</li>
+<li>公開したらURLをClaudeに教えてください（X紹介文を仕上げます）</li></ol>
+<p style="margin:0">※ 貼り付けたあと見出しが普通の文字になっていたら、その行を選んで「大見出し」にしてください。URLだけの行は、noteがリンクカードにしてくれます。</p></div>
+<div class="box"><div class="lbl">タイトル</div><div id="title">F1のシミュレーターは、規則でどう扱われるのか　空力テストの制限とは別、予算上限の内【DEEP GRID #89】</div></div>
+<div class="box"><div class="lbl">ハッシュタグ</div><div id="tags">#F1 #F1jp #F1のルール #シミュレーター #DEEPGRID #フォーミュラ1 #モータースポーツ #F1ニュース #海外F1 #F1好きと繋がりたい #F1GridWalk</div></div>
+<div class="box"><div class="lbl">本文</div><div id="body"><p>キャデラックが発注した自前のシミュレーターの納入が、2027年の半ばごろにずれ込む見通しだと伝えられた。実車で走れる日も、風洞やCFDを使える量も規則で絞られているF1で、運転席に座って走れるシミュレーターは、規則の上でどこに置かれているのか。2026年の運用規則（セクションF）、財務規則（セクションD）、競技規則（セクションB）の条文から、空力テストの制限、予算上限、新しいチームの扱い、サーキットでの走行との違いを読む。</p><p>表1つと、出典8件はサイトで → <a href="https://f1gridwalk.github.io/deep/simulator-rules/?utm_source=note&amp;utm_campaign=simulator-rules">https://f1gridwalk.github.io/deep/simulator-rules/?utm_source=note&amp;utm_campaign=simulator-rules</a></p><h2>先に結論</h2><p>① キャデラックの新しいシミュレーターは、2026年末に届く予定だった。ボッタスは、作る側に注文がたまり遅れが出たためと説明し、届くのは「たぶん来年の半ば」と話した（RacingNews365、12月9日）。いまはノースカロライナ州シャーロットの古いシミュレーターを使っている。</p><p>② 空力テストの制限（ATR）が数えるのは、風洞の走行とCFDの計算だ。運用規則（セクションF 第9版で確認）は、制限の対象を、空気の流れから力や圧力などを測ったり推し量ったりする試験と定めている。この版では「シミュレーター」という語は見当たらず、ドライバーが乗るシミュレーターの使用を数える条文も見当たらない。</p><p>③ 予算上限では、シミュレーターの作業も「テスト」に含まれる。財務規則（セクションD 第7版で確認）の定義で「テスト」は、サーキットの内外のテストを指し、「仮想のテストとシミュレーション」も含む。上限から外す費用（D5.1.1）の一覧にも、シミュレーターは見当たらない。</p><p>④ 新しいチームには、空力テストの量で特例がある。ATRの表では、前年10位以下と「新しいチーム」は基準の115％を使える（F4.6.1）。財務規則は、新しいチームに、最初のシーズンの直前の2年分の報告期間について財務規則に従うよう求めている（D14.1.1）。シミュレーターだけに向けた特例の条文は見当たらない。</p><p>⑤ 実車の走行は、日数や時間、場所で縛られる。現行の車のテスト（TCC）は「トラックで走る時間」と定義され、1回9時間までなどの決まりがある。旧車テスト（TPC）は各チーム年20日まで、選手権のドライバーで走れるのは年1000kmまで（競技規則 第7版）。こうした決まりはトラックでの走行に向けたもので、シミュレーターの使用を数える条文は、確かめた範囲では見当たらない。</p><h2>続きは F1 Grid Walk で</h2><p>ここから先の「キャデラックの「来年の半ば」」「空力テストの制限が数えるのは、風洞とCFD」「予算上限では「テスト」の内側」「新しいチームの特例と、参戦前のシミュレーター」「サーキットで走ることとの違い」は、サイトで読めます。データと記録には、条文や数字を表にまとめています。</p><p><strong>DEEP GRID #89「F1のシミュレーターは、規則でどう扱われるのか　空力テストの制限とは別、予算上限の内」</strong></p><p><a href="https://f1gridwalk.github.io/deep/simulator-rules/">https://f1gridwalk.github.io/deep/simulator-rules/</a></p><p>━━━━━━━━━━</p><p><strong>F1 Grid Walk では、世界のF1ニュースを毎日日本語でまとめています。</strong></p><p>海外の記事の要約を、毎日載せています。</p><p>ほかの海外記事も読みたい方は、F1 Grid Walkへ。</p><p><a href="https://f1gridwalk.github.io/">https://f1gridwalk.github.io/</a></p><p>━━━━━━━━━━</p><p><a href="https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_09_-_2026-06-25.pdf">出典：FIA</a></p><p><a href="https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_-_f1_teams_-_iss_07_-_2026-06-25.pdf">出典：FIA</a></p><p><a href="https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf">出典：FIA</a></p><p><a href="https://racingnews365.com/valtteri-bottas-confirms-major-cadillac-f1-setback-nothing-we-can-do">出典：RacingNews365</a></p><p><a href="https://www.pmw-magazine.com/news/simulation/cadillac-formula-1-team-selects-dynisma-simulator-for-vehicle-development-and-driver-preparation.html">出典：PMW</a></p><p><a href="https://www.motorsportmagazine.com/articles/single-seaters/f1/cadillacs-virtual-race-weekends-how-sim-work-got-new-f1-team-up-to-speed/">出典：Motor Sport</a></p><p><a href="https://au.motorsport.com/f1/news/cadillac-eases-concerns-over-f1-car-loan-were-testing-a-team-not-a-car/10766728/">出典：Motorsport.com</a></p><p><a href="https://www.autosport.com/f1/news/why-f1s-latest-battleground-offers-unlimited-opportunities/6646041/">出典：Autosport</a></p></div></div>
+</div>
+<script>
+function copyEl(el, btn){
+  var ok=false;
+  try{ var r=document.createRange(); r.selectNodeContents(el); var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); ok=document.execCommand('copy'); s.removeAllRanges(); }catch(e){}
+  if(!ok && navigator.clipboard){ navigator.clipboard.writeText(el.innerText); ok=true; }
+  var t=btn.textContent; btn.textContent=ok?'コピーしました':'長押しで選択してコピーしてください'; btn.classList.add('done');
+  setTimeout(function(){ btn.textContent=t; btn.classList.remove('done'); },1600);
+}
+document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click',function(){ copyEl(document.getElementById(b.getAttribute('data-copy')), b); }); });
+</script></body></html>
