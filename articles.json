@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:30:00+09:00",
+  "updatedAt": "2026-12-22T12:40:00+09:00",
   "topics": {
     "vasseur-resignation": {
       "title": "ヴァスールがフェラーリ代表を即時辞任　ヴィーニャCEOが暫定指揮",
@@ -44,6 +44,10 @@
     "hamilton-2026-verdict-coronel": {
       "title": "ハミルトンの2026年を元ドライバーらが採点　ロズベルグは「10年前の水準にない」",
       "summary": "ハミルトンの2026年をめぐり、元ドライバーから評価が相次いだ。コロネルは10点満点で5点とし、ハミルトンとルクレールが譲らない姿勢をチームの問題と指摘した。ロズベルグは、10年前の水準にはないとしつつ、2026年の新規則は恩恵になったと語った。ハミルトンはフェラーリで初優勝と初ポールを記録し、ルクレールに21点差をつけて今季を終えた。"
+    },
+    "piastri-2026-review": {
+      "title": "ピアストリ、苦しんだ2026年を総括　終盤の3戦連続表彰台と2027年への課題",
+      "summary": "ピアストリは2026年を未勝利のドライバーズ7位（200点）で終え、ノリスに84点差をつけられた。新規則の車に走りが合わず苦しんだが、ラスベガス、カタール、アブダビと終盤は3戦連続で表彰台に立った。本人は2027年型が少し扱いやすくなると期待しつつも、車が問題を魔法のように解決するとは考えておらず、自分も変える必要があると語っている。"
     }
   },
   "articles": [
@@ -173,6 +177,57 @@
       ]
     },
     {
+      "id": "it-formula1it-ferrari-no-team-principal-needed",
+      "kind": "news",
+      "lang": "it",
+      "region": "イタリア",
+      "source": "Formula1.it",
+      "cat": "チーム",
+      "teams": [
+        "ferrari"
+      ],
+      "topic": "ferrari-vasseur-successor",
+      "title": "フェラーリ新代表、急ぐ必要なしと伊誌　2027年型はほぼ固まる",
+      "summary": "伊Formula1.itのサッサラ記者は、フェラーリは今すぐチーム代表を必要としていないとの論評を載せた。後任としてはリヴォラとホーナーの名が最も語られるが、どちらも以前より可能性が下がったと同記者はみる。コレッタは非公式に辞退したとも伝えられている。理由の第一は2027年型がほぼ固まり、いま重要なのは開幕前テストと序盤戦後のアップデート計画だという点だ。第二に、暫定代表を務めるヴィーニャCEOはすでに選択肢を吟味しており、名前が出ないのは候補が断ったか時間を求めたためだろうと推測する。第三に、拙速に決める役職ではなく、マラネロには微妙な判断を任せられる人材が多いと述べる。引用や関係者のコメントはなく、同記者の取材と見立てに基づく記事で、名前の発表は数時間後でも数週間後でもありうるとしている。",
+      "orig": "La Ferrari non ha bisogno di un team principal",
+      "url": "https://www.formula1.it/news/34781/1/la-ferrari-non-ha-bisogno-di-un-team-principal",
+      "published": "2026-12-21T21:20:00+01:00",
+      "new": "後任選びを急ぐ必要はないとする論評が、伊メディアから出た。",
+      "before": "後任候補にホーナー、リヴォラ、コレッタらの名が挙がっていた。"
+    },
+    {
+      "id": "nl-f1maximaal-mansell-qualifying-tyres-1980s",
+      "kind": "news",
+      "lang": "nl",
+      "region": "オランダ",
+      "source": "F1Maximaal",
+      "cat": "カルチャー",
+      "topic": "mansell-qualifying-tyres",
+      "title": "マンセル、80年代の予選用タイヤの復活を提案　1周で2〜4秒速く",
+      "summary": "蘭F1マキシマールは、1992年王者マンセルが英国のポッドキャスト「Road To Success」で語った内容を伝えた。マンセルは、1980年代の予選用タイヤを現代に戻せば、遅い車でも1周で速くなり、ドライバーの本当の力が分かると主張した。当時のタイヤは1周あたり2〜4秒の差を生み、ミシュランやグッドイヤー、ピレリのタイヤ戦争があったという。一方で「予選タイヤでは命を懸けていた。突然タイヤが限界を超えることがあった」と、危険も隠さなかった。1986年のウィリアムズFW11のターボ車は予選で1500馬力に達し、市販車のフェラーリF40でも及ばないと振り返った。現在のエネルギーマネジメント中心の規則では限界で攻めにくく、今季はフェルスタッペンも不満を示していたと同記事は触れ、妻ロザンヌの支えにも言及した。",
+      "orig": "Mansell wil spektakel terug in de Formule 1: 'twee tot vier seconden sneller'",
+      "url": "https://www.f1maximaal.nl/opinie/mansell-wil-spektakel-terug-in-de-formule-1-twee-tot-vier-seconden-sneller",
+      "published": "2026-12-21T20:42:00+01:00"
+    },
+    {
+      "id": "it-formula1it-mercedes-title-without-aduo",
+      "kind": "tech",
+      "lang": "it",
+      "region": "イタリア",
+      "source": "Formula1.it",
+      "cat": "テクニカル",
+      "teams": [
+        "mercedes",
+        "redbull"
+      ],
+      "topic": "mercedes-aduo-token-2026",
+      "title": "メルセデス、追加開発枠なしで王者に　パワーユニットに残る弱点",
+      "summary": "伊Formula1.itは、2026年のメルセデスはほぼ全分野で強かったと総括した。特にパワーユニットは、内燃機関とハイブリッド部分の連携がほぼ完璧で、クラス最良を狙って設計されたと説明する。ただしFIAは、初年度のレッドブルが内燃機関の性能を最も引き出したメーカーだと認めたといい、メルセデスは2027年に差を埋める構えだ。同誌によると、メルセデスはFIAの追加開発枠ADUOを季節の大半で使わず、トト・ウォルフ代表は「枠なし」で王座を取りたかったとされる。ADUOによる改良型は、コンストラクターズ優勝が決まったブラジルGP後のラスベガスGPからアントネッリにだけ投入され、ラッセルは使わなかった。誇り高いメルセデスは、2027年にエンジン比較でも勝つため全力を尽くすだろうと同誌は結ぶ。最終順位ではアントネッリが442点で首位、ラッセルは294点の3位だった。",
+      "orig": "Mercedes campione senza aiuti. La squadra esulta, ma il neo rimane",
+      "url": "https://www.formula1.it/news/34779/1/mercedes-campione-senza-aiuti-la-squadra-esulta-ma-il-neo-rimane",
+      "published": "2026-12-21T20:35:00+01:00"
+    },
+    {
       "id": "pt-grandepremio-ferrari-horner-rivola-radar",
       "kind": "rumor",
       "lang": "pt",
@@ -226,6 +281,26 @@
       "published": "2026-12-21T19:03:00+00:00"
     },
     {
+      "id": "nl-f1maximaal-steiner-russell-williams-piastri-audi",
+      "kind": "rumor",
+      "lang": "nl",
+      "region": "オランダ",
+      "source": "F1Maximaal",
+      "cat": "うわさ",
+      "teams": [
+        "mercedes",
+        "williams",
+        "audi",
+        "mclaren"
+      ],
+      "topic": "russell-future-steiner-view",
+      "title": "シュタイナー、ラッセルは2028年にアントネッリに勝てなければ去ると予想　古巣ウィリアムズ復帰案も",
+      "summary": "蘭F1マキシマールは、元ハース代表シュタイナーがYouTube番組「Vankah Hours」の年内最終回で語った見立てを伝えた。シュタイナーは、メルセデスがラッセルと1年の契約延長をするとみる一方、「2028年にキミ（アントネッリ）に勝てなければ確実に去る」と述べたという。移籍先としては古巣ウィリアムズを挙げ、ボウルズ代表との相性の良さに触れた。出演者が挙げたアルピーヌには、同チームは取らないだろうと否定している。さらに視聴者の案として、2028年にヒュルケンベルグが引退するアウディへピアストリが移る説も紹介された。シュタイナーはこれを良い理論とし、アウディは3〜5年で優勝争いに加わりうるうえ、ピアストリはマクラーレンで「1.5番手」にすぎないと語った。いずれも本人の予想にすぎず、チームからの発表や報道に裏付けられたものではない。",
+      "orig": "Steiner ziet doek vallen voor Russell bij Mercedes: 'Dan is hij zeker weg'",
+      "url": "https://www.f1maximaal.nl/opinie/steiner-ziet-doek-vallen-voor-russell-bij-mercedes-dan-is-hij-zeker-weg",
+      "published": "2026-12-21T19:38:00+01:00"
+    },
+    {
       "id": "nl-f1maximaal-steiner-vankah-redbull-hamilton",
       "kind": "news",
       "lang": "nl",
@@ -259,6 +334,59 @@
       "orig": "Charles Leclerc dispels popular F1 myth after huge life change",
       "url": "https://www.planetf1.com/news/charles-leclerc-dispels-popular-f1-myth-parenthood",
       "published": "2026-12-21T16:31:00+00:00"
+    },
+    {
+      "id": "de-motorsporttotal-lindblad-next-year-good",
+      "kind": "news",
+      "lang": "de",
+      "region": "ドイツ",
+      "source": "Motorsport-Total.com",
+      "cat": "ドライバー",
+      "teams": [
+        "racingbulls"
+      ],
+      "topic": "lindblad-2026-rookie-review",
+      "title": "リンドブラッド、新人年を終え「来年は良くなる」　最終盤は3戦連続で完走ならず",
+      "summary": "独Motorsport-Total.comによると、19歳のリンドブラッド（レーシングブルズ）はアブダビGP後、「来年は良いレースをする」と来季への自信を語った。新人の2026年は38点でドライバーズ11位となり、チームメートのローソンは91点の9位だった。ローソンの得点のうち14点はハジャー負傷でレッドブルに乗った3戦分で、それを除くと77対32でローソンが上回る。予選は20戦で10勝10敗の互角で、決勝の直接対決は4勝16敗だった。終盤は予選でメキシコシティ、カタール、アブダビとも6位、8位、9位とローソンの前に出たが、接触などで3戦とも完走できなかったという。本人は「今年すでに実力は示した」「自分を信じている」と話した。両者は11月に2027年も同じ組み合わせで続投すると発表されている。",
+      "orig": "Arvid Lindblad kündigt an: \"Ich werde nächstes Jahr gut sein\"",
+      "url": "https://www.motorsport-total.com/formel-1/news/arvid-lindblad-kuendigt-an-ich-werde-naechstes-jahr-gut-sein-26122109",
+      "published": "2026-12-21T16:34:00+01:00"
+    },
+    {
+      "id": "pt-grandepremio-piastri-2027-change-things",
+      "kind": "news",
+      "lang": "pt",
+      "region": "ブラジル",
+      "source": "Grande Prêmio",
+      "cat": "ドライバー",
+      "teams": [
+        "mclaren"
+      ],
+      "topic": "piastri-2026-review",
+      "title": "ピアストリ、2027年型は「魔法のように解決しない」　自分も変える必要と語る",
+      "summary": "ブラジルのGrande Prêmioによると、ピアストリは2026年を「決して楽な年ではなかった」と振り返り、来季も自分のやり方を変える必要があると語った。今季は未勝利でドライバーズ7位、200点で、チームメートのノリスに84点差をつけられた。新規則の下で自分の走り方がなじまず苦しんだが、終盤は復調し、ラスベガスとカタールで3位、最終戦アブダビで2位に入った。2027年型は「少し扱いやすくなる」と期待し、チームも正しい方向に進んでいるとみる一方、車が自分の問題を魔法のように解決するという幻想はないと話している。規則やタイヤはチームが左右できない要素でもあるとも述べた。「まだ物事を変えて中間点を探さなければならない」と締めくくっている。2027年のプレシーズンテストは2月24〜27日にバーレーンで行われる予定だ。",
+      "orig": "Piastri admite necessidade de 'mudar coisas' em 2027: 'Carro não vai resolver magicamente'",
+      "url": "https://grandepremio.com/br/f1/piastri-admite-necessidade-de-mudar-coisas-em-2027-carro-nao-vai-resolver-magicamente/",
+      "published": "2026-12-21T12:20:00-03:00",
+      "new": "ピアストリが、2027年型でも走りを自分で変える必要があると語った。",
+      "before": "終盤の好調を根拠に、2027年の巻き返しへの自信が伝えられていた。"
+    },
+    {
+      "id": "de-motorsportmagazin-perez-report-card-2026",
+      "kind": "news",
+      "lang": "de",
+      "region": "ドイツ",
+      "source": "Motorsport-Magazin",
+      "cat": "ドライバー",
+      "teams": [
+        "cadillac"
+      ],
+      "topic": "perez-cadillac-2026",
+      "title": "ペレス「2026年は自分のF1人生で最高の年」　キャデラックの低迷で存在感は薄く",
+      "summary": "独Motorsport-Magazinは、2年ぶりにF1へ戻りキャデラックで走ったペレスの2026年通信簿を掲載した（レッドブル離脱後で証明すべきことの多い復帰）。同誌は全盛期の力までは戻らなかったとしつつ、2029年までの契約延長は妥当だと評価している。ペレス本人は、15シーズンの中で最高の年であり、キャリアで最も良い状態にあると語った。一方で「ドライバーとしては素晴らしい年だったが、チームがはるか後方にいたため完全に見えない存在だった」とも話している。予選は最高16位が1回、平均は20位で、チームメートとの予選対決は16勝13敗、平均タイム差はマイナス0.15％だった。選手権ではキャデラックが無得点のため下位に沈み、ペレスは最下位から2番目の扱いである。車が改善すれば他チームと戦えるはずだと本人は期待している。",
+      "orig": "Zeugnis für Sergio Perez: War 2026 sein bestes Jahr?",
+      "url": "https://www.motorsport-magazin.com/formel1/news-301710-formel-1-zeugnis-fuer-sergio-perez-war-2026-sein-bestes-jahr/",
+      "published": "2026-12-21T16:00:00+01:00"
     },
     {
       "id": "pt-grandepremio-schumacher-brawn-hamilton-vasseur",
@@ -347,6 +475,23 @@
       "orig": "Andy Cowell geht: Aston Martin schafft ungewöhnlichen Technikposten",
       "url": "https://www.motorsport-total.com/formel-1/news/andy-cowell-geht-aston-martin-schafft-ungewoehnlichen-technikposten-26122107",
       "published": "2026-12-21T14:23:00+01:00"
+    },
+    {
+      "id": "pt-grandepremio-wolff-2026-critics-quiet",
+      "kind": "news",
+      "lang": "pt",
+      "region": "ブラジル",
+      "source": "Grande Prêmio",
+      "cat": "分析",
+      "teams": [
+        "mercedes"
+      ],
+      "topic": "f1-2026-regs-verdict",
+      "title": "ウォルフ「批判はだんだん静かになった」　2026年規則を評価、ラスベガスのオーバーテイクは352回",
+      "summary": "ブラジルのGrande Prêmioは、メルセデスのウォルフ代表がラジオ番組「Nu Silver Arrows」で2026年の技術規則を評価したと伝えた。ウォルフは、シーズンが進むにつれ批判する声は静かになったと述べ、メルセデスはコンストラクターズとドライバーズの二冠で年を終えた。内燃機関と電気を半々にする方針は3年前に決まっており、序盤の評判は良くなかったと認めた。純粋主義者としてV8やV10の咆哮が恋しいと語る一方、以前は退屈だったレースの中に非常に見応えのあるものが出たとも述べた。ラスベガスGPのオーバーテイクは2025年の37回から過去最多の352回に増え、アブダビは見どころ、マドリードは期待に届かなかったと評した。2027年は内燃機関が50kW増え、電気側が同じ分だけ減る。追い抜きはエネルギー量頼みで人工的だとの批判や、隊列走行が長い場面もあったと同記事は添える。",
+      "orig": "Chefe da Mercedes elogia evolução da F1 em 2026 e alfineta: 'Críticos foram se calando'",
+      "url": "https://grandepremio.com/br/f1/chefe-da-mercedes-elogia-evolucao-da-f1-em-2026-e-alfineta-criticos-foram-se-calando/",
+      "published": "2026-12-21T10:00:00-03:00"
     },
     {
       "id": "it-formula1it-irvine-russell-rosberg",
@@ -1580,221 +1725,6 @@
       "orig": "Mekies verklaart wat Verstappen uitzonderlijk maakt: 'Dat noemen wij de verborgen rondetijd'",
       "url": "https://www.f1maximaal.nl/formule-1/mekies-komt-lof-tekort-voor-troef-verstappen-hij-wordt-vaak-verkeerd-begrepen",
       "published": "2026-12-18T18:23:00+01:00"
-    },
-    {
-      "id": "de-motorsporttotal-2027-engine-partners",
-      "kind": "tech",
-      "lang": "de",
-      "region": "ドイツ",
-      "source": "Motorsport-Total.com",
-      "cat": "テクニカル",
-      "teams": [
-        "mercedes",
-        "ferrari",
-        "redbull"
-      ],
-      "topic": "f1-2027-engine-partners",
-      "title": "2027年F1のPU供給先と規則変更　内燃機関は約420kWに、電気出力は縮小",
-      "summary": "独Motorsport-Totalが、2027年のPU供給体制と規則変更をまとめた。5メーカーが11チームに供給する形は2026年と同じで、メルセデスがアルピーヌ、マクラーレン、ウィリアムズなど4チーム、フェラーリがキャデラックとハースを含む3チーム、レッドブル・フォードが2チームに載せ、アウディとホンダは自チームのみだ。2027年は内燃機関出力が約400kWから約420kWに、燃料エネルギー流量は5%増え、通常の電気出力は350kWから300kWに下がる。回生上限は375kW、使える電池容量は4.5MJになる。2030年はV8へ移行し、供給は原則2チームまでに制限する案がある。",
-      "orig": "Formel-1-Antriebe 2027: Alle Motorenpartner und Vertragslaufzeiten",
-      "url": "https://www.motorsport-total.com/formel-1/news/formel-1-antriebe-2027-alle-motorenpartner-und-vertragslaufzeiten-26121809",
-      "published": "2026-12-18T17:02:00+01:00"
-    },
-    {
-      "id": "ja-voice-ferrari-horner-dec19",
-      "kind": "voice",
-      "lang": "ja",
-      "region": "日本",
-      "source": "F1 Grid Walk",
-      "cat": "ファンの声",
-      "teams": [
-        "ferrari"
-      ],
-      "topic": "ferrari-vasseur-successor",
-      "title": "「ホーナーだよ、こりゃ」　フェラーリ新代表、日本のファンは早くも本命視",
-      "summary": "フェラーリが後任探しを進める中、Yahoo!ニュースのコメント欄ではホーナーを推す声が最も多く、他の候補は少数だった。海外でもF1 Live Pulseの読者投票でホーナーが56%を集め、SNSでも待望論が目立った。5chは読めず、BlueskyとSportskeeda、GPFansは403で確認できなかった。",
-      "note": "名前の大きさでホーナーに票が集まる一方、ヴィーニャCEOが求めるのは知名度より指導力だ。拾えた声は一部にとどまり、ファン全体の意見とは限らない。",
-      "url": "https://news.yahoo.co.jp/articles/0b193a30a3d1190437d4f233dabbbeb78931a151/comments",
-      "published": "2026-12-19T00:55:00+09:00",
-      "new": "日本のコメント欄ではホーナー待望が多数を占め、海外の投票でも過半数だった",
-      "before": "後任候補にホーナー、リヴォラ、ステラらの名が挙がっていた",
-      "voices": [
-        {
-          "side": "日本",
-          "text": "ホーナーだよ、こりゃ",
-          "src": "Yahoo!ニュースのコメント",
-          "url": "https://news.yahoo.co.jp/articles/0b193a30a3d1190437d4f233dabbbeb78931a151/comments",
-          "quote": true,
-          "comment": "ヴィーニャCEOは12月18日、次の代表に必要なのは知名度ではなく指導力だと述べた。応募は殺到していると伝えられた。",
-          "mood": "賛",
-          "big": true
-        },
-        {
-          "side": "日本",
-          "text": "やっぱホーナーか。",
-          "src": "Yahoo!ニュースのコメント",
-          "url": "https://news.yahoo.co.jp/articles/0b193a30a3d1190437d4f233dabbbeb78931a151/comments",
-          "quote": true,
-          "comment": "ホーナーは2025年半ばから職を離れている。フェラーリは人選を発表しておらず、名前は報道や憶測にとどまる。",
-          "mood": "賛"
-        },
-        {
-          "side": "日本",
-          "text": "ホーナーになったら面白くなりそう",
-          "src": "Yahoo!ニュースのコメント",
-          "url": "https://news.yahoo.co.jp/articles/0b193a30a3d1190437d4f233dabbbeb78931a151/comments",
-          "quote": true,
-          "comment": "ハミルトンとルクレールの確執が課題とされる中、強いリーダーが来ればチームがどう変わるかを楽しみにする声だ。",
-          "mood": "笑"
-        },
-        {
-          "side": "日本",
-          "text": "パット・シモンズに一票。",
-          "src": "Yahoo!ニュースのコメント",
-          "url": "https://news.yahoo.co.jp/articles/0b193a30a3d1190437d4f233dabbbeb78931a151/comments",
-          "quote": true,
-          "comment": "シモンズは12月にキャデラックを離れた。技術畑の長老を推す声で、ホーナー一色ではないことも分かる。",
-          "mood": "賛"
-        },
-        {
-          "side": "日本",
-          "text": "本命ホーナー 対抗フラビオ",
-          "src": "Yahoo!ニュースのコメント",
-          "url": "https://news.yahoo.co.jp/articles/0b193a30a3d1190437d4f233dabbbeb78931a151/comments",
-          "quote": true,
-          "comment": "後任候補には伊メディアがリヴォラやコレッタ、英メディアがステラの名も挙げているが、いずれも未確認だ。",
-          "mood": "笑"
-        },
-        {
-          "side": "日本",
-          "text": "フィオリオ、カムバック",
-          "src": "Yahoo!ニュースのコメント",
-          "url": "https://news.yahoo.co.jp/articles/0b193a30a3d1190437d4f233dabbbeb78931a151/comments",
-          "quote": true,
-          "comment": "ヴィーニャは大物は要らないと語ったが、往年のフェラーリを知る人物の復帰を望む声も出た。",
-          "mood": "笑"
-        },
-        {
-          "side": "日本",
-          "text": "ホーナー待望の声が多数、他の名前は少数",
-          "src": "Yahoo!ニュースのコメント",
-          "url": "https://news.yahoo.co.jp/articles/0b193a30a3d1190437d4f233dabbbeb78931a151/comments",
-          "mood": "賛"
-        },
-        {
-          "side": "日本",
-          "text": "リヴォラやコレッタは引き受けないのでは、と見る人も",
-          "src": "Yahoo!ニュースのコメント",
-          "url": "https://news.yahoo.co.jp/articles/0b193a30a3d1190437d4f233dabbbeb78931a151/comments",
-          "mood": "心配"
-        },
-        {
-          "side": "海外",
-          "text": "読者投票でホーナーが56%、コレッタとステラは各11%",
-          "src": "F1 Live Pulse の読者投票",
-          "url": "https://blog.f1livepulse.com/fans-pick-horner-ferrari-team-principal-poll",
-          "mood": "賛",
-          "big": true
-        },
-        {
-          "side": "海外",
-          "text": "ホーナーを代表にと求める返信が目立った",
-          "src": "F1 Live Pulse が紹介した X の書き込み",
-          "url": "https://blog.f1livepulse.com/fans-react-vasseur-leaving-ferrari-social-media",
-          "mood": "賛"
-        },
-        {
-          "side": "海外",
-          "text": "「ホーナーが来る」と早くも断言する書き込みも",
-          "src": "F1 Live Pulse が紹介した X の書き込み",
-          "url": "https://blog.f1livepulse.com/fans-react-vasseur-leaving-ferrari-social-media",
-          "mood": "驚"
-        }
-      ]
-    },
-    {
-      "id": "pt-grandepremio-ferrari-vigna-1600-staff",
-      "kind": "news",
-      "lang": "pt",
-      "region": "ブラジル",
-      "source": "Grande Prêmio",
-      "cat": "チーム",
-      "teams": [
-        "ferrari"
-      ],
-      "topic": "ferrari-vigna-1600-staff",
-      "title": "「2人は重要、だが1600人はもっと重要」　ヴィーニャ暫定責任者がフェラーリのエゴ対立に言及",
-      "summary": "ブラジルのグランデ・プレミオは、ヴィーニャ暫定責任者がフェラーリの約1600人のスタッフはハミルトンとルクレールの2人より重要だと述べたと伝えた。次の代表像についても、大物は要らず必要なのは指導力だと語り、2027年シーズン前の任命を目指している。シャシー技術責任者のセラは、2人のドライバーが同じ開発の方向へ導いてくれると述べ、ハミルトンのブレーキ設定がルクレールに提供され、カナダとモナコで苦しんだ後に採用されたという。ルクレールは、聞いてもらえていると感じると話した。SF-27は2027年2月17日にマラネロで発表され、バーレーンでのテストは2月24〜27日の予定だ。",
-      "orig": "Ferrari põe 1.600 funcionários acima de Hamilton e Leclerc e dá recado sobre disputa de egos na F1",
-      "url": "https://grandepremio.com/br/f1/ferrari-poe-1-600-funcionarios-acima-de-hamilton-e-leclerc-e-da-recado-sobre-disputa-de-egos-na-f1/",
-      "published": "2026-12-18T12:00:00-03:00"
-    },
-    {
-      "id": "it-formula1it-alonso-ferrari-f2012-barcelona",
-      "kind": "news",
-      "lang": "it",
-      "region": "イタリア",
-      "source": "Formula1.it",
-      "cat": "ドライバー",
-      "circuit": "barcelona",
-      "teams": [
-        "astonmartin",
-        "ferrari"
-      ],
-      "topic": "alonso-ferrari-f2012-drive",
-      "title": "アロンソが14年ぶりにフェラーリF2012をドライブ　バルセロナで往年のV8サウンド",
-      "summary": "伊Formula1.itは、アロンソが12月16日にバルセロナのモンメロ・サーキットでフェラーリF2012を走らせたと伝えた。2012年に3勝と表彰台13回を挙げ、王者ベッテルに3ポイント差まで迫った思い出のマシンで、サーキットは2.4リッターV8のサウンドを公開した。A14マネジメント主催のキャンプでは、1999年に初のシングルシーター王座を獲得したカンポス・レーシングのユーロカップ3車、ダラーラ326にも乗った。45歳のアロンソはアストンマーチンでの不本意な1年を終え、次の目標は1月のダカール・ラリーだ。",
-      "orig": "Alonso, 14 anni dopo: che emozione rivederlo sulla Ferrari",
-      "url": "https://www.formula1.it/news/34722/1/alonso-14-anni-dopo-che-emozione-rivederlo-sulla-ferrari",
-      "published": "2026-12-18T15:17:00+01:00"
-    },
-    {
-      "id": "nl-f1maximaal-redbull-junior-schormans",
-      "kind": "news",
-      "lang": "nl",
-      "region": "オランダ",
-      "source": "F1Maximaal",
-      "cat": "ドライバー",
-      "teams": [
-        "redbull"
-      ],
-      "topic": "redbull-junior-schormans",
-      "title": "レッドブル、17歳のスホルマンスを育成に迎える　フェルスタッペン、コロネルに続く3人目のオランダ人",
-      "summary": "オランダのF1Maximaalは、レッドブルのジュニアチームが2027年から17歳のカスパー・スホルマンス（リンブルフ州出身）を育成プログラムに加えると伝えた。フェルスタッペン、2024年から所属するロッコ・コロネルに続く3人目のオランダ人となる。スホルマンスは2026年にMPモータースポーツからスペインF4へ参戦し、初のフォーミュラ挑戦ながら4勝、258ポイントで王者に輝いた。2位はポルトガルのモンテイロで、コロネルは202点で3位だった。2027年も同チームから欧州フォーミュラ・リージョナルへ進む予定で、同記事は通常はF3の前の最後の段階だと説明している。",
-      "orig": "Red Bull haalt na Verstappen en Coronel een derde Nederlands talent binnen",
-      "url": "https://www.f1maximaal.nl/algemeen/red-bull-haalt-opnieuw-nederlands-talent-binnen-schormans-17-treedt-in-voetsporen-verstappen",
-      "published": "2026-12-18T15:15:00+01:00"
-    },
-    {
-      "id": "nl-f1maximaal-wolff-russell-antonelli-freedom",
-      "kind": "news",
-      "lang": "nl",
-      "region": "オランダ",
-      "source": "F1Maximaal",
-      "cat": "チーム",
-      "teams": [
-        "mercedes"
-      ],
-      "topic": "mercedes-drivers-freedom",
-      "title": "ウォルフ「2人にはバトルの自由を」　ラッセルとアントネッリ、行き過ぎれば介入",
-      "summary": "オランダのF1Maximaalは、メルセデス代表のウォルフが、ラッセルとアントネッリの直接対決を楽しみ、レースで争う余地を与えたい考えだと伝えた。ウォルフはF1の役割には娯楽も含まれるとして、ドライバーに許すことを制限しすぎてその要素を損なうべきではないと語った。過去にはチームオーダーに支えられて王者になった例があるとして、ピットウォールの介入で決まったタイトルは望まないという。一方でカタールGPでは、アントネッリのスタートでの攻撃がマシンを危険にさらしたとして無線で介入したと述べ、争いがチームの利益を脅かせば自由は終わるとの立場を示した。",
-      "orig": "Wolff geeft Russell en Antonelli opvallend veel vrijheid: \"We zijn het aan die twee verplicht\"",
-      "url": "https://www.f1maximaal.nl/formule-1/wolff-trekt-duidelijke-grens-bij-gevechten-tussen-russell-en-antonelli-dan-gaat-het-te-ver",
-      "published": "2026-12-18T14:45:00+01:00"
-    },
-    {
-      "id": "de-f1insider-mick-schumacher-meyer-shank",
-      "kind": "rumor",
-      "lang": "de",
-      "region": "ドイツ",
-      "source": "F1-Insider.com",
-      "cat": "うわさ",
-      "topic": "mick-schumacher-indycar-2027",
-      "title": "ミック・シューマッハ、インディカー2027年はミアー・シャンク移籍か　独サイト",
-      "summary": "独F1-Insiderは、ミック・シューマッハが2027年もインディカーに残り、ラハル・レターマン・ラニガンからミアー・シャンク・レーシングへ移る見通しだと伝えた。同サイトは「はるかに競争力のあるチーム」と評し、2026年のインディ500優勝者ロセンクビストがマクラーレンへ移った後のシートを引き継ぐとしている。チームメイトは元フェラーリ育成のマーカス・アームストロングで、52歳でオーナーの一人でもあるカストロネベスがインディ500に出走する公算が大きいという。ラハルは3台から2台体制に縮小し、通常25台のグリッドはインディ500で33台が見込まれる。",
-      "orig": "Mick Schumacher bekommt wohl 52-jährigen Teamkollegen",
-      "url": "https://f1-insider.com/indycar-mick-schumacher-teamkollege-2027-84863/",
-      "published": "2026-12-18T14:01:00+01:00"
     }
   ]
 }
