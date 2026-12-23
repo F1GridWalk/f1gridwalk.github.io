@@ -3513,19 +3513,36 @@ def page_entities(text, teams):
             ents.add('team:' + k)
         if t.get('pu') and t['pu'] in text:
             ents.add('pu:' + t['pu'])
+    ents |= {'person:' + i for i in people_in(text)}
+    return ents
+
+
+def people_in(text):
+    """People named in a text, in the order they appear. Two-kanji surnames (角田, 岩佐, 平川) count when only one
+    person has them; before 23 Dec 2026 they were skipped, so Japanese drivers rarely matched."""
+    if not hasattr(people_in, 'shared'):
+        cnt = {}
+        for q in PEOPLE:
+            for nm in set([q['name']] + (q.get('aliases') or [])):
+                cnt[nm] = cnt.get(nm, 0) + 1
+        people_in.shared = {k for k, v in cnt.items() if v > 1}
     found = {}
     for pp in PEOPLE:
-        short = [a for a in [pp['name']] + (pp.get('aliases') or []) if len(a) >= 3 and not re.fullmatch(r'[A-Za-z ]+', a)]
+        short = [a for a in [pp['name']] + (pp.get('aliases') or [])
+                 if (len(a) >= 3 or re.fullmatch(r'[一-龯]{2}', a) and a not in people_in.shared) and not re.fullmatch(r'[A-Za-z ]+', a)]
         hit = [a for a in short if a in text]
         if hit:
             found[pp['id']] = hit
     # a name that only appears inside another person's longer name is not that person (サッシャ in サッシャ・フェネストラズ,
     # reported by the column desk, 16 Dec 2026)
     longer = [a for v in found.values() for a in v]
+    at = {}
     for pid, hit in found.items():
-        if any(a in _strip_longer(text, [b for b in longer if a in b and b != a and b not in hit]) for a in hit):
-            ents.add('person:' + pid)
-    return ents
+        t2 = _strip_longer(text, [b for b in longer if any(a in b and a != b for a in hit) and b not in hit])
+        ix = [t2.find(a) for a in hit if a in t2]
+        if ix:
+            at[pid] = min(ix)
+    return sorted(at, key=at.get)
 
 
 def _strip_longer(text, longs):
@@ -3548,6 +3565,12 @@ def add_related(n=3):
         J = load(('deep/' if x['kind'] == 'deep' else 'lens/') + x['url'].strip('/').split('/')[-1] + '.json') or {}
         pages.append((COL_TAG[x['kind']], x['url'], x['title'], ' '.join([x['title'], J.get('dek', ''), J.get('noteTags', '')]), x['dt'].isoformat()))
     ents = {u: page_entities(t, teams) for _, u, _, t, _ in pages}
+    # who a page is really about = the people in its headline (23 Dec 2026: only 1 card in 3 under a news story was
+    # about the story's own person, because the score counted every name in passing)
+    lead = {u: people_in(t2) for _, u, t2, _, _ in pages}
+    adate = {f'/news/{a.get("id")}/': a.get('published', '') for a in ((load('news/archive.json', {}) or {}).get('articles') or {}).values()}
+    day = lambda t_: datetime.strptime(t_[:10], '%Y-%m-%d')
+    atitle = {f'/news/{a.get("id")}/': a.get('title', '') for a in ((load('news/archive.json', {}) or {}).get('articles') or {}).values()}
     txts = {u: t for _, u, _, t, _ in pages}
     targets = [u for _, u, _, _, _ in pages if not u.startswith('/topics/')]
     for a in ((load('news/archive.json', {}) or {}).get('articles') or {}).values():  # news pages (owner, 11 Nov 2026)
@@ -3569,11 +3592,18 @@ def add_related(n=3):
         if mk not in h:
             continue
         mine = ents[url]
+        news_lead = people_in(atitle[url])[:2] if url in atitle else []
         scored = []
         for lb2, u2, t2, _, d2 in pages:
             if u2 == url:
                 continue
             sc = sum(w(e_) for e_ in mine & ents[u2])
+            if news_lead:  # a news story: its own person first (headline over lead), and pieces from the same weeks
+                sc = min(sc, 4)
+                for i_, (hd, tx) in enumerate(((20, 14), (8, 5))[:len(news_lead)]):
+                    sc += hd if news_lead[i_] in lead[u2] else tx if 'person:' + news_lead[i_] in ents[u2] else 0
+                gap = abs((day(d2) - day(adate[url])).days) if d2 and adate.get(url) else 999
+                sc += 8 if gap <= 10 else 5 if gap <= 30 else 2 if gap <= 60 else 0
             if sc >= 2:
                 scored.append((sc, d2, lb2, u2, t2))
         scored.sort(key=lambda r: (r[0], r[1]), reverse=True)
@@ -3587,7 +3617,7 @@ def add_related(n=3):
         box = ''
         # 「次に読む」 as big cards, a STORY first when there is one (owner, 30 Oct 2026)
         top = scored[:n]
-        st = next((r for r in scored[:6] if r[2] == 'STORY'), None)
+        st = next((r for r in scored[:6] if r[2] == 'STORY' and (not news_lead or r[0] >= top[0][0] - 8)), None)
         if st and st not in top:
             top = [st] + top[:n - 1]
         top.sort(key=lambda r: r[2] != 'STORY')
