@@ -5,7 +5,7 @@
  "sub": "F1 Grid Walk の読み解き",
  "dek": "去年、2点差でチャンピオンになったランド・ノリスは、今年「乗っていてひどい」マシンで6位にいる。このまま終われば、王者の翌年として1997年以来の低さ。それでも2勝した。「どのコーナーも、ナイフの刃の上にいるみたいなんだ」。残り6戦の王者の言葉。",
  "checked": "2026-10-30",
- "checkedNote": "Motorsport-Total.com、PlanetF1、Motorsport Week、Yahoo Sports、Formula1.com、Wikipedia（英語）の原文を10月23日に確認しました。本人とステラ代表の言葉は、英語とドイツ語から編集部が訳しました。",
+ "checkedNote": "Motorsport-Total.com、PlanetF1、Motorsport Week、Yahoo Sports、Formula1.com の原文を10月23日に確認しました。各戦の順位とマクラーレンの順位は、12月25日に F1公式と FIA の結果で確かめ直しました。本人とステラ代表の言葉は、英語とドイツ語から編集部が訳しました。",
  "common": [
   "ノリスは2025年12月7日のアブダビで3位に入り、フェルスタッペンに2点差で初のチャンピオンになった。",
   "2026年は新しい規則。開幕戦5位、中国は不出走、カナダとモナコはリタイア。ハンガリーとオランダで優勝、2勝。",
@@ -284,10 +284,16 @@
     "note": "2026年10月27日。1ストップで2番手→古いハードで抜かれて5位、4戦連続で表彰台なし。"
    },
    {
-    "name": "Wikipedia（英語）",
-    "title": "2026 Formula One World Championship",
-    "url": "https://en.wikipedia.org/wiki/2026_Formula_One_World_Championship",
-    "note": "2026年の各戦のノリスの順位（中国 DNS、カナダとモナコのリタイア、ハンガリーとオランダの優勝）、マクラーレンのコンストラクターズ3位。"
+    "name": "Formula1.com",
+    "title": "Lando Norris – 2026 results",
+    "url": "https://formula1.com/en/results/2026/drivers/LANNOR01/lando-norris",
+    "note": "2026年の各戦のノリスの順位（中国 DNS、カナダとモナコのリタイア、ハンガリーとオランダの優勝）。"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Classifications",
+    "url": "https://api.fia.com/events/fia-formula-one-world-championship/season-2026/2026-classifications",
+    "note": "各戦の得点。シンガポールまでを編集部が足すと、マクラーレンは339点でコンストラクターズ3位（4位レッドブルは332点）。"
    }
   ]
  }

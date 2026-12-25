@@ -11,7 +11,7 @@
  "dek": "フェルスタッペンが今季初優勝。予選号の謎の答えは「守れなかった」で、スタートでメルセデス2台に抜かれ、セーフティカー明けに抜き返しました。その前には、雨のフォーメーションラップで何台もの車が止まっていました。",
  "unreported": {
   "lead": "海外の記事にだけ書かれていた話です。",
-  "note": "autosport web・F1-Gate・Formula1-Data・motorsport.com日本版・TopNewsなどを日本語で検索し、同じ内容の記事が見当たらなかった話です（10月4日夜の時点）。見落としがあれば、元の記事とあわせてお知らせください。",
+  "note": "autosport web・motorsport.com日本版などを日本語で検索し、同じ内容の記事が見当たらなかった話です（10月4日夜の時点）。見落としがあれば、元の記事とあわせてお知らせください。",
   "items": [
    {
     "source": "OKDiario",
@@ -44,14 +44,14 @@
  },
  "mystery": {
   "title": "謎：車が次々止まった。悪いのはFIAのソフトか、新しいエンジンの仕組みか",
-  "lead": "雨のフォーメーションラップで、何台もの車が走れなくなりました。海外では「FIAが配ったソフト」という話が出て、日本では「新しいエンジンの弱点」と説明されています。証拠を読んで、あなたの判定を。",
+  "lead": "雨のフォーメーションラップで、何台もの車が走れなくなりました。海外では「FIAが配ったソフト」という話が出て、テレビの解説では「MGU-Hがなくなったから」と説明されています。証拠を読んで、あなたの判定を。",
   "questionHtml": "車が止まった原因は、<br>FIAのソフト？ エンジンの仕組み？",
   "setup": "大雨でスタートが遅れたあと、セーフティカーの後ろのフォーメーションラップで、何台もの車がパワーを失って止まりかけた。ブラジルのTerraは「グリッドの約半分」と書いている。スタートはやり直しになり、レースは予定より約1時間半遅れて始まった。",
   "evidence": [
    {
     "label": "現場",
     "head": "「アクセルを踏んでも、何も起きない」",
-    "body": "イギリスのThe Raceによると、ハミルトン、オコン、ボッタスが止まり、フェルスタッペンも何かの問題でスピードを落とした。ハミルトンは無線で「アクセルを踏んでいるのに、何も起きない」。日本のF1-Gateは、ルクレール、キャデラックの2台、アウディの2台も影響を受けたと伝えている。",
+    "body": "イギリスのThe Raceによると、ハミルトン、オコン、ボッタスが止まり、フェルスタッペンも何かの問題でスピードを落とした。ハミルトンは無線で「アクセルを踏んでいるのに、何も起きない」。イギリスのPlanetF1は、ルクレール、キャデラックの2台、アウディの2台も影響を受けたと伝えている。",
     "sources": [
      {
       "source": "The Race",
@@ -59,11 +59,11 @@
       "url": "https://www.the-race.com/formula-1/malaysia-f1-start-attempt-abandoned-after-multiple-cars-stop/"
      },
      {
-      "source": "F1-Gate",
-      "region": "日本",
-      "lang": "ja",
-      "url": "https://f1-gate.com/bahrain_gp/227202.html",
-      "title": "F1バーレーンGPで異例の集団パワー喪失 MGU-H廃止の2026年PUが雨で露呈した弱点"
+      "source": "PlanetF1",
+      "region": "イギリス",
+      "lang": "en",
+      "url": "https://www.planetf1.com/news/bahrain-gp-malaysia-f1-start-failure",
+      "title": "雨のマレーシアで、F1のスタートに奇妙なトラブル"
      }
     ]
    },
@@ -91,16 +91,16 @@
     ]
    },
    {
-    "label": "日本",
-    "head": "「MGU-Hがなくなった2026年のPUの弱点」",
-    "body": "日本のF1-Gateは、見出しで「MGU-H廃止の2026年PUが雨で露呈した弱点」と説明した。元F1ドライバーで解説者のアンソニー・デビッドソンの「もうMGU-Hがないから、ターボの回転が落ちてしまう」という言葉を引き、メーカーを問わない仕組みの問題だとしている。デビッドソンはオランダ版RacingNews365でも「すべては、チームがトラクションコントロールを持てないようにするためだ」と話している。",
+    "label": "解説",
+    "head": "「昨季まであったMGU-Hは、もうない」",
+    "body": "イギリスのPlanetF1によると、元F1ドライバーで解説者のアンソニー・デビッドソンは「昨季まであったMGU-Hは、ターボの回転を保つのに役立っていた。でも、それはもうない」と話し、影響を受けうるのはフェラーリのPUだけではないとした。デビッドソンはオランダ版RacingNews365でも「すべては、チームがトラクションコントロールを持てないようにするためだ」と話している。",
     "sources": [
      {
-      "source": "F1-Gate",
-      "region": "日本",
-      "lang": "ja",
-      "url": "https://f1-gate.com/bahrain_gp/227202.html",
-      "title": "F1バーレーンGPで異例の集団パワー喪失 MGU-H廃止の2026年PUが雨で露呈した弱点"
+      "source": "PlanetF1",
+      "region": "イギリス",
+      "lang": "en",
+      "url": "https://www.planetf1.com/news/bahrain-gp-malaysia-f1-start-failure",
+      "title": "雨のマレーシアで、F1のスタートに奇妙なトラブル"
      },
      {
       "source": "RacingNews365",
@@ -147,12 +147,12 @@
   "answer": {
    "title": "証拠が示すこと",
    "points": [
-    "「FIAのソフト」という話は、チームやパドックからの情報として伝えられたもの。FIA自身の説明は、今回読んだ範囲では見当たらない。",
+    "「FIAのソフト」という話は、チームやパドックからの情報として伝えられたもの。FIA自身の説明は、公開した時点では見当たらなかった（その後の説明は下の追記に）。",
     "FIAが全チームに新しいパラメーターを送ったことは、メルセデスのロードも話している。ソフトに手を入れて直した、という点は確かだ。",
-    "日本で紹介された説明は、MGU-Hがなくなった新しいPUの仕組みに原因を求めている。この2つは、どちらか一方とは限らない。仕組みの弱点が、雨用のソフトの設定で表に出た、とも読める。",
+    "デビッドソンの説明は、MGU-Hがなくなった新しいPUの仕組みに原因を求めている。この2つは、どちらか一方とは限らない。仕組みの弱点が、雨用のソフトの設定で表に出た、とも読める。",
     "「メルセデスだけ無事」は、どの報道も「ようだ」止まり。メルセデスの2台がスタートで前に出たことと、この問題が関係していたかどうかは、証拠からは分からない。"
    ],
-   "caveat": "FIAが原因を発表したら、この号に追記します。投票はこのサイトで数えて、次の特別号で結果を紹介します。"
+   "caveat": "投票はこのサイトで数えて、次の特別号で結果を紹介します。【12月25日 追記】FIAはその後、雨に合わせて電気の出力を250kW下げた区間で、エンジンの回転が低い車の一部が意図した以上にパワーを失い、その区間では取り戻せなかったと説明しました。ソフトの試験と検証も強めるとしています（PlanetF1、10月8日）。"
   }
  },
  "extraSources": [
@@ -206,11 +206,11 @@
    "url": "https://racingnews365.nl/davidson-onthult-bizarre-oorzaak-daarom-vallen-f1-autos-massaal-stil"
   },
   {
-   "source": "F1-Gate",
-   "region": "日本",
-   "lang": "ja",
-   "title": "F1バーレーンGPで異例の集団パワー喪失 MGU-H廃止の2026年PUが雨で露呈した弱点",
-   "url": "https://f1-gate.com/bahrain_gp/227202.html"
+   "source": "PlanetF1",
+   "region": "イギリス",
+   "lang": "en",
+   "url": "https://www.planetf1.com/news/bahrain-gp-malaysia-f1-start-failure",
+   "title": "雨のマレーシアで、F1のスタートに奇妙なトラブル"
   },
   {
    "source": "Formula1.com",
@@ -218,6 +218,13 @@
    "lang": "en",
    "title": "雨のバーレーンGPinマレーシア、フェルスタッペンがアントネッリを抑えて優勝　ラッセルは終盤にリタイア",
    "url": "https://www.formula1.com/en/latest/article/verstappen-wins-rain-hit-bahrain-gp-in-malaysia-over-antonelli-as-russell-retires-late-on.6qfpIHPch8mIVj2YgfHdCp"
+  },
+  {
+   "source": "PlanetF1",
+   "region": "イギリス",
+   "lang": "en",
+   "title": "FIA、バーレーンGPのパワー喪失の調査結果を発表（10月8日）",
+   "url": "https://www.planetf1.com/news/fia-explains-f1-power-loss-bahrain-gp-malaysia-sepang"
   }
  ]
 }
