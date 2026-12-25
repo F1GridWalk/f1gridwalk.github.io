@@ -57,7 +57,10 @@ button:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
 .lapctl{display:flex;gap:8px;align-items:center;margin-top:10px}.lapctl input{flex:1;min-width:0;height:32px;accent-color:var(--clay)}.lapctl button{font:inherit;font-size:14px;width:40px;height:36px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);cursor:pointer}
 .lapbox{overflow-x:auto;margin-top:8px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 12px}.lapbox h3{margin:0;font-size:17px;font-variant-numeric:tabular-nums}.lapbox h3 small{font-size:12px;font-weight:400;color:var(--muted);margin-left:6px}.lapbox .evl{font-size:12.5px;color:var(--clay);font-weight:700;margin:2px 0 0}.lapbox td i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.lapbox td,.lapbox th{white-space:nowrap}.lapbox td small{color:var(--muted);font-size:11.5px;margin-left:14px}.lapbox table+p{margin-top:6px;font-size:12px}.lapbox p{margin:0;font-size:13px;color:var(--muted)}
 .evb{font:inherit;color:var(--clay);background:none;border:0;padding:2px 0;margin-right:12px;cursor:pointer;text-decoration:underline;text-align:left}
-.lapctl #lapPlay{width:auto;padding:0 10px;font-size:13px;font-weight:700}
+.lapctl #lapPlay{width:auto;padding:0 10px;font-size:13px;font-weight:700}.lapctl #lapSpd{width:auto;padding:0 8px;font-size:12.5px}
+.tl{padding:6px 8px}.tl svg{cursor:pointer;touch-action:pan-y}.tll{display:flex;flex-wrap:wrap;gap:4px 12px;margin:6px 0 0;font-size:11.5px}.tll .k{display:inline-flex;align-items:center;gap:4px}.tll i{display:inline-block;width:14px;height:6px;border-radius:2px}.tll .kb{background:linear-gradient(90deg,#27F4D2 50%,#FF8000 50%)}.tll .ks{background:var(--sc)}
+.sub2{font-size:16px;margin:18px 0 4px}
+.lapbox tr{transition:none}.lapbox td .dl{display:inline-block;margin-left:4px;font-size:11px;font-weight:700}.lapbox td .dl.up{color:#2E9E5B}.lapbox td .dl.dn{color:#D0453A}
 .gd-big,.chip,.nav,.clear,.tab,.lp,.pre button,.evb,.story a,.story button{min-height:36px;display:inline-flex;align-items:center}
 .story a,.story button{margin-right:16px}
 .zoom{margin:0 0 8px}
@@ -90,7 +93,7 @@ button:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
  .howto summary{line-height:44px}
  .sels{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}
  .sels select,.pre button,.tab,.evb,.story a,.story button,.how summary,.lapctl button{min-height:44px}
- .lapctl{gap:6px}.lapctl button{width:44px}.lapctl #lapPlay{min-width:56px}
+ .lapctl{gap:6px}.lapctl button{width:44px}.lapctl #lapPlay{min-width:56px}.lapctl{flex-wrap:wrap}.lapctl input{flex:1 1 100%;order:-1;height:40px}.lapctl #lapPlay{flex:1}
  .tbl table{font-size:12.5px}.tbl th,.tbl td{padding:5px 4px}
 }
 @media (max-width:359px){.hi{grid-template-columns:1fr}.cards{grid-template-columns:1fr}}
@@ -110,12 +113,15 @@ button:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
 
 <section><span class="kick">DATA STORY</span><h2>数字で分かった、このレースの3つ</h2><div class="story" id="story"></div></section>
 
-<section><h2>順位の流れ</h2><p class="q" id="posQ"></p>
+<section id="replay"><span class="kick">REPLAY</span><h2>レースを再生</h2><p class="q">帯を押すと、その周へ飛びます。つまみや「再生」で周を動かすと、このページの図が全部その周を指します。</p>
+<div class="box tl"><svg id="gTl" role="img" aria-label="レースのできごとの帯。押すとその周へ"></svg></div>
+<p class="tip tll"><span class="k"><i class="kb"></i>先頭を走った人</span><span class="k"><i class="ks"></i>SC・VSC</span><span class="k">● 上位3人のピット</span><span class="k" style="color:var(--clay)">▼ できごと</span><span class="k">✕ リタイア</span></p>
+<div class="lapctl"><button type="button" id="lapPrev" aria-label="前の周">◀</button><input type="range" id="lapR" min="1" max="50" step="1" value="1" aria-label="周を選ぶ"><button type="button" id="lapNext" aria-label="次の周">▶</button><button type="button" id="lapPlay" aria-pressed="false">再生</button><button type="button" id="lapSpd" aria-label="再生の速さを変える">1×</button></div>
+<div class="lapbox tbl" id="lapBox" aria-live="polite" aria-atomic="true"></div>
+<h3 class="sub2">順位の流れ</h3><p class="q" id="posQ"></p>
 <div class="tabs" id="colTabs"></div>
 <div class="box"><svg id="gPos" role="img" aria-label="全員の順位の流れ"></svg></div>
 <p class="tip evt"></p>
-<div class="lapctl"><button type="button" id="lapPrev" aria-label="前の周">◀</button><input type="range" id="lapR" min="1" max="50" step="1" value="1" aria-label="周を選ぶ"><button type="button" id="lapNext" aria-label="次の周">▶</button><button type="button" id="lapPlay" aria-pressed="false">再生</button></div>
-<div class="lapbox tbl" id="lapBox" aria-live="polite" aria-atomic="true"></div>
 <details class="howto"><summary>この図の見方</summary><p class="tip"><span id="posHow"></span> 走行順位について：この図は各周のタイミングから計算しています。レース後のペナルティなどを反映した正式結果とは違うことがあります。</p></details>
 <details class="how tbl"><summary>10周ごとの順位を表で見る</summary><table id="posTb"></table></details>
 <details class="how tbl"><summary>結果を表で見る</summary><table><thead><tr><th>順位</th><th>ドライバー</th><th>チーム</th><th>グリッド</th><th>増減</th><th>公式の差</th></tr></thead><tbody id="resTb"></tbody></table></details></section>
@@ -213,8 +219,9 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)stopPlay();
 [['gPos',24,126,0],['gGap',34,100,1]].forEach(([id,L,R,one])=>{const svg=document.getElementById(id);svg.addEventListener('click',ev=>{const r=svg.getBoundingClientRect(),w=W(id),px=(ev.clientX-r.left)/r.width*w;if(px<L-4||px>w-R+2)return;
   if(ev.target.closest('.hit')){skipPick=true;setTimeout(()=>{skipPick=false;},0);}setLap(one?1+(px-L)/(w-L-R)*(D.N-1):(px-L)/(w-L-R)*D.N);},true);});
 {const r=document.getElementById('lapR');r.max=D.N;r.addEventListener('input',()=>setLap(+r.value));document.getElementById('lapPrev').onclick=()=>setLap((LAP==null?2:LAP)-1);document.getElementById('lapNext').onclick=()=>setLap((LAP==null?0:LAP)+1);}
-let PT=null,lapAll=false;const DS=['','6 4','2 3'];
-document.getElementById('lapPlay').onclick=()=>{if(PT){stopPlay();return;}if(LAP==null||LAP>=D.N)LAP=0;PT=setInterval(()=>{if(LAP>=D.N){stopPlay();return;}setLap(LAP+1);},450);setLap(LAP+1);};
+let PT=null,lapAll=false,SPD=1;const DS=['','6 4','2 3'];
+document.getElementById('lapPlay').onclick=()=>{if(PT){stopPlay();return;}if(LAP==null||LAP>=D.N)LAP=0;PT=setInterval(()=>{if(LAP>=D.N){stopPlay();return;}setLap(LAP+1);},450/SPD);setLap(LAP+1);};
+document.getElementById('lapSpd').onclick=()=>{SPD=SPD>=4?1:SPD*2;document.getElementById('lapSpd').textContent=SPD+'×';if(PT){clearInterval(PT);PT=setInterval(()=>{if(LAP>=D.N){stopPlay();return;}setLap(LAP+1);},450/SPD);}};
 function drawQA(){const sec=document.getElementById('qaSec');if(!D.qa||!D.qa.length){sec.hidden=true;return;}sec.hidden=false;
   const ic={ok:'✓',warn:'⚠',err:'✕',info:'i'};document.getElementById('qaList').innerHTML=D.qa.map(([k,st,m])=>`<li class="${st}"><span class="i" aria-label="${{ok:'問題なし',warn:'注意',err:'食い違い',info:'お知らせ'}[st]}">${ic[st]}</span><div><b>${k}</b>　<span>${m}</span></div></li>`).join('');}
 const OF=a=>(D.off||{})[a]||{};
@@ -246,11 +253,27 @@ function drawQual(){const sec=document.getElementById('qualSec');if(!D.Q){sec.hi
   document.getElementById('qualNote').innerHTML=(back.length?`予選の順位より後ろからスタートした人：${back.map(d=>`${d.n}（${qp(d.a)}→${d.g}）`).join('、')}。理由はこの図では分かりません。`:'予選の順位どおりにスタートしました。')+(nl?` <a href="${SITE+nl[1]}">関連ニュース：${nl[0]}</a>`:'')+(qs.length?`　予選の順位がデータにない人（${qs.map(a=>by[a].n).join('、')}）は、予選の列のいちばん下に白丸で置いています。予選の最下位という意味ではありません。`:'')+(D.drivers.some(d=>(D.Q[d.a]||[])[4]==='official')?'　* は、OpenF1 に順位がなく、公式結果の順位を使った人。':'');
   document.getElementById('qualTb').innerHTML=D.drivers.slice().sort((a,b)=>qpos[a.a]-qpos[b.a]).map(d=>{const q=D.Q[d.a]||[];return `<tr><td>${q[0]??'データなし'}</td><td>${d.n}</td><td>${q[1]?fmt(q[1])+' <small>'+q[2]+'</small>':'—'}</td><td>${q[3]==null?'—':q[3]===0?'最速':'+'+q[3].toFixed(3)}</td><td>${d.g??'—'}</td><td>${d.f&&!S[d.a].out?d.f:stTag(d.a)}</td></tr>`;}).join('');}
 function drawLap(){const pb=document.getElementById('lapPlay');pb.textContent=PT?'停止':'再生';pb.setAttribute('aria-pressed',PT?'true':'false');const box=document.getElementById('lapBox'),jp={SOFT:'S',MEDIUM:'M',HARD:'H',INTERMEDIATE:'I',WET:'W'},cv={SOFT:'--soft',MEDIUM:'--medium',HARD:'--hard',INTERMEDIATE:'--inter',WET:'--wet'};
-  box.setAttribute('aria-live',PT?'off':'polite');if(LAP==null){box.innerHTML='<p>つまみを動かすか、図の中を押すと、その周の順位・差・タイヤ・タイムが数字で出ます。</p>';return;}
+  box.setAttribute('aria-live',PT?'off':'polite');const old={};box.querySelectorAll('tr[data-a]').forEach(r=>{old[r.dataset.a]=r.getBoundingClientRect().top;});if(LAP==null){box.innerHTML='<p>つまみを動かすか、図の中を押すと、その周の順位・差・タイヤ・タイムが数字で出ます。</p>';return;}
   document.getElementById('lapR').value=LAP;const i=LAP-1,list=sel.length?sel.slice():D.drivers.filter(d=>D.X[d.a][i]!=null).sort((p,q)=>D.X[p.a][i]-D.X[q.a][i]).slice(0,lapAll?99:5).map(d=>d.a);
-  const ev=(RACE.ev||[]).filter(x=>x[0]===LAP).map(x=>x[1]);{const q=(D.scs||[]).find(p=>LAP>=p[0]&&LAP<=p[1]);if(q)ev.unshift(q[2]==='VSC'?'バーチャル・セーフティカー中':'セーフティカー中');}
-  box.innerHTML=`<h3>LAP ${LAP}<small>/ ${D.N}周　${sel.length?'選んだ人':lapAll?'この周の全員':'この周の上位5人'}</small></h3>`+(sel.length?'':`<div class="tabs lapw"><button type="button" class="tab" aria-pressed="${!lapAll}" data-v="0">上位5人</button><button type="button" class="tab" aria-pressed="${lapAll}" data-v="1">全員</button></div>`)+(ev.length?`<div class="evl">${ev.join('　')}</div>`:'')+'<table><thead><tr><th>順位</th><th>ドライバー</th><th>差</th><th>タイヤ</th><th>タイム</th></tr></thead><tbody>'+list.map(a=>{const p=D.X[a][i],g=D.G[a][i],t=D.lap[a][i],s=D.st[a].find(q=>q[1]<=LAP&&LAP<=q[2]),pt=D.pit[a].find(q=>q[0]===LAP);
-    return `<tr><td>${p!=null?p+'位':'—'}</td><td><i style="background:${by[a].c}"></i>${by[a].n}${pt?`<br><small>ピット${pt[1]!=null?' '+pt[1].toFixed(1)+'秒':''}</small>`:''}</td><td>${g==null?'—':g===0?'先頭':'+'+g.toFixed(1)}</td><td>${p!=null&&s?`<i style="background:var(${cv[s[0]]||'--muted'})"></i>${jp[s[0]]||s[0]}`:'—'}</td><td>${fmt(t)}</td></tr>`;}).join('')+'</tbody></table><p>差は先頭との差（秒）。タイヤは S ソフト、M ミディアム、H ハード。</p>';box.querySelectorAll('.lapw button').forEach(t=>t.onclick=()=>{lapAll=t.dataset.v==='1';drawLap();});}
+  const ev=(RACE.ev||[]).filter(x=>x[0]===LAP).map(x=>x[1]);{const q=(D.scs||[]).find(p=>LAP>=p[0]&&LAP<=p[1]);if(q)ev.unshift(q[2]==='VSC'?'バーチャル・セーフティカー中':'セーフティカー中');}{const ld=leaderAt(LAP);if(LAP>1&&ld&&ld!==leaderAt(LAP-1)&&!ev.some(t=>t.includes('先頭')))ev.push(`先頭が${by[ld].n}に`);tlOut().filter(o=>o.n===LAP).forEach(o=>ev.push(`${by[o.a].n}はこの周まで（${stTag(o.a)}）`));}
+  box.innerHTML=`<h3>LAP ${LAP}<small>/ ${D.N}周　${sel.length?'選んだ人':lapAll?'この周の全員':'この周の上位5人'}</small></h3>`+(sel.length?'':`<div class="tabs lapw"><button type="button" class="tab" aria-pressed="${!lapAll}" data-v="0">上位5人</button><button type="button" class="tab" aria-pressed="${lapAll}" data-v="1">全員</button></div>`)+(ev.length?`<div class="evl">${ev.join('　')}</div>`:'')+'<table><thead><tr><th>順位</th><th>ドライバー</th><th>差</th><th>タイヤ</th><th>タイム</th></tr></thead><tbody>'+list.map(a=>{const p=D.X[a][i],q0=i>0?D.X[a][i-1]:null,g=D.G[a][i],t=D.lap[a][i],s=D.st[a].find(q=>q[1]<=LAP&&LAP<=q[2]),pt=D.pit[a].find(q=>q[0]===LAP);
+    return `<tr data-a="${a}"><td>${p!=null?p+'位':'—'}${p!=null&&q0!=null&&q0!==p?`<span class="dl ${q0>p?'up':'dn'}">${q0>p?'▲':'▼'}${Math.abs(q0-p)}</span>`:''}</td><td><i style="background:${by[a].c}"></i>${by[a].n}${pt?`<br><small>ピット${pt[1]!=null?' '+pt[1].toFixed(1)+'秒':''}</small>`:''}</td><td>${g==null?'—':g===0?'先頭':'+'+g.toFixed(1)}</td><td>${p!=null&&s?`<i style="background:var(${cv[s[0]]||'--muted'})"></i>${jp[s[0]]||s[0]}`:'—'}</td><td>${fmt(t)}</td></tr>`;}).join('')+'</tbody></table><p>差は先頭との差（秒）。タイヤは S ソフト、M ミディアム、H ハード。</p>';box.querySelectorAll('.lapw button').forEach(t=>t.onclick=()=>{lapAll=t.dataset.v==='1';drawLap();});
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)box.querySelectorAll('tr[data-a]').forEach(r=>{const o=old[r.dataset.a];if(o==null)return;const dy=o-r.getBoundingClientRect().top;if(Math.abs(dy)<1)return;r.style.transform=`translateY(${dy}px)`;requestAnimationFrame(()=>{r.style.transition='transform .35s ease';r.style.transform='';});});}
+// the strip of the race: who led, safety cars, pit stops of the top three, events, retirements
+const leaderAt=n=>{const i=n-1;for(const d of D.drivers)if(D.X[d.a][i]===1)return d.a;return null;};
+let TLO=null;const tlOut=()=>{if(TLO)return TLO;TLO=[];D.drivers.forEach(d=>{if(stOf(d.a)!=='dnf')return;let li=0;D.X[d.a].forEach((p,i)=>{if(p!=null)li=i+1;});if(li)TLO.push({a:d.a,n:li});});return TLO;};
+function drawTl(){const svg=document.getElementById('gTl');svg.innerHTML='';const w=W('gTl'),L=6,R=6,h=92;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);const x=n=>L+(w-L-R)*n/D.N;
+  const seg=[];for(let n=1;n<=D.N;n++){const a=leaderAt(n);if(!a)continue;if(seg.length&&seg[seg.length-1].a===a&&seg[seg.length-1].b===n-1)seg[seg.length-1].b=n;else seg.push({a,s:n,b:n});}
+  seg.forEach(g=>{el('rect',{x:x(g.s-1),y:20,width:Math.max(1.5,x(g.b)-x(g.s-1)-1),height:10,rx:2,fill:by[g.a].c},svg);const wd=x(g.b)-x(g.s-1),nm=by[g.a].n;
+    if(wd>nm.length*11+4){const t=el('text',{x:x(g.s-1)+2,y:15,'font-size':11,'font-weight':700,fill:css('--ink')},svg);t.textContent=nm;}else if(wd>34){const t=el('text',{x:x(g.s-1)+2,y:15,'font-size':10.5,'font-weight':700,fill:css('--ink')},svg);t.textContent=g.a;}});
+  (D.scs||[]).forEach(([s0,s1,k])=>{el('rect',{x:x(s0-1),y:36,width:Math.max(4,x(s1)-x(s0-1)),height:12,rx:2,fill:css('--sc'),opacity:k==='VSC'?.55:.85},svg);const t=el('text',{x:x(s1)+3,y:46,'font-size':10,'font-weight':700,fill:css('--muted')},svg);t.textContent=k;});
+  const top=D.drivers.filter(d=>d.f&&d.f<=3&&!S[d.a].out).sort((p,q)=>p.f-q.f);top.forEach((d,j)=>D.pit[d.a].forEach(([n])=>el('circle',{cx:x(n-.5),cy:56+j*6,r:3.2,fill:d.c,stroke:css('--paper'),'stroke-width':1},svg)));
+  (RACE.ev||[]).forEach(([n])=>{const t=el('text',{x:x(n-.5),y:44,'text-anchor':'middle','font-size':10,fill:css('--clay')},svg);t.textContent='▼';});
+  tlOut().forEach(o=>{const t=el('text',{x:x(o.n),y:76,'text-anchor':'middle','font-size':10,fill:css('--muted')},svg);t.textContent='✕';});
+  el('line',{x1:L,x2:w-R,y1:80,y2:80,stroke:css('--line')},svg);for(let n=10;n<D.N;n+=10){const t=el('text',{x:x(n),y:91,'text-anchor':'middle','font-size':10,fill:css('--muted')},svg);t.textContent=n;}
+  const e=el('text',{x:w-R,y:91,'text-anchor':'end','font-size':10,fill:css('--muted')},svg);e.textContent=D.N+'周';
+  lapMark(svg,n=>x(n-.5),4,82);
+  svg.onclick=ev=>{const r=svg.getBoundingClientRect(),px=(ev.clientX-r.left)/r.width*w;setLap(Math.ceil((px-L)/(w-L-R)*D.N)||1);};}
 function barLap(){if(LAP==null)return;const b=document.getElementById('bar');b.insertAdjacentHTML('afterbegin',`<button type="button" class="lp" id="bPrev" aria-label="前の周">◀</button><button type="button" class="lp" id="bLap" aria-label="周の選択をやめる">L${LAP} ×</button><button type="button" class="lp" id="bNext" aria-label="次の周">▶</button><span class="sep"></span>`);
   document.getElementById('bPrev').onclick=()=>setLap(LAP-1);document.getElementById('bNext').onclick=()=>setLap(LAP+1);document.getElementById('bLap').onclick=()=>setLap(null);}
 function syncUrl(){try{const u=new URL(location.href);if(LAP!=null)u.searchParams.set('lap',LAP);else u.searchParams.delete('lap');if(sel.length)u.searchParams.set('drivers',sel.join(','));else u.searchParams.delete('drivers');history.replaceState(null,'',u.pathname+u.search.replace(/%2C/g,',')+u.hash);}catch(e){}}
@@ -508,7 +531,7 @@ function drawDuel(){const box=document.getElementById('duel');if(sel.length<2){b
   [M,0,-M].forEach(v=>{el('line',{x1:L,x2:w-R,y1:y(v),y2:y(v),stroke:v?css('--grid'):css('--muted')},svg);const t=el('text',{x:L-4,y:y(v)+3.5,'text-anchor':'end','font-size':10,fill:css('--muted')},svg);t.textContent=v?Math.round(M)+'秒':'0';});
   df.forEach((v,i)=>{if(v==null)return;const yy=y(v);el('rect',{x:x(i+1)-bw/2,y:Math.min(mid,yy),width:bw,height:Math.max(1,Math.abs(yy-mid)),fill:v>=0?ca:cb},svg);});
   [1,10,20,30,40,50].forEach(i=>{const t=el('text',{x:x(i),y:hh-6,'text-anchor':'middle','font-size':10,fill:css('--muted')},svg);t.textContent=i===1?'1周':i;});}
-function draw(){if(detA&&!sel.includes(detA))detA=null;syncUrl();document.querySelectorAll('.evt').forEach(p=>{p.innerHTML=(RACE.ev||[]).map(([n,t])=>`<button type="button" class="evb" data-n="${n}">▼${n}周目 ${t}</button>`).join('');p.querySelectorAll('button').forEach(b=>b.onclick=()=>{setLap(+b.dataset.n);const lb=document.getElementById('lapBox');lb.scrollIntoView({behavior:'smooth',block:'center'});lb.classList.remove('flash');void lb.offsetWidth;lb.classList.add('flash');});});drawBar();barLap();drawLap();drawTabs();drawQual();drawDet();drawResTbl();drawQA();drawDegTbl();drawPaceTbl();drawStory();drawPick();drawHi();drawPos();drawGap();drawPace();drawTyre();drawDeg();drawCmp();drawDuel();}
+function draw(){if(detA&&!sel.includes(detA))detA=null;syncUrl();document.querySelectorAll('.evt').forEach(p=>{p.innerHTML=(RACE.ev||[]).map(([n,t])=>`<button type="button" class="evb" data-n="${n}">▼${n}周目 ${t}</button>`).join('');p.querySelectorAll('button').forEach(b=>b.onclick=()=>{setLap(+b.dataset.n);const lb=document.getElementById('lapBox');lb.scrollIntoView({behavior:'smooth',block:'center'});lb.classList.remove('flash');void lb.offsetWidth;lb.classList.add('flash');});});drawBar();barLap();drawLap();drawTabs();drawQual();drawDet();drawResTbl();drawQA();drawDegTbl();drawPaceTbl();drawStory();drawPick();drawHi();drawTl();drawPos();drawGap();drawPace();drawTyre();drawDeg();drawCmp();drawDuel();}
 let rt;window.addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(draw,150);});
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);}catch(e){}
 draw();
