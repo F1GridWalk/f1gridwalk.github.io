@@ -1,0 +1,17 @@
+# rb60（12/25）。用語594語・人物225人から。最終順位：メルセデス736・フェラーリ545・レッドブル485・マクラーレン484。
+# R の目安（rb60 では見直しに加えて厚くする）：1語 700〜1100字（今より短くしない）。初めて読む人に向けて「何か → なぜ大事か → 実際の例（年・大会・人。F1 公式の結果などで確かめたもの）→ 2026年・2027年の規則ではどうか」の順。条文は開けた版で照らす。確かめられる材料がなければ無理にのばさない。水増しの一般論は書かない。
+# P の目安：1人 1500〜2200字（今より短くしない）。役職は2027年の公式発表まで。ランビアーゼの名前は出さず、今の本文に名前があれば外して「前任者」などに言いかえる（出典の題・URL・appears も外す）。
+# N2・N3 の目安：1人 900〜1700字。裏づけのない人は登録しない。
+R1: pit-lane, grand-slam, triple-header, grand-prix, pit-lane-speed, double-stack, in-out-lap, lapped-car, marshal, medical-car, tyre-blankets, front-wing
+R2: crash-test, halo, plank, understeer, ride-height, lift-and-coast, harvesting, lock-up, flat-spot, track-evolution, tyre-warm-up, fuel-flow
+R3: ers, turbo, control-electronics, gearbox, survival-cell, sidepod, endplate, outwash, rake, v10-era, kers, double-diffuser
+R4: f-duct, mass-damper, fric, traction-control-ban, grooved-tyres, tyre-war, stepped-nose, points-history, long-run, quali-sim, lap-time-deleted, under-investigation
+R5: plan-b, dive-bomb, defending, overtaking-guidelines, safety-car-restart, race-control, sponsor, title-sponsor, works-team, seat, contract-option, driver-market
+R6: prize-money, pay-driver, one-two, maiden-win, world-champion, dnf, dns, dsq-vs-dnf, most-wins, most-titles, home-race, race-weekend-format
+P1: pierre-wache, dan-fallows, pat-symonds, dario-marrafuschi, ayao-komatsu, rui-marques
+P2: rafael-camara（オコンに代わった事情は書かない）, alex-dunne（12/16 の発表：2027年はデイル・コインからインディカー全戦。F2 2026年王者。内部リンク lens を見る）, colton-herta（2027年の体制の発表まで）, hannah-schmitz, randeep-singh, will-courtenay
+P3: will-joseph, bryan-bozzi, alexandre-iliopoulos, jose-manuel-lopez, steven-petrik, laura-mueller
+P4: james-urwin, richard-wood（2人とも本文にランビアーゼの名前がある＝外す）, riccardo-adami, diego-ioverno, stuart-barlow, andy-stevenson, josh-peckett（ハジャーの欠場・代役に触れない。ストロールの無線は体の話を避ける）
+N1: 新しい語 5〜12語。news_1216_1225.tsv から、existing_terms.tsv と deep_list.tsv で扱っていない言葉。rb59 で足した circuit-adelaide・qualifying-tyres・spa-24-hours・goodyear・michelin とも重ねない。2週間分のニュースに加え、コースの一般語・工場と組織の一般語・2027年に使われる言葉で、サイトの要約に何度も出るのに語がないものも候補（news/ を grep して回数を数え、多い順に選ぶ）。
+N2: アンディ・コーウェル（アストンを退社。lens/aston-cowell-exit-david-george-20261222）、デビッド・ジョージ（同）、ラス・オブレンス（GM の PU 部門の責任者。lens/gm-f1-engine-hq-concord-*）、ステファン・フォリオ（ラッセルの2027年のレースエンジニア。lens/ 12/14 の稿）、フェリペ・ドゥルゴビッチ、ロバート・クビサ。people.json に別表記で登録がないか先に確かめる。クビサはラリーの事故とけがに触れない。
+N3: サイトのニュースで発言がよく出る元F1ドライバー・解説者：フェリペ・マッサ、フアン・パブロ・モントーヤ、エディ・アーバイン、マーティン・ブランドル、ネルソン・ピケJr.、ジャック・ビルヌーブ（表記は autosport web）。people.json に登録がないか先に確かめる。マッサは2008年の件を「裁判で主張している」段階で書き、賠償の金額を書かず、2009年のけがに触れない。ピケJr. の2008年シンガポールは FIA の決定文書か F1 公式で確かめた範囲。過去の失言・家族に触れない。
