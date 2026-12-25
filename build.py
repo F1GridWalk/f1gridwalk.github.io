@@ -2121,14 +2121,23 @@ def build_rules():
         # for「名前 ニュース」finds a page that says it is up to date (preview, 3 Dec 2026)
         nms = [x for x in [p['name'], p['name'].split('・')[-1]] + (p.get('aliases') or []) if len(x) >= 2]
         nw = next((a for a in person_news(p, ALLARTS, n=80) if a.get('kind', 'news') in ('news', 'tech') and any(x in a['title'] or x in a.get('summary', '')[:90] for x in nms)), None)  # named in the headline or the first lines
+        # a newer rumour whose headline names this person goes in instead, and says it is one: 角田 showed 11/28 in search
+        # all through December because every later story was filed as うわさ (owner's OK, 25 Dec 2026)
+        ru = next((a for a in person_news(p, ALLARTS, n=80) if a.get('kind') == 'rumor' and a.get('cat') == 'うわさ' and p['id'] in people_in(a['title'])[:1]), None)
+        is_ru = bool(ru and (not nw or when(ru) - when(nw) > timedelta(days=14)))  # confirmed news wins unless it is old
+        if is_ru:
+            nw = ru
         tail, lm = None, (p.get('checked') or R['checked']) + 'T09:00:00+09:00'
         if nw:  # every person with a headline about them (owner, 3 Dec 2026)
             d = when(nw).astimezone(JST)
             t = re.sub(r'\s+', ' ', nw['title']).strip()
+            if is_ru:  # 「決定は週内」 is out of date a week later, but the snippet stays: leave such parts out
+                keep = [x for x in t.split(' ') if not re.search(r'週内|今週|来週|数日|近日|明日|今日|きょう|あす|年内', x)]
+                t = ' '.join(keep) or t
             sm_ = re.sub(r'\s+', ' ', nw.get('summary', '')).strip()
             sm_ = sm_ if len(sm_) <= 70 else sm_[:68] + '…'
             org_ = re.sub(r'（.*?）', '', p.get('org', '')).strip()
-            tail = f'【最新ニュース {d.month}/{d.day}】{t}。{sm_} ｜{p["name"]}（{org_}）のプロフィールと最新ニュースをまとめています。'
+            tail = f'【{"うわさ" if is_ru else "最新ニュース"} {d.month}/{d.day}】{t}。{sm_} ｜{p["name"]}（{org_}）のプロフィールと最新ニュースをまとめています。'
             lm = max(lm, when(nw).astimezone(JST).isoformat(timespec='seconds'))
         _rb_page(R, tid, 'person', p['name'], '人物', al, p['short'], b, pu, ld_p,
                  person_title(p), og, seo=p.get('seo'), tail=tail)
