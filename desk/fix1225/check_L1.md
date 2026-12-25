@@ -1,0 +1,13 @@
+# 確認 L1（10本とも公開可）
+- africa：2点差は F1公式の1983年順位（ピケ59、プロスト57）で確認。formulaonehistory.com の2本を F1公式と RacingNews365（アフリカのF1の歴史。2か国・24戦、開催年の表、1981年は選手権外）に替えた。確かめられたので「1966年と1981年は選手権に入らない」を元の文に戻した。1993年の優勝はF1公式の結果で確認。「ポールから」は戻していない（根拠を開いていない）。RacingNews365 の URL は deep/rules.json にもある（例外の範囲）。
+- austin：500戦の対象を、ホンダの注記「決勝へ出走権利を得た」に合わせて「決勝に出る権利を得た」に直した。ほかは RacingNews365、Crash.net、auto motor und sport、ホンダ公式で確認。
+- coletta：Formula1.it（"non particolarmente idilliaci"）と Virgilio（"pare non scorra buon sangue"）はどちらも伝聞の書き方なので、媒体名を出して「あまりよくないようだ」に弱めた。QuiFinanza のリボラの自主性は確認。
+- hamilton：Autosport の引用を確認。直しなし。
+- horner：GPFans でビルトへの発言と確認。直しなし。
+- malaysia：Crash.net のコリンズの言葉を確認。注記の媒体名を消し「一部の媒体」に。
+- ocon：title と titleHtml を「オランダで伝わった移籍話を、同じ日に別の媒体が」に。big・dek・見出しは食い違いなし。GPFans オランダ語版で FORMULE1 の報道と技術提携を確認。
+- sainz：無線の1文を外したあとのつなぎに問題なし。直しなし。
+- speed-gap：証言1の見出しを「規則がそうなっている」に。GPblog の引用を確認。注記の媒体名を消した。
+- vasseur：Autosport（12月8日）の引用、3年前、最低重量、普通の状況を確認。直しなし。
+- 共通：キーの並び・字下げ・末尾の改行・published は元と同じ。使わない出典と formulaonehistory は0件。訂正の注記なし。
+- 気づいたこと：ocon の旧題名は colidx.json、lens/index.html、news の複数の index.html に残る（作り直しが要る）。同じ注記（F1-Gate などの名前）は L1 の外の lens にもある。
