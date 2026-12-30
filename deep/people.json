@@ -7474,8 +7474,10 @@
    ],
    "role": "テクニカルディレクター",
    "org": "レッドブル",
-   "short": "レッドブル・レーシングのテクニカルディレクター。2018年に新設されたこの役に就き、2026年4月の技術部門の再編後も同職。2026年は出遅れたRB22を立て直し、チームはコンストラクターズ3位で終えた。",
-   "avoid": [],
+   "short": "レッドブル・レーシングのテクニカルディレクター。2018年に新設されたこの役に就き、2026年4月の技術部門の再編後も同職。2026年は出遅れたRB22を立て直し、チームはコンストラクターズ3位で終えた。12月に契約を延長した（年数は非公表）。",
+   "avoid": [
+    "契約の年数を言い切る（チームは公表していない。「2020年代の終わりまで」「少なくとも2030年まで」は媒体の見立て）"
+   ],
    "words": [
     "レッドブル",
     "テクニカルディレクター",
@@ -7562,6 +7564,11 @@
      "name": "Formula 1 公式",
      "title": "2026 Race Results（各大会の優勝者。フェルスタッペンは5勝）",
      "url": "https://www.formula1.com/en/results/2026/races"
+    },
+    {
+     "name": "Crash.net",
+     "title": "Red Bull secures futures of two more crucial F1 figures…（2026年12月28日、ワシェとホジキンソンの契約延長、年数はチームが公表せず、2人の言葉）",
+     "url": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and"
     }
    ],
    "appears": [
@@ -7570,9 +7577,13 @@
     "/lens/verstappen-disconnected-understeer-20261128/",
     "/lens/red-bull-garage-people-20261215/",
     "/lens/red-bull-2027-car-different-path-20261214/",
-    "/deep/aero-rules-2027-what-changes/"
+    "/deep/aero-rules-2027-what-changes/",
+    "/lens/red-bull-wache-hodgkinson-2030-20261230/",
+    "/news/it-formula1it-redbull-wache-hodgkinson/",
+    "/news/nl-f1maximaal-redbull-wache-hodgkinson/",
+    "/news/de-motorsporttotal-redbull-2026-upswing-factors/"
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-30",
    "body": [
     "## 経歴",
     "レッドブル公式の経歴によると、ピエール・ワシェのF1の仕事は2001年、タイヤメーカーのミシュランで始まった。路面とF1タイヤのゴムがどう作用し合うかを調べる担当として採用され、のちにF1のグリップとシミュレーションを受け持つプロジェクトリーダーになった。",
@@ -7591,6 +7602,7 @@
     "残った弱点も認めている。フェルスタッペンは夏のあいだ、走るうちに車が悪くなっていくと訴えていた。ワシェは10月、PlanetF1に「空力の劣化がいくらかあった。それは明らかだ」と答え、車体が路面に当たることの影響や、サスペンションのグリップの問題も挙げた。",
     "F1公式の結果では、フェルスタッペンはそのあとメキシコシティ、ラスベガス、最終戦アブダビでも勝ち、今季5勝を挙げた。ドライバーズ選手権は341点の2位。レッドブルはコンストラクターズ選手権を485点の3位で終え、4位マクラーレンとは1点差だった。（[レッドブルの立て直し](/lens/red-bull-turnaround-wache-20261224/)）",
     "## 2027年へ",
+    "12月28日、Crash.netは、レッドブルがワシェとの契約延長を発表したと伝えた。PU部門の[ベン・ホジキンソン](/deep/rules/person-ben-hodgkinson/)も同時に延長した。チームは契約の年数を公表していない。同サイトは2人とも2020年代の終わりまで残るとみられると書いたが、これは媒体の見立てだ。ワシェは、「車全体を1つのチームとして開発できる」機会にいちばんわくわくすると話している（[契約延長のコラム](/lens/red-bull-wache-hodgkinson-2030-20261230/)）。",
     "2027年の車について、ワシェは10月、今の車から引き継ぐものはほぼ何もないと話していた（[メキース代表が語る2027年](/lens/mekies-2027-many-risks-20261201/)）。空力の規則も変わる（[2027年の空力の決まり](/deep/aero-rules-2027-what-changes/)）。",
     "開発の道具も入れかわる。レッドブルはミルトンキーンズの敷地に新しい[風洞](/deep/rules/wind-tunnel/)を建てている。ワシェは2026年5月、Autosportに「来年の初めには動いていてほしい」と話した。それまでは古い風洞を使い、2027年の車の最初の開発もそこで進めるという。"
    ]
@@ -8195,9 +8207,10 @@
    ],
    "role": "レッドブル・パワートレインズ テクニカルディレクター",
    "org": "レッドブル",
-   "short": "レッドブルのPU部門レッドブル・パワートレインズのテクニカルディレクター。元メルセデス。自社製PUは2026年10月にセパンで開いたバーレーンGPで初勝利を挙げ、FIAの評価で燃焼エンジンの基準とされた。2027年のPUには「かなり大きな変更」を加えると話している。",
+   "short": "レッドブルのPU部門レッドブル・パワートレインズのテクニカルディレクター。元メルセデス。自社製PUは2026年10月にセパンで開いたバーレーンGPで初勝利を挙げ、FIAの評価で燃焼エンジンの基準とされた。2027年のPUには「かなり大きな変更」を加えると話している。12月に契約を延長した（年数は非公表）。",
    "avoid": [
-    "「レッドブルのテクニカルディレクター」とだけ書く（車体側のテクニカルディレクターはピエール・ワシェ。PU部門のTDと書く）"
+    "「レッドブルのテクニカルディレクター」とだけ書く（車体側のテクニカルディレクターはピエール・ワシェ。PU部門のTDと書く）",
+    "契約の年数を言い切る（チームは公表していない。「2020年代の終わりまで」は媒体の見立て）"
    ],
    "words": [
     "レッドブル",
@@ -8286,15 +8299,23 @@
      "name": "GPFans（オランダ語版）",
      "title": "Red Bull verrast concurrentie met ingrijpende plannen voor Ford-motor Verstappen（2026年12月6日、ADUOで2027年にメルセデス1回、フェラーリ・アウディ・ホンダ2回、部品の一覧の話、仕様を固める日）",
      "url": "https://www.gpfans.com/nl/f1-nieuws/1093813/red-bull-verrast-concurrentie-met-ingrijpende-plannen-voor-ford-motor-verstappen/"
+    },
+    {
+     "name": "Crash.net",
+     "title": "Red Bull secures futures of two more crucial F1 figures…（2026年12月28日、ワシェとホジキンソンの契約延長、年数はチームが公表せず、2人の言葉）",
+     "url": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and"
     }
    ],
    "appears": [
     "/news/en-therace-redbull-engine-calibration/",
     "/news/en-therace-redbull-pu-gains/",
     "/news/it-formula1it-redbull-singapore-growth/",
-    "/news/de-motorsporttotal-horner-mercedes-hires/"
+    "/news/de-motorsporttotal-horner-mercedes-hires/",
+    "/lens/red-bull-wache-hodgkinson-2030-20261230/",
+    "/news/it-formula1it-redbull-wache-hodgkinson/",
+    "/news/nl-f1maximaal-redbull-wache-hodgkinson/"
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-30",
    "body": [
     "## メルセデスで",
     "ベン・ホジキンソンは、レッドブルのパワーユニット（PU）部門[レッドブル・パワートレインズ](/deep/rules/red-bull-powertrains/)のテクニカルディレクターだ。車体側のテクニカルディレクターは[ピエール・ワシェ](/deep/rules/person-pierre-wache/)で、ホジキンソンとは別の役職になる。",
@@ -8313,6 +8334,7 @@
     "基準とされたため、レッドブル・フォードはADUOの追加の開発の機会を受けられない。GPFans（オランダ語版）によると、2027年に向けてメルセデスは追加のアップグレードを1回、フェラーリ、アウディ、ホンダは2回ずつ認められる。",
     "De Telegraafへの言葉として、ホジキンソンは、アップグレードできないという点を「多くの人が実際より大きく見ている」と話した。年の初めに各社が認められた変更の一覧を受け取り、レッドブルは性能への効き目が小さい部品をそこから外したので、残ったのは性能に効く部品だという。ほかのメーカーは今年と来年の半ばにアップグレードができ、追加のお金も受け取れる点が違うと認めつつ、「何もできないわけではない」とも述べた（GPblog、GPFans）。",
     "そのうえで、2027年のPUには「かなり大きな変更」を加えると明かした。2027年のエンジンの開発は1年前に始めていて、冬のあいだも全力を出し、前を走り続けることを目標にしているという。PUの仕様は、最初のレースのしばらく前の決められた日に固めなければならない（GPblog、GPFans）。",
+    "12月28日、Crash.netは、レッドブルがホジキンソンと[ピエール・ワシェ](/deep/rules/person-pierre-wache/)の契約延長を発表したと伝えた。チームは契約の年数を公表していない。同サイトは2人とも2020年代の終わりまで残るとみられると書いたが、これは媒体の見立てだ。ホジキンソンは「5年前、僕たちは白紙から始めた」と振り返り、「僕たちにはやり残したことがある」として、一緒に世界選手権を勝ち取る目標は変わらないと話した（[契約延長のコラム](/lens/red-bull-wache-hodgkinson-2030-20261230/)）。",
     "編集部としては、自社製PUの1年目に基準とされたことが、2027年には追加の開発の機会がないという形で返ってくると見ている。ホジキンソンが限られた変更の範囲をどう使うかが、レッドブルとレーシングブルズの2チームの2027年に響く。"
    ]
   },
@@ -28706,12 +28728,13 @@
     "Togninalli",
     "Matteo Togninalli"
    ],
-   "role": "トラックエンジニアリング部門の責任者（フェラーリのレースの週末のエンジニアリングをまとめる）",
-   "org": "フェラーリ",
-   "short": "フェラーリのトラックエンジニアリング部門の責任者。2005年からフェラーリで働き、2015年からレースの週末の技術面の仕事をまとめている。2026年12月、イタリアのサイトが退任の可能性を報じたが、フェラーリは発表していない。",
+   "role": "元トラックエンジニアリング部門の責任者（2026年12月18日にフェラーリが退任を発表）",
+   "org": "元フェラーリ",
+   "short": "フェラーリの元トラックエンジニアリング部門の責任者。2005年からフェラーリで働き、2015年からレースの週末の技術面の仕事をまとめた。2026年12月18日、フェラーリが退任を発表した。",
    "avoid": [
-    "フェラーリを離れたと言い切る（2026年12月17日時点では、Formula1.itやF1MaximaalがAutoracerの報道として伝えた段階。フェラーリの発表はない）",
-    "ハミルトンのレースエンジニアと書く（2026年のハミルトンの担当はカルロ・サンティ。トニナッリは部門の責任者）"
+    "フェラーリの現職と書く（2026年12月18日にフェラーリが退任を発表した）",
+    "退任の理由、後任、次の所属を言い切る（F1公式が伝えた発表に書かれていない）",
+    "ハミルトンのレースエンジニアと書く（2026年のハミルトンの担当はカルロ・サンティ。トニナッリは部門の責任者だった）"
    ],
    "words": [
     "フェラーリ",
@@ -28755,27 +28778,35 @@
      "name": "Formula 1 公式",
      "title": "2026 Teams' Standings（2026年シーズンの最終順位。メルセデス736点、フェラーリ2位545点、キャデラック11位0点）",
      "url": "https://www.formula1.com/en/results/2026/team"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Ferrari announce another senior departure after Vasseur’s resignation（2026年12月18日、フェラーリの声明、トニナッリの退任）",
+     "url": "https://formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf"
     }
    ],
    "appears": [
     "/news/it-formula1it-togninalli-exit/",
-    "/news/nl-f1maximaal-togninalli-exit/"
+    "/news/nl-f1maximaal-togninalli-exit/",
+    "/lens/togninalli-leaves-ferrari-20261219/",
+    "/news/en-racingnews365-togninalli-confirmed/"
    ],
-   "checked": "2026-12-18",
+   "checked": "2026-12-30",
    "body": [
     "## 経歴",
-    "マッテオ・トニナッリは、フェラーリのトラックエンジニアリング部門の責任者だ。レースの週末に、サーキットでの仕事を技術の面からまとめる役目で、2019年のMotorsport.comのトラックサイドの顔ぶれにも「Head of track engineering」として名前がある。",
+    "マッテオ・トニナッリは、フェラーリの元トラックエンジニアリング部門の責任者だ。2026年12月18日、フェラーリが退任を発表した。レースの週末に、サーキットでの仕事を技術の面からまとめる役目を担い、2019年のMotorsport.comのトラックサイドの顔ぶれにも「Head of track engineering」として名前がある。",
     "フェラーリ公式のプロフィールによると、ミラノ工科大学で機械工学を学び、フィアットの研究所で働いていたときに、初めてフェラーリと仕事で関わった。2005年からスクーデリアのリモートガレージ（工場からサーキットの走行を支える部門）の仕事をし、2008年に車両運動エンジニアとしてチームに加わった。",
     "2010年にレース・パフォーマンス・エンジニアリングの責任者になり、2015年にトラックエンジニアリング部門の責任者になった。同じプロフィールは、週末のサーキットでのすべての活動を技術の面からまとめ、マラネロのレース・パフォーマンス・エンジニアリングのグループも率いたと書いている。",
     "## ハミルトンとの1年目",
     "2025年、[ルイス・ハミルトン](/deep/rules/person-lewis-hamilton/)がフェラーリに加わった。11月、カタールGPの前にロサイルでイタリアのAutomoto.itの取材に応じたトニナッリは、「ルイスとの関係は、きわめて前向きだ」と話した。そのうえで「10年いたチームを替わるのは難しい」「外からの見え方は、実際より悪い。慣れるには時間が要る」とも述べ、選手権を争うという目標にはまだ届いていないと認めた。",
     "F1i.comは12月15日、Motorsport.comの取材として、トニナッリの「10か月で、彼とはもう、とても強い結びつきができている」という言葉を伝えた。同じ記事によると、フェラーリは2025年をコンストラクターズ選手権4位で終え、1勝もできなかった。",
-    "## 2026年と退任の報道",
+    "## 2026年と退任",
     "2026年のハミルトンのレースエンジニアは[カルロ・サンティ](/deep/rules/person-carlo-santi/)が務めた。フェラーリはコンストラクターズ選手権で、545点の2位でシーズンを終えた（F1公式）。",
     "12月14日（欧州時間）、フェラーリは[フレデリック・バスール](/deep/rules/person-frederic-vasseur/)代表の辞任を発表し、[ベネデット・ビーニャ](/deep/rules/person-benedetto-vigna/)CEOが暫定でチームを指揮することになった。その3日後の12月17日、イタリアのFormula1.itは、イタリアのサイトAutoracerの報道として、トニナッリがトラックエンジニアリングの責任者の役目を離れる方向だと伝えた。Formula1.itは、トニナッリを10年にわたってグランプリの週末のフェラーリでいちばん上の立場の技術者と書いている（[要約](/news/it-formula1it-togninalli-exit/)）。オランダのF1Maximaalも同じ日にAutoracerの報道を紹介し、後任はまだ発表されていないと伝えた（[要約](/news/nl-f1maximaal-togninalli-exit/)）。",
-    "Formula1.itは公式な発表はまだないと書き、F1Maximaalも、フェラーリは後任を発表していないとしている。編集部としては、代表が替わる時期にはこうした報道が続きやすく、トニナッリの去就はフェラーリの発表を待つ必要があると見ている。"
+    "翌18日、フェラーリは退任を正式に発表した。F1公式が伝えた声明は、トニナッリが「フェラーリとの協力関係を終えた」と知らせ、長年の貢献に感謝する短いものだった。F1公式の記事には、退任の理由も後任の名前も書かれていない（[退団のコラム](/lens/togninalli-leaves-ferrari-20261219/)）。",
+    "編集部としては、代表探しと並んで、レースの週末の技術のまとめ役を誰が継ぐかが、2027年に向けたフェラーリの注目点になると見ている。"
    ],
-   "seo": "マッテオ・トニナッリはフェラーリのトラックエンジニアリング部門の責任者。2005年からフェラーリで働き、2015年から週末のサーキットの技術面をまとめる。2026年12月に退任の可能性が報じられたが、フェラーリの発表はない。"
+   "seo": "マッテオ・トニナッリはフェラーリの元トラックエンジニアリング部門の責任者。2005年からフェラーリで働き、2015年から週末のサーキットの技術面をまとめた。2026年12月18日にフェラーリが退任を発表した。"
   },
   {
    "id": "andreas-seidl",
@@ -29308,20 +29339,37 @@
      "name": "McLaren 公式",
      "title": "Paddock life: What is it really like to work a Formula 1 Grand Prix?（2026年3月25日、Freight Operations Senior Manager、2008年入社からの経歴、サポートクルーの到着と設営、2025年カタールGP、モナコの撤収、予選のタイヤ作業）",
      "url": "https://www.mclaren.com/racing/formula-1/2026/paddock-life-working-a-formula-1-grand-prix/"
+    },
+    {
+     "name": "McLaren 公式",
+     "title": "How Freshworks helps bring our garage to life（2026年11月17日、貨物などのチームは約1週間前に現地入り、約3.5kmのケーブル、設備の組数と海上輸送。ブリッグスの名前はない）",
+     "url": "https://www.mclaren.com/racing/formula-1/2026/how-freshworks-helps-bring-our-garage-to-life"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "2026 Team Standings（最終順位。マクラーレン4位484点、レッドブル3位485点）",
+     "url": "https://www.formula1.com/en/results/2026/team"
     }
    ],
-   "appears": [],
-   "checked": "2026-12-18",
+   "appears": [
+    "/deep/rules/logistics/"
+   ],
+   "checked": "2026-12-30",
    "body": [
     "## 経歴",
     "マクラーレン公式の2026年3月25日の記事によると、2008年にテストチームのサポートクルーとしてマクラーレンに入り、2010年にレースチームへ移った。2015年の1年はメルセデスで働き、マクラーレンに戻った。",
     "戻ってからは2022年の終わりまでサポートクルーのチームリーダーを務め、そのあと工場を中心とする仕事、マネージャー（海上輸送とインフラ）に移った。同じ記事はブリッグスの肩書きをフレイト・オペレーションズ・シニアマネージャー（Freight Operations Senior Manager）として紹介しているが、この肩書きになった時期は書いていない。",
     "## サポートクルーの仕事",
     "チーム公式によると、サポートクルーの最初の人はレースの前の週末（土曜か日曜）に現地に着くことがあり、貨物を開け、設備をつなぎ、[ガレージ](/deep/rules/garage/)のホースシューと呼ぶ部分を組む。",
+    "2026年11月のチーム公式の別の記事は、貨物、ロジスティクス、ガレージ技術者の各チームが、レースのおよそ1週間前に現地に入ると説明している。設営の担当がガレージの形を作り、並行してITの担当が約3.5kmのケーブルを引く。",
     "ブリッグスは、設営はずっと体を使う仕事だと話す。ガレージ全体を持ち上げ、動かし、組んで、レースチームが入ってすぐ仕事を始められるようにする。レースチームが着く前に去るため、自分をガレージの忍者にたとえ、仕事を嵐の前の静けさと表した。それでも、それなりに張りつめた仕事だという（チーム公式）。",
+    "そのあとの週末の流れも、同じ3月の記事にある。車は水曜と木曜に組み、エンジンとギアボックスは水曜の夜までに載せる。木曜に始動とセットアップ、規則に合っているかの確認を済ませ、金曜のFP1に備える。日曜の夜には、また荷造りが始まる（チーム公式）。",
+    "## 船で運ぶガレージ",
+    "ブリッグスが受け持った海上輸送は、F1の[輸送](/deep/rules/logistics/)の柱の1つだ。チーム公式の11月の記事によると、マクラーレンのガレージの設備の多くは同じものを何組も持っている。ヨーロッパのシーズンは2組を順に動かし、遠い国の大会では、その2組に4組を加えて船で運ぶ。車やデータセンターのように1つしかないものもあり、データセンターはレースからレースへ飛行機で運ぶ。",
     "## いまもサーキットへ",
     "工場の仕事に移ったあとも、交代の一員として誰かの代わりにサーキットへ入ることや、複雑な撤収を手伝うことがある。記事は撤収の例としてモナコを挙げている。記事の前の年（2025年）のカタールGPでは、いつものように設営をしたあと現地に残り、レースの週末を受け持った（チーム公式）。",
-    "以前はタイヤの担当もしていた。予選ではセットアップの変更はほとんどなく燃料とタイヤだけだが、タイヤの作業は張りつめていて、1時間があっという間に過ぎ、心臓が高鳴ると話している（チーム公式）。"
+    "以前はタイヤの担当もしていた。予選ではセットアップの変更はほとんどなく燃料とタイヤだけだが、タイヤの作業は張りつめていて、1時間があっという間に過ぎ、心臓が高鳴ると話している（チーム公式）。",
+    "マクラーレンは2026年のコンストラクターズ選手権を484点の4位で終えた。3位のレッドブルとは1点差だった。"
    ]
   },
   {
@@ -29490,12 +29538,12 @@
    ],
    "role": "品質およびプロジェクトマネジメント・オフィスの責任者（Head of Quality and Project Management Office）",
    "org": "フェラーリ",
-   "short": "フェラーリのF1チームで品質とプロジェクトマネジメント・オフィスの責任者（2023年から。2026年6月のSky Italiaの組織紹介でも同じ肩書き）。2002年にフェラーリに入り、市販車のエンジンの生産、スカリエッティ工場の運営、エンジン生産と品質の責任者などを経て、2023年にスクーデリアへ移った。",
+   "short": "フェラーリのF1チームで品質とプロジェクトマネジメント・オフィスの責任者（2023年から。2026年12月18日付のSky Italiaの組織紹介でも同じ肩書き）。2002年にフェラーリに入り、市販車のエンジンの生産、スカリエッティ工場の運営、エンジン生産と品質の責任者などを経て、2023年にスクーデリアへ移った。",
    "avoid": [
     "チームマネージャーやメカニックなど、サーキットの現場の役と書く（肩書きは品質とプロジェクトマネジメント・オフィスの責任者で、公式の人物ページに現場の仕事の記述はない）",
     "伊Motorionlineの論説を書くペッペ・マリーノと取り違える（別人）",
     "誰の直属かを書く（公式の人物ページにも Sky Italia にも書かれていない）",
-    "2026年12月時点の肩書きを言い切る（確かめられる最新の資料は2026年6月6日のSky Italia。バスール辞任後の体制での立場は資料がない）"
+    "2027年も同じ肩書きだと書く（確かめられる最新の資料は2026年12月18日付のSky Italia。新しい代表が決まったあとの体制は資料がない）"
    ],
    "words": [
     "フェラーリ",
@@ -29512,12 +29560,22 @@
     },
     {
      "name": "Sky Italia（sport.sky.it）",
-     "title": "Piloti, team principal e ingegneri: l'organigramma della Scuderia Ferrari in F1（2026年6月6日、「FRANCESCO MARINO - HEAD OF QUALITY AND PROJECT MANAGEMENT OFFICE」）",
+     "title": "Piloti, team principal e ingegneri: l'organigramma della Scuderia Ferrari in F1（2026年6月6日の版と、12月18日付に改まった版。どちらも「FRANCESCO MARINO - HEAD OF QUALITY AND PROJECT MANAGEMENT OFFICE」）",
      "url": "https://sport.sky.it/formula-1/ferrari-f1-piloti-team-principal"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Ferrari announce another senior departure after Vasseur’s resignation（2026年12月18日、トニナッリの退任、ビーニャCEOが暫定で指揮、代表探しは2027年シーズンの前に終える見通し）",
+     "url": "https://formula1.com/en/latest/article/ferrari-announce-another-senior-departure-in-the-wake-of-vasseurs-resignation.4X6FSLAq0doHVRa0GbZKqf"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "2026 Team Standings（最終順位。フェラーリ2位545点）",
+     "url": "https://www.formula1.com/en/results/2026/team"
     }
    ],
    "appears": [],
-   "checked": "2026-12-18",
+   "checked": "2026-12-30",
    "body": [
     "## 経歴",
     "フェラーリ公式の人物ページによると、フェラーリに入る前は、工業化と生産工程の分野で働いていた。2002年にマラネロのフェラーリに入り、はじめは市販車のエンジン部門で生産工程を受け持った。",
@@ -29525,8 +29583,14 @@
     "2014年から2022年にかけては、エンジン生産の責任者、続いて品質の責任者を務め、市販車とGTレースのシリーズを扱う製品開発購買の責任者にもなった。戦略の計画、品質管理の仕組み、供給元の管理にもかかわった（フェラーリ公式）。",
     "## スクーデリアで",
     "2023年、品質およびプロジェクトマネジメント・オフィスの責任者（Head of Quality and Project Management Office）として、F1チームのスクーデリア・フェラーリに加わった（フェラーリ公式）。",
-    "Sky Italiaが2026年6月6日に載せたフェラーリの組織の紹介でも、同じ肩書きで名前がある。同じ記事には、スポーティングディレクターの[ディエゴ・イオベルノ](/deep/rules/person-diego-ioverno/)、トラックエンジニアリングの責任者の[マッテオ・トニナッリ](/deep/rules/person-matteo-togninalli/)らも並ぶ。",
-    "公式の人物ページもSky Italiaも、スクーデリアでどの部門や工程を受け持つのか、誰の直属なのかまでは書いていない。市販車の生産と品質の仕事を長く続けてきた人が、F1チームの品質とプロジェクトの管理を任されている、というところまでが資料で確かめられることだ。"
+    "Sky Italiaが載せているフェラーリの組織の紹介でも、同じ肩書きで名前がある。この紹介は2026年6月6日の版にマリーノを載せていて、12月18日付に改まった版にも残っている。",
+    "12月の版は、12月14日（欧州時間）にフェラーリが発表した[フレデリック・バスール](/deep/rules/person-frederic-vasseur/)代表の辞任のあとに書かれたものだ。代表が去ったあとの紹介でも、マリーノの肩書きは変わっていない。",
+    "## 組織の中での位置",
+    "12月の版に並ぶのは、ドライバー2人のほか、PUのテクニカルディレクターの[エンリコ・グアルティエリ](/deep/rules/person-enrico-gualtieri/)、シャシーのテクニカルディレクターの[ロイック・セラ](/deep/rules/person-loic-serra/)、スポーティングディレクターの[ディエゴ・イオベルノ](/deep/rules/person-diego-ioverno/)らだ。財務の責任者と、供給網と製造の責任者の名前もあり、マリーノは車を速くする部門だけでなく、チームを支える部門の責任者たちとも並んでいる（Sky Italia）。",
+    "一方、6月の版にあったトラックエンジニアリングの責任者の[マッテオ・トニナッリ](/deep/rules/person-matteo-togninalli/)は、12月の版の一覧にはいない。F1公式によると、フェラーリは12月18日、トニナッリとの協力関係が終わったと発表した。",
+    "公式の人物ページもSky Italiaも、スクーデリアでどの部門や工程を受け持つのか、誰の直属なのかまでは書いていない。市販車の生産と品質の仕事を長く続けてきた人が、F1チームの品質とプロジェクトの管理を任されている、というところまでが資料で確かめられることだ。",
+    "## 2026年のフェラーリ",
+    "フェラーリは2026年をコンストラクターズ選手権2位、545点で終えた。12月の時点では[ベネデット・ビーニャ](/deep/rules/person-benedetto-vigna/)CEOが暫定でチームを指揮していて、F1公式によると、新しい代表を探す作業は2027年シーズンの前に終える見通しだ。編集部としては、代表と現場の責任者が続けて去った冬に、品質とプロジェクトの管理の責任者の名前が変わらずに載っていることは、組織を見るうえで1つの手がかりになると見ている。"
    ]
   },
   {
@@ -29574,19 +29638,49 @@
      "name": "Motorsport.com",
      "title": "Every race engineer in F1 2026（2026年3月22日、アストンマーティンの担当と経歴）",
      "url": "https://www.motorsport.com/f1/news/every-race-engineer-f1-2026/10807004"
+    },
+    {
+     "name": "Haas F1 Team 公式",
+     "title": "Meet Haas F1 Team: Gary Gannon（2018年1月15日、HPDでの仕事、2010年の渡英、2015年3月のハース入り、レースエンジニアの仕事）",
+     "url": "https://haasf1team.com/news/meet-haas-f1-team-gary-gannon"
+    },
+    {
+     "name": "Motorsport.com",
+     "title": "How the Australian GP proved a good relationship between race engineer and F1 driver is crucial（2025年3月18日、オーストラリアGPの44周目の無線、6位）",
+     "url": "https://www.motorsport.com/f1/news/how-the-australian-gp-proved-a-good-relationship-between-race-engineer-and-f1-driver-is-crucial/10704630/"
+    },
+    {
+     "name": "PlanetF1",
+     "title": "Lance Stroll exchange in untelevised Italian GP team radio（2026年9月9日、設定の変更と停車の指示。無線の相手はギャノン）",
+     "url": "https://www.planetf1.com/news/lance-stroll-italian-grand-prix-2026-team-radio"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "2026 Drivers’ Standings（最終順位。アロンソ18位7点、ストロール22位0点）",
+     "url": "https://www.formula1.com/en/results/2026/drivers"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "2026 Team Standings（最終順位。アストンマーティン10位7点）",
+     "url": "https://www.formula1.com/en/results/2026/team"
     }
    ],
    "appears": [],
-   "checked": "2026-12-18",
+   "checked": "2026-12-30",
    "body": [
     "## 経歴",
     "Motorsport.comによると、アメリカのCARTとALMS（アメリカン・ル・マン・シリーズ）で仕事を始め、2010年にヨーロッパに渡ってF1に入り、ヴァージン、ハースで働いた。Autosportは、F1での仕事はマルシャから始まり、その後の10年をハースで過ごしたと書いている。",
+    "ハース公式が2018年1月に載せた紹介では、本人の経歴がもう少し詳しい。アメリカではホンダ（HPD）でCART、インディカー、スポーツカーの仕事をした。2010年にイギリスへ移ってヴァージン（のちのマルシャ）で働き、ハースには2015年3月に入った。チームが2016年に初めてレースに出る前の、土台を作る年だった。",
     "ハースでは、ロマン・グロージャン、ミック・シューマッハー、[ニコ・ヒュルケンベルグ](/deep/rules/person-nico-hulkenberg/)と組んだ（The Race、Motorsport.com）。Autosportによると、グロージャンとケビン・マグヌッセンのレースエンジニアを務め、のちにシューマッハー、ヒュルケンベルグと仕事をした。The Raceは、経験の豊かなエンジニアで、ハースでの仕事でF1の世界に広く知られるようになったと紹介している。",
+    "ハース公式の2018年の紹介で、当時グロージャンの担当だったギャノンは自分の仕事を説明している。走行中は無線でドライバーと話し、感想とデータの分析、シミュレーションをもとにセットアップを決める。フリー走行の進め方やタイヤの使い方の計画も立てる。いちばん報われるのは、グロージャンが予選のQ3に進んだときだと話した。",
     "## アストンマーティンで",
     "Motorsport.comによると、2025年にアストンマーティンに移り、[ランス・ストロール](/deep/rules/person-lance-stroll/)の担当になった。The Raceも、2026年の体制の発表の前までストロールのレースエンジニアだったと書いている。Autosportは、2024年までのシーズンを終えた冬にハースを離れたと伝え、アストンマーティンへの移籍を「筋の通ったキャリアの一歩」と書いた。",
+    "2人の最初のレースは、2025年3月のオーストラリアGPだった。Motorsport.comによると、雨が戻った44周目、ギャノンははじめ、もう1周走ってからタイヤを替える見通しを伝えた。だがコース上で車が相次いで飛び出すと、「12コーナーがとても滑りやすい」と知らせ、すぐにピットへ呼んだ。ストロールは迷わず従った。記事によると、この判断で順位を5つ上げて入賞圏に入る形になり、結果は6位だった。レースのあと、ストロールは「一緒の最初のレースがうまくいって、最高だ」と話した。同じ記事は、ギャノンの落ち着いた話し方を伝えている。",
     "2026年2月、アストンマーティンはサーキットの技術体制を広げると発表した。ストロールの側ではギャノンがシニアレースエンジニアに上がり、[スティーブン・グラス](/deep/rules/person-stephen-glass/)が[レースエンジニア](/deep/rules/race-engineer/)になった（F1公式サイト）。新しい技術規則で増える仕事に備えるための変更である。",
     "The Raceによると、チームは規則が大きく変わる年に、両方の車にもっと上の立場の目を置けば結果を良くできると考えた。アロンソの側でも[クリス・クローニン](/deep/rules/person-chris-cronin/)がシニアレースエンジニアに就き、レースエンジニアの[アンドリュー・ビザード](/deep/rules/person-andrew-vizard/)と組む形になった。発表は、新車AMR26がテストの出だしで苦しむなかで出た（The Race）。",
-    "この発表で、2026年のストロールの側は、シニアレースエンジニアのギャノンとレースエンジニアのグラスの2人体制になった。2026年に報じられたストロールの無線のやり取りは、グラスの項目にまとめてある。"
+    "この発表で、2026年のストロールの側は、シニアレースエンジニアのギャノンとレースエンジニアのグラスの2人体制になった。ただし、肩書きが変わっても、ギャノンが無線の相手をした場面は報じられている。PlanetF1が伝えた9月のイタリアGPの無線では、バッテリーのことを訴えるストロールにギャノンが設定の変更を伝え、油圧の問題が出ると、車を止めるよう指示した。ほかの大会のやり取りは、グラスの項目にまとめてある。",
+    "## 2026年の結果",
+    "2026年、ストロールは0点でドライバーズ選手権22位だった。アロンソの7点がチームの得点のすべてで、アストンマーティンはコンストラクターズ選手権10位で終えた（F1公式）。[エンジニアが無線で言えること](/deep/team-radio-what-engineers-can-say/)には規則の決まりもあり、DEEP GRIDの号で説明している。"
    ]
   },
   {
@@ -30314,7 +30408,7 @@
    ],
    "role": "元F1ドライバー",
    "org": "元ジョーダン・フェラーリ・ジャガー",
-   "short": "北アイルランドの元F1ドライバー。フェラーリでミハエル・シューマッハーのチームメートを4年務め、1999年は2点差で王座を逃した。通算4勝。2026年12月、F1公式の取材でフェラーリの2人について語った。",
+   "short": "北アイルランドの元F1ドライバー。フェラーリでミハエル・シューマッハーのチームメートを4年務め、1999年は2点差で王座を逃した。通算4勝、表彰台26回。2026年12月、F1公式の取材でフェラーリの2人やシューマッハーについて語った。",
    "avoid": [
     "1999年の王座は2点差で2位（王者はハッキネン）。コンストラクターズはフェラーリが取った",
     "コース外のもめごと・失言に触れない",
@@ -30353,6 +30447,46 @@
      "name": "Crash.net",
      "title": "Ferrari told Lewis Hamilton does not deserve number one status over Charles Leclerc（2026年12月21日、F1公式の取材での言葉）",
      "url": "https://www.crash.net/f1/news/1112450/1/ferrari-told-lewis-hamilton-does-not-deserve-number-one-status-over-charles"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Eddie Irvine 1999 Results（開幕戦、オーストリア、ドイツ、マレーシアの優勝、日本GP3位）",
+     "url": "https://www.formula1.com/en/results/1999/drivers/EDDIRV01/eddie-irvine"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Mika Hakkinen 1999 Results（日本GP優勝、各戦の得点）",
+     "url": "https://www.formula1.com/en/results/1999/drivers/MIKHAK01/mika-hakkinen"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "1999 Drivers’ Standings（ハッキネン76点、アーバイン74点）",
+     "url": "https://formula1.com/en/results/1999/drivers"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Eddie Irvine 2000 Results（モナコGP4位）",
+     "url": "https://www.formula1.com/en/results/2000/drivers/EDDIRV01/eddie-irvine"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Eddie Irvine 2001 Results（モナコGP3位）",
+     "url": "https://www.formula1.com/en/results/2001/drivers/EDDIRV01/eddie-irvine"
+    },
+    {
+     "name": "Crash.net",
+     "title": "Eddie Irvine（選手紹介、日付なし。1994年ルマン、1998年の表彰台8回と年間4位、2002年モンツァの表彰台）",
+     "url": "https://www.crash.net/f1/racer/407/eddie-irvine"
+    },
+    {
+     "name": "8W（FORIX）",
+     "title": "Eddie Irvine（1993年の日本のF3000、星野一義と32点で並び、勝ち数の差で星野が王者）",
+     "url": "https://forix.com/8w/irvine.html"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "2026 Team Standings（最終順位。フェラーリ2位545点）",
+     "url": "https://www.formula1.com/en/results/2026/team"
     }
    ],
    "appears": [
@@ -30362,22 +30496,33 @@
     "/news/de-motorsporttotal-irvine-schumacher-talent/",
     "/news/it-formula1it-irvine-hamilton-leclerc-problem/",
     "/news/it-formula1it-irvine-russell-rosberg/",
-    "/news/it-motorionline-irvine-hamilton-leclerc-no-1/"
+    "/news/it-motorionline-irvine-hamilton-leclerc-no-1/",
+    "/lens/irvine-interview-four-countries-20261227/",
+    "/lens/leclerc-hamilton-no-clear-leader-20261227/",
+    "/news/it-motorionline-irvine-ferrari-isolated/",
+    "/news/de-motorsporttotal-irvine-verstappen-schumacher/"
    ],
-   "checked": "2026-12-25",
+   "checked": "2026-12-30",
    "body": [
     "## 経歴",
-    "エディ・アーバインは、北アイルランドの元F1ドライバーだ。ピレリによると、英国のフォーミュラ・フォードで名を上げ、国際F3000に進んだ。1990年はジョーダンのチームで年間3位。そのあと日本のF3000で走り、1992年は年間2位に入った。",
-    "F1のデビューも日本だった。1993年の日本GP（鈴鹿）にジョーダンから出て、予選8番手から6位に入り、最初のレースでポイントを取った。1995年のカナダGPでは3位で、初めて表彰台に上がった。",
+    "エディ・アーバインは、北アイルランドの元F1ドライバーだ。ピレリによると、英国のフォーミュラ・フォードで名を上げ、国際F3000に進んだ。1990年はジョーダンのチームで年間3位。そのあと日本のF3000で3年走り、1993年は4勝して年間2位に入った（Sky Sports）。FORIXの8Wによると、王者の星野一義とは同じ32点で、勝ち数の差だった。",
+    "F1のデビューも日本だった。1993年の日本GP（鈴鹿）にジョーダンから出て、予選8番手から6位に入り、最初のレースでポイントを取った。1994年はブラジルGPで4台がからむ事故のあと出場停止になり、控訴で3戦に延びた（ピレリ）。復帰したスペインGPでは6位に入った（Sky Sports）。1995年のカナダGPでは3位で、初めて表彰台に上がった。",
+    "F1のほかでは、1994年のルマン24時間で総合2位に入り、LMP1クラスで1位になった。マウロ・マルティニ、ジェフ・クロスノフと組んだ（ピレリ、Crash.net）。",
     "## フェラーリの4年",
     "1996年にフェラーリへ移り、ミハエル・シューマッハーのチームメートになった。移籍して最初のレース、オーストラリアGPでは予選でシューマッハーを上回り、3位に入っている。",
-    "1999年は開幕戦のオーストラリアGPで初優勝した。シーズンの途中でシューマッハーがレースを離れると、アーバインがフェラーリの王座争いを引き受けた。終盤のマレーシアGPでも勝ったが、最終戦の日本GPは3位。ミカ・ハッキネンに2点届かず、年間2位に終わった。フェラーリはこの年、コンストラクターズの王座を取っている。",
-    "2000年から2002年まではジャガーで走り、2002年限りで引退した。F1公式によると、通算では4勝、表彰台は26回だった。",
+    "1997年はアルゼンチンGPで2位に入った。1998年は表彰台に8回上がり、年間4位になった（Crash.net）。",
+    "1999年は開幕戦のオーストラリアGPで初優勝した。シーズンの途中でシューマッハーがレースを離れると、アーバインがフェラーリの王座争いを引き受けた。7月のオーストリアGPと8月のドイツGPを続けて勝ち、終盤のマレーシアGPで4勝目を挙げた（F1公式の結果）。",
+    "F1公式の結果で数えると、最終戦の日本GPを前に、アーバインは70点、ミカ・ハッキネンは66点で、4点のリードがあった。だがハッキネンが優勝し、アーバインは3位。76点対74点の2点差で、年間2位に終わった。フェラーリはこの年、コンストラクターズの王座を取っている。",
+    "## ジャガーの3年",
+    "2000年から2002年まではジャガーで走った。1年目はモナコGPの4位が最高で、2001年のモナコGPでは3位に入った（F1公式の結果）。2002年はモンツァのイタリアGPでも表彰台に上がり（Crash.net）、この年限りで引退した。F1公式によると、通算では4勝、表彰台は26回だった。",
     "## ナンバー1をめぐって",
     "2026年12月18日、F1公式がアーバインの独占インタビューを載せた。[ルイス・ハミルトン](/deep/rules/person-lewis-hamilton/)と[シャルル・ルクレール](/deep/rules/person-charles-leclerc/)のどちらを優先すべきかについて、「どちらがナンバー1かを、フェラーリが言うのはとても難しい」と話している。Crash.netが引いた言葉によると、1戦おきにどちらかが相手を上回っていて、はっきりしたリーダーがいない、という見方だ。",
-    "アーバインには、自分の経験もある。Motorsport.comによると、フェラーリ時代にシューマッハーの後ろにとどまったことが、自分の王座を失わせたかもしれないと振り返った。",
+    "アーバインには、自分の経験もある。Motorsport.comによると、フェラーリ時代にシューマッハーの後ろにとどまったことが、自分の王座を失わせたかもしれないと振り返った。F1公式の取材では、それはマニクール（フランスGP）でのことで、抜くことはできたが、後ろにいるよう言われたと話している。",
     "[アンドレア・キミ・アントネッリ](/deep/rules/person-kimi-antonelli/)については、F1公式の同じ取材で、今年の走りを「まさに新しい発見だった」と評した。とくに決勝での速さをほめている。",
-    "このインタビューの言葉は、イタリアやドイツの媒体も続けて取り上げた。サイトでは[フェラーリのナンバー1をめぐる各国の反応](/reaction/ferrari-number-one-driver/)にまとめている。編集部としては、2点差で王座を逃した人の言葉であることが、この発言の重みになっていると見ている。"
+    "## シューマッハーとフェルスタッペン",
+    "F1公式の取材では、昔のチームメートの話も長い。シューマッハーが1996年に3勝したフェラーリを、大きく手を入れる前のジャガーR3を除けば「今まで運転した中で最悪のF1カー」と呼び、その車で勝った力をたたえた。現役で同じような違いを生み出せるのは[マックス・フェルスタッペン](/deep/rules/person-max-verstappen/)だけだとし、「毎周モンスターだ」と評した。",
+    "フェラーリというチームについては、イギリスのチームどうしのような人と情報の行き来がなく、離れ小島にいるようなものだと話した。2026年の成績はすばらしいとしながら、フェラーリにはそれ以上が求められる、とも述べている（[要約](/news/it-motorionline-irvine-ferrari-isolated/)）。フェラーリの2026年は、コンストラクターズ選手権2位、545点だった。",
+    "このインタビューの言葉は、イタリアやドイツの媒体も続けて取り上げた。同じ取材から何を見出しにしたかは国で分かれた（[4か国の見出し](/lens/irvine-interview-four-countries-20261227/)）。サイトでは[フェラーリのナンバー1をめぐる各国の反応](/reaction/ferrari-number-one-driver/)にまとめている。編集部としては、2点差で王座を逃した人の言葉であることが、この発言の重みになっていると見ている。"
    ]
   },
   {
@@ -30664,6 +30809,528 @@
     "GPFansによると、2024年のカナダGPで英国のスカイスポーツの解説に加わり、その後もたびたび出演している。2026年6月の同じ媒体の一覧にも、スカイの解説者として名前がある。Speedweekは、意見を和らげて言うことはない人だと紹介している。2025年2月には、ウィリアムズがビルヌーブをチームのアンバサダーに加えると発表した。",
     "2026年6月には、2位に入った[ジョージ・ラッセル](/deep/rules/person-george-russell/)を厳しく評した。Speedweekによると、守り方が甘く、王座を争うドライバーには見えなかった、という指摘だった。ラッセルについてはシーズンのあとにも、チームメートに対して「強く出なかった」と話している。（[ラッセルの2026年](/topics/russell-bottom-of-this-cycle/)）",
     "9月のアゼルバイジャンGPでは、8位に入った[エステバン・オコン](/deep/rules/person-esteban-ocon/)について「結果はほとんど残せなかった」と評した。GPblogが伝えた言葉だ。オコン本人は同じ週末に、自分は最高のドライバーの一人だと話していて、サイトでは2人の言葉を並べて紹介した。（[オコンをめぐる二つの見方](/lens/ocon-villeneuve-20261001/)）"
+   ]
+  },
+  {
+   "id": "maurizio-arrivabene",
+   "name": "マウリツィオ・アリバベーネ",
+   "kana": "",
+   "en": "Maurizio Arrivabene",
+   "aliases": [
+    "マウリツィオ・アリバベーネ",
+    "アリバベーネ",
+    "アリヴァベーネ",
+    "Maurizio Arrivabene"
+   ],
+   "role": "元フェラーリF1チーム代表",
+   "org": "元フェラーリ",
+   "short": "2014年11月にフェラーリのチーム代表に選ばれ、2019年1月まで務めたイタリア人。在任中のフェラーリは81戦で14勝、コンストラクターズ2位が3回、3位が1回だった。後任はマッティア・ビノット。",
+   "avoid": [
+    "いまのフェラーリの役職者と書く（2019年1月に退任）",
+    "在任中に王座を取ったと書く（ドライバーズもコンストラクターズも取っていない）",
+    "フェラーリの外での仕事や出来事に触れない",
+    "在任の年は媒体で書き方が違う（2014〜2019年、2015〜2018年）。発表は2014年11月、率いたシーズンは2015〜2018年"
+   ],
+   "words": [
+    "アリバベーネ",
+    "フェラーリ",
+    "チーム代表",
+    "ビノット",
+    "マティアッチ",
+    "フィリップモリス"
+   ],
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "title": "Maurizio Arrivabene named Ferrari Team Principal, replacing Marco Mattiacci（2014年11月26日、就任の発表、肩書き、F1委員会のスポンサー代表）",
+     "url": "https://www.skysports.com/f1/news/12474/9577847/maurizio-arrivabene-named-ferrari-team-principal-replacing-marco-mattiacci"
+    },
+    {
+     "name": "PlanetF1",
+     "title": "What happened to Maurizio Arrivabene?（2025年2月22日、フィリップモリスでの経歴、在任中のコンストラクターズの順位）",
+     "url": "https://www.planetf1.com/features/what-happened-to-maurizio-arrivabene"
+    },
+    {
+     "name": "Autosport",
+     "title": "Ferrari Formula 1 team announces boss Maurizio Arrivabene's exit（2019年1月7日、81戦14勝・表彰台71回・ポール12回、2017・2018年の王座争い、フェラーリの声明）",
+     "url": "https://www.autosport.com/f1/news/140905/thisissearch"
+    },
+    {
+     "name": "autosport web",
+     "title": "フェラーリ会長、アリバベーネF1代表の更迭は内紛が原因ではないと主張（2019年1月17日、エルカーン会長の説明、表記）",
+     "url": "https://www.as-web.jp/f1/445196"
+    },
+    {
+     "name": "autosport web",
+     "title": "フェラーリF1の次期チーム代表は誰か。社内昇格と外部招聘あわせ、有力候補は6人（2026年12月15日、歴代の代表の並び、表記）",
+     "url": "https://www.as-web.jp/f1/1383889"
+    }
+   ],
+   "appears": [
+    "/lens/leclerc-ferrari-team-principals-20261216/",
+    "/lens/hamilton-leclerc-rift-20261107/",
+    "/news/it-formula1it-arrivabene-ioverno/",
+    "/news/it-formula1it-arrivabene-antonelli-ferrari/",
+    "/news/de-f1insider-arrivabene-antonelli-ferrari/",
+    "/news/it-motorionline-alesi-albers-ferrari-vasseur/"
+   ],
+   "checked": "2026-12-30",
+   "body": [
+    "## スポンサーの側から",
+    "マウリツィオ・アリバベーネは、フェラーリの元チーム代表だ。F1には、スポンサーの側から関わってきた。PlanetF1によると、1997年にフィリップモリス・インターナショナルに入り、2007年にはマールボロの世界向けの広報と販売促進を受け持つ副社長になった。",
+    "Sky Sportsによると、フィリップモリスでの仕事を通じて、フェラーリと近い関係を築いた。2010年からは、F1の規則を話し合うF1委員会に、スポンサーの代表として加わっていた。",
+    "## フェラーリの代表に",
+    "2014年11月、フェラーリはマルコ・マティアッチに代わる[チーム代表](/deep/rules/team-principal/)にアリバベーネを選んだと発表した。マティアッチは4月に[ステファノ・ドメニカリ](/deep/rules/person-stefano-domenicali/)の後を継いだばかりで、フェラーリの代表はこの年だけで3人目だった（Sky Sports）。フェラーリのセルジオ・マルキオンネ会長は、フェラーリだけでなく、F1の運営の仕組みもよく分かっている人だと評している（PlanetF1）。",
+    "率いたのは2015年から2018年までの4シーズン。Autosportの集計では、フェラーリはこの間の81戦で14勝を挙げ、表彰台は71回、ポールポジションは12回だった。PlanetF1によると、コンストラクターズ選手権は2位が3回、3位が1回。Autosportは、フェラーリが2017年と2018年にメルセデスと王座を争えるチームになったとする一方、2018年に2つの選手権を逃した大きな理由の1つは運営のミスだったと見られている、と書いた。",
+    "## 2019年1月の交代",
+    "2019年1月7日、フェラーリはアリバベーネがチームを離れ、技術部門を率いていた[マッティア・ビノット](/deep/rules/person-mattia-binotto/)が代表に就くと発表した。交代はその日からで、開幕の前だった。声明は「4年間のたゆまぬ献身」に感謝している（Autosport）。",
+    "[ジョン・エルカーン](/deep/rules/person-john-elkann/)会長は、退任は合意によるものだと主張した（autosport web、1月17日）。[シャルル・ルクレール](/deep/rules/person-charles-leclerc/)がフェラーリで走り始めたのはこの年で、入れ違いになった。（[ルクレールと3人の代表](/lens/leclerc-ferrari-team-principals-20261216/)）",
+    "## 2026年の発言",
+    "2026年12月に[フレデリック・バスール](/deep/rules/person-frederic-vasseur/)代表が辞任すると、autosport webは歴代の代表として、マティアッチ、アリバベーネ、ビノット、バスールの名を並べた。同じ月には本人への取材も、イタリアやドイツの媒体が取り上げている。サイトでは、[後任探しをめぐる発言](/news/it-formula1it-arrivabene-ioverno/)と、[アントネッリがフェラーリに入らなかった経緯](/news/it-formula1it-arrivabene-antonelli-ferrari/)などを要約した。",
+    "編集部としては、4年で14勝を挙げても王座には届かなかった時代の代表として、いまのフェラーリの代表選びを考えるときの物差しになる人だと見ている。"
+   ]
+  },
+  {
+   "id": "anthony-davidson",
+   "name": "アンソニー・デビッドソン",
+   "kana": "",
+   "en": "Anthony Davidson",
+   "aliases": [
+    "アンソニー・デビッドソン",
+    "アンソニー・デイビッドソン",
+    "Anthony Davidson"
+   ],
+   "role": "メルセデスの開発ドライバー、テレビ解説者（Sky Sports F1）、元F1ドライバー",
+   "org": "メルセデス、スカイスポーツ（英国）",
+   "short": "英国の元F1ドライバー。ミナルディ、BARホンダ、スーパーアグリで24戦を走り、2014年にトヨタでWECの王者になった。いまはメルセデスの開発ドライバーとしてシミュレーターの仕事をし、スカイスポーツF1で解説もする。",
+   "avoid": [
+    "F1でフルシーズンを走ったのは2007年だけ",
+    "F1での入賞や表彰台があると書かない",
+    "2014年の王座はWEC（世界耐久選手権）のドライバーズ。ル・マン24時間の優勝はない",
+    "事故・けがに触れない"
+   ],
+   "words": [
+    "デビッドソン",
+    "メルセデス",
+    "シミュレーター",
+    "開発ドライバー",
+    "スカイ",
+    "スーパーアグリ",
+    "トヨタ",
+    "WEC"
+   ],
+   "sources": [
+    {
+     "name": "Mercedes-AMG PETRONAS F1 Team 公式",
+     "title": "Anthony Davidson（開発ドライバー、BAR・ホンダ・ブラウンGPからのテストとシミュレーターの仕事、24戦、WECの成績）",
+     "url": "https://www.mercedesamgf1.com/drivers/driver/anthony-davidson"
+    },
+    {
+     "name": "FIA",
+     "title": "WEC - Anthony Davidson's WEC Journey Concludes（2021年11月2日、2014年の王者、2019年のFIA殿堂入り、WECでの勝利）",
+     "url": "https://www.fia.com/news/wec-anthony-davidsons-wec-journey-concludes"
+    },
+    {
+     "name": "Autosport",
+     "title": "Davidson to retire from professional racing after Bahrain WEC finale（2021年、24戦、2007年のスーパーアグリ、WECの勝利数、2018年からのLMP2）",
+     "url": "https://www.autosport.com/wec/news/davidson-to-retire-from-professional-racing-after-bahrain-wec-finale/6730975/"
+    },
+    {
+     "name": "The Race",
+     "title": "A retiring Mercedes/Honda linchpin who deserved better in F1（2021年10月31日、2006年ハンガリーのタイヤ選び、2007年トルコの予選）",
+     "url": "https://www.the-race.com/formula-1/a-retiring-mercedes-honda-linchpin-who-deserved-better-in-f1.md"
+    },
+    {
+     "name": "Honda",
+     "title": "F1世界選手権 2007参戦体制 アンソニー・デビッドソン（2001〜2006年の役割、2002年第13・14戦のミナルディ、表記）",
+     "url": "https://www.honda.co.jp/F1/race2007/formation/anthonydavidson/"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "LIGHTS TO FLAG: Anthony Davidson on racing for Minardi and Super Aguri（2024年11月17日、24戦、いまの仕事）",
+     "url": "https://www.formula1.com/en/latest/article/lights-to-flag-anthony-davidson-on-racing-for-minardi-and-super-aguri-his-le.4pu6lWFsgIScRWjmowc6Wf"
+    }
+   ],
+   "appears": [
+    "/lens/hill-davidson-ferrari-number-one-20261112/",
+    "/lens/allison-2027-downforce-20261116/",
+    "/lens/malaysia-2026/",
+    "/lens/schmidt-verstappen-half-act-20261113/",
+    "/news/en-planetf1-antonelli-verstappen-2027-threat/"
+   ],
+   "checked": "2026-12-30",
+   "body": [
+    "## テストドライバーからF1へ",
+    "アンソニー・デビッドソンは、英国の元F1ドライバーだ。Hondaの経歴表によると、2001年にイギリスF3で2位に入り、同じ年にB・A・R Hondaのテストドライバーになった。2002年にはミナルディから、第13戦と第14戦の2戦に出ている。",
+    "2004年と2005年はB・A・R Honda、2006年はHondaのサードドライバーだった。The Raceは、2006年のハンガリーGPでのジェンソン・バトンの優勝の土台には、デビッドソンがチームのために選んだタイヤがあったと書いている。",
+    "2007年に[スーパーアグリ](/deep/rules/super-aguri/)へ移り、[佐藤琢磨](/deep/rules/person-takuma-sato/)のチームメートになった。1年を通して走ったのは、この年だけだ。The Raceは、イスタンブールの予選で11番手のタイムを出し、Q3に100分の数秒届かなかった1周を高く評価している。チームは2008年の途中で撤退した。F1公式によると、F1の出走はミナルディ、BARホンダ、スーパーアグリを合わせて24戦だった。",
+    "## 耐久レースの王者",
+    "その後は耐久レースに移った。2010年にプジョーでスポーツカーに専念し、トヨタに移って、2013年の最終戦バーレーンで世界耐久選手権（WEC）の初勝利を挙げた（Autosport、FIA）。",
+    "2014年は、TS040でスパ、シルバーストン、富士、上海に勝ち、WECのドライバーズ王者になった。FIAによると、2017年も富士を含む5勝を挙げたが、王座はポルシェが取った。2018年からはLMP2のクラスで走り、2021年のバーレーン8時間を最後に、プロのレースから引退した。2019年にはFIAの殿堂に入っている。",
+    "## メルセデスとスカイ",
+    "レースと並んで、長く続けてきたのが[シミュレーター](/deep/rules/simulator/)の仕事だ。メルセデス公式によると、BAR、ホンダ、ブラウンGP、そしていまのメルセデスと、名前の変わるチームでテストとシミュレーターを受け持ってきた。いまの肩書きは開発ドライバーで、シミュレーターの開発にも加わっている。同時に、スカイスポーツF1の解説者でもある。",
+    "2026年は、サイトの記事にも何度か出てきた。バーレーンGP（セパン）で車が次々に止まったときは、MGU-Hがなくなった影響を説明した。（[セパンの3つの話](/lens/malaysia-2026/)）11月には、フェラーリの1番手をめぐって、[デイモン・ヒル](/deep/rules/person-damon-hill/)とは反対に、地位は走りで勝ち取るものだと話した。（[2人の意見](/lens/hill-davidson-ferrari-number-one-20261112/)）",
+    "メルセデスのポッドキャストでは聞き手も務め、[ジェームズ・アリソン](/deep/rules/person-james-allison/)から2027年の車のダウンフォースの話を引き出している。（[アリソンの予想](/lens/allison-2027-downforce-20261116/)）編集部としては、解説の言葉を読むとき、メルセデスで働いている人だという点も合わせて押さえておくとよいと見ている。"
+   ]
+  },
+  {
+   "id": "nigel-mansell",
+   "name": "ナイジェル・マンセル",
+   "kana": "",
+   "en": "Nigel Mansell",
+   "aliases": [
+    "マンセル",
+    "ナイジェル・マンセル",
+    "Nigel Mansell"
+   ],
+   "role": "元F1ドライバー（1992年世界王者）",
+   "org": "元ロータス・ウィリアムズ・フェラーリ・マクラーレン",
+   "short": "英国の元F1ドライバー。1992年にウィリアムズFW14Bで16戦9勝を挙げて世界王者になり、翌1993年はアメリカのCARTでも王者になった。F1は187戦31勝。2026年は、新しい規則での追い抜きに注文をつけた。",
+   "avoid": [
+    "1986年と1987年は王座を逃している。F1の王座は1992年の1回だけ",
+    "事故・けが・家族に触れない",
+    "1993年の王座はCART（インディカー）。インディ500では勝っていない",
+    "2026年の「まったくの偽物」は一部の追い抜きについての言葉。F1全体を指したと書かない"
+   ],
+   "words": [
+    "マンセル",
+    "ウィリアムズ",
+    "FW14B",
+    "1992年",
+    "フェラーリ",
+    "インディカー",
+    "ロータス"
+   ],
+   "sources": [
+    {
+     "name": "Formula 1 公式",
+     "title": "HALL OF FAME - 1992 Nigel Mansell（1980年オーストリアGPでデビュー、1985年ヨーロッパGPの初優勝、1992年9勝、1994年オーストラリアGPの優勝、187戦31勝）",
+     "url": "https://www.formula1.com/en/information/drivers-hall-of-fame-nigel-mansell.3mLYxotFMTyLgIRxilGObS"
+    },
+    {
+     "name": "Honda",
+     "title": "Nigel Mansell（1985年の2勝、1990年の引退発表と撤回、1992年ポール14回、F1とCARTの両方の王者は3人目、1995年）",
+     "url": "https://global.honda/en/mansell/introduction/"
+    },
+    {
+     "name": "McLaren Racing 公式",
+     "title": "Nigel Mansell（ロータスのテスト、187戦31勝、ニューマン・ハース、1995年のマクラーレン）",
+     "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/nigel-mansell/"
+    },
+    {
+     "name": "Autosport",
+     "title": "Nigel Mansell's greatest F1 and Indycar drives（1987年イギリスGP、1989年ハンガリーGPの12番手から優勝、1993年の初戦の優勝）",
+     "url": "https://www.autosport.com/f1/news/nigel-mansells-greatest-f1-and-indycar-drives/10413864/"
+    },
+    {
+     "name": "PlanetF1",
+     "title": "Nigel Mansell labels F1 2026 overtaking 'false' ahead of Miami changes（2026年4月30日、Autosportの取材での言葉）",
+     "url": "https://www.planetf1.com/news/nigel-mansell-f1-2026-overtaking-false-fan-complaints"
+    },
+    {
+     "name": "TimesLIVE",
+     "title": "Mansell says he has 'total sympathy' with Verstappen over new F1 rules era（2026年4月14日、本人の言葉）",
+     "url": "https://www.timeslive.co.za/motoring/2026-04-14-mansell-says-he-has-total-sympathy-with-verstappen-over-new-f1-rules-era/"
+    }
+   ],
+   "appears": [
+    "/deep/world-champions-alive/",
+    "/deep/younger-champions/",
+    "/lens/williams-fw50-launch-feb8-20261217/",
+    "/lens/williams-fw-name-20261016/",
+    "/lens/sepang-broom-marshal-20261005/",
+    "/lens/us-venues-12-20261015/",
+    "/topics/albon-what-im-seeing-is-good/",
+    "/news/nl-f1maximaal-mansell-qualifying-tyres-1980s/",
+    "/news/ja-voice-mansell-real-f1-dec26/"
+   ],
+   "checked": "2026-12-30",
+   "body": [
+    "## 初優勝まで71戦",
+    "ナイジェル・マンセルは、1992年のF1世界王者だ。1979年の夏にロータスで初めてF1のテストに乗って認められ、1980年のオーストリアGPでデビューした。翌年からロータスのレギュラーになったが（マクラーレン公式）、なかなか勝てなかった。",
+    "1985年にウィリアムズへ移り、ブランズハッチのヨーロッパGPで初優勝した。F1公式によると、それまで71戦を走って1度も勝っていなかった。続く南アフリカGPにも勝っている（Honda）。",
+    "1986年は王座に手が届いていたが、最終戦のオーストラリアGPで後輪のタイヤが壊れて逃した。1987年の王座も、チームメートのネルソン・ピケのものになった。それでもこの年のイギリスGPでは、ピットに入って28秒余りあったピケとの差を縮め、残り2周半で抜いて勝っている（Autosport）。",
+    "## フェラーリ、そして1992年",
+    "1989年にフェラーリに移ると、最初のレースのブラジルGPで優勝した。Autosportがマンセルの最高の走りに選んだのは、同じ年のハンガリーGPだ。12番手から出て、アイルトン・セナを抜いて勝った。1990年には、イギリスGPのあとに引退を発表したが、撤回している（Honda）。",
+    "1991年にウィリアムズへ戻って5勝。1992年は、[アクティブサスペンション](/deep/rules/active-suspension/)を積んだFW14Bで16戦のうち9勝し、ポールポジションを14回取って、世界王者になった（F1公式、Honda）。この車の空力を受け持ったのが、[エイドリアン・ニューウェイ](/deep/rules/person-adrian-newey/)だ。",
+    "## アメリカでも王者に",
+    "王座を取った年に、F1から離れると発表した。1993年はニューマン・ハースからアメリカのCART（[インディカー](/deep/rules/indycar/)）に出て、初戦をポールから勝ち、1年目で王者になった。Hondaによると、F1とCARTの両方で王座を取ったのは、マリオ・アンドレッティ、エマーソン・フィッティパルディに続く3人目だった。",
+    "1994年には、ウィリアムズからF1に戻り、最終戦のオーストラリアGPをポールから制した。1995年はマクラーレンで2戦を走って、F1を離れた。通算は187戦31勝（F1公式）。ウィリアムズでの出走の数は、2026年に[アレクサンダー・アルボン](/deep/rules/person-alexander-albon/)が抜いて、チームの最多になった。",
+    "## 2026年の発言",
+    "2026年は、新しい規則のF1にたびたび注文をつけた。4月には、規則に不満を示していた[マックス・フェルスタッペン](/deep/rules/person-max-verstappen/)に「全面的に共感する」と話した。ただし、自分ならあれほど強くは言わなかったかもしれない、とも付け加えている（TimesLIVE）。",
+    "同じ4月のAutosportの取材では、一部の追い抜きは「まったくの偽物」だと語った。コンピューターが適切でないときに追加のパワーを出すせいで、抜かれた車が後ろへ下がっていくように見える、という指摘だ（PlanetF1）。12月にも、[80年代の予選用タイヤをめぐる話](/news/nl-f1maximaal-mansell-qualifying-tyres-1980s/)が取り上げられた。編集部としては、ドライバーの腕が見えるかどうかを、一貫して物差しにしている人だと見ている。"
+   ]
+  },
+  {
+   "id": "jody-scheckter",
+   "name": "ジョディ・シェクター",
+   "kana": "",
+   "en": "Jody Scheckter",
+   "aliases": [
+    "ジョディ・シェクター",
+    "Jody Scheckter"
+   ],
+   "role": "元F1ドライバー（1979年世界王者）",
+   "org": "元マクラーレン・ティレル・ウルフ・フェラーリ",
+   "short": "南アフリカの元F1ドライバー。1979年にフェラーリで世界王者になった。通算10勝。1976年のスウェーデンGPでは、6輪車のティレルP34で勝っている。2026年12月、フェラーリの2人の争いについて語った。",
+   "avoid": [
+    "6輪車での優勝は1976年スウェーデンGPの1回だけ",
+    "出走数は資料で違う（ピレリ112戦、マクラーレン公式113戦）ので書かない",
+    "事故・けが・家族に触れない",
+    "2026年12月の「1人を解雇する」は、自分ならどうするかを聞かれた答え。フェラーリの動きではない"
+   ],
+   "words": [
+    "シェクター",
+    "フェラーリ",
+    "1979年",
+    "ティレル",
+    "6輪車",
+    "ウルフ",
+    "ヴィルヌーヴ"
+   ],
+   "sources": [
+    {
+     "name": "Formula 1 公式",
+     "title": "HALL OF FAME - 1979 Jody Scheckter（1974年2勝で3位、1977年ウルフで3勝・2位、1979年の王座、1980年に引退、農業）",
+     "url": "https://www.formula1.com/en/drivers/hall-of-fame/Jody_Scheckter.html"
+    },
+    {
+     "name": "ピレリ公式",
+     "title": "On this week #5 - Jody Scheckter（1972年アメリカGPで9位デビュー、10勝・ポール3回・表彰台33回、1979年イタリアGP、1980年カナダGP）",
+     "url": "https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/jody-scheckter-a-decade-of-racing-before-tasting-the-fruits-of-success-117248/"
+    },
+    {
+     "name": "McLaren Racing 公式",
+     "title": "Jody Scheckter（1973年フランスGPで首位を走る、1974年のイギリスGPとスウェーデンGPの優勝、312T4と312T5）",
+     "url": "https://www.mclaren.com/racing/heritage/formula-1/drivers/jody-scheckter/"
+    },
+    {
+     "name": "Sky Sports",
+     "title": "F1 Legends: Jody Scheckter（1970年の南アフリカのフォーミュラ・フォード王者、1979年は15戦のうち12戦で入賞）",
+     "url": "https://www.skysports.com/f1/news/7762484/f1-legends-jody-scheckter"
+    },
+    {
+     "name": "GPFans",
+     "title": "Ferrari F1 legend Jody Scheckter（2026年12月23日、ルクレールとハミルトンの争いについての言葉）",
+     "url": "https://www.gpfans.com/en/f1-news/1094590/ferrari-f1-legend-jody-scheckter-charles-leclerc-out-lewis-hamilton-clashes/"
+    },
+    {
+     "name": "RacingNews365",
+     "title": "Ferrari legend takes a hard line on Hamilton and Leclerc: 'I would have fired one of them'（2026年12月23日、エンツォ・フェラーリの思い出）",
+     "url": "https://racingnews365.com/ferrari-legend-takes-a-hard-line-on-hamilton-and-leclerc-i-would-have-fired-one-of-them"
+    },
+    {
+     "name": "Motor Sport Magazine",
+     "title": "P34: The real story behind Tyrrell's incredible six-wheeler F1 car（2011年2月号、P34を好まなかったこと）",
+     "url": "https://www.motorsportmagazine.com/archive/article/february-2011/74/when-six-worked-better-four/"
+    }
+   ],
+   "appears": [
+    "/deep/world-champions-alive/",
+    "/news/it-motorionline-scheckter-fire-leclerc/"
+   ],
+   "checked": "2026-12-30",
+   "body": [
+    "## 南アフリカからF1へ",
+    "ジョディ・シェクターは、1979年のF1世界王者だ。1970年に南アフリカのフォーミュラ・フォードで王者になり、ヨーロッパで走るための奨学制度を勝ち取った（Sky Sports）。1972年のアメリカGPにマクラーレンから出て、9位でF1にデビューした（ピレリ）。",
+    "1973年もマクラーレンの3台目で何戦かに出て、フランスGPでは首位を走っている。1974年、引退したジャッキー・スチュワートの後を受けてティレルに入り、スウェーデンGPとイギリスGPに勝って、年間3位になった（マクラーレン公式、F1公式）。",
+    "## 6輪車で勝った",
+    "1976年のスウェーデンGPでは、前輪が4つある[6輪車](/deep/rules/six-wheeler/)のティレルP34で優勝した。ピレリによると、車輪が4つより多い車でグランプリに勝ったドライバーは、いまもシェクターだけだ。ただ、本人はこの車を好まず、それを隠してもいなかったと、Motor Sport誌は書いている。",
+    "1977年は、できたばかりのウルフに移って3勝し、ニキ・ラウダに次ぐ年間2位に入った（F1公式）。",
+    "## フェラーリの王者",
+    "1979年にフェラーリに入り、ジル・ヴィルヌーヴのチームメートになった。2人はこの年に3勝ずつを挙げた。F1公式は、シェクターのほうが手堅く点を集める戦い方だったと書いている。15戦のうち12戦で点を取り（Sky Sports）、イタリアGPでヴィルヌーヴの前でゴールして王座を決めた。",
+    "翌1980年のフェラーリ312T5は、王座を取った車の後継としては期待外れだった（マクラーレン公式）。カナダGPでは予選を通れず、ピレリによると、王座についているドライバーが予選で落ちた例はほかにない。この年を最後に引退した。通算は10勝、表彰台33回、ポールポジション3回だった。",
+    "その後はアメリカで警備技術の会社を起こして売却し、イギリスで有機農業を始めた（F1公式）。2019年には、イタリアGPの舞台のモンツァで、王座を取った312T4をもう一度走らせている（ピレリ）。",
+    "## フェラーリの2人をめぐって",
+    "2026年12月、ポッドキャスト「Road to Success」で、[ルイス・ハミルトン](/deep/rules/person-lewis-hamilton/)と[シャルル・ルクレール](/deep/rules/person-charles-leclerc/)の争いについて聞かれた。「どちらか1人を解雇していただろう。それはルイスではない」と答え、ハミルトンを史上最高の1人だと評した（RacingNews365、GPFans）。",
+    "GPFansによると、自分の時代のフェラーリでは、1-2や3-4の位置にいて後ろから脅かされていなければ、チームメート同士では争わなかったという。RacingNews365には、エンツォ・フェラーリは人を競わせて良くしようとする人だった、という思い出も載っている。",
+    "編集部としては、強いチームメートと組んで王座を取った人ならではの言葉で、同時に、いまのチームの外からの意見でもあると見ている。"
+   ]
+  },
+  {
+   "id": "bernie-collins",
+   "name": "バーニー・コリンズ",
+   "kana": "",
+   "en": "Bernie Collins",
+   "aliases": [
+    "バーニー・コリンズ",
+    "バーナデット・コリンズ",
+    "Bernie Collins",
+    "Bernadette Collins"
+   ],
+   "role": "テレビ解説者（Sky Sports F1）、元アストンマーティンの戦略責任者",
+   "org": "スカイスポーツ（英国）",
+   "short": "北アイルランド出身の元F1ストラテジスト。マクラーレンでバトンのパフォーマンスエンジニアを務め、フォース・インディアからアストンマーティンまで作戦を担った。2023年からスカイスポーツF1の解説者。",
+   "avoid": [
+    "いまもアストンマーティンの人と書く（2022年に離れた）",
+    "「コリンズ」だけだと、マクラーレン（市販車）のニック・コリンズCEOと紛れる",
+    "「大失敗」は、部品の調達などを一から作り直した進め方についての言葉。ホンダだけを責めた発言ではない",
+    "家族に触れない"
+   ],
+   "words": [
+    "バーニー・コリンズ",
+    "ストラテジスト",
+    "スカイ",
+    "アストンマーティン",
+    "レーシングポイント",
+    "作戦",
+    "バトン"
+   ],
+   "sources": [
+    {
+     "name": "Sky Sports",
+     "title": "Bernie Collins: Former Aston Martin strategy head joins Sky Sports F1 2023 coverage（2023年3月17日、加入の発表、本人の言葉）",
+     "url": "https://skysports.com/f1/news/12433/12835642/bernie-collins-former-aston-martin-strategy-head-joins-sky-sports-f1-2023-coverage"
+    },
+    {
+     "name": "Hachette UK",
+     "title": "Bernie Collins（著者紹介、2014年のバトン担当、2015〜2022年の戦略部門、著書）",
+     "url": "https://www.hachette.co.uk/contributor/bernie-collins/"
+    },
+    {
+     "name": "GPblog",
+     "title": "Sky Sports F1's Bernie Collins: Who is she?（2024年5月29日、マクラーレンでの各年の仕事、2020年に戦略責任者）",
+     "url": "https://www.gpblog.com/en/news/279460/who-is-bernie-collins.html"
+    },
+    {
+     "name": "The Irish Times",
+     "title": "Formula One's Bernie Collins（2025年5月31日、2020年サクヒールGP、作戦の仕事についての本人の言葉）",
+     "url": "https://www.irishtimes.com/life-style/people/2025/05/31/formula-ones-bernie-collins-when-you-speak-to-people-in-the-pub-someone-will-say-thats-an-unusual-role-for-a-girl"
+    },
+    {
+     "name": "Goodwood",
+     "title": "Bernie Collins: How to Win a Grand Prix | Book review（2024年11月15日、著書の中身、2021年ロシアGP）",
+     "url": "https://www.goodwood.com/grr/f1/bernie-collins-how-to-win-a-grand-prix--book-review/"
+    },
+    {
+     "name": "PlanetF1",
+     "title": "Former Aston Martin figure declares 'massive failure' in stinging verdict（2026年12月20日、The F1 Showでの言葉）",
+     "url": "https://www.planetf1.com/news/aston-martin-massive-failure-f1-2026-bernie-collins"
+    },
+    {
+     "name": "PlanetF1",
+     "title": "Aston Martin's early finish hides deeper problems as Collins warns tough season ahead（2026年4月4日、直すのに時間がかかるという見立て）",
+     "url": "https://www.planetf1.com/news/aston-martin-problems-2026-bernie-collins-honda-engine-issues"
+    },
+    {
+     "name": "Formula 1 公式",
+     "title": "Sergio Perez takes sensational maiden win in Sakhir GP（2020年12月6日、1周目に最後尾へ落ちてからの優勝）",
+     "url": "https://www.formula1.com/en/latest/article/sergio-perez-takes-sensational-maiden-win-in-sakhir-gp-as-tyre-issues-ruin.2TBf7rg5wpgELNALXJLRHV"
+    }
+   ],
+   "appears": [
+    "/lens/malaysia-2026-fri/",
+    "/deep/vsc-stay-out/",
+    "/deep/grid-penalty-why/",
+    "/news/en-planetf1-collins-aston-martin-massive-failure/",
+    "/news/de-motorsporttotal-collins-redbull-aduo/",
+    "/news/nl-gpblog-mekies-red-bull-calm-restored/"
+   ],
+   "checked": "2026-12-30",
+   "body": [
+    "## マクラーレンの6年",
+    "バーニー・コリンズは、北アイルランド出身の元F1エンジニアだ。GPblogによると、2009年に新卒向けの制度でマクラーレンに入った。アイリッシュ・タイムズによると、最初はサスペンションやギアボックスの設計を担当し、そのあと工場からレースを支える仕事に移った。",
+    "2013年の終わりに、ジェンソン・バトンのパフォーマンスエンジニアを2戦だけ任され、2014年は1年を通して務めた。",
+    "## 作戦の責任者に",
+    "2015年にフォース・インディアへ移り、パフォーマンスと作戦のエンジニアとして[ストラテジスト](/deep/rules/strategist/)の道に入った。チームはその後レーシングポイント、アストンマーティンと名前を変え、コリンズは2020年に戦略の責任者になった（GPblog）。",
+    "代表的なレースが、2020年のサクヒールGPだ。[セルジオ・ペレス](/deep/rules/person-sergio-perez/)が1周目の接触で最後尾まで落ちたところから追い上げ、レーシングポイントで優勝した（F1公式）。アイリッシュ・タイムズの取材には、準備を重ねていたので、当日の判断は「かなり単純だった」と振り返っている。",
+    "思いどおりにいかない日もあった。2021年のロシアGPでは、雨が来たときにピットに入るよう伝えたが、[セバスチャン・ベッテル](/deep/rules/person-sebastian-vettel/)と[ランス・ストロール](/deep/rules/person-lance-stroll/)はコースに残った（Goodwood）。ストラテジストの重圧を、本人は「自分が最後の防衛線のように感じる」と表している（アイリッシュ・タイムズ）。",
+    "## 解説者として",
+    "2022年にチームを離れ、2023年3月、スカイスポーツが解説陣に加わると発表した。画面の中と外の両方で、チームの作戦や技術を視聴者に説明する役目だ。著書に、レース週末の仕組みと自分の経験を書いた『How to Win a Grand Prix』がある（Hachette UK、Goodwood）。",
+    "サイトの解説でも、その説明を使ってきた。[バーチャルセーフティカー中のピット](/deep/vsc-stay-out/)がなぜ得なのかという話や、2026年のセパンの金曜に、走行ラインを外れたタイヤのグリップが戻らなかった話だ。（[セパンの金曜](/lens/malaysia-2026-fri/)）",
+    "## 2026年の発言",
+    "2026年は、古巣のアストンマーティンについての発言が目立った。4月には、エンジンやギアボックスの問題は直すのに時間がかかり、1年を通して厳しくなるかもしれないと話した（PlanetF1）。",
+    "12月にはスカイのポッドキャスト「The F1 Show」で、不振は「全部がホンダのせいだとは思わない」と話した。ここ数年のチームには1つのはっきりした方向がなく、メルセデスから買っていた部品をやめて一から作り直した進め方が「大失敗」だった、という見方だ（PlanetF1）。編集部としては、中で働いた経験があり、部品を作るのにかかる時間から話ができるところが、この人の解説の強みだと見ている。"
+   ]
+  },
+  {
+   "id": "raymond-vermeulen",
+   "name": "レイモンド・フェルミューレン",
+   "kana": "",
+   "en": "Raymond Vermeulen",
+   "aliases": [
+    "レイモンド・フェルミューレン",
+    "レイモンド・フェルメーレン",
+    "レイモンド・フェルムーレン",
+    "Raymond Vermeulen"
+   ],
+   "role": "マックス・フェルスタッペンのマネージャー",
+   "org": "フェルスタッペンのマネジメント",
+   "short": "マックス・フェルスタッペンのマネージャー。1996年に父ヨスを支えるチームに加わり、いまはマックスの契約交渉やスポンサー、法務などを受け持つ。レッドブルの役職にはついていない。",
+   "avoid": [
+    "レッドブルの役職者と書かない",
+    "名字だけだと別の人と紛れる",
+    "スパ24時間は「決まっていない」。出場すると書かない",
+    "契約の金額・家族に触れない",
+    "引退の時期は決まっていない。「キャリアの最後の段階」は本人の言葉"
+   ],
+   "words": [
+    "フェルミューレン",
+    "フェルメーレン",
+    "マネージャー",
+    "フェルスタッペン",
+    "レッドブル",
+    "契約",
+    "デイトナ24時間"
+   ],
+   "sources": [
+    {
+     "name": "Verstappen.com",
+     "title": "GPUpdate.netの記事の転載（2015年8月5日、1996年にヨスのチームへ、ハブ・ローテンガッターの右腕、「アドバイザー」）",
+     "url": "https://news.verstappen.com/en/article/2221"
+    },
+    {
+     "name": "Verstappen.com",
+     "title": "Raymond Vermeulen: 'We are living a childhood dream'（2024年1月2日、FORMULE 1 Magazineの取材、受け持つ仕事）",
+     "url": "https://news.verstappen.com/en/article/5350"
+    },
+    {
+     "name": "GPFans（オランダ語版）",
+     "title": "Raymond Vermeulen: Wat doet hij nu precies als manager van Verstappen?（2022年8月11日、ミナルディのころ、スポンサーの担当、最後に決めるのはマックス）",
+     "url": "https://www.gpfans.com/nl/f1-nieuws/89214/raymond-vermeulen-wat-doet-hij-nu-precies-als-manager-van-verstappen/"
+    },
+    {
+     "name": "Autosport",
+     "title": "What Red Bull must do to keep Max Verstappen, according to his manager（2025年9月20日、De Telegraafの取材での言葉）",
+     "url": "https://www.autosport.com/f1/news/what-red-bull-must-do-to-keep-max-verstappen-according-to-his-manager/10760839/"
+    },
+    {
+     "name": "GPFans（オランダ語版）",
+     "title": "Manager Vermeulen wijst naar 'zakelijke' Verstappen（2026年4月23日、カート時代からの関わり、いまの役割分担）",
+     "url": "https://www.gpfans.com/nl/f1-nieuws/1082206/manager-vermeulen-wijst-naar-zakelijke-verstappen-creatieve-ideeen-komen-meestal-van-hem/"
+    },
+    {
+     "name": "GPFans（オランダ語版）",
+     "title": "Verstappen ziet manager Vermeulen binnenkort met pensioen gaan（FORMULE 1 Magazineの取材、キャリアの最後の段階、Verstappen Racing）",
+     "url": "https://www.gpfans.com/nl/f1-nieuws/1082264/verstappen-ziet-manager-vermeulen-binnenkort-met-pensioen-gaan/"
+    },
+    {
+     "name": "GPblog",
+     "title": "Raymond Vermeulen（人物紹介、レッドブルの役職にはついていない）",
+     "url": "https://www.gpblog.com/en/raymond-vermeulen"
+    }
+   ],
+   "appears": [
+    "/lens/verstappen-spa-24h-2027-undecided-20261227/",
+    "/topics/verstappen-still-my-family/",
+    "/news/it-formula1it-verstappen-spa-24h-hypothesis/",
+    "/news/it-formula1it-verstappen-endurance-redbull-support/"
+   ],
+   "checked": "2026-12-30",
+   "body": [
+    "## ヨスの時代から",
+    "レイモンド・フェルミューレンは、[マックス・フェルスタッペン](/deep/rules/person-max-verstappen/)の[マネージャー](/deep/rules/driver-manager/)だ。付き合いは、マックスの父で元F1ドライバーのヨスのころにさかのぼる。",
+    "2015年の本人の話によると、1990年代の半ばにヨスと知り合い、1996年にヨスを支えるチームに加わった。当時のヨスのマネージャーはハブ・ローテンガッターで、フェルミューレンはその右腕だった（Verstappen.com）。GPFansによると、ヨスがミナルディで走ったキャリアの終わりごろには、資金の面を良くしようと、Trustとの提携にも動いている。ヨスは2003年の終わりにF1を離れた。",
+    "## マックスのマネージャー",
+    "マックスにはカートの時代から関わっている。GPFansによると、父ヨスと2人でマネジメントの中心になり、フェルミューレンは主に契約の交渉と商業面を受け持つ。本人は2015年に、マネージャーより「アドバイザー」と呼ばれるほうがいいと話していた。",
+    "仕事の幅は広い。FORMULE 1 Magazineの取材をもとにした記事は、税務や法務からスポンサー契約までを扱うと紹介している（Verstappen.com、2024年1月）。一方で、最後に決めるのはマックスだ。2022年には「最後の票は彼が持っている」と話した（GPFans）。GPblogによると、レッドブルの役職にはついておらず、マックスとチーム、スポンサー、メディアのあいだに立つ。",
+    "2026年4月には、マックスが前よりも自分で先頭に立つようになったと話している。商業面の枠組みは今も自分が作るが、「創造的なアイデアは、たいてい彼から出てくる」という（GPFans）。",
+    "## レッドブルとの契約",
+    "2025年9月、オランダのDe Telegraafの取材で、マックスがF1のキャリアをずっとレッドブルで過ごせばすばらしい物語になるとしながら、それは勝てる車がある場合だけだと話した。新しい規則が始まる2026年は「とても大事な年」だとも語っている（Autosport）。",
+    "その2026年の8月20日、レッドブルは、2028年までだったマックスとの契約を2030年末まで延ばしたと発表した。（[契約を延ばした理由](/topics/verstappen-still-my-family/)）",
+    "## F1の外のレース",
+    "フェルミューレンは、自分は「キャリアの最後の段階」にいるとも話している。引退したあともマックスが続けられる土台を残したいという考えで、まず挙げたのが、シムレースやGTレースを手がけるVerstappen Racingだった（GPFansが伝えたFORMULE 1 Magazineの取材）。",
+    "2026年12月には、2027年1月のデイトナ24時間に続いて、6月のスパ24時間に出る機会もあると話した。ただし、出るかどうかは「決まっていない」。（[スパ24時間はまだ白紙](/lens/verstappen-spa-24h-2027-undecided-20261227/)）編集部としては、F1の契約だけでなく、F1のあとの道まで一緒に組み立てているところに、この人の仕事の特徴があると見ている。"
    ]
   }
  ]
