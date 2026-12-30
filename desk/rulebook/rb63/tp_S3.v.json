@@ -1,0 +1,731 @@
+[
+ {
+  "id": "dive-plane",
+  "body": [
+   "ダイブプレーンは、フロントウイングの翼端板の外側の面に付く小さな翼だ。The Raceによると、2026年の規則は、翼端板の外側に小さな翼を付けることを認めている。2026年の技術規則は、この部品を「フロントウイング・エンドプレート・ダイブプレーン」と呼び、前後300mm・左右325mm・高さ50mmの箱に収まる大きさで作るよう決めている（C3.10.5）。",
+   "役目は、前輪の上を越える空気と、前輪の横を回る空気を分けることだ。技術解説者ゲイリー・アンダーソンの説明では、前輪の上を越える流れは、前の角の部品にわずかな揚力を生む。横を回る流れは外へ向かうアウトウォッシュになり、これは望ましい。内側へ入り込む流れは、後ろにあるダウンフォースを生む部品の働きを乱す。ねらいは、揚力というマイナスを減らして、少ない空気抵抗でより多くのダウンフォースを得ることで、車全体の効率が上がるという（The Race）。",
+   "形はチームごとに違う。レッドブルはそれまでこの小さな翼を付けていなかったが、2026年5月のマイアミGPで、メルセデスやマクラーレンより大きく平らなものを持ち込んだ（The Race）。FIAの資料でも、このときのフロントウイングの変更に、規則が認めるダイブプレーンを翼端板に加えたことが書かれている。メルセデスは5月のカナダGPでダイブプレーンの反り（キャンバー）を調整し、フェラーリは6月のオーストリアGPで、新しいダイブプレーンの付いた翼端板を持ち込んだ（FIA）。",
+   "2026年のラスベガスGPでは、レッドブルがダイブプレーンを低くし、前後の長さを短くした。翼端板の下の板（フットプレート）と、その下流の空力の面のまわりの流れを安定させるのがねらいだ。チームはこれを、コース専用の空気抵抗の対策ではなく、局所的な空力の荷重をねらった性能向上としてFIAに届けた（GPblog）。",
+   "最終戦のアブダビGPでは、レッドブルが今度はダイブプレーンの位置を高くした（RacingNews365）。1年のうちに、付ける、低く短くする、高くすると、手を入れ続けたことになる。空力の部品がどこまでしなってよいかの試験は、DEEP GRID #55（https://f1gridwalk.github.io/deep/flexible-wing-how-tested/ ）で読める。"
+  ],
+  "src": [
+   {
+    "name": "The Race",
+    "title": "Gary Anderson explains Red Bull's huge front wing addition（2026年5月1日）",
+    "url": "https://www.the-race.com/formula-1/gary-anderson-explains-red-bulls-huge-front-wing-addition/"
+   },
+   {
+    "name": "GPblog",
+    "title": "Mercedes brings biggest Las Vegas GP package alongside engine boost（2026年11月19日）",
+    "url": "https://www.gpblog.com/en/news/mercedes-brings-biggest-las-vegas-upgrade-package-alongside-engine-boost"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section C Technical（Issue 21、2026年10月19日。C3.10.5 ダイブプレーンの寸法）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Miami Grand Prix - Car Presentation Submissions（レッドブルのフロントウイングの変更）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_car_presentation_submissions.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Canadian Grand Prix - Car Presentation Submissions（メルセデスのダイブプレーンの調整）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_car_presentation_submissions.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Austrian Grand Prix - Car Presentation Submissions（2026年6月26日。フェラーリの新しいダイブプレーン）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_car_presentation_submissions.pdf"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "Final F1 car upgrades revealed as three teams bring developments to Abu Dhabi GP（2026年12月4日。レッドブルのダイブプレーン）",
+    "url": "https://racingnews365.com/final-f1-car-upgrades-revealed-as-three-teams-bring-developments-to-abu-dhabi-gp"
+   }
+  ],
+  "rule": "テクニカルレギュレーション C3.10.5（Front Wing Endplate Diveplane。300×325×50mmの箱に収める）（2026年 Issue 21〈2026年10月19日版〉で確認）",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "turbo-era-1980s",
+  "body": [
+   "ターボは、排気の力で空気を強く押し込み、小さなエンジンから大きな力を出す仕組みだ。当時の規則は、3.0リッターの自然吸気のほかに、1.5リッターのターボも認めていた。これに目をつけたのがルノーで、1977年のイギリスGPで、F1初のターボ車を走らせた。",
+   "最初のルノーは壊れやすかった。それでも1979年のフランスGP（ディジョン）で、ルノーのジャブイーユが優勝し、ターボ車で初めてグランプリを勝った。フェラーリは1981年からターボの126CKで戦い、BMWは1982年にブラバムで、ホンダは1983年にスピリットで登場した（Autosport）。1983年にはBMWのターボを積んだブラバムのネルソン・ピケがチャンピオンになった。同じ1983年のデトロイトで、アルボレートのティレルが勝ったのを最後に、ターボが禁止されるまで自然吸気の車は勝てなかった（Autosport）。",
+   "ターボには、アクセルを踏んでから力が出るまでに遅れがある「ターボラグ」という弱点があった。それでも力は大きかった。ルノーの技術者デュドの話では、初めは過給圧2.5barで550馬力だった。それが年に30〜50馬力ほどずつ伸び、ロータスでセナが使ったエンジンは、過給圧5.5barで1500馬力ほどに達した（Autosport）。ターボと自然吸気の差を縮めるため、ターボだけに制限が加わった。過給圧は1985年と1986年は無制限で、1987年に4.0bar、1988年に2.5barまでとなった。燃料は1985年が220リットル、1986年と1987年が195リットル、1988年が150リットルまでだった（Motor Sport Magazine）。",
+   "1988年は、マクラーレン・ホンダが16戦中15勝をあげ、ターボ最後の年になった。ホンダによると、このRA168Eは1,494ccのV6ツインターボで、最高出力は685馬力だった。1989年からはターボが禁止され、排気量3.5リッターの自然吸気に変わった。ターボは2014年に、ハイブリッドとあわせて再び登場する。2026年の規則も1,600ccのV6ターボで、過給圧には4.8bar（絶対圧）の上限がある（C5.1.2、C5.1.3、C5.3.2）。過給圧を規則で縛る考え方は、いまも残っている。"
+  ],
+  "src": [
+   {
+    "name": "Influx",
+    "title": "Turbo Redux",
+    "url": "https://www.influx.co.uk/features/turbo-redux/"
+   },
+   {
+    "name": "Motorsport.com",
+    "title": "The day Renault's turbo engine finally came good at Dijon",
+    "url": "https://us.motorsport.com/f1/news/renault-turbo-engine-first-win-dijon/4819949/"
+   },
+   {
+    "name": "Motor Sport Magazine",
+    "title": "When F1 had two sets of engine rules, and why that wouldn't work today",
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/when-f1-had-two-sets-of-engine-rules-and-why-that-wouldnt-work-today/"
+   },
+   {
+    "name": "Motor Sport Magazine",
+    "title": "Bowing out in a blaze of glory: the end of 1980s F1 turbo era",
+    "url": "https://motorsportmagazine.com/articles/single-seaters/f1/80s-month-f1-turbos-defiant-last-hurrah"
+   },
+   {
+    "name": "WhichCar",
+    "title": "F1: the turbo era",
+    "url": "https://whichcar.com.au/features/f1-the-turbo-era"
+   },
+   {
+    "name": "Autosport",
+    "title": "F1's first turbo revolution",
+    "url": "https://www.autosport.com/f1/feature/5832/f1-first-turbo-revolution"
+   },
+   {
+    "name": "Autosport",
+    "title": "Melted pistons and massive turbo lag: how Mansell tamed 1980s F1 monsters",
+    "url": "https://autosport.com/f1/news/melted-pistons-and-massive-turbo-lag-how-mansell-tamed-1980s-f1-monsters/10812757"
+   },
+   {
+    "name": "Autosport",
+    "title": "F1's first turbo revolution（2014年1月23日）",
+    "url": "https://www.autosport.com/f1/news/f1s-first-turbo-revolution-5103011/5103011/"
+   },
+   {
+    "name": "Honda",
+    "title": "1988 RA168E（V6ツインターボの諸元、1988年の過給圧と燃料の制限、16戦15勝）",
+    "url": "https://global.honda/en/POWEREDbyHONDA/1988_ra168e/"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section C Technical（Issue 21、2026年10月19日。C5.1.2、C5.1.3、C5.3.2）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf"
+   }
+  ],
+  "rule": "テクニカルレギュレーション C5.1.2（排気量）、C5.1.3（6気筒V型）、C5.3.2（過給圧の上限）（いまの規則。2026年 Issue 21〈2026年10月19日版〉で確認）",
+  "see": [
+   "v10-era",
+   "v8-era",
+   "hybrid-era",
+   "ice",
+   "turbo",
+   "turbo-lag"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "car-presentation",
+  "body": [
+   "2022年から、チームは大会ごとに新しい部品を明らかにすることになった。Autosportによると、各チームは木曜の午後、前の大会で使っていなかった部品のうち、その週末に使う主な空力と車体の部品の名前と短い説明の一覧をFIAに出す。導入時の説明では、FP1の90分前までに、ガレージの外で2台をメディアに見せる場も設けることになっていた。",
+   "いまの決まりは競技規則にある。2026年の規則では、チームは、前の大会までに走らせていない主な空力と車体の部品の名前と短い説明を、FP1の23時間前までにFIAのメディアデリゲートに出す（B10.1.1 c）。中身は、車を見せる場の1時間前まで、FIAと商業権者の中にとどめる。車を見せる場は、FP1の1時間半前までに始め、最長1時間だ。新しい部品が1台にしか付いていないときは、その車を見せなければならず、撮影を止めることもできない（B10.1.2 a）。2027年の規則の第1版も同じ内容だ。",
+   "FIAは、この一覧を「Car Presentation Submissions」という文書で公表する。2026年のモナコGPの文書では、チームごとの表に、新しい部品、更新の主な理由、前の仕様との形の違い、どう働くかの短い説明（20〜100語）が並んだ。",
+   "一覧には、更新の主な理由が区分と細目で書かれる。モナコGPの文書では、「コース専用」として冷却の範囲、空気抵抗の範囲、局所的な荷重、機械のセットアップ、「性能向上」として流れの整え方、局所的な荷重、機械のセットアップ、冷却の範囲が使われ、ほかに「信頼性」があった。",
+   "2026年のラスベガスGPでは、ウィリアムズ、アストンマーティン、アルピーヌ、キャデラックは変更を届けなかった。メルセデスはリアウイングの小さな翼を外すなど空力の4項目、マクラーレンはフロアの2項目、フェラーリは空気抵抗を減らすコース専用の前側のフロアを出した。レッドブルはダイブプレーンの変更1つを、局所的な荷重をねらった性能向上として届けた（GPblog）。",
+   "届け出の数は、大会とチームで大きく違う。2026年のマイアミGPでは、フェラーリが11項目を並べた一方、アストンマーティンは変更なしだった（FIA）。最終戦のアブダビGPで改良を持ち込んだのは、メルセデス、レッドブル、アウディの3チームだった（RacingNews365）。新しい部品を入れても速くなるとは限らない理由は、DEEP GRID #15（https://f1gridwalk.github.io/deep/upgrade-slower/ ）で読める。"
+  ],
+  "src": [
+   {
+    "name": "Autosport",
+    "title": "How F1's new 'show and tell' technical sessions will work（2022年）",
+    "url": "https://www.autosport.com/f1/news/how-f1s-new-show-and-tell-technical-sessions-will-work/8310258/"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Monaco Grand Prix – Car Presentation Submissions（2026年6月5日）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_car_presentation_submissions.pdf"
+   },
+   {
+    "name": "GPblog",
+    "title": "Mercedes brings biggest Las Vegas GP package alongside engine boost（2026年11月19日）",
+    "url": "https://www.gpblog.com/en/news/mercedes-brings-biggest-las-vegas-upgrade-package-alongside-engine-boost"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section B Sporting（Issue 09、2026年10月1日。B10.1.1 c、B10.1.2 a）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2027 F1 Regulations - Section B Sporting（Issue 01、2026年10月19日。B10.1.1 c、B10.1.2 a）",
+    "url": "https://www.fia.com/system/files/documents/fia_2027_f1_regulations_-_section_b_sporting_-_iss_01_-_2026-10-19.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Miami Grand Prix - Car Presentation Submissions（チームごとの届け出の数）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_car_presentation_submissions.pdf"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "Final F1 car upgrades revealed as three teams bring developments to Abu Dhabi GP（2026年12月4日）",
+    "url": "https://racingnews365.com/final-f1-car-upgrades-revealed-as-three-teams-bring-developments-to-abu-dhabi-gp"
+   }
+  ],
+  "rule": "競技規則 B10.1.1 c（新しい部品の一覧をFP1の23時間前までに提出）、B10.1.2 a（車を見せる場）（2026年 Issue 09〈2026年10月1日版〉、2027年 Issue 01〈2026年10月19日版〉で確認）",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "misconduct",
+  "body": [
+   "スチュワードが裁くのは、走りの違反だけではない。FIAの付則B（スチュワードの罰のガイドライン）は、国際モータースポーツ競技規則12.2.1の各号への違反ごとに、罰の目安を載せている。その l) が「あらゆる不品行（ミスコンダクト）」で、不品行の中身は同じ規則の第20条で定めるとしている。The Raceによると、第20条は、侮辱的・粗野・乱暴な言葉づかいのほか、暴行や、そうした行為をあおることを挙げている。付則Bでは、f) はFIAや関係者に精神的な損害や損失を与える言動、n) は暴力や憎しみを公にあおること、o) はFIAの中立の原則に反する政治的・宗教的・個人的な発言を扱う。",
+   "罰の目安も付則Bにある。2025年1月に示された付則Bでは、l) の1回目は罰金1万ユーロで、F1ではこれを4倍にするとしていた（The Race、2025年1月22日）。FIAは2025年5月14日に付則Bの改正を発表し、基本の罰金の上限をおおむね1万ユーロから5,000ユーロに下げた。一部の違反では、初めての違反なら罰を全面的に猶予できるようにもした（FIA）。The Raceによると、くり返しの違反や選手権の格で罰金を重くする倍率もなくなり、選手権ごとに率を決める形になった。一方で、オフィシャル（競技役員）への暴言などは、罰金ではなく競技の罰になった。グランプリのセッション中なら、F1のドライバーは次のレースで少なくとも3グリッド降格になる（The Race）。記者会見のような場と、無線のようにとっさに言葉が出る場も分けて考える。スチュワードは、事情を考えて罰を選べる。",
+   "2026年のメキシコシティGPでは、ハジャーがFP1の前に、パドックで近づいてきた来場者を押した。スチュワードは、メディアデリゲートの報告を受けて審議し、12.2.1 l) の違反と判断したが、罰はフォーマル・ウォーニング（正式な警告）にとどめた。軽くした理由として、招かれていない攻撃的な動きへの反応だったこと、混雑した場所でFP1へ急いでいたこと、警備が足りなかったこと、同意なく私的な空間に入られたこと、パドックの移動でドライバーが抱える問題を挙げた（FIAの文書41）。",
+   "走りの違反と違い、こうした件はメディア担当の報告から審議が始まることがある。審議の入口は、DEEP GRID #44（https://f1gridwalk.github.io/deep/stewards-how-investigations-start/ ）で読める。"
+  ],
+  "src": [
+   {
+    "name": "FIA",
+    "title": "Appendix B - Stewards Penalty Guidelines（国際モータースポーツ競技規則 付則B）",
+    "url": "https://www.fia.com/sites/default/files/appendix_b_-_stewards_penalty_guidelines.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Mexico City Grand Prix - Infringement - Car 6 - Misconduct（文書41、2026年10月31日）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_6_-_misconduct.pdf"
+   },
+   {
+    "name": "The Race",
+    "title": "F1 drivers could face misconduct bans under new FIA guidelines（2025年1月22日）",
+    "url": "https://the-race.com/formula-1/f1-drivers-could-face-misconduct-bans-under-new-fia-guidelines"
+   },
+   {
+    "name": "The Race",
+    "title": "Hadjar escapes with warning for pushing Mexico F1 paddock guest（2026年10月31日）",
+    "url": "https://www.the-race.com/formula-1/isack-hadjar-warning-pushing-mexico-f1-paddock-guest/"
+   },
+   {
+    "name": "Crash.net",
+    "title": "Isack Hadjar warned for misconduct after pushing fan in F1 Mexico GP paddock（2026年10月31日）",
+    "url": "https://www.crash.net/f1/news/1108946/1/isack-hadjar-warned-misconduct-after-pushing-fan-f1-mexico-gp-paddock"
+   },
+   {
+    "name": "FIA",
+    "title": "FIA announces major improvements to Appendix B of the International Sporting Code（2025年5月14日）",
+    "url": "https://www.fia.com/news/fia-announces-major-improvements-appendix-b-international-sporting-code"
+   },
+   {
+    "name": "The Race",
+    "title": "FIA slashes swearing fines but abusing officials now risks F1 grid penalty（2025年5月14日。倍率の廃止、役員への行為の罰）",
+    "url": "https://www.the-race.com/formula-1/fia-slashes-swearing-fines-but-abusing-officials-now-risks-f1-grid-penalty/"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "team-valuation",
+  "body": [
+   "F1チームは会社で、株が売り買いされて持ち主が変わることがある（→チームのオーナー（株主））。評価額は、その会社全体にどれだけの値打ちがあるかを示す金額だ。よく報じられるのは、スポーツビジネス媒体スポーティコの推計だ。",
+   "ロイターによると、スポーティコは2026年11月、全11チームの評価額の推計を発表した。1位はフェラーリの82億ドルで、2025年より28%増えた。2位はメルセデスの77.5億ドル、3位はマクラーレンの63億ドル、4位はレッドブルの56億ドルで、最下位は新しく加わったキャデラックの27億ドルだった。平均は45.5億ドルで、伸びは平均33%と、NFL（30%）やNBA（28%）を上回った。",
+   "推計は、出す媒体で大きく変わる。米誌フォーブスが8日後に発表した推計では、1位のフェラーリが95億ドル、11チームの平均が52億ドルで、フェラーリだけでスポーティコと13億ドル違った。最下位もキャデラックではなくハースだった。フォーブスの数字は、株の価値に正味の借金を足した「企業価値」だ。読み比べは[OFF GRIDの記事](/lens/forbes-team-values-2026-20261126/)にある。",
+   "実際の売り買いでは、別の数字が出る。2025年9月、バーレーンの政府系ファンドのムムタラカトとアブダビのCYVNホールディングスが、マクラーレン・レーシングの残りの株を買い取り、チームを完全に持つことになった。このときの評価は、報道によって30億ポンド近く、約50億ドルと分かれた。2020年には5億6000万ポンドと評価されていた（Motor Sport Magazine）。",
+   "評価額は「その値段で売れる」という約束ではない。ニュースで見たら、誰の推計か、いつの数字か、会社全体の値段か株の一部の値段かを確かめると読み違えにくい。チームが買われると規則の上で何が変わるのかは、DEEP GRID #87（https://f1gridwalk.github.io/deep/buying-an-f1-team-what-changes/ ）で読める。"
+  ],
+  "words": [
+   "いくらの価値",
+   "億ドル",
+   "売却",
+   "株",
+   "スポーティコ",
+   "ランキング",
+   "フォーブス"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "factory",
+  "body": [
+   "ファクトリーは、チームが車の設計、部品づくり、風洞、シミュレーターなどをまとめて置く本拠地だ。レースで走らせる車の開発は、ここが中心になる。メルセデスやマクラーレンは、シミュレーターを自分のファクトリーの中に置いている。",
+   "2026年の本拠地は、F1公式によると次のとおり。メルセデスは英国のブラックリー、フェラーリはイタリアのマラネロ、マクラーレンは英国のウォーキング、レッドブルは英国のミルトン・キーンズ、アストンマーティンは英国のシルバーストン、アルピーヌは英国のエンストン、ウィリアムズは英国のグローブ、レーシングブルズはイタリアのファエンツァ、アウディはスイスのヒンヴィル、キャデラックは英国のシルバーストン。ハースは米国のカナポリスで、英国のバンベリーにも施設がある。",
+   "PUを作るメーカーは、別の場所にPUの開発拠点を持つ。メルセデスは、車体のブラックリーとは別に、英国のブリックスワースでPUを設計・製造する（シルバーストン・サーキット公式、2025年）。アウディのPU開発はドイツのノイブルクだ。アウディは、英国のビスターにも技術の拠点を持ち、スイスに来たがらない人材を集めるために使っている。ハースも、カナポリスとバンベリーのほかに、イタリアのマラネロに設計と開発の拠点を持つ（同）。",
+   "アウディは、ヒンヴィルの今の拠点から1km足らずの場所に、新しいF1キャンパスを建てている。一部は2026年夏から使われ、全体の完成は2030年の見通しだ。今の拠点は使い続け、いずれ製造と風洞の拠点に作り替える（F1公式、2026年10月）。",
+   "ファクトリーの使い方は、規則でも縛られる。2027年からは、F1の仕事をする人とF1以外の人を別々の区画で働かせ、風洞やシミュレーターを共用していても同時には使えなくなる。背景は DEEP GRID #17（https://f1gridwalk.github.io/deep/cost-cap-loophole/ ）で読める。"
+  ],
+  "src": [
+   {
+    "name": "formula1.com",
+    "title": "Mercedes（チームページ。拠点ブラックリー）",
+    "url": "https://www.formula1.com/en/teams/mercedes"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Ferrari（チームページ。拠点マラネロ）",
+    "url": "https://www.formula1.com/en/teams/ferrari"
+   },
+   {
+    "name": "formula1.com",
+    "title": "McLaren（チームページ。拠点ウォーキング）",
+    "url": "https://www.formula1.com/en/teams/mclaren"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Red Bull Racing（チームページ。拠点ミルトン・キーンズ）",
+    "url": "https://www.formula1.com/en/teams/red-bull-racing"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Aston Martin（チームページ。拠点シルバーストン）",
+    "url": "https://www.formula1.com/en/teams/aston-martin"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Alpine（チームページ。拠点エンストン）",
+    "url": "https://www.formula1.com/en/teams/alpine"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Williams（チームページ。拠点グローブ）",
+    "url": "https://www.formula1.com/en/teams/williams"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Racing Bulls（チームページ。拠点ファエンツァ）",
+    "url": "https://www.formula1.com/en/teams/racing-bulls"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Haas（チームページ。拠点カナポリス）",
+    "url": "https://www.formula1.com/en/teams/haas"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Audi（チームページ。拠点ヒンヴィル）",
+    "url": "https://www.formula1.com/en/teams/audi"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Cadillac（チームページ。拠点シルバーストン）",
+    "url": "https://formula1.com/en/teams/cadillac"
+   },
+   {
+    "name": "The Race",
+    "title": "Audi reveals plans for new F1 team base",
+    "url": "https://www.the-race.com/formula-1/audi-reveals-plans-for-new-f1-team-base/"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "Audi unveil rare opportunity with major F1 expansion",
+    "url": "https://racingnews365.com/audi-unveil-rare-opportunity-with-major-f1-expansion"
+   },
+   {
+    "name": "Mercedes-AMG F1",
+    "title": "How does F1 simulation work?",
+    "url": "https://www.mercedesamgf1.com/news/how-does-f1-simulation-work"
+   },
+   {
+    "name": "McLaren",
+    "title": "The secrets of the Formula 1 simulator",
+    "url": "https://www.mclaren.com/racing/latest-news/mclarenracing/article/secrets-formula-1-simulator/"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "Audi reveal new Formula 1 campus plans in Hinwil to help ‘attract and retain world-class talent’（2026年10月1日。今の拠点の使い方、ノイブルクとビスター）",
+    "url": "https://formula1.com/en/latest/article/audi-reveals-new-formula-1-campus-plans-in-hinwil-to-help-attract-and-retain-world-class-talent.1FhTq3mnnSu3ol5Er4wXt8"
+   },
+   {
+    "name": "Silverstone Circuit",
+    "title": "Where are F1 teams based?（2025年4月4日。ブリックスワース、ハースの3拠点）",
+    "url": "https://www.silverstone.co.uk/index.php/news/where-are-f1-teams-based-look-headquarters-and-engineering-hubs-formula-1"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "downforce",
+  "body": [
+   "ダウンフォースは、走る車に当たる空気が、車を下向きに押す力。路面に押されたタイヤはよく食いつくので、コーナーを速く曲がれる。F1公式の用語集も、グリップ、トラクション、ハンドリングが良くなると説明している。力は、速く走るほど強くなる。メルセデスによると、最高速に近い直線の終わりでは、車の重さの3〜4倍ほどになる。",
+   "力を生むのは翼だけではない。メルセデスは「車全体がダウンフォースを出している」と説明している。チームは翼の角度などを変えて、量を調整する。低速から中速のコーナーでは、出口の加速（トラクション）にも効く。",
+   "走っている車のダウンフォースは、どう測るのか。The Raceのゲイリー・アンダーソンによると、サスペンションのプッシュロッドに付けた荷重のセンサー（ロードセル）を使い、一定の速度で走って測る。加速や減速をすると、サスペンションにかかる力が変わってしまうからだ。",
+   "代わりに、ダウンフォースを増やすと空気抵抗（ドラッグ）も増えて、直線が遅くなる。減らせば直線は速いが、コーナーで滑りやすくなり、後ろも不安定になる（メルセデスの解説）。だからチームは、コースに合わせてバランスを探る。",
+   "2026年規則は、ダウンフォースを大きく減らした。FIAによると、ダウンフォースは約30％、空気抵抗は約55％少ない。2025年までは、走りながら動くのはDRSの後ろの翼だけだった。2026年は前後の翼が動き、直線では寝かせて抵抗を減らし、コーナーでは立ててダウンフォースを出す（→アクティブエアロ）。ハミルトンも、2026年の車は前の年よりダウンフォースがずっと少ないと話している。",
+   "2027年は、さらに減らす方向だ。FIAのトンバジスは2026年5月、チームが予想より多くのダウンフォースを見つけたと話した。2027年の技術規則では、床の前の端が300mm後ろへ移り、後ろの翼を収める箱も浅くなる。減らすねらいと、チームが取り戻せるのかは、DEEP GRID #59（https://f1gridwalk.github.io/deep/aero-rules-2027-what-changes/ ）で読める。"
+  ],
+  "src": [
+   {
+    "name": "Formula1.com",
+    "title": "F1 Glossary (A-E)",
+    "url": "https://www.formula1.com/en/latest/article/f1-glossary-a-e.1MFONigMlQSbSQtpP7YCy2"
+   },
+   {
+    "name": "Mercedes-AMG F1",
+    "title": "Downforce in Formula One explained",
+    "url": "https://www.mercedesamgf1.com/news/feature-downforce-in-formula-one-explained"
+   },
+   {
+    "name": "FIA",
+    "title": "A New Era of Competition: FIA showcases future-focused Formula 1 regulations for 2026 and beyond",
+    "url": "https://www.fia.com/news/new-era-competition-fia-showcases-future-focused-formula-1-regulations-2026-and-beyond"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "2026 REGULATIONS EXPLAINED: All you need to know about F1's new aerodynamics",
+    "url": "https://www.formula1.com/en/latest/article/2026-regulations-explained-all-you-need-to-know-about-f1s-new-aerodynamics.7IAt0auc32UkCEFE5ypkTB"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "What the 2026 F1 cars are like - according to the drivers",
+    "url": "https://www.formula1.com/en/latest/article/what-the-2026-f1-cars-are-like-according-to-the-drivers.3bPY3Joja2kSCAPNeCmaBL"
+   },
+   {
+    "name": "Formel1.de",
+    "title": "Ferrari experimentiert mit dem SF-26: Warum Lewis Hamilton mehr Abtrieb wollte",
+    "url": "https://www.formel1.de/news/grand-prix-berichte/2026-09-29/ferrari-experimentiert-mit-dem-sf-26-warum-lewis-hamilton-mehr-abtrieb-wollte"
+   },
+   {
+    "name": "The Race",
+    "title": "Gary Anderson: How F1 teams test aero（2020年2月27日。ロードセルと一定速度の走行）",
+    "url": "https://www.the-race.com/formula-1/gary-anderson-how-f1-teams-test-aero/"
+   }
+  ],
+  "see": [
+   "drag",
+   "active-aero",
+   "ground-effect",
+   "floor-diffuser",
+   "setup",
+   "traction",
+   "regulations-2027"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "start-line",
+  "body": [
+   "F1の規則には「ライン（the Line）」という言葉が出てくる。周回を数えたり、順位を決めたりするときに越える線だ。順位は、走り切った周回数が多い順で、同じ周回数ならラインを越えた順に決まる（規則B2.5.5 a）。",
+   "スタートのグリッドは、1台ずつ左右に互い違いに並べ、列と列の間は16mだ（規則B5.1.2）。1台ずつ枠があり、スタートの合図のとき、前輪のタイヤが地面にふれる部分が枠の線（前と横）の外に出ていると、罰を受ける（規則B5.11.1 c）。罰は、5秒加算、10秒加算、ドライブスルー、ストップ・アンド・ゴーのどれかで、スチュワードが選ぶ（B5.11.1）。2027年の規則の第1版も同じだ。見るのはタイヤの接地面なので、ノーズは枠より前に出てもよい（The Race）。運転席からは枠の線が見えにくいため、ハミルトンはサイドポッドの前の縁に、ノリスは近くの壁に、目印のテープを貼っている（The Race、2025年）。",
+   "実際に罰を受けた例もある。The Raceによると、2023年の序盤には、オコンとアロンソが位置のずれで罰を受け、FIAは枠の幅を20cm広げた。2025年のバーレーンGPでは、ノリスが枠の前の線を越えて止まり、罰を受けた。低い運転席に座り、ヘイローやホイールカバーで視界もさえぎられるため、FIAが引いた黄色い目安の線があっても、ずれは起きている。",
+   "2026年10月のセパンで、グリッドの塗り直しが起きた。ポールの位置が、ふだんの右側ではなく左側に描かれ、しかもスタートラインより前に出ていた。水曜にチームのトラックウォークとFIAの検査で見つかり、木曜に直された。直したあとも、ポールの枠がFIAの決める「ラインから最低1m」の距離にわずかに足りなかったので、スタートラインを少し前に引き直した（The Race、2026年10月）。",
+   "ポールの位置からターン1のブレーキングポイントまでの距離は、会場で大きく違う。F1公式サイトの事前資料では、2026年のモンツァが476m、オーストリアが243m、モナコが142mだ。"
+  ],
+  "src": [
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section B Sporting (Issue 07)",
+    "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
+   },
+   {
+    "name": "The Race",
+    "title": "Last-minute fix made to F1's Sepang starting grid",
+    "url": "https://www.the-race.com/formula-1/last-minute-fix-made-to-f1s-sepang-starting-grid/"
+   },
+   {
+    "name": "The Race",
+    "title": "Why Hamilton and Norris are using tape on F1 starting grids",
+    "url": "https://www.the-race.com/formula-1/two-very-different-solutions-to-a-very-modern-problem-in-f1"
+   },
+   {
+    "name": "formula1.com",
+    "title": "NEED TO KNOW: 2026 Italian Grand Prix",
+    "url": "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-italian-grand-prix.3R2slU8oSHdeOc5lidJDGy"
+   },
+   {
+    "name": "formula1.com",
+    "title": "NEED TO KNOW: 2026 Austrian Grand Prix",
+    "url": "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-austrian-grand-prix.5c3It3dAheBaaNuzedrXPx"
+   },
+   {
+    "name": "formula1.com",
+    "title": "NEED TO KNOW: 2026 Monaco Grand Prix",
+    "url": "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-monaco-grand-prix.1dphiN7qz6fiI4sm4MaC4V"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section B Sporting（Issue 09、2026年10月1日。B2.5.5 a、B5.1.2、B5.11.1）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2027 F1 Regulations - Section B Sporting（Issue 01、2026年10月19日。B5.11.1）",
+    "url": "https://www.fia.com/system/files/documents/fia_2027_f1_regulations_-_section_b_sporting_-_iss_01_-_2026-10-19.pdf"
+   }
+  ],
+  "rule": "B5.1.2（グリッド）、B2.5.5 a（同じ周回数ならラインを越えた順）、B5.11.1（前輪の接地面が枠の線の外に出ていないことと、罰の種類）（2026年 Issue 09〈2026年10月1日版〉で確認。B5.11.1 は2027年 Issue 01〈2026年10月19日版〉でも確認）",
+  "see": [
+   "race-start",
+   "pole-position",
+   "formation-lap",
+   "classification",
+   "chequered-flag",
+   "false-start"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "louvres",
+  "body": [
+   "ルーバーは、エンジンカバーやサイドポッドの上に並べた、細長いすき間（スリット）。冷やす空気をよく通して、ラジエーターなどの熱を逃がす。多く開けるほどよく冷えるが、そのぶん空気の流れが乱れて抵抗が増える。",
+   "どこにでも開けられるわけではない。2026年の技術規則は、エンジンカバーの冷却用ルーバーの開口に、車の片側ごとの面積の上限を設けている。上からのぞいたとき、決められた面が開口を通して見えないようにもしなければならない（C3.16.11）。",
+   "チームは、気温や標高に合わせて、数や大きさを替える。標高が約2,200mのメキシコシティは、空気の密度が海面より約2割少なく、冷却がとくに厳しい。2023年は、レッドブル、アルピーヌ、ウィリアムズなどが、大きなルーバーを用意した（Motorsport.com）。",
+   "今季も同じだ。マイアミではマクラーレンが、冷却の余裕を増やせるサイドポッドのルーバーを用意した。カナダではレッドブルが、雨の予報に合わせて、マイアミ用のルーバーの段を閉じた出口パネルを作り、アウディはより効率のよい冷却のための新しいルーバーを使った。バクーでは、マクラーレンとレッドブルがルーバーの配置を調整したと、formula1.comは伝えている。オーストリアでは、ハースがサイドポッドの上面に開口を2つ足せる仕様を用意し、メルセデスは後ろの出口を狭めて、ルーバーに回す空気を増やした（FIA）。アメリカGPでは、キャデラックが、パワーユニットの冷却能力を上げるためにルーバーを増やしたサイドポッドを持ち込んだ（RACER）。",
+   "2026年はパワーユニットの構成が変わり、冷やす装置の置き方がチームごとに分かれた。The Raceのマーク・ヒューズは開幕前の車を見て、レッドブルはラジエーターの多くを車の中心線に近い高い位置に置き、フェラーリは多くを低い位置に置いているとみた（→冷却）。",
+   "空気の薄いメキシコシティで、なぜ冷却がいちばんの難題になるのかは、DEEP GRID #21（https://f1gridwalk.github.io/deep/mexico-altitude/ ）で読める。"
+  ],
+  "src": [
+   {
+    "name": "Motorsport.com",
+    "title": "How F1 teams have adapted their cars for Mexico's cooling headache（2023年）",
+    "url": "https://www.motorsport.com/f1/news/how-f1-teams-have-adapted-their-cars-for-mexicos-cooling-headache/10538790/"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Miami Grand Prix - Car presentation submissions",
+    "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_car_presentation_submissions.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Canadian Grand Prix - Car presentation submissions",
+    "url": "https://www.fia.com/system/files/decision-document/2026_canadian_grand_prix_-_car_presentation_submissions.pdf"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "McLaren and Williams eye Baku boost as every team's upgrades are revealed",
+    "url": "https://www.formula1.com/en/latest/article/mclaren-and-williams-eye-baku-boost-as-every-teams-upgrades-are-revealed.6jn3A8jrkObKhTxR0djUGr"
+   },
+   {
+    "name": "RACER",
+    "title": "Technical updates: 2026 U.S. Grand Prix",
+    "url": "https://racer.com/2026/10/23/technical-updates-2026-u-s-grand-prix"
+   },
+   {
+    "name": "The Race",
+    "title": "Mark Hughes explains F1 2026's key car design differences（2026年2月10日）",
+    "url": "https://www.the-race.com/formula-1/mark-hughes-explains-f1-2026-key-car-design-differences/"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section C Technical（Issue 21、2026年10月19日。C3.16.11）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Austrian Grand Prix - Car Presentation Submissions（2026年6月26日。ハースとメルセデスの冷却の変更）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_car_presentation_submissions.pdf"
+   }
+  ],
+  "rule": "テクニカルレギュレーション C3.16.11（エンジンカバーの冷却用ルーバーの開口）（2026年 Issue 21〈2026年10月19日版〉で確認）",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "mirrors",
+  "body": [
+   "ミラーは、ドライバーが後ろを見るための鏡で、コクピットの両脇に付く。後ろから来る車を確かめるのに使う。規則では、2つのミラーを車の中心線に対して左右対称に置き、後ろと両脇が見えるようにすると決められている。鏡の面は、垂直な面に投影すると幅200mm、高さ50mmの長方形になる大きさだ（C14.2）。",
+   "2026年は、ミラーに「側面の安全ライト」が付いた。左右に1つずつ、琥珀色（アンバー）のライトで、車が止まったとき、またはコース上で時速20kmを下回ったときに点灯する（formula1.com、The Race）。雨などで視界が悪いとき、スピンして横向きになった車に後続車が気づきやすくするためだと、FIAのトンバジス氏は説明している。FIAは2024年6月の規則発表では、コースに止まった車のERS（電気の装置）の状態を示すライトとして紹介していた。ミラー本体は、このライトを包む形にする決まりだ（C3.7.5）。",
+   "ミラーは空力の部品でもある。マイアミでは、マクラーレンがサイドポッドの入口とあわせてミラーを改め、ウィリアムズはミラーの形を変えて、コクピット周りの流れを整えた。バクーではレッドブルが、ミラー一式とヘイローを変えたと、formula1.comは伝えている。オーストリアでは、フェラーリがミラーの縦の支えを短くした（FIA）。アメリカGPでは、アウディがミラーの支え（ステー）を改めた（RACER）。",
+   "セパンのFP2では、ハミルトンの右ミラーが壊れていた。ターン9でボルトレートを不必要に妨げたとして、ハミルトンは警告を受けた。ミラーの故障を知っていたのに、後ろから速い車が来ることを無線で伝えなかったとして、フェラーリは1万ユーロの罰金を受けた。",
+   "後ろから速い車が来ることを、ドライバーはミラーとチームの無線の両方で知る。予選で「見えなかった」「聞いていなかった」がどう扱われるかは、DEEP GRID #47（https://f1gridwalk.github.io/deep/qualifying-impeding-how-judged/ ）で読める。"
+  ],
+  "src": [
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section C Technical（Issue 20, 2026年8月5日）",
+    "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_20_-_2026-08-05.pdf"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "EXPLAINED: What do the new lights on F1 cars mean?",
+    "url": "https://www.formula1.com/en/latest/article/explained-what-do-the-new-lights-on-f1-cars-mean.2W9KyVqIpHgZAvKqJXxAEM"
+   },
+   {
+    "name": "The Race",
+    "title": "What new flashing rear lights on 2026 F1 cars mean",
+    "url": "https://www.the-race.com/formula-1/f1-2026-cars-what-flashing-rear-lights-mean/"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "What are those flashing mirror lights on F1 2026 cars? FIA explains",
+    "url": "https://www.planetf1.com/news/fia-mirror-lights-f1-2026-explained"
+   },
+   {
+    "name": "Red Bull Racing",
+    "title": "Bull's guide to the F1 2026 regulations: safety",
+    "url": "https://www.redbullracing.com/int-en/projects/bulls-guide-to-the-f1-2026-regulations/bulls-guide-the-f1-2026-regulations-safety"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Miami Grand Prix - Car presentation submissions",
+    "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_car_presentation_submissions.pdf"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "McLaren and Williams eye Baku boost as every team's upgrades are revealed",
+    "url": "https://www.formula1.com/en/latest/article/mclaren-and-williams-eye-baku-boost-as-every-teams-upgrades-are-revealed.6jn3A8jrkObKhTxR0djUGr"
+   },
+   {
+    "name": "RaceFans",
+    "title": "Ferrari fined €10,000 after Hamilton impedes Bortoleto in practice",
+    "url": "https://www.racefans.net/2026/10/02/ferrari-fined-e10000-after-hamilton-impedes-bortoleto-in-practice/"
+   },
+   {
+    "name": "FIA",
+    "title": "New era of competition: FIA showcases future-focused Formula 1 regulations for 2026 and beyond",
+    "url": "https://www.fia.com/news/new-era-competition-fia-showcases-future-focused-formula-1-regulations-2026-and-beyond"
+   },
+   {
+    "name": "RACER",
+    "title": "Technical updates: 2026 U.S. Grand Prix",
+    "url": "https://racer.com/2026/10/23/technical-updates-2026-u-s-grand-prix"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section C Technical（Issue 17, 2026年4月28日）",
+    "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_17_-_2026-04-28.pdf"
+   },
+   {
+    "name": "Crash.net",
+    "title": "Lewis Hamilton warned over Bahrain GP incident as Ferrari hit with fine",
+    "url": "https://www.crash.net/f1/news/1106118/1/lewis-hamilton-warned-bahrain-gp-incident-ferrari-hit-fine"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section C Technical（Issue 21、2026年10月19日。C3.7.5、C14.2、C14.7）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Austrian Grand Prix - Car Presentation Submissions（2026年6月26日。フェラーリのミラーの支え）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_austrian_grand_prix_-_car_presentation_submissions.pdf"
+   }
+  ],
+  "rule": "テクニカルレギュレーション C14.2（後方視界ミラー）、C14.7（側面安全ライト）、C3.7.5（ミラー）（2026年 Issue 21〈2026年10月19日版〉で確認）",
+  "see": [
+   "halo",
+   "sidepod",
+   "rain-hazard",
+   "wet-race-declared",
+   "stewards",
+   "rear-light",
+   "virtual-mirror"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "africa-gp",
+  "body": [
+   "アフリカで開かれた世界選手権のレースは、モロッコと南アフリカだ。RacingNews365によると、2つの国の3つのコースで、合わせて24回開かれた。モロッコGPは1958年に1度だけ、カサブランカ近くのアイン・ディアブで開かれた。その年の最終戦で、2位に入ったホーソーンがチャンピオンを決めた。",
+   "南アフリカGPは、1962年にイーストロンドンで世界選手権のレースとして始まり、1967年からはヨハネスブルグ近くのキャラミで開かれた。1975年には、地元南アフリカのシェクターが優勝した。アフリカで勝ったアフリカのドライバーは、シェクターだけだ（RacingNews365）。1981年は、FISAとFOCAの対立のため、選手権に数えないレースになった。アパルトヘイト（人種隔離政策）のため1986〜1991年は開かれず、1992年と1993年に戻った。1993年3月14日のレースは、ウィリアムズのプロストがポールから、2位のセナに1分19秒824の差をつけて勝ち、これがF1のアフリカでの最後のレースになっている。",
+   "F1はアフリカへの復帰を目指している。2024年12月、ルワンダのカガメ大統領は、首都キガリで開かれたFIAの総会で、グランプリの開催に名乗りを上げると発表した。2026年10月6日には、RacingNews365が、ルワンダでの開催で合意に達したと報じた。そして10月13日、F1はルワンダと10年契約を結んだと発表した。キガリの南約40kmのブゲセラに新しく造るサーキットで、最初のレースはサーキットが完成する2030年代の初めになる見込みだ。最初の開催日は後で発表される（F1公式サイト）。設計は、元F1ドライバーのアレクサンダー・ブルツの会社が、ティルケ・エンジニアリングと組んで担う（PlanetF1）。実現すれば、1993年の南アフリカGP以来のアフリカでのレースになる。",
+   "南アフリカも復帰をめざしていた。Motor Sport Magazineによると、2024年12月にスポーツ相が招致の委員会を設け、当初は早ければ2026年か2027年の開催をねらっていた。キャラミから1つ、ケープタウンから2つの案が出ていた。同誌は、それより前の復帰の試みを阻んだのは、主にばく大な費用だったと書いている。"
+  ],
+  "src": [
+   {
+    "name": "Formula One History",
+    "title": "Every Moroccan Grand Prix F1 Winner",
+    "url": "https://www.formulaonehistory.com/every-moroccan-grand-prix-f1-winner"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "BREAKING: F1 to return to Africa for brand new grand prix（2026年10月6日）",
+    "url": "https://racingnews365.com/breaking-f1-to-return-to-africa-for-brand-new-grand-prix"
+   },
+   {
+    "name": "GPblog",
+    "title": "New African Grand Prix could get the green light for 2030（2026年10月6日）",
+    "url": "https://www.gpblog.com/en/rumors/new-african-grand-prix-could-get-the-green-light-for-2030"
+   },
+   {
+    "name": "The Race",
+    "title": "F1 to return to Africa with new race in Rwanda（2026年10月13日、10年契約、キガリの南約40km、開始時期は未定）",
+    "url": "https://www.the-race.com/formula-1/f1-to-return-to-africa-with-new-race-in-rwanda/"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "F1 makes historic announcement with African Grand Prix confirmed（2026年10月13日、ブルツの会社とティルケ・エンジニアリングが設計）",
+    "url": "https://www.planetf1.com/news/african-grand-prix-f1-calendar"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "F1's history in Africa as Rwanda return to end four-decade absence（2026年10月13日。1958年モロッコ、1962年イーストロンドン、1967年からキャラミ、1981年は選手権外、1993年プロスト）",
+    "url": "https://racingnews365.com/f1s-history-in-africa-as-rwanda-return-to-end-four-decade-absence"
+   },
+   {
+    "name": "Formula One History",
+    "title": "Every South African Grand Prix F1 Winner（1985年のあと、アパルトヘイトへの国際的な反対で中止、1992年に復帰）",
+    "url": "https://www.formulaonehistory.com/every-south-african-grand-prix-f1-winner/"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "Formula 1 returns to Africa with 10-year agreement to race in Rwanda（2026年10月13日）",
+    "url": "https://formula1.com/en/latest/article/formula-1-returns-to-africa-with-10-year-agreement-to-race-in-rwanda.13xs9VMK7cGFiBd2IplyES"
+   },
+   {
+    "name": "RACER",
+    "title": "Rwanda confirms bid to host F1 in Africa（2024年12月13日、Chris Medland。キガリのFIA総会でカガメ大統領が表明）",
+    "url": "https://racer.com/2024/12/13/rwanda-confirms-bid-to-host-f1-in-africa/"
+   },
+   {
+    "name": "Motor Sport Magazine",
+    "title": "Why Rwanda beat South Africa to F1’s African return（2026年10月13日。南アフリカの招致の経緯）",
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/why-rwanda-beat-south-africa-to-f1s-african-return/"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "What happened the last time F1 raced in Africa explained（2026年10月13日。1993年3月14日の南アフリカGP）",
+    "url": "https://racingnews365.com/what-happened-the-last-time-f1-raced-in-africa-explained"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "aero-rake",
+  "body": [
+   "エアロレーキは、空気の圧力や速さを測る細い管（ピトー管）を、たくさん並べた金属の格子だ。金属のフェンス（柵）のような形をしている。前翼や車輪のまわりなどに付けて、そこから出る空気の流れの形を調べる。車体の前下がりを意味する「レーキ」（→レーキ）とは別の言葉だ。",
+   "大きさはさまざまで、Motor Sport Magazineによると、長さは50mmほどから600mmほどまである。大きなものは前の車軸の後ろや、後ろの車軸の近くに付けることが多い。チームは、空気が部品からはがれていないか、前翼が必要なダウンフォースを生んでいるかなどを見る。Motorsport.comは、エアロレーキがなければ、ダウンフォースの最適な状態を判断するのはとても難しいと書いている。",
+   "管にも種類がある。Motor Sport Magazineによると、格子には「キールプローブ」という管が並ぶ。ふつうのピトー管より、車の向きが変わっても測定がぶれにくいので、すばやく向きを変えるF1の車に合う。ただし、格子そのものが、その後ろの空気の流れを変えてしまう。使い方に注意がいる（The Race）。",
+   "目的は、風洞やCFDで予想した空気の流れが、実際に走ったときも同じかを確かめることだ（→相関（コリレーション））。データはほぼリアルタイムで返ってくるので、チームはすぐ空力の調整を考えられる。GPFansによると、シーズン前テストのほか、練習走行でも使われる。",
+   "2026年は、新しい規則の最初の年だ。2月のバーレーンのテストでは、走れる時間が限られるなか、エアロレーキのデータで工場や風洞で設計した形を確かめられると伝えられた。F1公式サイトも、フロービズとあわせて、テストの用語として紹介している（→フロービズ）。",
+   "シーズンの終盤には、翌年の車のために練習走行で空力のデータを集めるチームもある。ウィリアムズは2026年のアメリカGPのFP1で、ハードタイヤで空力のテストをした。チーフ・トラックサイド・エンジニアのポール・ウィリアムズは、COTAは空力のデータを集めるのに「とても良い」コースだと説明している（The Race）。",
+   "2027年のシーズン前テストは、2月24〜27日にバーレーンで行う1回4日間だ。格子は、シーズン前テストの初日に付けることが多い（Motor Sport Magazine）。冬に車を走らせてよい日の決まりは、DEEP GRID #68（https://f1gridwalk.github.io/deep/off-season-when-teams-can-run/ ）で読める。"
+  ],
+  "src": [
+   {
+    "name": "Formula1.com",
+    "title": "From aero rakes to flow-vis: 5 key terms you need to know for F1 pre-season testing",
+    "url": "https://www.formula1.com/en/latest/article/from-aero-rakes-to-flow-vis-5-key-terms-you-need-to-know-for-f1-pre-season-testing.7gcryzPYiJAm1FqJGIrC9u"
+   },
+   {
+    "name": "Motorsport.com",
+    "title": "F1 car testing: flow-vis paint and aero rakes",
+    "url": "https://www.motorsport.com/f1/news/f1-car-testing-flow-vis-paint-aero-rakes/10574632/"
+   },
+   {
+    "name": "GPFans",
+    "title": "F1 Testing: What are aero rakes?",
+    "url": "https://www.gpfans.com/en/f1-news/1075825/f1-2026-testing-what-are-aero-rakes/"
+   },
+   {
+    "name": "GPFans",
+    "title": "F1 Explained: What are aero rakes?",
+    "url": "https://www.gpfans.com/en/f1-news/1089840/f1-explained-what-are-aero-rakes/"
+   },
+   {
+    "name": "The Race",
+    "title": "What was behind one F1 team's strangest day of 2026（2026年10月24日）",
+    "url": "https://www.the-race.com/formula-1/what-was-behind-williams-f1-team-strangest-day-2026/"
+   },
+   {
+    "name": "Motor Sport Magazine",
+    "title": "What is an F1 aero rake?（2024年2月21日。大きさ、キールプローブ）",
+    "url": "https://motorsportmagazine.com/articles/single-seaters/f1/what-is-an-f1-aero-rake"
+   },
+   {
+    "name": "The Race",
+    "title": "Gary Anderson: How F1 teams test aero（2020年2月27日。格子が後ろの流れに与える影響）",
+    "url": "https://www.the-race.com/formula-1/gary-anderson-how-f1-teams-test-aero/"
+   }
+  ],
+  "see": [
+   "flow-vis",
+   "wind-tunnel",
+   "cfd",
+   "correlation",
+   "rake",
+   "atr",
+   "testing-rules"
+  ],
+  "checked": "2026-12-30"
+ }
+]

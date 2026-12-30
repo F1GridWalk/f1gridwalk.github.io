@@ -1,0 +1,279 @@
+[
+ {
+  "id": "rapid-combustion",
+  "term": "高速燃焼と副室燃焼（プレチャンバー）",
+  "aliases": [
+   "高速燃焼",
+   "急速燃焼",
+   "副室燃焼",
+   "プレチャンバー",
+   "プレチャンバー・イグニッション",
+   "rapid combustion",
+   "pre-chamber ignition",
+   "Turbulent Jet Ignition",
+   "こうそくねんしょう"
+  ],
+  "cat": "パワーユニット",
+  "short": "小さな副室から噴き出す炎で、薄い混合気をすばやく燃やす技術。ホンダは、一部を自着火させてさらに速く燃やす方式を「高速燃焼」と呼ぶ。",
+  "body": [
+   "燃料の流量に上限があるF1では、限られた燃料からどれだけ力を取り出せるかが勝負になる。燃料を薄くして効率よく燃やしたいが、薄い混合気は火がつきにくく、燃え広がるのも遅い。そこで使われたのが副室燃焼（プレチャンバー・イグニッション）だ。",
+   "点火プラグのまわりに、小さな穴の開いた副室を置く。燃料が濃いめの副室で火をつけると、穴から炎の噴流が飛び出し、メインの燃焼室の薄い混合気を一気に燃やす。Motor Sport Magazineは2016年、副室に入るのは燃料のエネルギーの約3%で、メインの混合気を最大で約20%薄くできると説明した。同誌によると、フェラーリは2015年のカナダGPで入れた改良型のエンジンから使っていた。2026年の規則では、点火プラグは1気筒に1本、火花は1サイクルに1回までだ（C5.10.1）。",
+   "ホンダは2017年のRA617Hから副室燃焼を採り入れた。これを土台にしたのが「高速燃焼」で、2018年の第16戦ロシアGPで投入した。副室からの噴流をきっかけに、燃焼室の外周で混合気が自分から火がつく「自着火」を起こす。中央と外周の両方から炎が伝わるので、副室燃焼だけのときより速く燃える（ホンダ）。",
+   "ホンダは、この燃焼で圧縮比をさらに上げられたとしている。ピストンには、自着火に向く温度の環境に合う鋼を使い、3Dプリントでつくった。自着火は起こし、ノッキングは起こさない温度の範囲を保つことが要になる（Motorsport.comの記事を紹介した下のOFF GRID）。2021年のRA621Hは、高速燃焼を前提に全体の配置から設計し直した。",
+   "2026年は前提が変わった。圧縮比の上限は18から16に下がり、シリンダーの中の圧力を測るセンサーも、一部の例外を除いて使えない（C5.4.3、C5.13.12）。ホンダの強みが効かなくなった理由を折原伸太郎が語った話は、OFF GRID（https://f1gridwalk.github.io/lens/honda-rapid-combustion-2026-20261228/ ）で読める。「急速燃焼」は、英語の rapid combustion を訳した呼び方で、ホンダの日本語サイトは「高速燃焼」と書いている。"
+  ],
+  "rule": "技術規則 C5.4.3（圧縮比）、C5.10.1（点火プラグと点火の回数）、C5.13.12（筒内の圧力を測るセンサーの禁止）（2026年 Issue 21 で確認）",
+  "words": [
+   "ホンダ",
+   "速い燃焼",
+   "自着火",
+   "薄い混合気",
+   "点火プラグ"
+  ],
+  "see": [
+   "ice",
+   "compression-ratio",
+   "thermal-efficiency",
+   "fuel-flow",
+   "hrc-sakura"
+  ],
+  "examples": [
+   {
+    "t": "ホンダの「速い燃焼」はなぜ新規定で効かなくなったか　折原氏が説明",
+    "u": "/news/de-motorsporttotal-honda-fast-combustion-faded/"
+   }
+  ],
+  "src": [
+   {
+    "name": "Honda",
+    "title": "第4期の技術（Formula 1）",
+    "url": "https://global.honda/jp/tech/motorsports/Formula-1/4th_Era_technology/?from=Formula-1_top",
+    "note": "「高速燃焼」「副室燃焼」の日本語の呼び名と説明"
+   },
+   {
+    "name": "Honda",
+    "title": "Powertrain V6 power unit",
+    "url": "https://global.honda/en/tech/motorsports/Formula-1/Powertrain_V6_power_unit/",
+    "note": "2017年RA617Hの副室燃焼、2018年第16戦ロシアGPのスペック3、2021年RA621Hの設計、7シーズンで100kW超"
+   },
+   {
+    "name": "Honda",
+    "title": "Powertrain Combustion Efficiency",
+    "url": "https://global.honda/en/tech/motorsports/Formula-1/Powertrain_Combustion_Efficiency/",
+    "note": "圧縮比を上げるとノッキングが起きやすくなること、副室燃焼（2017年）、自着火を使う燃焼、3Dプリントの鋼製ピストン、筒内圧センサーでのノッキングの管理"
+   },
+   {
+    "name": "Motor Sport Magazine",
+    "title": "Ferrari’s Formula 1 jet ignition（2016年4月24日）",
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/ferraris-formula-1-jet-ignition",
+    "note": "副室に燃料のエネルギーの約3%、噴流での点火、最大約20%薄くできること、2015年カナダGPのフェラーリ、ノッキングの説明"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations – Section C [Technical] Issue 21（2026年10月19日）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf",
+    "note": "C5.4.3：圧縮比は16.0まで。C5.10.1：点火プラグは1気筒に1本、点火は1サイクルに1回。C5.13.11：ノックセンサーは1気筒に1個まで。C5.13.12：筒内の圧力を測る・推定するセンサーの禁止と例外"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "knocking",
+  "term": "ノッキング（異常燃焼）",
+  "aliases": [
+   "ノッキング",
+   "異常燃焼",
+   "デトネーション",
+   "knocking",
+   "engine knock",
+   "detonation",
+   "のっきんぐ"
+  ],
+  "cat": "パワーユニット",
+  "short": "シリンダーの中で、混合気がねらった燃え方をせず、制御できない形で爆発すること。エンジンを傷めるので、圧縮比や出力を上げるときの壁になる。",
+  "body": [
+   "エンジンは、いちばん力になる時点に合わせて混合気を燃やす。ところが圧縮比が高すぎると、その時点より前に、制御できない爆発が起きるおそれがある。これがノッキングで、エンジンに大きな損傷を与えうる（RacingNews365）。燃焼が乱れて力が落ちるほか、ピストンの内側を傷めることもある（F1i.com）。",
+   "圧縮比を上げれば、熱効率が上がって力も出る。それでも際限なく上げられないのは、ノッキングがあるからだ（RacingNews365）。F1i.comは、薄い混合気で燃やすときや、ターボのエンジンで起きやすいと説明している。燃料を節約しながら力を出したいF1のエンジンにとっては、避けて通れない相手だ。",
+   "抑え方はいくつかある。ホンダは、圧縮し終えたときのシリンダーの中の温度を下げることと、速く燃やすことで対抗した。燃焼が遅いほど、ノッキングは起きやすい。副室の噴流で何か所からも火をつける方法も、燃焼を速めて抑えるのに役立つ（→高速燃焼）。燃料も関わる。オクタン価の高い燃料が使われ、配合によっても爆発の起きにくさが変わる（RacingNews365）。",
+   "見張り方は規則で決まっている。2026年の技術規則では、ノックセンサーは1気筒に1個まで、振動をとらえる加速度計の型に限る（C5.13.11）。ホンダが2021年までのPUの説明で挙げた、筒内圧センサーで圧力を測りながらノッキングを管理するやり方は、2026年は原則として使えない。圧力や温度を測ったり推定したりするためのセンサーが、一部の例外を除いて禁じられたからだ。例外の1つは、供給1年目のPUメーカーが開幕前のテストで使う筒内圧センサーで、PU1基に6個まで、制御に使うことはできない（C5.13.12）。圧縮比の上限の話は、DEEP GRID（https://f1gridwalk.github.io/deep/compression-ratio-what-and-how-measured/ ）で読める。"
+  ],
+  "rule": "技術規則 C5.13.11（ノックセンサー）、C5.13.12（筒内の圧力などを測るセンサーの禁止と例外）（2026年 Issue 21 で確認）",
+  "words": [
+   "エンジンが壊れる",
+   "圧縮比",
+   "オクタン価",
+   "ピストン",
+   "点火のタイミング"
+  ],
+  "see": [
+   "compression-ratio",
+   "ice",
+   "turbo",
+   "boost-pressure",
+   "reliability"
+  ],
+  "examples": [],
+  "src": [
+   {
+    "name": "RacingNews365",
+    "title": "The hidden danger lurking in controversial alleged F1 engine trick（2026年1月26日）",
+    "url": "https://racingnews365.com/the-hidden-danger-lurking-in-controversial-alleged-f1-engine-trick",
+    "note": "圧縮比が高すぎると、最適な時点より前に制御できない爆発が起きること、オクタン価の高い燃料"
+   },
+   {
+    "name": "F1i.com",
+    "title": "Turbulent Jet Ignition: In the antechamber of F1 power（2016年10月18日）",
+    "url": "https://f1i.com/magazine/76167-tji-antechamber-f1-power.html/2",
+    "note": "ノッキングはピストンの内側を傷めうること、薄い混合気とターボで起きやすいこと、点火の場所を増やして抑えること"
+   },
+   {
+    "name": "Honda",
+    "title": "Powertrain Combustion Efficiency",
+    "url": "https://global.honda/en/tech/motorsports/Formula-1/Powertrain_Combustion_Efficiency/",
+    "note": "圧縮比を上げるとノッキングが起きやすくなること、副室燃焼（2017年）、自着火を使う燃焼、3Dプリントの鋼製ピストン、筒内圧センサーでのノッキングの管理"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations – Section C [Technical] Issue 21（2026年10月19日）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf",
+    "note": "C5.4.3：圧縮比は16.0まで。C5.10.1：点火プラグは1気筒に1本、点火は1サイクルに1回。C5.13.11：ノックセンサーは1気筒に1個まで。C5.13.12：筒内の圧力を測る・推定するセンサーの禁止と例外"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "third-car",
+  "term": "3台目の車（サードカー、3カー体制）",
+  "aliases": [
+   "3台目の車",
+   "サードカー",
+   "3カー体制",
+   "3台体制",
+   "third car",
+   "three-car team",
+   "さんだいめのくるま"
+  ],
+  "cat": "チームとビジネス",
+  "short": "1チームが3台目の車をレースに出すこと。いまの規則では1チーム2台と決まっていて、できない。",
+  "body": [
+   "2026年のF1規則は、選手権に出られる車を最大24台、1チーム2台と決めている（A2.1.3）。チームは、すべての大会に2台とも出ると約束して参加を申し込む（A3.1.3 f）。だから、3台でも1台でも参加できない。",
+   "昔は違った。選手権の最初の数十年は台数の制限がなく、有力なワークスチームは3台以上をよく走らせた（Autosport）。1950年のイギリスGPには、アルファロメオとタルボ・ラーゴが4台ずつ出ている（RaceFans）。やがて2台がふつうになり、Autosportによると、1991年に2台が義務になった。",
+   "1つのチームが3台を並べた最後のレースは、1985年のドイツGPだ（RaceFans）。ルノーがフランソワ・エスノーに3台目を任せた。おもな目的は、車載カメラを試すことだった（Autosport）。この車は8周でクラッチが壊れて止まった（Motorpasión）。",
+   "3台目の案は、その後も何度か出ている。参加するチームが減っていた2014年には、バーニー・エクレストンが、上位チームに3台を走らせる案に前向きな発言をした。フォース・インディアのビジェイ・マリヤは、20台を切ったら3台目を走らせる決まりがすでにあると話し、レッドブルのクリスチャン・ホーナーは、契約で3台目が義務になる線を16台だと思うと話した（SBS、Sky Sports）。2018年には、メルセデスのトト・ウォルフが若手の席を増やす手として持ち出した。FIAのチャーリー・ホワイティングは「可能性はとても低いと思う」と答えた（Autosport）。",
+   "難しいのは、点の扱いだ。3台目に点を与えれば強いチームが上位を占めやすく、与えなければ下の順位の車に点が回る（RaceFans）。2018年には、若手に限る、チームの点に数えないといった条件も話に出た（Autosport）。2026年12月には、マクラーレンのザク・ブラウンCEOが3台目の案を退けた（https://f1gridwalk.github.io/lens/brown-twelve-winners-no-third-car-20261229/ ）。",
+   "台数を増やすもう1つの道は、新しいチームを入れることだ。24台の枠には、あと1チーム分の空きがある（https://f1gridwalk.github.io/deep/new-team-entry-how/ ）。なお、大会に持っていく予備の車体は3台目の参加ではない（https://f1gridwalk.github.io/deep/spare-chassis-rules/ ）。"
+  ],
+  "rule": "F1規則 Section A（一般規定）A2.1.3（最大24台、1チーム2台）、A3.1.3 f（全大会に2台で出る約束）（2026年 Issue 02 で確認）",
+  "words": [
+   "1チーム2台",
+   "若手の席",
+   "台数",
+   "ブラウン",
+   "ウォルフ"
+  ],
+  "see": [
+   "eleventh-team",
+   "entry-list",
+   "constructor",
+   "driver-market",
+   "junior-programme",
+   "driver-count"
+  ],
+  "examples": [
+   {
+    "t": "ブラウン「勝てるチームは4から6へ」　アウディに期待、3台目は否定",
+    "u": "/news/it-formula1it-brown-six-winning-teams/"
+   }
+  ],
+  "src": [
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations Section A General Provisions（Issue 02、2026年2月27日）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_a_general_provisions_-_iss_02_-_2026-02-27.pdf",
+    "note": "A2.1.3：最大24台、1チーム2台。A3.1.3 f：すべての大会に2台で出る約束"
+   },
+   {
+    "name": "Autosport",
+    "title": "Why third cars are being touted as F1’s salvation（2018年9月24日）",
+    "url": "https://www.autosport.com/f1/news/why-third-cars-are-being-touted-as-f1s-salvation-5111304/5111304/",
+    "note": "初期は制限なし、1985年のルノーと車載カメラ、1991年に2台が義務、ウォルフの案、ホワイティングの言葉、若手や点の条件"
+   },
+   {
+    "name": "RaceFans",
+    "title": "Three-car teams? Three new teams? No easy answer to F1’s shortage of seats（2018年9月26日）",
+    "url": "https://www.racefans.net/?p=377348",
+    "note": "1950年イギリスGPの4台、1985年ドイツGPが最後、3台目が点の配分をゆがめるおそれ"
+   },
+   {
+    "name": "Motorpasión",
+    "title": "Las cinco últimas veces que la Fórmula 1 tuvo tres coches en un mismo equipo（2013年6月2日）",
+    "url": "https://motorpasion.com/formula1/las-cinco-ultimas-veces-que-la-formula-1-tuvo-tres-coches-en-un-mismo-equipo",
+    "note": "エスノーの1985年ドイツGP：車載カメラ、8周でクラッチの故障"
+   },
+   {
+    "name": "SBS（ロイター）",
+    "title": "Third car option too late for 2015, says Boullier（2014年9月26日）",
+    "url": "https://www.sbs.com.au/news/article/third-car-option-too-late-for-2015-says-boullier/iv4qwryi0",
+    "note": "エクレストンの案、マリヤの「20台を切ったら」"
+   },
+   {
+    "name": "Sky Sports",
+    "title": "Ferrari and Red Bull to run three cars in 2015?（2014年11月10日）",
+    "url": "https://www.skysports.com/formula-1/news/9557873/ferrari-and-red-bull-to-run-three-cars-in-2015",
+    "note": "ホーナーの「16台だと思う」"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "championship-trophy",
+  "term": "F1王者のトロフィー（世界選手権のトロフィー）",
+  "aliases": [
+   "王者のトロフィー",
+   "チャンピオントロフィー",
+   "ワールドチャンピオントロフィー",
+   "世界選手権トロフィー",
+   "F1 World Championship Trophy",
+   "おうじゃのとろふぃー"
+  ],
+  "cat": "サーキットと歴史",
+  "short": "F1の年間王者に渡されるトロフィー。いまの形は1995年につくられ、1950年からの歴代王者のサインが彫られている。",
+  "body": [
+   "レースごとのトロフィーとは別に、F1には年間の王者のためのトロフィーがある。ドライバーズとコンストラクターズの2種類で、決勝の表彰台ではなく、年末のFIAアワードで渡される（→FIAアワード）。",
+   "いまのトロフィーを手がけたのは、フォックス・シルバーをつくったリチャード・フォックスだ。1995年、パリでの表彰式の約9週間前に、バーニー・エクレストンから依頼を受け、1週間でデザインした。求められたのは、100年もつことと、過去の王者もすべて入れることだった（Motorsport.comスペイン版）。",
+   "ドライバーズのトロフィーは花びんのような形で、月桂樹がらせんに巻きつく。1巻きが10年分にあたり、全部で10巻き。1950年からの王者のサインが、手作業で彫られている。サイン1つに30〜45分かかる。素材はスターリングシルバーで、24金のめっきをかけている（同）。",
+   "コンストラクターズのトロフィーは10の面を持つ形で、1段が10年分だ。サインの代わりに、王者になったチームのマークを付けていく。最初は1958年のヴァンウォールだ（同）。",
+   "同じ記事によると、トロフィーは1995年から同じものを使っていて、王者は1年手元に置いて返す。希望すればレプリカをつくれる。ただし原本の保管については、別の説明をする媒体もある。2026年は、アントネッリのサインが加わった。くわしくは OFF GRID（https://f1gridwalk.github.io/lens/f1-trophy-fox-silver-20261214/ ）で読める。"
+  ],
+  "rule": "",
+  "words": [
+   "歴代王者のサイン",
+   "月桂樹",
+   "フォックス・シルバー",
+   "表彰式",
+   "レプリカ"
+  ],
+  "see": [
+   "fia-awards",
+   "world-champion",
+   "constructors-championship",
+   "podium",
+   "most-titles"
+  ],
+  "examples": [
+   {
+    "t": "F1王者のトロフィーはなぜ「100年もつ」のか　1995年に1週間で設計",
+    "u": "/news/de-motorsporttotal-wm-pokal-geschichte/"
+   }
+  ],
+  "src": [
+   {
+    "name": "Motorsport.com（スペイン版）",
+    "title": "La historia del trofeo de campeón de Fórmula 1（2026年12月14日）",
+    "url": "https://es.motorsport.com/f1/news/historia-trofeo-campeon-formula1/10882511/",
+    "note": "フォックスの話：1995年の依頼、9週間前、1週間でデザイン、素材、サインの時間、10面のコンストラクターズ、王者が1年持つこと、2026年のサイン"
+   }
+  ],
+  "checked": "2026-12-30"
+ }
+]

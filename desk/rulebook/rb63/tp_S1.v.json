@@ -1,0 +1,668 @@
+[
+ {
+  "id": "refuelling",
+  "body": [
+   "レース中にピットで燃料を足すことを指す。F1では1982年にブラバムが作戦として取り入れ、1984年に安全上の理由で禁止された。1994年に復活し、2010年からは再び禁止されている（Motorsport.com）。",
+   "禁止の理由として、Motorsport.comは安全と費用を挙げている。1994年のドイツGPや2009年のブラジルGPでは、こぼれた燃料に火がついた。2008年のシンガポールGPでは、マッサが給油ホースのつながったまま発進した（Autosport）。重い給油装置を世界中に運ぶ費用もかかった。禁止に合わせて、大きな燃料タンクを積めるよう、2010年の車は22cm大きくすることが認められた（Motorsport.com）。",
+   "2026年の規則でも、禁止は続いている。技術規則は、レース中に燃料を足すことも抜くことも禁じる（C6.4.4）。競技規則では、ピットレーンを出て偵察ラップに向かってから、セッションの終わりの合図が出るまで、どちらもできない。給油が認められるのは、チームに割り当てられたガレージの中だけだ。そのときもエンジンは止め、速さは毎秒0.8リットルまでで、消火器を持った係がそばにいなければならない。2027年の競技規則（2026年10月の第1版）にも、偵察ラップに出たあとの禁止と、ガレージの中だけという決まりが残っている。",
+   "復活の話は出ている。2026年7月、FIAのビン・スライエム会長は、給油の復活を検討していると話した。2031年の規則に向けた話し合いの中で出た案と伝えられ、会長は「検討しているところで、まだ何もしていない」とも述べている。",
+   "その後、The Race（2026年10月23日）は、給油の復活にはFIAとチームの双方が反対していると伝えた。FIAのトンバジスは、FIAとして給油には「乗り気ではない」と話した。給油と車の重さの関係は、DEEP GRIDの「F1の車は、なぜこんなに重くなったのか」の号（https://f1gridwalk.github.io/deep/car-weight/）で読める。"
+  ],
+  "rule": "テクニカルレギュレーション C6.4.4（レース中の燃料の追加・抜き取りの禁止）（Issue 21）／スポーティングレギュレーション B5.1.4（ピットレーンを出たあとの燃料の追加・抜き取りの禁止）、B1.5.9 a〜d（給油はガレージ内のみ、毎秒0.8リットルまで、エンジン停止、消火器の係）（2026年 Issue 09）",
+  "src": [
+   {
+    "name": "FIA",
+    "title": "2026 Formula 1 Regulations Section B Sporting（Issue 07）",
+    "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Formula 1 Regulations Section B Sporting（Issue 05）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_05_-_2026-02-27.pdf"
+   },
+   {
+    "name": "Motorsport.com",
+    "title": "Why was refuelling banned in F1?",
+    "url": "https://au.motorsport.com/f1/news/why-was-refuelling-banned-in-f1/10555081/"
+   },
+   {
+    "name": "Motorsport Magazine",
+    "title": "F1 in reverse again: V8s and refuelling set to come back from bans?",
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/f1-in-reverse-again-v8s-and-refuelling-set-to-come-back-from-bans/"
+   },
+   {
+    "name": "GPFans",
+    "title": "FIA confirms it is considering F1 refuelling return during races",
+    "url": "https://www.gpfans.com/en/f1-news/1087018/fia-considering-f1-refuelling-return-2031-regulations/"
+   },
+   {
+    "name": "GPblog",
+    "title": "FIA considers bringing refuelling back to F1: 'This is what we are studying right now'",
+    "url": "https://www.gpblog.com/en/news/fia-considers-bringing-refuelling-back-to-f1-this-is-what-we-are-studying-right-now"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Formula 1 Regulations Section B Sporting（Issue 09, 2026-10-01）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+   },
+   {
+    "name": "The Race",
+    "title": "F1's plan to slash car weight revealed（2026-10-23）",
+    "url": "https://www.the-race.com/formula-1/f1s-plan-to-slash-car-weight-revealed/"
+   },
+   {
+    "name": "Autosport",
+    "title": "Why F1 should stop considering a return to refuelling in 2031（2026年6月30日のコラム、1994年・2008年・2009年の例）",
+    "url": "https://www.autosport.com/f1/news/why-f1-should-stop-considering-a-return-to-refuelling-in-2031/10834960/"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations – Section C [Technical] – Issue 21（2026年10月19日、C6.4.4）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2027 F1 Regulations – Section B [Sporting] – Issue 01（2026年10月19日、B1.5.9 a・B5.1.4）",
+    "url": "https://www.fia.com/system/files/documents/fia_2027_f1_regulations_-_section_b_sporting_-_iss_01_-_2026-10-19.pdf"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "circuit-lasvegas",
+  "body": [
+   "ラスベガス市街地コースは、ラスベガスの目抜き通り「ストリップ」を使う市街地コースだ。F1公式サイトによると、1周は6.201km、コーナーは17、決勝は50周。現在のコースでのF1開催は2023年からだ。1981年と1982年にも、シーザーズ・パレスGPの名前でF1が開かれている。",
+   "F1公式サイトは、平均速度がモンツァと同じくらいで、追い抜きも多いと紹介している。コースはシーザーズ・パレス、ベラージオ、ベネチアンなどの前を通る。長い直線と低速コーナーの組み合わせで、2026年は、翼を寝かせるストレートモードの区間が3つあった。F1公式のコースガイドで、解説者のパーマーは気温の低さに触れ、タイヤの温度を上げて保つのが難しいと話した。決勝は現地の土曜の夜に行われる。ラップレコードは、2025年にフェルスタッペンが出した1分33秒365だ（F1公式サイト）。",
+   "2026年のラスベガスGPは第21戦として11月19〜21日に開かれ、決勝は現地時間21日（土）の夜に50周で行われた。予選の最速はアントネッリだったが、パワーユニットの交換で5グリッド降格になり、フェルスタッペンがポールからスタートした（F1公式サイト）。首位が何度も入れ替わる展開をフェルスタッペンが制し、2位はノリス、3位はピアストリ、4位はアントネッリ。1位から5位のガスリーまでが3秒以内だった（F1公式の結果ページ）。ラッセルは48周目にアントネッリを抜こうとしてブレーキをロックさせ、バリアに当たって9位に下がった（F1公式サイト）。",
+   "現在のコースでの優勝は、2023年、2025年、2026年がフェルスタッペン、2024年がラッセルだ。F1は2026年6月4日、ラスベガスでの開催を10年延ばし、2037年まで続けると発表した。2027年は第22戦として、11月18〜20日に予定されている（F1公式の日程）。街に毎年建てる夜の照明のことは、DEEP GRIDの「夜のレースの照明」の号（https://f1gridwalk.github.io/deep/night-race-lighting/）で読める。"
+  ],
+  "src": [
+   {
+    "name": "formula1.com",
+    "title": "Las Vegas Strip Circuit - 2026 F1 Grand Prix",
+    "url": "https://www.formula1.com/en/racing/2026/las-vegas"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Formula 1 reveals calendar for 2026 season",
+    "url": "https://www.formula1.com/en/latest/article/formula-1-reveals-calendar-for-2026-season.YctbMZWqBvrgyddrnauo8"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "Las Vegas GP",
+    "url": "https://racingnews365.com/f1/races/gp-las-vegas"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Las Vegas Strip Circuit（2026年サーキット情報）",
+    "url": "https://www.formula1.com/en/racing/2026/las-vegas/circuit"
+   },
+   {
+    "name": "formula1.com",
+    "title": "F1 to race in Las Vegas through 2037 following new 10-year extension（2026年6月4日）",
+    "url": "https://www.formula1.com/en/latest/article/f1-to-race-in-las-vegas-through-2037-following-new-10-year-extension.5I6G8MKSr2U2rabMaZP10R"
+   },
+   {
+    "name": "formula1.com",
+    "title": "FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026（日程、現地時間）",
+    "url": "https://www.formula1.com/en/latest/article/formula-1-heineken-las-vegas-grand-prix-2026.1qmWzcBwKK5hkTbYbhVC22"
+   },
+   {
+    "name": "Formula 1 公式",
+    "title": "FORMULA 1 HEINEKEN LAS VEGAS GRAND PRIX 2026 - RACE RESULT",
+    "url": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result"
+   },
+   {
+    "name": "Formula 1 公式",
+    "title": "Verstappen wins exhilarating Las Vegas Grand Prix from Norris and Piastri（2026年11月22日）",
+    "url": "https://www.formula1.com/en/latest/article/verstappen-wins-exhilarating-las-vegas-grand-prix-from-norris-and-piastri.2eeBWqekZdir9mdDVK9YVX"
+   },
+   {
+    "name": "Formula 1 公式",
+    "title": "CIRCUIT GUIDE: Everything you need to know about the Las Vegas Strip Circuit（2026年11月19日、ストレートモード3区間、パーマーの解説）",
+    "url": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-las-vegas-strip-circuit.1W9ULMy0aEkvfsJ9tRzItg"
+   },
+   {
+    "name": "Formula 1 公式",
+    "title": "2027年の日程（第22戦 11月18〜20日）",
+    "url": "https://www.formula1.com/en/racing/2027"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "fast-lane",
+  "body": [
+   "ピットレーンは、ピットウォール側の車線（ファストレーン）と、ガレージ側の車線（インナーレーン）に分かれている。2026年の競技規則は、ファストレーンの幅を3.5m以下と決めている（付則B1）。2つの間には実線の白線がある。FIAの2026年オーストラリアGPの競技ノートは、タイヤがこの白線を完全に越えたとき、つまりタイヤ全体がガレージから見て白線の向こう側に出たときに、車はファストレーンにいるとみなすとした。",
+   "2つの車線では、できることが違う。車の作業をしてよいのは原則としてインナーレーンだけで、ファストレーンでの作業や、道具を置いたままにすることは禁じられている。例外の一つが、ピットレーンからスタートする車への、エンジンの始動やタイヤ交換などの決まった作業だ。ピットレーンの制限速度は時速80kmで、レースディレクターが変えることもある。",
+   "ガレージを出た車は、安全になったらすぐにファストレーンに合流し、そこを走る車を不必要に邪魔してはいけない（国際モータースポーツ競技規則の付則L）。インナーレーンをファストレーンと並んで走り続けても、「できるだけ早く合流した」とはみなされない。ファストレーンの車は、特別な場合を除き、ほかのファストレーンの車を追い越せない。予選などのセッションの開始や再開の前にピットレーンの出口へ向かう車は、ファストレーンに一列に並び、着いた順に出ていく。決勝をピットレーンからスタートする車も、フォーメーションラップのあと、着いた順にファストレーンに一列に止まる。",
+   "ピット作業を終えた車を、ファストレーンを来る車の進路に出すと、アンセーフリリースとして罰の対象になる。2024年のモナコのF2では、レース1の前の偵察ラップのときに、アントネッリの車がファストレーンを来るアーロンの前に送り出された。アーロンは強いブレーキでよけ、チームは500ユーロの罰金を受けた（FIAの裁定書）。2027年の競技規則（2026年10月の第1版）でも、作業はインナーレーンだけという原則と、一列に並ぶ決まりは同じだ。"
+  ],
+  "rule": "スポーティングレギュレーション B1.6.1 c・e（ファストレーンでの作業の禁止、作業はインナーレーンのみ）、B1.6.2 a（危険な送り出しの禁止）、B1.6.3 a（制限速度80km/h）、B1.6.3 d（セッションの開始・再開の前にファストレーンに一列に並ぶ）、B5.3.3（ピットレーンスタートの車への作業）、B5.7.3（ピットレーンスタートの車はファストレーンに着いた順に止まる）、付則B1（車線の定義と幅）（Issue 09）",
+  "src": [
+   {
+    "name": "FIA",
+    "title": "2026 Australian Grand Prix - Race Director's Competition Notes（2026年3月5日、項目1・14・15・16）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_race_directors_competition_notes.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2024 Monaco Event - INFRINGEMENT - Car 4 - unsafe release on recon lap（FIA F2、\"with Car 17 (Aron) approaching in the fast lane\"、罰金500ユーロ）",
+    "url": "https://fia.com/sites/default/files/decision-document/2024 Monaco Event - INFRINGEMENT - Car 4 - unsafe release on recon lap.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations – Section B [Sporting] – Issue 09（2026年10月1日）B1.6.3 d、B5.7.3",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2027 F1 Regulations – Section B [Sporting] – Issue 01（2026年10月19日、B1.6.1 c・e、B1.6.3 d）",
+    "url": "https://www.fia.com/system/files/documents/fia_2027_f1_regulations_-_section_b_sporting_-_iss_01_-_2026-10-19.pdf"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "team-ownership",
+  "body": [
+   "F1チームの持ち主はさまざまだ。PlanetF1（2026年9月22日）によると、メルセデスのチームは、メルセデス・ベンツ、イネオス、モータースポーツ・インベスト社（ウォルフ代表の会社）が3分の1ずつを持つ。レッドブルとレーシングブルズは、どちらもレッドブル社が完全に支配する。フェラーリのチームは、上場しているフェラーリ社のものだ。ハースはジーン・ハースが全部を持つ。ウィリアムズは、米国の投資会社ドリルトン・キャピタルが2020年に全部を取得した。",
+   "チームの一部を外に売る例もある。アウディのチームは、フォルクスワーゲン・グループが最終的な持ち主で、PlanetF1によると、アウディはカタール投資庁に30％を売った。アルピーヌは、ルノーが76％、2023年に株を取得したオトロ・キャピタルなど米国の投資家のグループが24％を持つ。The Race（2026年12月17日）は、ルノーがこの株を買い戻し、別の相手に売り直そうとしていると関係者の話として報じた。取引が終わったとは伝えていない。もう買い取ったという仏メディアの報道は、確認されていない（GPFans、12月16日）。",
+   "2026年の後半は、キャデラックの売却の話が続いた。The Race（12月16日）は、持ち分を、米国の投資会社TWGグローバルが約67％とみられ、GMが30％、チームのCEOのタウリスが約3％と報じた。割合は公表されていない。TWGは8月には「売却は考えていない」としていたが、RACER（11月3日）は、TWGがチームの売却を考えていて、7者が関心を示しているという米スポーティコの報道を伝えた。チームの値打ちは、TWGの側が30億ドルとみているという。英紙ガーディアンは、フェンウェイ・スポーツ・グループ（FSG）による過半数の取得の話し合いを報じた（The Race、11月6日）。チームは「何も変わっていない」としていた。",
+   "ライバルからは批判も出た。メルセデスのウォルフ代表は、参戦から間もない株の売却を問題にし、売るならキャデラックが引き取ってほしいと話した（RACER、12月1日）。The Race（12月16日）は、FIAのビン・スライエム会長もGMが過半数を持つことを後押ししていると伝えた。12月30日の時点で、売却の発表は確かめられていない。持ち主が変わるときに規則で何が起きるかは、DEEP GRIDの「F1チームは、買われると何が変わるのか」の号（https://f1gridwalk.github.io/deep/buying-an-f1-team-what-changes/）で読める。"
+  ],
+  "examples": [
+   {
+    "t": "リバプールの親会社FSG、キャデラックF1の過半数株の取得に関心か",
+    "u": "/news/en-crash-fsg-cadillac-stake-interest/"
+   },
+   {
+    "t": "キャデラックF1の一部売却の観測　筆頭株主ウォルター氏",
+    "u": "/news/de-motorsporttotal-cadillac-sale-rumors/"
+   },
+   {
+    "t": "キャデラックF1の売却交渉の実態　チームは「何も変わっていない」",
+    "u": "/news/en-therace-cadillac-buyout-talks/"
+   },
+   {
+    "t": "ブラウン「TWGの持ち分は競技にとって良くない」 キャデラック売却観測に反応",
+    "u": "/news/en-planetf1-brown-cadillac-twg-sale/"
+   }
+  ],
+  "src": [
+   {
+    "name": "PlanetF1",
+    "title": "Who owns each Formula 1 team?（2026年9月22日）",
+    "url": "https://www.planetf1.com/features/who-owns-f1-team"
+   },
+   {
+    "name": "RACER",
+    "title": "TWG Group exploring sale of Cadillac F1 team stake（2026年11月3日、\"controlled by Mark Walter through TWG Motorsports\"、\"values it at $3 billion\"）",
+    "url": "https://racer.com/2026/11/03/twg-group-exploring-sale-of-cadillac-f1-team"
+   },
+   {
+    "name": "The Race",
+    "title": "What's really happening with Cadillac F1 buyout talks（2026年11月6日、ガーディアンの報道、\"nothing has changed\"）",
+    "url": "https://www.the-race.com/business/cadillac-f1-buyout-talks-what-is-really-happening/"
+   },
+   {
+    "name": "The Race",
+    "title": "Renault seeks to buy back then sell Otro Capital’s Alpine F1 stake（2026年12月17日）",
+    "url": "https://the-race.com/business/renault-seeks-to-buy-back-then-sell-otro-capitals-alpine-f1-stake"
+   },
+   {
+    "name": "RACER",
+    "title": "Wolff wants responsible Cadillac owners, accuses TWG of ‘flipping the entry’（2026年12月1日）",
+    "url": "https://racer.com/2026/12/01/wolff-wants-responsible-cadillac-owners-accuses-twg-of-flipping-the-entry-"
+   },
+   {
+    "name": "The Race",
+    "title": "US government ends investigation into Cadillac F1 owner's firms（2026年12月16日、TWG約67%とみられる・GM30%・タウリス約3%の持ち分）",
+    "url": "https://www.the-race.com/business/us-government-ends-investigation-into-cadillac-f1-owners-firms/"
+   },
+   {
+    "name": "GPFans",
+    "title": "ルノーによるアルピーヌの24%の買い取りの報道（2026年12月16日。仏l'Informeの報道を未確認として伝えた）",
+    "url": "https://www.gpfans.com/en/f1-news/1094290/f1-christian-horner-return-alpine-renault-stake-otro-capital/"
+   }
+  ],
+  "see": [
+   "eleventh-team",
+   "works-team",
+   "twg-motorsports"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "reconnaissance-lap",
+  "body": [
+   "決勝のスタート前には、決められた時間だけピットレーンが開く。ドライバーはこの間にコースへ出て走り、最後にグリッドの自分の位置につく。これが偵察ラップだ。2026年のスポーティングレギュレーションでは、決勝はフォーメーションラップの予定の40分前にピット出口が開き、10分間開いている。スプリントは30分前に開き、開いているのは5分間で、走れるのは1人1周だけだ。決勝では2周以上走ってもよいが、周と周の間は、グリッドを通らず、速度を大きく落としてピットレーンを通る。偵察ラップを走りきって自力でグリッドに着けなかった車は、グリッドからはスタートできない。ピット出口が閉じたときにまだピットレーンにいる車は、自力でそこまで来ていれば、ピットレーンの端からスタートできる。",
+   "偵察ラップにも決まりがある。FIAの2026年オーストラリアGPの競技ノートでは、2本のセーフティカーラインの間を決められた時間より遅く走ると、予選などと同じく「不必要にゆっくり走った」とみなされることがある。スタートの練習ができる場所も1か所に限られる。一方で、この周に限っては、ピット出口の道とコースを分ける白線を越えてよい（白線の決まりは、DEEP GRIDの「ピット出口の線」の号 https://f1gridwalk.github.io/deep/pit-exit-line-why/ で読める）。2023年のアメリカGPでは、ピットレーンからスタートする予定のストロールが、偵察ラップのあとピットに入らず、グリッドの最後尾まで来てしまった。車はチームが押して戻した。スチュワードは、手順どおりではなかったが規則違反はなかったとして、措置なしとした。",
+   "雨の日は、ドライバーがその日の路面に初めて触れる周にもなる。2026年のサンパウロGPでは、濡れて乾きはじめた路面で、アントネッリが偵察ラップ中にターン12で外へはらみ、スピンした。車はガレージで念のため点検を受け、大きな傷みはなかった（F1公式サイト）。この周に出たあとは、セッションの終わりまで燃料を足すことも抜くこともできない（→レース中の給油）。",
+   "2027年の競技規則（2026年10月の第1版）も、開く時刻と時間は2026年と同じだ。ただし決勝については、1人が走れる周の数に、大会ごとの上限を決められるという文がある。上限を決めるときは、大会の始まりの4週間以上前にチームに知らせる。"
+  ],
+  "rule": "スポーティングレギュレーション B5.2.2 a・b（スプリント・決勝でピット出口が開く時刻と時間、走れる周の数）、B5.2.4（グリッドに着けなかった車）、B5.2.5（ピットレーンの端からのスタート）、B5.1.4（燃料の追加・抜き取りの禁止）（Issue 09）",
+  "src": [
+   {
+    "name": "FIA",
+    "title": "2026 Australian Grand Prix - Race Director's Competition Notes（2026年3月5日、項目1・14・15・16）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_australian_grand_prix_-_race_directors_competition_notes.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2023 United States Grand Prix - Decision - Car 18 - Not entering Pit Lane（\"no breach of any regulation was evident\"、措置なし）",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2023 United States Grand Prix - Decision - Car 18 - Not entering Pit Lane.pdf"
+   },
+   {
+    "name": "Formula 1",
+    "title": "Norris beats Verstappen in wet Sao Paulo GP thriller as Mercedes win Constructors' Championship（2026年11月8日、\"running wide at Turn 12 on his reconnaissance lap\"）",
+    "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations – Section B [Sporting] – Issue 09（2026年10月1日）B5.2.2、B5.2.4、B5.2.5",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2027 F1 Regulations – Section B [Sporting] – Issue 01（2026年10月19日、B5.2.2〜B5.2.5、周の数の上限は B5.2.2 b）",
+    "url": "https://www.fia.com/system/files/documents/fia_2027_f1_regulations_-_section_b_sporting_-_iss_01_-_2026-10-19.pdf"
+   },
+   {
+    "name": "Formula 1 公式",
+    "title": "F1 Glossary (P-T)（Reconnaissance lap、2周以上走るときはグリッドでなくピットレーンを通る）",
+    "url": "https://www.formula1.com/en/latest/article/f1-glossary-p-t.GBhLQtpeu9b8LrK5VM0F1"
+   }
+  ],
+  "see": [
+   "formation-lap",
+   "pit-lane-start",
+   "race-start",
+   "pit-lane",
+   "refuelling"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "altitude",
+  "body": [
+   "標高が高いと、空気が薄くなる。F1公式サイトによると、メキシコシティのエルマノス・ロドリゲス・サーキットは海抜2,200m以上で、カレンダーでいちばん高い。同じ記事（2021年）は、次に高いサンパウロのインテルラゴスを約800mとしている。正確な高さは資料で少し違い、The Raceは2,240m、メルセデスは2,285mと書いている。",
+   "空気が薄いと、車はいくつか影響を受ける。メルセデスの公式サイトによると、空気の密度は海面より約25%低く、ダウンフォースも約25%減る。2025年までの車では、モナコ並みの大きな翼をつけても、得られるダウンフォースはモンツァ用の小さな翼と同じくらいか、少し少なかった（メルセデス）。2026年は、翼の規則とアクティブエアロのため、そのモナコ用の翼が使えない（The Race）。ラジエーターなどを通る空気も少なくなるので、エンジンとブレーキを冷やしにくい。",
+   "空気が薄い分、空気抵抗も小さくなるので、直線は速くなる。モータースポーツ・マガジン（2025年10月）は、2024年のシーズン最高速、時速362.5kmがメキシコシティで記録されたと伝えた。",
+   "エンジンにも響く。ターボは、薄い空気を補うためにふだんより速く回らなければならない。2026年は、2025年までターボの回転を助けていたMGU-Hがなくなった。ホンダの折原伸太郎は大会前、ターボの反応の遅れが「このコースでいちばん興味深く、重要な話題だ」と話していた（Autosport、10月30日）。",
+   "2026年のメキシコシティGPは11月1日に71周で行われ、フェルスタッペンが優勝した。3位に入ったアントネッリは、このレースで2026年の王者に決まった（F1公式サイト）。アストンマーティンの2台は、どちらも5周しか走れなかった。ホンダの折原伸太郎は、ERS（エネルギー回生システム）の冷却回路に「特別な状況で負荷がかかった」と述べ、それは「この高地から来ている」と話した（F1公式サイト）。2027年は第20戦として、10月29〜31日に予定されている（F1公式の日程）。くわしくはDEEP GRIDの「なぜメキシコシティでは、F1の車が『別物』になるのか」の号（https://f1gridwalk.github.io/deep/mexico-altitude/）で読める。"
+  ],
+  "src": [
+   {
+    "name": "formula1.com",
+    "title": "Mexico City Grand Prix 2026 - F1 Race",
+    "url": "https://www.formula1.com/en/racing/2026/mexico"
+   },
+   {
+    "name": "formula1.com",
+    "title": "WATCH: How does Mexico City's high altitude affect an F1 car (2021)",
+    "url": "https://www.formula1.com/en/latest/article/watch-how-does-mexico-citys-high-altitude-affect-an-f1-car.2viU1hO6pXOPslHbNqjyim"
+   },
+   {
+    "name": "Motorsport Magazine",
+    "title": "What are the fastest speeds recorded at every F1 circuit?",
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/what-are-the-fastest-speeds-recorded-at-every-f1-circuit/"
+   },
+   {
+    "name": "Mercedes-AMG F1",
+    "title": "What impact does high altitude have on an F1 car?",
+    "url": "https://www.mercedesamgf1.com/news/what-impact-does-high-altitude-have-on-an-f1-car"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Antonelli crowned youngest ever F1 champion as Verstappen wins eventful Mexico City Grand Prix（2026年11月1日）",
+    "url": "https://formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Why Aston Martin's Mexico City Grand Prix ended after five laps（2026年11月）",
+    "url": "https://formula1.com/en/latest/article/why-aston-martins-mexico-city-grand-prix-ended-after-five-laps.2j9GYm3FSjAOGu23hmaMTA"
+   },
+   {
+    "name": "The Race",
+    "title": "How F1 teams are tackling Mexico's altitude challenge in 2026（2026年10月31日、標高2,240m）",
+    "url": "https://www.the-race.com/formula-1/how-f1-teams-are-tackling-mexicos-altitude-challenge-in-2026/"
+   },
+   {
+    "name": "Autosport",
+    "title": "Why F1 teams and manufacturers face more unknowns in Mexico than ever（2026年10月30日、MGU-Hの廃止とターボ、折原の話）",
+    "url": "https://www.autosport.com/f1/news/why-f1-teams-and-manufacturers-face-more-unknowns-in-mexico-than-ever/10869626/"
+   },
+   {
+    "name": "Formula 1 公式",
+    "title": "2027年の日程（第20戦 10月29〜31日）",
+    "url": "https://www.formula1.com/en/racing/2027"
+   }
+  ],
+  "see": [
+   "downforce",
+   "drag",
+   "cooling",
+   "ice",
+   "turbo",
+   "speed-trap",
+   "circuit-mexico",
+   "mgu-h"
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "aero-damage",
+  "body": [
+   "フロアやウイング、バージボードが壊れると、空気の流れが乱れてダウンフォースが減る。マシンは走り続けられても、1周のタイムが遅くなる。",
+   "失ったダウンフォースは「ポイント」で表すことがある。Motorsport.comは2024年のイギリスGPの際、一般に10ポイントが約0.1秒に当たり、100ポイントなら最大で1秒ほどになると説明した。ただし、ポイントとタイムの関係は正確に決まっていないとも書いている。2020年のエミリア・ロマーニャGPでは、ボッタスが破片をフロアに挟み、約50ポイントを失ったと話した。",
+   "同じ傷でも、失う時間は場所やコースで変わる。2024年のイギリスGPの予選では、フェルスタッペンがコプスで飛び出し、砂利でフロアを傷めた。チームは最初100ポイントの損失と伝えたが、一部を取り戻し、予選は4番手だった（Autosport）。同じ年のマイアミGPでは、シケインを直進して目印のボラードに当たり、フロアの裏を傷めた。当時のホーナー代表は、1コーナーで毎周0.25秒を失ったと話した（RacingNews365）。",
+   "2026年のアメリカGPでは、アロンソが1周目の接触で左のバージボードを失った。The Raceによると、アロンソは「車が半分しかない」状態で、1周に0.5秒以上失ったと話した。",
+   "片側だけが壊れると、曲がり方にも左右の差が出る。Crash.netによると、アロンソの車は11コーナーでアルボンの右前輪に当てられ、左のバージボードとフロアの端を傷めた。アストンマーティンのデ・ラ・ロサは、フロアの半分やデフレクター、バージボードの一部がなくなっていたと話した。チームは新しいフロントウイングに替えて送り出したが、アロンソは最後の15周は左に曲がりにくく、右は問題なかったと話している。結果は16位だった。",
+   "傷のもとは、接触だけではない。ほかの車が落とした破片を拾うこともある。2026年のカタールGPでは、1周目に散らばった破片がラッセルの車の下に挟まった。この破片をめぐる判断は、DEEP GRIDの「バーチャルセーフティカーは、いつ出て、いつ出ないのか」の号（https://f1gridwalk.github.io/deep/virtual-safety-car-when/）で読める。"
+  ],
+  "examples": [
+   {
+    "t": "アロンソはアルボンとの接触でフロアの半分近くを失い、ダメージがなければ入賞できたとみている。",
+    "u": "/news/en-planetf1-alonso-albon-quality-jibe/"
+   },
+   {
+    "t": "ガスリーはベアマンとの接触でフロア下を傷めた。ピット作業の遅れもあり、ローソンを狙えたかもしれないと話した。",
+    "u": "/news/it-formula1it-alpine-gasly-colapinto-austin/"
+   },
+   {
+    "t": "アロンソのアメリカGP、フロア損傷の大きさが判明。ペースは「1周0.5秒以上」落ち、終盤は左コーナーで曲がりにくかった",
+    "u": "/news/en-crashnet-alonso-us-gp-floor-damage/"
+   },
+   {
+    "t": "フェルスタッペン「ペースに響いた」 レッドブル2台がデブリ被害、4位とハジャー8位",
+    "u": "/news/en-formula1-redbull-damage-verstappen-hadjar-qatar/"
+   }
+  ],
+  "src": [
+   {
+    "name": "Motorsport.com",
+    "title": "Verstappen's floor damage cost him 100 points of downforce（2024年のイギリスGP）",
+    "url": "https://www.motorsport.com/f1/news/verstappen-floor-damage-cost-him-100-points-of-downforce/10632352"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Bottas says floor damage cost him '50 points of downforce' as Mercedes reveal size of debris he hit（2020年11月1日）",
+    "url": "https://www.formula1.com/en/latest/article/bottas-says-floor-damage-cost-him-50-points-of-downforce-as-mercedes-reveal.2bHmpOJllYVmeoZVPV6ioe"
+   },
+   {
+    "name": "The Race",
+    "title": "Alonso calls 33% of the F1 grid 'low quality'（2026年10月26日）",
+    "url": "https://www.the-race.com/formula-1/alonso-slams-low-quality-albon-for-us-gp/"
+   },
+   {
+    "name": "Crash.net",
+    "title": "True extent of damage that ruined Fernando Alonso's US GP revealed（2026年10月27日）",
+    "url": "https://www.crash.net/f1/news/1108549/1/true-extent-damage-ruined-fernando-alonsos-us-gp-revealed"
+   },
+   {
+    "name": "Autosport",
+    "title": "Verstappen: Floor damage cost him 100 points of downforce（2024年7月6日、予選4番手、\"Initially it was 100\"）",
+    "url": "https://www.autosport.com/f1/news/verstappen-floor-damage-cost-him-100-points-of-downforce/10632347/"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "That's how much time Verstappen lost due to his damage in Miami（2024年5月8日、ホーナーの説明）",
+    "url": "https://racingnews365.com/thats-how-much-time-verstappen-lost-due-to-his-damage-in-miami"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "race-pace",
+  "body": [
+   "レースペースは、決勝で何周も走り続けたときの、1周あたりの速さのことだ。1周だけ速く走る予選のペースとは別に考える。車の速さは、タイヤの減り方、燃料の重さ、前の車の影響などで、予選とレースでは変わるからだ。予選で前に出られなくても、レースペースがよければ、作戦や追い抜きで順位を上げられる。",
+   "マクラーレンのザイドル代表（当時）は2022年、予選に強く決勝で苦しむ理由をこう説明した。新品タイヤのグリップが、予選では車の弱点をかくすが、レース距離では、ダウンフォース不足がタイヤの摩耗につながる（Autosport）。つまり、予選の順位がそのままレースの強さとは限らない。",
+   "2026年のベルギーGPは、その差が見えたレースだった。The Raceによると、マクラーレンのノリスは、エナジーストアの交換による10グリッド降格で後ろからスタートし、7位に終わったが、表彰台か優勝も狙えるペースだったと話した。同じ記事は、最後のハードタイヤの走りの1周平均で、フェルスタッペンが1分50秒083、ハジャーが1分49秒974だったと伝えている。このように、同じタイヤの走りの平均で比べるのが、レースペースの見方の一つだ。",
+   "2026年は、電気の使い方も大きな要素だ。The Raceは、ベルギーGPの金曜のロングラン分析で、エネルギーの使い方がチームごとに違うことが速さに影響すると指摘した。同じ記事で、フェラーリのバスール代表は、レ・コーム手前では一部のライバルより時速20km遅く、最後の直線では20km速かったと話した。",
+   "チームは、金曜のロングランでレースペースを探る。ただし、数字をそのまま決勝の力とは言えない。2026年のバクーでは、フェルスタッペンが予選でエンジンの問題を抱えて8番手だったが、決勝ではフェルスタッペンが2位、ハジャーが3位に入った。レッドブルのメキース代表は、パワーユニットを生かせる範囲は狭く、エネルギーの使い方を合わせることが大事だったと話した（Autosport）。金曜のどの走りが参考になるのかは、DEEP GRIDの「FP2は、なぜ『予選と決勝に近い』のか」の号（https://f1gridwalk.github.io/deep/abu-dhabi-fp2-why-representative/）で読める。"
+  ],
+  "src": [
+   {
+    "name": "Autosport",
+    "title": "McLaren explains gaps between F1 qualifying and race pace",
+    "url": "https://autosport.com/all/news/mclaren-explains-gaps-between-qualifying-and-race-pace/10350881/"
+   },
+   {
+    "name": "The Race",
+    "title": "Belgian Grand Prix F1 long-run Friday practice analysis",
+    "url": "https://www.the-race.com/formula-1/belgian-grand-prix-f1-long-run-friday-practice-analysis/"
+   },
+   {
+    "name": "Autosport",
+    "title": "What made Red Bull so fast in the Azerbaijan GP after Verstappen's qualifying issue",
+    "url": "https://www.autosport.com/f1/news/what-made-red-bull-so-fast-in-the-azerbaijan-gp-after-verstappens-qualifying-issue/10859823/"
+   },
+   {
+    "name": "The Race",
+    "title": "Everything we learned from F1's Belgian Grand Prix（2026年、ノリスのペース、レッドブル2台のハードの平均）",
+    "url": "https://www.the-race.com/formula-1/everything-we-learned-f1-belgian-grand-prix-2026/"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "standard-ecu",
+  "body": [
+   "標準ECUは、全チームが同じものを使うと決められた電子制御ユニットだ。ECUは、車の各部の電子機器をつなぎ、データを集めて動かす小さなコンピューターで、車の頭脳にあたる。2008年から全車に載っている。Autosportの2008年の振り返りによると、FIAはこの年、エンジンの電子制御を全車共通の1つのシステムにし、そのECUがトラクションコントロールなどの電子的な運転支援を使えなくした。この冬の規則変更は、費用を抑えることなども狙っていた。F1公式の用語集によると、100を超えるセンサーとつながっている。",
+   "供給するのはFIAが選んだ1社だけで、マクラーレン・アプライド（現在の社名はモーション・アプライド）が2008年から続けている。2022年6月、FIAの世界モータースポーツ評議会は、2026〜2030年の5シーズンの供給もこの会社に決めた。",
+   "2026年の技術規則は、パワーユニット、燃料系、変速機、ブレーキ、動く翼などの部品を、標準ECUで制御するよう求めている（C8.2.1）。動かせるソフトはFIAが認めたものだけで、チームが自分の制御用に作るソフトも、FIAの公認が要る（C8.1.7）。FIAは毎年、シーズンの前に、車に載せる電子機器とソフトの全体を調べる（C8.1.1）。スタートやピットストップのあとの決まった間、パワーユニットと変速機の一部の機能を固定したり止めたりするのも、標準ECUの役目だ（C8.3.2）。",
+   "2026年は、アクティブエアロの動きを、この標準ECUが指令する。前翼は決まった2つの位置のどちらかに切り替わり、切り替えにかかる時間は400ミリ秒以内と決められている。後ろ翼のフラップも、標準ECUだけが動かせる（→アクティブエアロ）。この切り替え時間の話は、DEEP GRIDの「リアウイングの切り替え」の号（https://f1gridwalk.github.io/deep/wing-300ms/）で読める。",
+   "燃料でも役目がある。燃料流量計が測った重さの流れを、FIAが測った燃料のエネルギー量で換算し、エネルギーの流れにするのは標準ECUの中だ（→燃料流量の制限）。パワーユニットの部品の「CE（制御電子機器）」とは別のもので、こちらはパワーユニットのメーカーが作る（→CE）。"
+  ],
+  "rule": "テクニカルレギュレーション C8.2.1（標準ECUによる制御）、C8.1.1（シーズン前の検査）、C8.1.7（ソフトの公認）、C8.3.2（スタートとピットストップのあとの機能の制限）、C3.10.10・C3.11.6（標準ECUが動かすウイング）、C5.2.6（燃料流量計の値をSECUの中で燃料のエネルギー流量に換算）（2026年 Issue 21）",
+  "src": [
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations Section C (Technical) Issue 20, 2026-08-05",
+    "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_20_-_2026-08-05.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Formula 1 Power Unit Technical Regulations (Issue 6, 2024-03-29)",
+    "url": "https://www.fia.com/sites/default/files/fia_2026_formula_1_technical_regulations_pu_-_issue_6_-_2024-03-29.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "FIA announces World Motor Sport Council decisions (2022-06-29)",
+    "url": "https://api.fia.com/news/fia-announces-world-motor-sport-council-decisions-26"
+   },
+   {
+    "name": "Motion Applied",
+    "title": "Formula 1 standard ECU (Motion Applied)",
+    "url": "https://mclarenapplied.com/markets/formula_1"
+   },
+   {
+    "name": "Autosport",
+    "title": "The 2008 technical review",
+    "url": "https://www.autosport.com/general/news/the-2008-technical-review-5079412/5079412/"
+   },
+   {
+    "name": "The Race",
+    "title": "'Software bug' that triggered F1's Malaysia chaos explained",
+    "url": "https://www.the-race.com/formula-1/software-bug-that-triggered-f1s-malaysia-chaos-explained/"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "FIA confirms George Russell findings after 'extensive' Mercedes inspection",
+    "url": "https://www.planetf1.com/news/fia-george-russell-mercedes-w17-inspection-austin"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section C Technical（Issue 17、2026年4月28日）",
+    "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_17_-_2026-04-28.pdf"
+   },
+   {
+    "name": "PMW Magazine",
+    "title": "FIA extends contract for McLaren Applied to supply F1 standard ECU（2008年から全車に供給、2026〜2030年）",
+    "url": "https://pmw-magazine.com/news/race-series-news/fia-extends-contract-for-mclaren-applied-to-supply-f1-standard-ecu.html"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations – Section C [Technical] – Issue 21（2026年10月19日、C3.10.10・C3.11.6・C5.2.6・C8.1.1・C8.1.7・C8.2.1・C8.3.2）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf"
+   },
+   {
+    "name": "Formula 1 公式",
+    "title": "F1 Glossary (A-E)（ECU、\"connected to more than 100 sensors\"）",
+    "url": "https://www.formula1.com/en/latest/article/f1-glossary-a-e.1MFONigMlQSbSQtpP7YCy2"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "traction",
+  "body": [
+   "トラクションは、車がタイヤを通して、パワーを路面に伝える力。F1公式の用語集は、グリップと結びついていて、パワーユニットの設定、タイヤの種類、天気、路面の状態で変わると説明している。コーナーの出口でアクセルを踏むとき、伝えきれないと後輪が空転して、加速が鈍る。",
+   "メルセデスは、ダウンフォースが大事なのは、タイムを一番失いやすい低速から中速のコーナーで、出口のトラクションが良くなるからだと説明している。空転を電子制御で抑える装置（トラクションコントロール）は、2008年から禁止されている。2026年の技術規則も、駆動輪の空転を防ぐ装置や、踏みすぎたアクセルを補う装置を禁じている（C9.1.2）。空転の始まりをドライバーに知らせる装置も使えない。ドライバーが、自分のアクセルで調整する。",
+   "2026年は、トラクションがむずかしくなった。パワーは増え、ダウンフォースは減り、タイヤは細くなった。ピアストリは、コーナーから全開で出るときのパワーは去年より大きく、ダウンフォースは少なく、タイヤの接地面も細いと話した。ベアマンも、ブレーキングの区間が少し長くなり、パワーが増えたぶん、曲がりながら加速する場面のトラクションが少しむずかしくなったと話している。",
+   "2026年のメルセデスは、低速コーナーの出口でダウンフォースとトラクションが足りないのが弱点だと報じられた。セパンに持ち込んだ大型改良は、そこをねらったものだ。ただ、技術責任者のアリソンは、この改良（アップデート18）でダウンフォースは増えたが、車は扱いにくくなり、予想していなかった形で性能を失った部分もあったと話した（PlanetF1）。改良で車が遅くなることがある理由は、DEEP GRIDの「F1のアップデートで、なぜ車が遅くなることがあるのか」の号（https://f1gridwalk.github.io/deep/upgrade-slower/）で読める。"
+  ],
+  "rule": "テクニカルレギュレーション C9.1.2（駆動輪の空転を防ぐ装置、空転の始まりを知らせる装置の禁止）（2026年 Issue 21）",
+  "src": [
+   {
+    "name": "Formula1.com",
+    "title": "F1 Glossary (P-T)",
+    "url": "https://www.formula1.com/en/latest/article/f1-glossary-p-t.GBhLQtpeu9b8LrK5VM0F1"
+   },
+   {
+    "name": "Mercedes-AMG F1",
+    "title": "Downforce in Formula One explained",
+    "url": "https://www.mercedesamgf1.com/news/feature-downforce-in-formula-one-explained"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "Traction control in F1: a short history",
+    "url": "https://racingnews365.com/traction-control-in-f1-a-short-history"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "What the 2026 F1 cars are like - according to the drivers",
+    "url": "https://www.formula1.com/en/latest/article/what-the-2026-f1-cars-are-like-according-to-the-drivers.3bPY3Joja2kSCAPNeCmaBL"
+   },
+   {
+    "name": "The Race",
+    "title": "What we've learned about F1 2026 driving styles so far",
+    "url": "https://www.the-race.com/formula-1/what-weve-learned-about-f1-2026-driving-styles-so-far/"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "Mercedes combat W17 weakness with rare F1 upgrade",
+    "url": "https://racingnews365.com/mercedes-combat-w17-weakness-with-rare-f1-upgrade"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "Mercedes reveals unintended consequences from latest W17 upgrades（2026年11月、アリソン \"more of a handful\"）",
+    "url": "https://www.planetf1.com/news/mercedes-reveals-w17-upgrades-consequences"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations – Section C [Technical] – Issue 21（2026年10月19日、C9.1.2）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "speed-trap",
+  "body": [
+   "スピードトラップは、コース上の決まった1か所で、車の速度を測る装置だ。F1公式サイトの用語集は「コースの決まった地点に置いた速度測定の装置」と説明している。RacingNews365によると、レーダーで測り、ふつうはいちばん長い直線の速い場所に置く。位置は会場や年によって変わる。",
+   "FIAは、決勝のあと「最高速度」の資料を公開する。2026年のベルギーGPの資料では、スピードトラップのほかに、ゴールライン、第1中間計測、第2中間計測の4地点の速度が載っている。スピードトラップの1位はローソンの時速323.1km。第1中間計測では、アルボンとハジャーがともに時速344.9kmを記録し、トラップより速い値が出た。同じ大会の3回目のフリー走行では、スピードトラップの1位はリンドブラッドの時速317.2km、第1中間計測の1位はヒュルケンベルグの321.8kmだった。同じ場所でも、セッションが違えば数字は変わる。",
+   "つまり、スピードトラップの数字は、その地点の速さであって、その週末で出た最高の速さとは限らない。前の車の後ろにつく「スリップストリーム」でも、数字は上がる。チームは、同じ地点の数字をほかの車と比べて、直線の速さを見る。",
+   "2026年は、長い直線ほど最高速が伸びにくい。直線が電気をためる場所になるからだ（PlanetF1、2026年9月）。規則でも、オーバーテイクモードを使わないとき、電気モーターの力の上限は、高い速度では速いほど下がり、時速345kmでゼロになる（C5.2.8）。スパのケメルストレートでは、ポールの周で、2025年のノリスはブレーキの直前に時速339kmに達したが、2026年のアントネッリは328kmに達したあと、速度が落ちていった（Autosport）。",
+   "2026年のバクーの決勝では、スピードトラップの最高はローソンの時速349.4kmだった（Autosport）。Autosportによると、バクーの長い直線では、メルセデスのラッセルの最高速がマクラーレンのピアストリより最大で時速10km高かった。マクラーレンが開幕時に選んだ、メルセデスより短めのギア比が原因の一つだという。直線で翼を寝かせる区間の決め方は、DEEP GRIDの「メキシコのストレートモードは、なぜ3区間なのか」の号（https://f1gridwalk.github.io/deep/straight-mode-zones/）で読める。"
+  ],
+  "rule": "テクニカルレギュレーション C5.2.8（車の速さで決まるERS-Kの出力の上限）（2026年 Issue 21）",
+  "src": [
+   {
+    "name": "formula1.com",
+    "title": "F1 Glossary (P-T)",
+    "url": "https://www.formula1.com/en/latest/article/f1-glossary-p-t.GBhLQtpeu9b8LrK5VM0F1"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "What is a speed trap in F1?",
+    "url": "https://racingnews365.com/speed-trap-f1"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Belgian Grand Prix - Race Maximum Speeds",
+    "url": "https://api.fia.com/sites/default/files/2026_10_bel_f1_r0_timing_racemaximumspeeds_v01.pdf"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "Why Monza is no longer the Temple of Speed under F1's 2026 rules",
+    "url": "https://www.planetf1.com/f1-data/2026-f1-rules-monza-temple-of-speed"
+   },
+   {
+    "name": "Autosport",
+    "title": "What made Red Bull so fast in the Azerbaijan GP",
+    "url": "https://www.autosport.com/f1/news/what-made-red-bull-so-fast-in-the-azerbaijan-gp-after-verstappens-qualifying-issue/10859823/"
+   },
+   {
+    "name": "Autosport",
+    "title": "Why McLaren was so much slower than Mercedes on Baku's straights",
+    "url": "https://www.autosport.com/f1/news/why-mclaren-was-so-much-slower-than-mercedes-on-bakus-straights/10859723/"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations – Section C [Technical] – Issue 21（2026年10月19日、C5.2.8、ERS-Kの出力の上限と車の速さ）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Belgian Grand Prix - Third Practice Session Maximum Speeds",
+    "url": "https://api.fia.com/sites/default/files/2026_10_bel_f1_p3_timing_thirdpracticesessionmaximumspeeds_v01.pdf"
+   },
+   {
+    "name": "Autosport",
+    "title": "The data that reveals how different Spa is under F1's 2026 rules（2026年、ケメルストレートの速度）",
+    "url": "https://www.autosport.com/f1/news/the-data-that-reveals-how-different-spa-is-under-f1s-2026-rules/10840075/"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "media-accreditation",
+  "body": [
+   "F1の会場で記者や写真家として取材するには、取材資格が要る。FIAによると、FIAが資格を出すのは文章を書く記者と写真家だけで、放送局、テレビ、ラジオなどの資格はフォーミュラ・ワン・マネジメント（FOM）が扱う。映像の撮影や放送は、FIAの資格ではできない。",
+   "資格には、1年を通して使える常時の資格と、1戦ごとの資格がある。常時の資格は、前のシーズンに14戦以上来ていることが条件で、2027年の分の締め切りは2027年1月17日だ。1戦ごとの資格は、レースの4週間以上前に申し込む。このほか、開催国の媒体のために、各国の窓口を通す少数の枠がある（FIA）。",
+   "FIAの2026年の指針は、資格を職業の記者と写真家に限るとしている。広告や広報の会社、SNSの担当者、インフルエンサー、スポンサーやチーム、ドライバーの代理人は対象にならない。資格はFIAの裁量だけで出すもので、予告なしにいつでも取り消せると書かれている。ウェブサイトは、F1の記事を月25万人以上が読むことなどが条件で、1戦に認められるのは原則2人までだ。条件をすべて満たしても断られることがある。メディアには、公正さと正確さで最も高い水準が求められる。",
+   "記事の中身も問われる。指針によると、大きな事実の誤りがあれば、FIAは訂正を求めることがある。直されないままだったり、誤解を招く報道が繰り返されたりすると、1戦ごと、または恒久的に、会場への立ち入りを止めることもできる。ウェブサイトが会場で撮った動画を載せることも禁じられ、見つかれば資格は取り消される。",
+   "取り消しの例もある。2026年11月、FIAは英国の新聞のF1担当記者1人の資格を、2026年の残りのシーズンについて一時的に取り消した。FIAは、コラムがプロとして求められる水準に届かなかったと説明し、同じ新聞が別の記者を出すことは妨げないとした（Front Office Sports）。新聞社はこの処分に抗議し、残り3戦の報道をやめると発表した（GPblog）。"
+  ],
+  "src": [
+   {
+    "name": "FIA",
+    "title": "FIA Media Centre – Media accreditation（FIAは記者と写真家のみ、放送などはFormula One Management、常時の資格は前のシーズン14戦以上、1戦ごとは4週間前まで）",
+    "url": "https://www.fia.com/media-center/media_accreditation"
+   },
+   {
+    "name": "FIA",
+    "title": "Guidelines for the 2026 FIA Formula One World Championship（取材資格の指針。対象、ウェブサイトの条件、訂正と取り消し、動画の禁止）",
+    "url": "https://www.fia.com/file/410527/download"
+   },
+   {
+    "name": "GPblog",
+    "title": "British newspaper boycotts F1 as FIA bans journalist after Leclerc column（2026年11月14日、残り3戦の報道の取りやめ）",
+    "url": "https://www.gpblog.com/en/news/british-newspaper-boycotts-f1-as-fia-bans-journalist-after-leclerc-column"
+   },
+   {
+    "name": "Front Office Sports",
+    "title": "FIAによる英紙記者の取材資格の一時取り消し（2026年11月13日、FIAの声明、別の記者を出すことは妨げない）",
+    "url": "https://frontofficesports.com/article/fia-bans-f1-journalist-for-calling-driver-a-sneaky-little-bd/"
+   },
+   {
+    "name": "FIA",
+    "title": "Media Accreditation – Formula One World Championship（2027年の常時の資格の締め切り1月17日、1戦ごとは4週間前まで、各国の枠）",
+    "url": "https://www.fia.com/media-center/media_accreditation/Formula One World Championship"
+   }
+  ],
+  "checked": "2026-12-30"
+ }
+]

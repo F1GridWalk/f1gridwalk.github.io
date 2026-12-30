@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();let bad=0,n=0;for(const cs of ['light','dark']){const p=await b.newPage({viewport:{width:390,height:844},colorScheme:cs});await p.route(/^https?:\/\/(?!localhost)/,r=>r.abort());
+for(const s of process.argv.slice(2)){const r=await p.goto('http://localhost:8765/deep/rules/'+s+'/');const w=await p.evaluate(()=>document.documentElement.scrollWidth);n++;if(r.status()!=200||w!=390){bad++;console.log(cs,s,r.status(),w)}
+if(cs=='light'&&['person-robert-kubica','ers'].includes(s))await p.screenshot({path:'/home/claude/rb60/'+s+'.png'})}}console.log('checked',n,'bad',bad);await b.close()})();

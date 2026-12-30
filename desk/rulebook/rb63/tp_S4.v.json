@@ -1,0 +1,613 @@
+[
+ {
+  "id": "weather-forecast",
+  "body": [
+   "天気の予報は、F1の作戦を大きく左右する。雨が来るなら、いつ、どのくらいの強さで、どれだけ続くのか。その読みで、タイヤ交換の時期も車の設定も変わるからだ。",
+   "F1公式サイト（2016年9月）によると、当時はオーストリアの気象会社ユービメット（Ubimet）が、レースコントロールと当時の全11チームに天気の情報を出していた。毎戦2人の気象予報士がサーキットに来て、観測所とレーダーを置く。チームはウェブで、レーダー、観測データ、予報、走行中の速報を見られる。雨は、降り始めと止む時刻を分単位で当てることを目指していた。",
+   "使い道はいろいろある。同じ記事で、レッドブルの作戦担当者は、雨の心配はタイヤの選び方に関わるので予報にとても関心があると話した。マクラーレンの担当者は、先の長い予報を、冷却など車の基本の設定に使うと説明した。路面が濡れていくときは、濡れすぎを体で感じるドライバーがタイヤを替える時期を決め、乾いていくときはチームも判断を手伝うという。",
+   "2026年は、予報の仕組みが新しくなった。FIAは2月19日、気象情報会社トゥモロー・アイオー（Tomorrow.io）との提携を発表した。衛星のデータを使い、雨や嵐を分単位で予報するという。The Raceによると、AIを使った予報で、チームはピットウォールで専用の画面を見られるようになり、レースコントロールは暑さや雨の危険の宣言にも使う。",
+   "予報は規則にも出てくる。決勝やスプリントの間に雨などが降る確率が40%を超えると公式の気象サービスが予想したとき、または、レースディレクターの判断で、レインハザードが宣言される（B1.5.11）。2026年のマイアミGPでは、5月2日に決勝の宣言が文書で出た。",
+   "予報が外れることもある。2021年のベルギーGPのあと、F1のドメニカリCEOは、気象レーダーの予報が外れたことを認め、「雨があれほどひどくなる兆しはなかった」と話した（PlanetF1）。予選が始まると車の設定を自由に変えられなくなる（→パルクフェルメ）ので、決勝の天気の読みは予選の前から大事になる。天気が変わりやすいコースの例は、DEEP GRIDの「[インテルラゴスは、なぜ雨と荒れたレースが多いのか](https://f1gridwalk.github.io/deep/interlagos-chaos/)」で読める。"
+  ],
+  "rule": "スポーティングレギュレーション B1.5.11（レインハザードの宣言。Issue 09〈2026年10月1日〉で確認）",
+  "src": [
+   {
+    "name": "Formula 1",
+    "title": "Watching the skies - how weather forecasting works in F1（2016年9月28日、Ubimet、\"to the minute when rain will arrive\"）",
+    "url": "https://www.formula1.com/en/latest/features/2016/9/how-weather-forecasting-works-in-f1.html"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "Domenicali admits weather radar failed F1 in Belgium（2021年8月30日、\"There was no sign that the rain would have been so bad\"）",
+    "url": "https://www.planetf1.com/news/stefano-domenicali-weather-radar-belgium"
+   },
+   {
+    "name": "FIA",
+    "title": "FIA and Tomorrow.io announce Official Partnership（2026年2月19日。衛星のデータ、分単位の予報）",
+    "url": "https://www.fia.com/news/fia-and-tomorrowio-announce-official-partnership-revolutionise-weather-safety-efficiency"
+   },
+   {
+    "name": "The Race",
+    "title": "Where F1 teams are getting a big strategy upgrade for 2026（2026年3月5日。チーム用の画面、危険の宣言）",
+    "url": "https://www.the-race.com/formula-1/f1-weather-revolution-forecasting-ai/"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section B Sporting - Issue 09（2026年10月1日）B1.5.11",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Miami Grand Prix - Rain Hazard Declaration（文書47、2026年5月2日）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_rain_hazard_declaration.pdf"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "penalty-points",
+  "body": [
+   "スーパーライセンス（F1を走るための免許）に、違反に応じて点がつく。点は、つけられてから12か月で消える。12点に達すると、次の1戦に出られなくなる。出場停止のあとは、その12点が消される。1回の違反は小さくても、1年分が積み重なって出場停止につながるところが、時間加算との違いだ。",
+   "点は、時間加算やグリッド降格といっしょに科されることがある。2024年にマグヌッセンが出場停止になったときは、10点を持った状態で、衝突による10秒加算と2点を受けて12点になった。スーパーライセンスを取るために必要な点（ライセンスポイント）とは別のものだ。",
+   "2026年は、点がつく場合が絞られた。FIAが3月に運転基準のガイドラインを見直し、点は「危険、無謀、または明らかに故意の行為で衝突を起こしたとき、そのほか認められない非スポーツマン的行為」に限るとした。これまではふらつく走りやコース外への押し出しなどでも点がついた。",
+   "実際、シーズンが終わった時点の点は少ない。最も多いのはコラピントの5点。ローソン、リンドブラッド、サインツ、ガスリー、アルボンが2点、アントネッリとフェルスタッペンが1点で、ほかのドライバーは0点だった（RacingNews365、GPFans）。開幕のころは、2025年の点が残っていたベアマンが10点を持っていた（The Race）。最後に点がついたのはサンパウロGPのアルボンで、最終戦のアブダビGPでは誰にもつかなかった（GPFans）。",
+   "ただ、衝突以外の違反で点がつくこともある。2026年の点は、黄旗の違反によるものが目立つ。メキシコシティGPでは、ガスリーがダブルイエローの区間で十分に減速しなかったとして、レース後にストップ＆ゴーペナルティ（30秒加算に置き換え）とペナルティポイント2点を受け、12か月の合計は2点になった。同じレースで、コラピントもシングルイエローの区間で十分に減速しなかったとして10秒加算と1点を受け、合計は5点になった（FIAの裁定、The Race）。",
+   "点は年が替わっても消えず、12か月がたつまで残る。コラピントの5点のうち最初の1点が消えるのは2027年6月14日で、残りは8月と11月だ（RacingNews365、GPFans）。罰を誰がどう決めるのかは、DEEP GRIDの「[F1の判定は、誰がどこで決めているのか](https://f1gridwalk.github.io/deep/who-decides-penalties/)」にまとめている。"
+  ],
+  "src": [
+   {
+    "name": "FIA",
+    "title": "2024 Italian Grand Prix Infringement Car 20 Suspension from next Competition（マグヌッセンの出場停止の裁定）",
+    "url": "https://www.fia.com/sites/default/files/decision-document/2024%20Italian%20Grand%20Prix%20-%20Infringement%20-%20Car%2020%20-%20Suspension%20from%20next%20Competition.pdf"
+   },
+   {
+    "name": "Crash.net",
+    "title": "Kevin Magnussen to get historic F1 race ban after Monza penalty",
+    "url": "https://crash.net/f1/news/1054499/1/kevin-magnussen-get-historic-f1-race-ban-after-monza-penalty"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "FIA tightens Driving Standards Guidelines as penalty points threshold narrowed",
+    "url": "https://www.planetf1.com/news/fia-driving-standards-guidelines-f1-2026-penalty-points"
+   },
+   {
+    "name": "The Race",
+    "title": "F1 changes penalty and racing rules for 2026",
+    "url": "https://www.the-race.com/formula-1/f1-2026-penalty-driving-guidelines-changes/"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "2026 F1 driver penalty points total（シーズン終了時点の一覧。12/30に確認）",
+    "url": "https://racingnews365.com/2026-f1-driver-penalty-points-total"
+   },
+   {
+    "name": "The Race",
+    "title": "Double penalty costs Alpine all its Mexican GP points（2026年11月2日）",
+    "url": "https://the-race.com/formula-1/double-penalty-costs-alpine-all-its-mexican-gp-points"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Mexico City Grand Prix - Infringement - Car 10 - Failing to slow under yellow flags（2026年11月1日）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_10_-_failing_to_slow_under_yellow_flags.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Mexico City Grand Prix - Infringement - Car 43 - Failing to slow under yellow flags（2026年11月1日）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_mexico_city_grand_prix_-_infringement_-_car_43_-_failing_to_slow_under_yellow_flags.pdf"
+   },
+   {
+    "name": "GPFans",
+    "title": "アブダビGP後のペナルティポイントの一覧（2026年シーズン終了時点。各ドライバーの点と消える日）",
+    "url": "https://www.gpfans.com/en/f1-news/1094380/fia-penalty-points-adjusted-abu-dhabi-grand-prix-2026/"
+   },
+   {
+    "name": "The Race",
+    "title": "Each 2026 F1 driver's penalty points total（2026年3月14日公開。開幕のころの点、ベアマン10点）",
+    "url": "https://www.the-race.com/formula-1/how-many-penalty-points-2026-f1-drivers/"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "winning-streak",
+  "body": [
+   "連勝は、続けて行われたレースで勝ち続けること。開かれなかったレースは数に入らない。2026年は4月のバーレーンとサウジアラビアが中止になったので、formula1.comは、アントネッリの連勝を、日本GPの次をマイアミGPとして数えている。中止になったレースの扱いは、DEEP GRIDの「[レースが中止になったら、王座とポイントはどうなるのか](https://f1gridwalk.github.io/deep/cancelled-races-title/)」で読める。",
+   "ドライバーの最多連勝は、フェルスタッペンの10連勝。2023年のマイアミGPからイタリアGPまでで、それまでの記録だったベッテルの9連勝（2013年）を超えた。フェルスタッペンは2023〜24年にも9連勝している。7連勝でアスカリ、シューマッハ、ロズベルグが並ぶ。同じ2023年にフェルスタッペンは22戦で19勝し、シーズン最多勝の記録も作った。",
+   "チームの連勝は、レッドブルの15連勝が最多。2022年のアブダビGPから2023年のイタリアGPまでで、マクラーレンの11連勝（1988年）を上回った。",
+   "2026年は、アントネッリが中国、日本、マイアミ、カナダ、モナコと5連勝した。F1.comは、5連勝を達成した過去のドライバーはみなチャンピオンになっている、と書いた（2026年6月）。連勝は次のバルセロナGPで止まった。アントネッリが終盤に技術トラブルでリタイアし、ハミルトンが優勝した。",
+   "チームでは、メルセデスが2026年の開幕から6連勝した（オーストラリアのラッセルと、アントネッリの5連勝）。9月にも、イタリアとスペインのアントネッリ、アゼルバイジャンのラッセルで3連勝している。",
+   "シーズンの後半は、大きな連勝が出なかった。個人の2連勝は、ノリス（ハンガリー、オランダ）、アントネッリ（イタリア、スペイン）、フェルスタッペン（マレーシアで開かれたバーレーンGP、シンガポール）の3回。10月のアメリカGPから最終戦までの6戦では、同じドライバーが続けて勝つことは一度もなかった（F1公式の結果）。フェルスタッペンはこの間にメキシコシティ、ラスベガス、アブダビで3勝したが、あいだにほかの勝者が入っている。",
+   "連勝の長さと勝った数は、別の記録だ。2026年の王者アントネッリは、23戦で10勝した。そのうち5勝が、春の連勝でまとめて挙げたものだった。"
+  ],
+  "src": [
+   {
+    "name": "formula1.com",
+    "title": "MONACO LOWDOWN: All the key moments as Antonelli makes it five wins in a row amid plenty of drama",
+    "url": "https://www.formula1.com/en/latest/article/monaco-lowdown-all-the-key-moments-as-antonelli-makes-it-five-wins-in-a-row-amid-plenty-of-drama.15V47eOZ3Gp6ZRRxg4F2TI"
+   },
+   {
+    "name": "formula1.com",
+    "title": "The key Antonelli stats that show his championship credentials after Monaco success",
+    "url": "https://formula1.com/en/latest/article/the-key-antonelli-stats-that-show-his-championship-credentials-after-monaco-success.3HxVhjmna5S7q1hQiXYXb8"
+   },
+   {
+    "name": "FIA",
+    "title": "F1 – Hamilton claims first Ferrari win ahead of Russell and Norris as Antonelli retires",
+    "url": "https://www.fia.com/news/f1-hamilton-claims-first-ferrari-win-ahead-russell-and-norris-antonelli-retires"
+   },
+   {
+    "name": "Lights Out Blog",
+    "title": "Who has the most consecutive F1 wins?",
+    "url": "https://www.lightsoutblog.com/most-consecutive-f1-wins/"
+   },
+   {
+    "name": "NBC News",
+    "title": "Max Verstappen wins 10 races in a row, breaking Formula 1 record",
+    "url": "https://www.nbcnews.com/news/sports/max-verstappen-wins-10-races-row-breaking-formula-1-record-rcna103171"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "Red Bull smash McLaren F1 record after Max Verstappen dominance",
+    "url": "https://racingnews365.com/red-bull-smash-mclaren-f1-record-after-max-verstappen-dominance"
+   },
+   {
+    "name": "Guinness World Records",
+    "title": "Most Grand Prix wins by a driver in a Formula One season",
+    "url": "https://www.guinnessworldrecords.com/world-records/63909-most-grand-prix-wins-by-a-driver-in-a-season"
+   },
+   {
+    "name": "formula1.com",
+    "title": "2026 Race Results（全23戦の勝者。12/30に確認）",
+    "url": "https://www.formula1.com/en/results/2026/races"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Max Verstappen 'incredibly proud' of Red Bull after historic win at Bahrain Grand Prix in Malaysia",
+    "url": "https://www.formula1.com/en/latest/article/verstappen-incredibly-proud-of-red-bull-after-historic-win-at-bahrain-grand-prix-in-malaysia.6q0XGAriyl5ps2CLy1yiGm"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "ltcs-ttcs",
+  "body": [
+   "2026年のスポーティングレギュレーションは、走行のセッションを2つに分けて決まりを書いている。第B4条の見出しは「Lap Time Classified Sessions（LTCS）」、第B5条は「Total Time Classified Sessions（TTCS）」だ（Issue 09）。同じ違反でも、どちらの走行で起きたかによって、科せる罰が変わる。",
+   "どの走行がどちらにあたるかは、条の中身から分かる。第B4条には、フリー走行の決まり（B4.2）と、スプリント予選と予選の決まり（B4.3）が入っている。2026年イギリスGPのレースディレクターのノートも、LTCSの始まる前にピットレーンの出口で並ぶ決まりの項目で、フリー走行、スプリント予選、予選を挙げている。一方、TTCSの第B5条には、スタートの手順、セーフティカー、ゴールの手順など、スプリントと決勝の決まりが集まっている。",
+   "罰の出し方も分かれる。LTCSで起きたインシデントには、スチュワードはラップタイムの抹消かグリッド降格を科せる。審議はふつうセッションのあとで、グリッド降格は決勝で消化する。ただし、スプリント予選での違反は、スプリントのグリッドに適用する（B1.9.4）。TTCSでは、5秒・10秒の加算、ドライブスルー、ストップ＆ゴー、戒告、失格などが並ぶ（B1.9.5）。",
+   "実際の例が、フリー走行の妨害だ。順位が何も決まらない練習でも、規則の上では予選と同じLTCSなので、同じ条文で裁かれる。違いは罰の目安の重さにある。くわしくはDEEP GRIDの「[フリー走行の妨害は、なぜ罰になるのか](https://f1gridwalk.github.io/deep/practice-impeding-why-penalised/)」で読める。",
+   "2つはつながっている。少なくとも1つのLTCSに出ていないドライバーは、TTCSをスタートできない（B5.1.1）。また、偵察ラップを走り切って自力でグリッドに着かなかった車は、グリッドからスタートできない（B5.2.4）。",
+   "2027年も、この分け方は続く。FIAが2026年10月19日に出した2027年の競技規則（第1版）でも、第B4条はLTCS、第B5条はTTCSで、罰の出し方を分けるB1.9.4とB1.9.5も残っている。変わるのは決勝の距離で、基準が305kmから290kmに短くなる（B2.5.2、モナコは260kmのまま）。12月10日付の第2版は、まだ確かめていない。"
+  ],
+  "rule": "スポーティングレギュレーション Issue 09（2026年10月1日）：第B4条・第B5条の見出し、B4.2・B4.3（LTCSのうちフリー走行、スプリント予選と予選）、B1.9.4（LTCSでの罰）、B1.9.5（TTCSでの罰）、B5.1.1、B5.2.4（偵察ラップとグリッド）。2027年は Issue 01（2026年10月19日）の第B4条・第B5条の見出し、B1.9.4、B1.9.5、B2.5.2",
+  "checked": "2026-12-30",
+  "src": [
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations – Section B [Sporting] – Issue 09（2026年10月1日）第B4条・第B5条、B1.9.4、B1.9.5、B5.1.1",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 British Grand Prix Race Director's Competition Notes（2026年7月2日）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_british_grand_prix_-_race_directors_competition_notes.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2027 F1 Regulations Section B (Sporting) Issue 01（2026年10月19日）第B4条・第B5条、B1.9.4、B1.9.5、B2.5.2",
+    "url": "https://www.fia.com/system/files/documents/fia_2027_f1_regulations_-_section_b_sporting_-_iss_01_-_2026-10-19.pdf"
+   }
+  ]
+ },
+ {
+  "id": "steering-wheel",
+  "body": [
+   "F1のステアリングは、車を曲げるだけでなく、設定を変える操作盤でもある。ボタン、スイッチ、ダイヤルがいくつもあり、ドライバーは走りながら操作する。2019年のメルセデスのステアリングは、ボタンとスイッチが合計25個あった。ステアリングはドライバーに合わせて作られ、ボタンの配置もドライバーの希望やコースで変わる。",
+   "ふだんの操作には、ブレーキの前後の配分（ブレーキバランス）、後輪の左右への力の伝え方（ディファレンシャル）、パワーユニットのモード、ピットレーンの速度リミッター、無線の音量、画面の切り替えなどがある。アストンマーティンの公式サイトは2026年6月、ブレーキバランスを、ステアリングで最もよく調整される設定の一つだと説明した。",
+   "2026年は、新しい仕組みのための操作が加わった。ブーストは、1周のうちどこでもボタンを押して、電気の力を使うものだ。オーバーテイクモードは、スプリントと決勝では、検知点で前の車との差が1秒以内なら次の周に使え、回収してよい電気が0.5MJ増える（F1公式の説明。差の基準はFIAがグランプリごとに知らせる）。アクティブエアロは、ドライバーが区間ごとに翼を開く。ブレーキをかけたりアクセルを戻したりすると、翼は自動で閉じる。",
+   "回生（充電）の多くは、選んだ設定にそってECUが自動で行う。ドライバーが自分でするのは、アクセルを戻して回生することだけだ。",
+   "画面の作りも、ドライバーごとに違う。Autosportによると、ルクレールは2026年、2019年のフェラーリ加入から初めて、ステアリングの画面を大きく変えた。右の縦の棒で、MGU-Kが電気を使っているのか、ためているのかが分かり、5つの赤い点でブーストの残り時間を示す。スタートのときには、ターボの準備ができたことを色で知らせる。",
+   "規則の決まりもある。ドライバーに見せる情報と、ドライバーの操作の信号は、無線の声を除き、FIAの標準ECUが出すものでなければならない（C8.6.1）。ハンドルの重さを助けるパワーステアリングは、電子制御も電気の動力も使えない（C10.5.3）。その理由と故障の例は、DEEP GRIDの「[F1のステアリングは、なぜ「重く」なるのか](https://f1gridwalk.github.io/deep/power-steering-heavy/)」で読める。"
+  ],
+  "rule": "技術規則 C8.6.1（情報と操作の信号は標準ECUが出す）、C10.5.3（パワーステアリング）（Issue 21〈2026年10月19日〉で確認）",
+  "src": [
+   {
+    "name": "Mercedes-AMG F1",
+    "title": "How many buttons and switches does an F1 steering wheel have and what do they do?",
+    "url": "https://www.mercedesamgf1.com/news/how-does-an-f1-steering-wheel-work"
+   },
+   {
+    "name": "Formula1.com",
+    "title": "EXPLAINED: The key terms for Formula 1's new-for-2026 rules",
+    "url": "https://www.formula1.com/en/latest/article/f1-2026-regulations-explained-the-key-terms-for-formula-1s-new-for-2026-rules.3T5BU6TC9quGcIpGzoWkY0"
+   },
+   {
+    "name": "The Race",
+    "title": "Boost, overtake mode, active aero - Key 2026 F1 terms explained",
+    "url": "https://www.the-race.com/formula-1/boost-overtake-mode-active-aero-recharge-key-2026-terms-explained"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Formula 1 Regulations Section B Sporting（Issue 07、2026-06-25）B7.2 Energy Deployment Limitations",
+    "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
+   },
+   {
+    "name": "Aston Martin F1",
+    "title": "Inside the cockpit: the tools of Formula One's new era（2026年6月23日。ブレーキバランスとデフ）",
+    "url": "https://www.astonmartinf1.com/en-GB/news/feature/inside-the-cockpit-the-tools-of-formula-ones-new-era"
+   },
+   {
+    "name": "Autosport",
+    "title": "How Charles Leclerc has changed his steering wheel software for the first time since joining Ferrari（2026年7月8日）",
+    "url": "https://www.autosport.com/f1/news/how-charles-leclerc-has-changed-his-steering-wheel-software-for-the-first-time-since-joining-ferrari/10837406/"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section C Technical - Issue 21（2026年10月19日）C8.6.1、C10.5.3",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "airbox",
+  "body": [
+   "エアボックスは、ドライバーの頭の後ろ上にある、パワーユニットに空気を送る取り入れ口。ロールフープ（横転したときに頭を守る骨組み）の上に付く。走ると前から空気が入り、エンジンが燃料を燃やすのに必要な酸素を届ける。「エアインテーク」とも呼ばれる。",
+   "場所にも決まりがある。エンジンの空気は、最大2つの入り口から取り入れる。入り口は決められた範囲の中の同じ前後位置に置き、ドライバーとハローを外した状態で、前から見えなければならない（C5.6.1）。燃焼に使う空気に、燃料以外のものを加えることも禁じられている（C5.6.2）。",
+   "2016年のMotorsport.comの解説によると、メルセデスの大きな取り入れ口は、中央の口がターボの圧縮機へ空気を送り、外側の口が補機を冷やしていた。ロータスは、2つの小さな口からERSの冷却器やギアボックスのオイルの冷却器に空気を送っていた。チームがこの部分の形をしだいに極端にしていったため、FIAは2012年から制限を加えた。今の規則では、パワーユニットの吸気用のダクトは、エアフィルターまでを車体の部品（ボディワーク）として扱い、条文にも「air boxes」の語が出てくる（C3.1）。",
+   "2026年の大きな変更は、ロールフープの強さだ。技術規則（C13.3.1）では、ロールフープの試験の最大の荷重は172kNだ。PlanetF1によると、それまでは140kNだったので、約23%増えたことになる。PlanetF1は2026年1月、その時点で車を公開していたチームのほぼすべてで、ロールフープとエアボックスが2025年より大きくなったと指摘した。ロールフープはエアボックスの土台でもある。",
+   "ロールフープを含むロール構造の試験は、新車が走り出す前に通らなければならない試験の一つだ。172kNは全荷重で、75%の129kNの試験と、全荷重の試験の両方を、同じ構造で行う（C13.3.1）。試験の流れはDEEP GRIDの「[F1の新車は、走る前にどんな試験を通らなければならないのか](https://f1gridwalk.github.io/deep/new-car-crash-tests-homologation/)」で読める。"
+  ],
+  "rule": "C3.1（吸気ダクトは車体の部品）、C5.6.1・C5.6.2（エンジンの吸気）、C13.3（ロールフープの試験）（技術規則 Issue 21〈2026年10月19日〉で確認）",
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "circuit-baku",
+  "body": [
+   "バクー市街地コースは、アゼルバイジャンの首都バクーの街なかを走る市街地コースだ。F1公式サイトによると、1周は6.003km、コーナーは20、決勝は51周。F1の開催は2016年からで、初めの年はヨーロッパGP、2017年からアゼルバイジャンGPの名前になった。設計はヘルマン・ティルケ。2020年を除いて毎年開かれている。",
+   "主直線は約2.2kmで、F1公式サイトは「カレンダーでいちばん長い直線」と紹介している。この直線では3台が並んで走ることもあり、1コーナーは追い抜きの好機になる。一方、旧市街の区間（ターン8〜9）は幅が7.6mしかない。直線と大きなブレーキングが続く第1セクターと、曲がりくねった第2・第3セクターがあり、セッティングの釣り合いを取るのが難しい。",
+   "記録にも、このコースの難しさが出ている。2025年の予選では、赤旗が最多記録の6回出た。ポールポジションはルクレールの4回が最も多い。2024年までの8回の大会では7人が勝ち、2回勝ったのはペレスだけだった。2025年にフェルスタッペンが2勝目を挙げて並び、この2人が最多だ。ラップレコードは、2019年にルクレールが出した1分43秒009だ（F1公式サイト）。",
+   "2026年は、ストレートモードを使える区間が2つ（ターン2〜3の間と、ターン19の出口から1コーナーまで）あり、オーバーテイクの検知地点はターン16の少し後だった。区間の決め方は、DEEP GRIDの「[メキシコのストレートモードは、なぜ3区間なのか](https://f1gridwalk.github.io/deep/straight-mode-zones/)」で読める。",
+   "2026年のアゼルバイジャンGPは、9月27日が国の追悼の日にあたるため、日曜ではなく土曜の9月26日に決勝が行われた（Motorsport Magazine）。決勝はラッセルが優勝し、フェルスタッペンが0.196秒差で2位だった（F1公式サイト）。3位はハジャーだった。",
+   "2027年は9月24〜26日に予定されている（F1公式の日程）。開催の契約は2030年までだ（F1公式サイト、2025年9月）。"
+  ],
+  "src": [
+   {
+    "name": "formula1.com",
+    "title": "2026 Azerbaijan Grand Prix（サーキット情報）",
+    "url": "https://www.formula1.com/en/racing/2026/azerbaijan"
+   },
+   {
+    "name": "formula1.com",
+    "title": "CIRCUIT GUIDE: Everything you need to know about the Baku City Circuit",
+    "url": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-baku-city-circuit.320UGBNQu2ALdgAtax1gRn"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Azerbaijan - Baku",
+    "url": "https://www.formula1.com/en/information/azerbaijan-baku-city-circuit-baku.5KEzWNQG1x2nLSpfg5xBZh"
+   },
+   {
+    "name": "Motorsport Magazine",
+    "title": "Why is the 2026 Azerbaijan GP on a Saturday?",
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/why-is-the-2026-azerbaijan-gp-on-a-saturday-start-time-plus-how-to-watch-and-live-stream-f1/"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Russell narrowly holds off Verstappen to take victory over the line in chaotic Azerbaijan GP",
+    "url": "https://www.formula1.com/en/latest/article/russell-narrowly-holds-off-verstappen-to-take-victory-over-the-line-in-chaotic-azerbaijan-gp.5J4lgNh82JDL2GM302irF0"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Formula 1 to continue racing in Azerbaijan until 2030（2025年9月20日。契約、2024年までの勝者）",
+    "url": "https://www.formula1.com/en/latest/article/formula-1-to-continue-racing-in-azerbaijan-until-2030.2pGfPW7JNleR0wZSnZdBqA"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Azerbaijan Grand Prix 2027（F1公式の日程。9月24〜26日）",
+    "url": "https://www.formula1.com/en/racing/2027/azerbaijan"
+   },
+   {
+    "name": "formula1.com",
+    "title": "NEED TO KNOW: The most important facts, stats and trivia ahead of the 2026 Azerbaijan Grand Prix（最多ポール、最多勝）",
+    "url": "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-azerbaijan-grand-prix.3PkKCxoeboOkSc18pCB2z"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "fia-documents",
+  "body": [
+   "FIAの文書は、大きく3種類ある。1つ目は規則そのものだ。F1の規則はセクションに分かれ、総則がセクションA、競技の決まりがセクションB（スポーティング）、技術の決まりがセクションC、お金の決まりがセクションD（チームの財務）とセクションE（PUメーカーの財務）、運営の決まりがセクションF（オペレーショナル）にある。",
+   "規則は直すたびに版（Issue）が出るので、読むときは年と版を確かめる必要がある。2026年の規則の最後の版は、競技規則が10月1日付の第9版、技術規則が10月19日付の第21版、チームの財務規則が10月1日付の第8版だ。2027年の規則は、AからFまでのすべてで12月10日付の版が出ている。競技規則は第2版、技術規則は第5版だ（12月30日時点、FIAの規則一覧）。",
+   "2つ目は、規則ではない文書だ。FIAは2025年から、ペナルティ・ガイドラインとドライビング・スタンダード・ガイドラインを公表している。2026年版は3月6日に出た。FIAは、どちらにも規則としての効力はないと説明している。",
+   "3つ目は、大会ごとに出る文書だ。スチュワードの裁定書は、FIAのサイトに載る。各文書には番号がつく。たとえば、2026年のモナコGPでSCの後ろの間隔を調べた件の裁定書は「ドキュメント84」だ。文書には、調べた事実、使った条文、裁定、その理由、スチュワードの署名が書かれ、上訴できることの案内も付く。裁定書が出るまでの流れは、DEEP GRIDの「[スチュワードの審議は、どう始まるのか](https://f1gridwalk.github.io/deep/stewards-how-investigations-start/)」で読める。",
+   "罰に関わらない文書もある。2026年のマイアミGPでは、決勝で雨が降る確率が40%を超えるという予報を受けて、レインハザードの宣言が「ドキュメント47」として5月2日に出た。大会ごとの決まりを示すレースディレクターのノート（競技ノート）や、車の自己申告、パルクフェルメ、夜間作業禁止などに関する書類も、大会ごとに公開される。"
+  ],
+  "examples": [
+   {
+    "t": "アルピーヌ、黄旗違反でメキシコGPの得点を失う　ガスリーにはペナルティポイント2点",
+    "u": "/news/en-therace-alpine-double-penalty-mexico/"
+   },
+   {
+    "t": "アメリカGP後、FIAは上位10台から無作為に選んだラッセル車を調べ、規則に合っていたことを技術代表の文書で示した。",
+    "u": "/news/en-planetf1-fia-russell-w17-inspection/"
+   }
+  ],
+  "src": [
+   {
+    "name": "FIA",
+    "title": "Updated FIA Formula One World Championship stewards guidelines: driving standards and penalties",
+    "url": "https://www.fia.com/news/updated-fia-formula-one-world-championship-stewards-guidelines-driving-standards-penalties"
+   },
+   {
+    "name": "FIA",
+    "title": "FIA adds further transparency: publication of stewards guidelines (FIA Formula One World Championship)",
+    "url": "https://www.fia.com/news/fia-adds-further-transparency-fia-formula-one-world-championship-publication-stewards"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Monaco Grand Prix, Document 84: Decision, Car 6, alleged safety car infringement",
+    "url": "https://www.fia.com/system/files/decision-document/2026_monaco_grand_prix_-_decision_-_car_6_-_alleged_safety_car_infringement.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "F1の規則一覧（2026年・2027年の各セクションの版と日付。12/30に確認）",
+    "url": "https://www.fia.com/regulation/category/110"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations Section B [Sporting] Issue 09",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+   },
+   {
+    "name": "GPFans",
+    "title": "FIA deed extra inspectie aan Mercedes van George Russell in Austin",
+    "url": "https://www.gpfans.com/nl/f1-nieuws/1092131/fia-deed-extra-inspectie-aan-mercedes-van-george-russell-in-austin/"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations Section C [Technical] Issue 21, 2026-10-19",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_c_technical_-_iss_21_-_2026-10-19.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations Section D [Financial - F1 Teams] Issue 08, 2026-10-01",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_d_financial_-_f1_teams_-_iss_08_-_2026-10-01.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 Miami Grand Prix - Rain Hazard Declaration（文書47、2026年5月2日）",
+    "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_rain_hazard_declaration.pdf"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "circuit-madring",
+  "body": [
+   "マドリングは、スペインの首都マドリードに2026年に加わった新しいコースで、スペインGPの会場だ。F1公式サイトによると、1周は5.414km、コーナーは22、決勝は57周。市街地の部分と常設の部分を組み合わせている。F1公式サイトのサーキットガイドによると、マドリードは1968年に、近くのハラマで初めてスペインGPを開いた。その後はバルセロナのモンジュイックと交互に開き、1976〜1979年と1981年はハラマが開催地になった。",
+   "いちばんの特徴は12コーナーの「ラ・モヌメンタル」だ。最大24%の傾斜（バンク）が約550m続くコーナーで、F1公式サイトは「カレンダーでいちばん長いバンク付きコーナー」と紹介している。F1公式サイトは初開催の前、直線の最高速を時速約340kmと見込んでいた。",
+   "2026年のアクティブエアロでは、ストレートモードを使える区間が2つ（スタート／フィニッシュ直線と、ターン3〜4の間）あり、オーバーテイクの検知地点はターン22の手前だった（F1公式サイトのサーキットガイド）。初めての決勝は9月13日に行われ、アントネッリが優勝した。2位はフェルスタッペン、3位はノリスだった。ポールポジションはノリスだったが、バーチャルセーフティカーが出たときにはピットの入り口を過ぎていて、時間をあまり失わずにピットに入る機会を逃した（F1公式サイト）。F1公式サイトのラップレコード欄には、ラッセルの1分35秒587（2026年）が載っている。",
+   "課題は追い抜きの少なさだった。RacingNews365は、目立った追い抜きは4回だけだったと伝えた。曲がりながらブレーキをかける場所が多く、並びかけにくいという声がドライバーから出ている。",
+   "主催者は、2027年に向けて3か所を直す計画だと報じられた。The RaceとRacingNews365がそろって挙げたのは、ターン5〜6のシケインと、ラ・モヌメンタルの先のターン13だ。残る1か所は、The Raceがターン20、RacingNews365がターン18〜19としている。どちらの記事でも計画の段階で、細かい形は決まっていない。",
+   "主催者の発表によると、2027年のスペインGPは9月10〜12日で、イタリアGPの次に開かれる。初開催の週末の観客は35万2618人で、開催の契約は2036年までだ。ストレートモードの区間の決め方は、DEEP GRIDの「[メキシコのストレートモードは、なぜ3区間なのか](https://f1gridwalk.github.io/deep/straight-mode-zones/)」で読める。"
+  ],
+  "examples": [
+   {
+    "t": "ハミルトンが追い抜きにくいコース設計に苦言。PlanetF1は、マドリングでの追い抜きは4回だけだったと伝えた。",
+    "u": "/news/en-planetf1-hamilton-circuit-rant/"
+   },
+   {
+    "t": "マドリード、2027年は抜けるコースへ　PU出力配分とレイアウトを見直し",
+    "u": "/news/it-formula1it-madrid-2027-overtaking-plan/"
+   }
+  ],
+  "src": [
+   {
+    "name": "formula1.com",
+    "title": "2026 Spanish Grand Prix（サーキット情報）",
+    "url": "https://www.formula1.com/en/racing/2026/spain"
+   },
+   {
+    "name": "formula1.com",
+    "title": "CIRCUIT GUIDE: Everything you need to know about the Madring",
+    "url": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-madring.NF7Mh3iag3w9GUPlihwJA"
+   },
+   {
+    "name": "The Star（Reuters配信）",
+    "title": "Antonelli stretches lead as Madring's first F1 winner",
+    "url": "https://www.thestar.com.my/sport/motorsport/2026/09/13/motor-racing-antonelli-stretches-lead-as-madring039s-first-f1-winner"
+   },
+   {
+    "name": "F1公式サイト",
+    "title": "SPAIN LOWDOWN: All the key moments as Antonelli wins again after Norris denied by VSC",
+    "url": "https://www.formula1.com/en/latest/article/spain-lowdown-all-the-key-moments-as-antonelli-wins-again-after-norris-denied-by-vsc.6SviC74tjh4ndbhnkBmKAR"
+   },
+   {
+    "name": "MADRING",
+    "title": "2027年のスペインGPの日程の発表（2026年9月18日。9月10〜12日、観客数、2036年までの契約）",
+    "url": "https://www.madring.com/en/press-releases/grand-prix-new-date"
+   },
+   {
+    "name": "The Race",
+    "title": "Three changes Madring will make after terrible F1 debut（ターン5〜6、13、20の計画）",
+    "url": "https://www.the-race.com/formula-1/madring-f1-spanish-gp-circuit-three-changes-planned-2027/"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "Madring set for 2027 overhaul after drivers savage overtaking woes（2026年9月15日。ターン5〜6、13、18〜19の計画）",
+    "url": "https://racingnews365.com/madring-set-for-2027-overhaul-after-drivers-savage-overtaking-woes"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "test-driver",
+  "body": [
+   "テストドライバーは、レースには出ず、マシンの開発のために走るドライバーだ。新しいパーツやセットアップを試してデータをとり、シミュレーターでも作業する。レースに備える「リザーブドライバー」とは中心の仕事が違うが、1人が両方を兼ねることもある（RacingNews365）。",
+   "実車を走らせる機会は、規則で限られている。金曜のフリー走行（FP1）や、前の世代のマシンを走らせるテスト（TPC）などが機会になる。TPCは1チームが1年に最大20日までだ。レースドライバーが乗れるのは、そのうち合計1000km、4日までなので（B11.3.6、B11.3.7。2027年の規則の第1版でも同じ）、残りはテストドライバーや若手の出番になりうる。冬に走れる機会は、DEEP GRIDの「[F1の冬、チームはいつ走れるのか](https://f1gridwalk.github.io/deep/off-season-when-teams-can-run/)」にまとめている。",
+   "2026年9月には、ウィリアムズのアンバサダーのチャドウィックが、ポルトガルのポルティマオで2025年型のマシンを32周走った。The Raceはこれをテストの決まり（TPC）の枠だと伝えた。",
+   "このテストは、ドライバーを選ぶ場にもなる。ハースは2026年8月、ポルティマオで2025年型の車を使い、カマラ、フォルナローリ、平川亮、ドゥーハンを走らせた。最速だったカマラを、2027年のドライバーに選んだ。小松代表は、このテストがなければ、カマラを選ぶのは「ずっと賭けに近く感じる」と話し、おそらく同じ決断はしなかったとも述べた（The Race）。",
+   "呼び方はチームによって違う。マクラーレンは2026年、フォルナローリをリザーブドライバーにし、育成プログラムの「テスト＆開発ドライバー」も兼ねると発表した。メルセデスは2026年2月、ベスティを「サード・ドライバー」にすると発表した。ベスティは2024年からリザーブとして、FP1に出たり、シミュレーターの作業を多くこなしたりしてきた。ウォルフ代表は、レースドライバーが急に走れなくなっても任せられるドライバーがいると説明した（F1公式）。GPFansは12月27日、ベスティが2027年もメルセデスのリザーブを務めると伝えている。"
+  ],
+  "rule": "スポーティングレギュレーション B11.3.6、B11.3.7（TPCの日数と距離。2026年 Issue 09〈2026年10月1日〉と2027年 Issue 01〈2026年10月19日〉で確認）",
+  "src": [
+   {
+    "name": "RacingNews365",
+    "title": "F1 reserve drivers 2025（リザーブとテストドライバーの違い）",
+    "url": "https://racingnews365.com/f1-reserve-drivers-2025"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Vesti 'extremely excited' to be confirmed as Mercedes' Third Driver in 2026",
+    "url": "https://www.formula1.com/en/latest/article/vesti-extremely-excited-to-be-confirmed-as-mercedes-third-driver-in-2026.1q5AA1zbPICreufDAmhkJx"
+   },
+   {
+    "name": "The Race",
+    "title": "Chadwick becomes first woman in 11 years to drive Williams F1 car",
+    "url": "https://www.the-race.com/formula-1/jamie-chadwick-first-woman-in-11-years-to-drive-williams-f1-car/"
+   },
+   {
+    "name": "formula1.com",
+    "title": "Williams ambassador Chadwick completes maiden F1 test at Portimao",
+    "url": "https://www.formula1.com/en/latest/article/williams-ambassador-chadwick-completes-maiden-f1-test-at-portimao.1pE6f57MGOKMCnFoVJeUxU"
+   },
+   {
+    "name": "The Race",
+    "title": "Why one F1 test day decided a 2027 driver choice",
+    "url": "https://www.the-race.com/formula-1/why-one-f1-test-day-decided-2027-haas-driver-choice/"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section B Sporting - Issue 09（2026年10月1日）B11.3.6、B11.3.7",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+   },
+   {
+    "name": "McLaren",
+    "title": "Reserve drivers and driver development programme line-up（2026年1月15日。フォルナローリの役割）",
+    "url": "https://www.mclaren.com/racing/formula-1/2026/reserve-drivers-and-driver-development-programme-line-up/"
+   },
+   {
+    "name": "GPFans",
+    "title": "ベスティのインタビュー記事（2026年12月27日。2027年もメルセデスのリザーブ）",
+    "url": "https://www.gpfans.com/en/f1-news/1094638/f1-mercedes-fred-vesti-reserve-promotion-drive-dna-championship/"
+   },
+   {
+    "name": "FIA",
+    "title": "2027 F1 Regulations Section B (Sporting) Issue 01（2026年10月19日）B11.3.6、B11.3.7",
+    "url": "https://www.fia.com/system/files/documents/fia_2027_f1_regulations_-_section_b_sporting_-_iss_01_-_2026-10-19.pdf"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "fia-general-assembly",
+  "body": [
+   "FIA総会は、FIAに加盟する団体の代表団が集まる会議だ。FIAの規約は、総会が主権を持つと定めている。通常の総会は毎年1回開く。FIAに代表を出す国の5分の1以上の加盟団体の求めか、上院（セネト）の決議があれば、会長が臨時の総会を開く。決定はふつう過半数で、票が同じときは会長が決める（FIA規約 9.3、12.1）。FIAは2026年6月の発表で、5つの大陸の246の団体をまとめる組織だと説明している。",
+   "総会の大きな役目は選挙だ。会長を含む名簿と、世界モータースポーツ評議会（WMSC）のメンバーを4年ごとに選び、国際控訴裁判所などの裁判官を2年ごとに選ぶ。規約の改正も総会が承認する（FIA規約 10.4〜10.6、10.9）。F1の規則を承認するのはWMSCだが、その顔ぶれの多くを選ぶのは総会、という関係にある。",
+   "2025年12月12日にウズベキスタンのタシケントで開いた年次総会では、ビン・スライエム会長が2期目に再選され、WMSCの14人と、国際裁定所と国際控訴裁判所の18人が選ばれた。国際モータースポーツ競技規則の改正も承認された（FIA）。",
+   "2026年は、役職の条件が2度変わった。6月にマカオで開いた臨時総会では、会長の在任を最長12年（4年を3期）とする上限がなくなった（RACER）。",
+   "12月12日に上海で開いた年次総会では、役職の年齢の上限をなくす規約の改正も承認されたと、GPFansなどが報じた。それまでの規約は、役職に就く人は選挙の日に75歳未満、会長は70歳未満と定めていた（8.2）。FIAは、生年月日だけを理由に候補者を外さないためだと説明したという。GPFansは、次の会長選挙は2029年で、年齢に関係なく立候補できるようになると伝えた。同じ総会では、FIAの裁判官の任期を4年から2年に縮めることも決まった（RacingNews365）。年齢の決まりの全体は、DEEP GRIDの「[F1に年齢の決まりは、あるのか](https://f1gridwalk.github.io/deep/age-rules-f1/)」で読める。",
+   "次の年次総会は、2027年12月にドーハで開く予定だ（FIA）。"
+  ],
+  "rule": "FIA規約（2026年6月26日適用）8.2（年齢の条件。2026年12月12日の総会で撤廃が承認されたと報じられた。改正後の条文は未確認）、9.3.1（通常の総会は毎年）、9.3.3（臨時の総会）、10（総会の権限）、10.4〜10.6（選挙）、10.9（規約の改正の承認）、12.1（過半数と会長の決定票）",
+  "src": [
+   {
+    "name": "FIA",
+    "title": "FIA Statutes（2026年6月25日の臨時総会で採択、6月26日適用。8.2、9.3、10、12.1）",
+    "url": "https://www.fia.com/sites/default/files/2026_fia_statutes_fr-en_0.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "FIA Annual General Assemblies: December 2025（2025年12月12日、タシケント）",
+    "url": "https://api.fia.com/news/fia-annual-general-assemblies-december-2025"
+   },
+   {
+    "name": "RACER",
+    "title": "FIA removes limits on presidential terms and tightens eligibility criteria（2026年6月25日）",
+    "url": "https://racer.com/2026/06/25/fia-removes-limits-on-presidential-terms-and-tightens-eligibility-criteria"
+   },
+   {
+    "name": "GPFans",
+    "title": "FIA総会が役職の年齢の上限を撤廃（2026年12月12日、上海。次の会長選挙は2029年）",
+    "url": "https://www.gpfans.com/en/f1-news/1094167/fia-mohammed-ben-sulayem-presidency-rule-change-age/"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "FIA implements striking change to rules（2026年12月13日。年齢の上限、裁判官の任期）",
+    "url": "https://racingnews365.com/fia-implements-striking-change-to-rules"
+   },
+   {
+    "name": "FIA",
+    "title": "FIA Extraordinary General Assemblies: June 2026（2026年6月25日、マカオ。2027年はドーハ）",
+    "url": "https://api.fia.com/news/fia-extraordinary-general-assemblies-june-2026"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "free-practice",
+  "body": [
+   "通常の週末は、最初の走行日にFP1とFP2を1時間ずつ行い、2日目にFP3を1時間行う。FP1とFP2のあいだは2〜3時間あけ、FP3はFP2が終わって原則18時間以上あとに始める。スプリント週末は、FP1の1時間だけだ。2026年のスプリントは6戦だった。「最初の走行日」とあるとおり曜日は決まっておらず、2026年のバクーは木曜に走行が始まった。",
+   "順位はそのセッションのベストタイムで決まるが、決勝には関係しない。チームはこの時間で、車のセットアップ、タイヤの比較、レースを想定した長い走り（ロングラン）、予選を想定した走り（予選シミュレーション）を試す。",
+   "2026年は、マイアミGPのFP1だけが90分に延ばされた。前のレースから間があいたこと、規則の調整が直前に決まったこと、スプリント週末で走行が少ないことが理由だと、FIAは説明した。規則にも、スプリント週末のFP1を1時間半に延ばせる決まりがある（B2.1.2）。10月のセパン（バーレーンGP・イン・マレーシア）は通常の形式で、FP1は金曜12:30、FP2は金曜16:00、FP3は土曜12:30に始まった（現地時間。日本時間はこれに1時間を足す）。",
+   "2027年は、スプリントが10戦に増える（Motor Sport Magazine）。FP1の1時間だけで予選に向かう週末が、それだけ多くなる。",
+   "## ルーキーの走行",
+   "フリー走行は、決勝に出ていない若手が走る場でもある。各チームは年に決まった回数、F1の決勝の経験が少ないドライバーをFP1かFP2で使わなければならない（B1.7.3）。これとは別に追加のドライバーを使うこともでき、1チームが1回のセッションで使えるのは2人までだ（B1.7.4）。2026年のラスベガスGPのFP1では、フェラーリがハミルトンの車にベガノビッチを、ハースがベアマンの車に平川を乗せた（PlanetF1）。交代したときのタイムやタイヤの数え方は、DEEP GRIDの「[FP1で交代したら、誰の記録になる？](https://f1gridwalk.github.io/deep/fp1-driver-change-what-counts/)」で読める。細かい決まりは「ルーキーの金曜走行義務」の項目にまとめている。"
+  ],
+  "rule": "スポーティングレギュレーション B1.7.3、B1.7.4、B2.1.1、B2.1.2、B2.1.3（Issue 09〈2026年10月1日版〉で確認）",
+  "src": [
+   {
+    "name": "FIA",
+    "title": "2026 Formula 1 Regulations Section B Sporting（Issue 05）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_05_-_2026-02-27.pdf"
+   },
+   {
+    "name": "formula1.com",
+    "title": "The beginner's guide to the F1 Sprint（2026年版。通常週末はFP1〜FP3、スプリント週末はFP1のみ）",
+    "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-sprint.55yJBEiF7vYkZEwSV9lZJ9.55yJBEiF7vYkZEwSV9lZJ9/"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "FIA announce major F1 change for Miami Grand Prix（FP1を1時間から90分に）",
+    "url": "https://racingnews365.com/fia-announce-major-f1-change-for-miami-grand-prix"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "FIA extends Miami GP FP1 for first taste of revised regulations（2026年4月23日）",
+    "url": "https://www.planetf1.com/news/miami-grand-prix-fp1-extended-fia-90-minute-session-f1-2026-rules"
+   },
+   {
+    "name": "formula1.com",
+    "title": "What time is the Formula 1 2026 Bahrain Grand Prix in Malaysia and how can I watch it?（セパンの週末日程）",
+    "url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-bahrain-grand-prix-in-malaysia-and-how-can-i-watch-it.3gFLqniY3acdKlkPjaN66d"
+   },
+   {
+    "name": "RacingNews365",
+    "title": "Baku track repairs made overnight after F1 drivers complain（木曜のFP2後、金曜のFP3前に補修）",
+    "url": "https://racingnews365.com/baku-track-repairs-made-overnight-after-f1-drivers-complain"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section B Sporting - Issue 07 (2026-06-25)（B2.1.1 a：FP1とFP2は2〜3時間あける、b：FP3はFP2の18時間以上あと、B2.1.2、B2.1.3）",
+    "url": "https://api.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_07_-_2026-06-25.pdf"
+   },
+   {
+    "name": "FIA",
+    "title": "2026 F1 Regulations - Section B Sporting - Issue 09 (2026-10-01)（B1.7.3、B1.7.4）",
+    "url": "https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_b_sporting_-_iss_09_-_2026-10-01.pdf"
+   },
+   {
+    "name": "PlanetF1",
+    "title": "Lewis Hamilton to miss Las Vegas Grand Prix FP1 as Ferrari junior steps in（2026年11月17日）",
+    "url": "https://www.planetf1.com/news/lewis-hamilton-ferrari-las-vegas-grand-prix-2026-fp1"
+   },
+   {
+    "name": "Motor Sport Magazine",
+    "title": "2027年F1カレンダー：24戦と10回のスプリント（各大会の日付）",
+    "url": "https://www.motorsportmagazine.com/articles/single-seaters/f1/formula-1-2027-calendar-full-schedule-of-24-races-and-ten-sprints/"
+   }
+  ],
+  "checked": "2026-12-30"
+ }
+]
