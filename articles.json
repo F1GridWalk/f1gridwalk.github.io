@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T00:40:00+09:00",
+ "updatedAt": "2027-01-01T06:30:00+09:00",
  "topics": {
   "ferrari-vasseur-successor": {
    "title": "ヴァスール後任は誰か　ホーナー、リヴォラ、コレッタらの名前が浮上",
@@ -56,9 +56,65 @@
   "hamilton-sf27-request": {
    "title": "ハミルトン、SF-27はSF-26の進化型に　出力差の解消を要望",
    "summary": "フェラーリのハミルトンは、2027年型SF-27を今季SF-26の特長を残した進化型にしてほしいと語った。パワーユニットの出力差は小さくなく、埋めるために全力を尽くす必要があるとし、ガレージ運用や連携の改善も求めた。SF-27は2月中旬に披露される予定だ。"
+  },
+  "redbull-ford-engine-progress": {
+   "title": "レッドブル・フォードのPU、2026年に部品変更なしで進歩　2027年に期待",
+   "summary": "レッドブル・フォードの自社製パワーユニットは、2026年序盤の苦戦から終盤にかけて改善した。独Motorsport-Total.comによるとフォード幹部は、エネルギーマネジメントと温度条件ごとのばらつきの安定化が鍵で、ハードウェアは変えていないと説明した。蘭GPBlogが伝えたハジャーの話では、日本と中国の予選で1.2〜1.3秒遅れていたが、2027年型のシミュレーターでは大きな進歩を感じているという。"
   }
  },
  "articles": [
+  {
+   "kind": "tech",
+   "lang": "de",
+   "region": "ドイツ",
+   "source": "Motorsport-Total.com",
+   "id": "de-motorsporttotal-redbull-engine-no-rebuild",
+   "cat": "テクニカル",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "redbull-ford-engine-progress",
+   "title": "レッドブル・フォードのPU、部品を変えずに性能向上　フォード幹部が語る2026年の歩み",
+   "summary": "独Motorsport-Total.comは、フォードのモータースポーツ責任者ラッシュブルック氏へのインタビューで、レッドブル・フォードのパワーユニットが2026年に設計を変えずに改善した経緯を伝えた。シーズン序盤は回生エネルギーが限られるサーキットで苦戦し、バルセロナの初走行後にはハジャーが「非常に長い1年になる」と予想したという。ADUOの追加開発枠を使わなかったため、ハードウェアの変更なしに出力を引き出す必要があった。改善の柱はエネルギーマネジメントの理解と温度条件ごとの出力のばらつきの安定化で、冷却、キャリブレーション、戦略の見直しが効いたと同氏は説明する。ラスベガスでのフェルスタッペンの勝利は、新部品ではなく理解の深まりの成果だと位置づけられた。終盤戦で見せた性能は最初からエンジンに備わっていたもので、それを引き出すのにシーズン全体が必要だったと語っている。背景にはFIAのADUO初回評価で同陣営が最高と判定され、メルセデスのウォルフ代表が見直しを求めた経緯がある。",
+   "orig": "Wie Red Bull seinen Formel-1-Motor verbesserte, ohne ihn umzubauen",
+   "url": "https://www.motorsport-total.com/formel-1/news/wie-red-bull-seinen-formel-1-motor-verbesserte-ohne-ihn-umzubauen-26123104",
+   "published": "2026-12-31T14:53:00+01:00"
+  },
+  {
+   "kind": "news",
+   "lang": "nl",
+   "region": "オランダ",
+   "source": "GPBlog",
+   "id": "nl-gpblog-hadjar-redbull-engine-simulator",
+   "cat": "ドライバー",
+   "teams": [
+    "redbull"
+   ],
+   "topic": "redbull-ford-engine-progress",
+   "title": "ハジャー、シミュレーターで2027年型レッドブルを体感　PUの大きな進歩を実感",
+   "summary": "蘭GPBlogは、レッドブルのハジャーが2027年型マシンをシミュレーターで体験し、チームは正しい方向に進んでいると感じていると伝えた。同選手はポッドキャスト「Talking Bull」で、日本と中国の予選ではライバルから1.2〜1.3秒遅れていたと振り返った。それでも自社開発のフォード系パワーユニットについて、プロジェクト開始から4年しか経っていないミルトンキーンズのエンジン部門を称賛している。シーズンは「それなりの」状態で終えられたとし、2027年には大きな前進があると見込む。エンジンの改善は回生エネルギーが少ないシルバーストンやスパのようなコースで最も顕著だと語った。2028年にもさらに良くなると期待し、同じチームで2年目を迎えるのは初めてなので新車の初テストが待ち遠しいと話している。今季のハジャーはドライバーズ8位、130点でシーズンを終えた。",
+   "orig": "Hadjar voelt grote stap Red Bull-motor in simulator voor 2027",
+   "url": "https://www.gpblog.com/nl/nieuws/hadjar-voelt-grote-stap-red-bull-motor-in-simulator-voor-2027",
+   "published": "2026-12-31T15:30:00+01:00"
+  },
+  {
+   "kind": "news",
+   "lang": "it",
+   "region": "イタリア",
+   "source": "Motorionline",
+   "id": "it-motorionline-russell-redbull-warning-2027",
+   "cat": "ドライバー",
+   "teams": [
+    "mercedes",
+    "redbull"
+   ],
+   "topic": "russell-mercedes-2027-warning",
+   "title": "ラッセル「レッドブルを甘く見るな」　メルセデスに冬の努力を求める",
+   "summary": "伊Motorionlineは、ラッセルがメルセデスに対し、2026年の成功に安住せず冬の間に努力を続けるよう呼びかけたと伝えた。同選手は英PlanetF1に、レッドブルは多くの異なるタイプのサーキットで「本当に競争力があった」と述べ、直近のレースでは自分たちよりやや安定していたかもしれないと語っている。それでもチームが冬に素晴らしい仕事をすることに疑いはないという。メルセデスは新規定を生かして序盤8戦をラッセルとアントネッリで分け合ったが、その後フェラーリ、マクラーレン、特にレッドブルが追い上げた。ラッセル自身はチームメイトのアントネッリに差をつけられ、不調と不運、ミスの多さを理由に「ひどいシーズンだった」と20年のキャリアで最悪だと認めた。ドライバーズランキングは3位で、2位フェルスタッペンとは10点差だった。2027年はラッセルの巻き返しと、メルセデスが技術的優位を保てるかが焦点になる。",
+   "orig": "F1 | Russell teme la rimonta Red Bull: \"Non dobbiamo sottovalutarli\"",
+   "url": "https://f1grandprix.motorionline.com/russell-mercedes-red-bull-allarme-2027/",
+   "published": "2026-12-30T12:00:00+01:00"
+  },
   {
    "kind": "news",
    "lang": "it",
@@ -1711,58 +1767,6 @@
    "published": "2026-12-27T16:15:00+01:00",
    "new": "ピアストリ本人が、今季はキャリア最大の適応だったと語った。",
    "before": "ステラ代表は苦戦を技術面の問題とみていた。"
-  },
-  {
-   "id": "it-formula1it-verstappen-turbo-era-antonelli-2027",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "ドライバー",
-   "teams": [
-    "redbull",
-    "mercedes"
-   ],
-   "topic": "verstappen-turbo-era-antonelli-2027",
-   "title": "フェルスタッペン「80年代のF1で走りたい」　2027年はアントネッリとの王座争い望む",
-   "summary": "伊Formula1.itは、フェルスタッペンがスイス紙ブリックのロジャー・ベノワ氏に2026年シーズンを振り返って語った内容を伝えた。大不振で始まった年にレッドブルが立て直したことに満足していると述べ、新規則への自身の批判は正しかったとの認識も示した。エネルギーマネジメントのコツは身につけたものの、気持ちの上では受け入れておらず「認めたくなくても向き合うしかない」と話したという。そのうえで、タイヤや燃料、機械を扱う力が問われた1980年代のターボ時代、マニュアル変速の時代に走りたかったと語り、今季のベストウィークエンドにはニュルブルクリンクを挙げた。2027年にはチームメイト間の戦いより、アントネッリとの直接のタイトル争いがF1にとって大きな成功になると期待を示した。ラッセルについての質問には「答えない方がいい」とかわした。最終戦アブダビを制して今季はランキング2位（341点）で、王者アントネッリは442点だった。",
-   "orig": "Verstappen sogna la F1 di Senna e un Mondiale contro Antonelli",
-   "url": "https://www.formula1.it/news/34890/1/verstappen-sogna-la-f1-di-senna-e-un-mondiale-contro-antonelli-",
-   "published": "2026-12-27T15:45:00+01:00"
-  },
-  {
-   "id": "en-planetf1-vasseur-development-regret",
-   "kind": "news",
-   "lang": "en",
-   "region": "イギリス",
-   "source": "PlanetF1",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "ferrari-2026-development-regret",
-   "title": "ヴァスール前代表「開発をもう少し早く止めてもよかった」　2027年への影響",
-   "summary": "英PlanetF1は、辞任したフェラーリのヴァスール前代表が、2026年型の開発をもっと早く止めてもよかったかもしれないと述べたと伝えた。やり直せるなら少し早く切り上げ、2027年への準備に回すという。7月に開発を止めれば1位争いか4位争いか分からない状況で、判断は非常に難しかったと話した。後悔の対象は主にアメリカGPの新フロア、ディフューザー、改良サイドポッドで、当時すでに2位は固く、最後の投入は不要だったかもしれないと見る。一方、投入した改良は狙い通りに働き、今後の開発の相関に明るい材料だとした。2027年の技術規則は「安定しているが、それほど安定していない」とし、空力の大きな変更で部品は簡単に流用できないと述べた。今季の更新は4月の中断明けのマイアミで最初の大きな波が来て、バルセロナとシュピールベルクでも続き、最後がアメリカGPだった。",
-   "orig": "Fred Vasseur reveals Ferrari regret that could have big F1 2027 implications",
-   "url": "https://www.planetf1.com/news/fred-vasseur-reveals-ferrari-regret-that-could-have-big-f1-2027-implications",
-   "published": "2026-12-27T14:10:00+00:00"
-  },
-  {
-   "id": "it-formula1it-hamilton-ferrari-2027-progress",
-   "kind": "news",
-   "lang": "it",
-   "region": "イタリア",
-   "source": "Formula1.it",
-   "cat": "チーム",
-   "teams": [
-    "ferrari"
-   ],
-   "topic": "hamilton-ferrari-2027-progress",
-   "title": "ハミルトン、フェラーリの2027年の進歩に自信　パワーユニットの弱点に言及",
-   "summary": "伊Formula1.itは、ハミルトンが2027年のフェラーリの前進に自信を示したと伝えた。同選手はSF-26のシャシーを評価する一方、パワーユニットの制約が足かせになったとの見方を示している。フェラーリはターボラグを抑えるため小さめのターボを選び、スタートは強かったものの最高速が伸びず、ハミルトンとルクレールの悩みの種になったという。モンツァで投入したターボの改良も期待した効果は出なかったと記事は補足する。2027年は内燃機関と電動の出力比が58対42へ内燃機関寄りに変わるが、ハミルトンは「それが助けになるかは分からない」と率直に述べた。それでもレッドブルが1年で自社製パワーユニットを前進させた例を挙げ、フェラーリの技術者にもできないはずはないと語った。ガレージの運用やレースウィークの連携も改善点とし、今季は6位でランキング5位（283点）だった。",
-   "orig": "Hamilton fiducioso: Ferrari pronta a fare progressi nel 2027",
-   "url": "https://www.formula1.it/news/34889/1/hamilton-fiducioso-ferrari-pronta-a-fare-progressi-nel-2027",
-   "published": "2026-12-27T14:50:00+01:00"
   }
  ]
 }
